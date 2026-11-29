@@ -649,13 +649,13 @@ def baue_vorderseite(pfad, cfg, fit="contain", fortschritt=None, drehung=0):
 
 
 # =============================================================================================
-# Gans der Rückseite: die Gans des Programmsymbols (ohne Sombrero – die Rückseite gilt für alle Sprachen) schwimmt
+# Gans der Rückseite: die Gänse-Figur (gans_figur, ohne Sombrero – die Rückseite gilt für alle Sprachen) schwimmt
 # unten rechts in einem kleinen Teich und schaut zum Wort. Sie bekommt nur Platz, der frei vom Text ist (gans_box).
 # =============================================================================================
 GANS_HOEHEN = (0.34, 0.31, 0.28, 0.25, 0.22, 0.20)    # Höhe der Gans-Box (Anteil der Innenhöhe), die größte freie gilt
 GANS_SEITE = 1.17                                      # Breite : Höhe der Gans-Box
 GANS_ABSTAND = 0.03                                    # Mindestabstand zum Text (Anteil der Innenhöhe)
-_GANS_K = 2.586                                        # 1 Einheit von assets/me-goosta-symbol.svg in Gans-Einheiten
+GANS_FIGUR = (-545, 150, 1020)                         # gans_figur in Box-Einheiten: Mitte x, Wasserlinie, Figurhöhe
 
 
 def _form(c, punkte, *kurven):
@@ -682,40 +682,12 @@ def zeichne_gans(c, x, y, w, h):
     c.saveState()
     c.translate(x + w, y)
     c.scale(h / 1000, h / 1000)                         # Gans-Einheiten: Ursprung rechts unten, Box −1170…0 × 0…1000
-    c.saveState()
-    k = _GANS_K
-    c.translate(-30 + 44 * k, 478 * k)
-    c.scale(-k, -k)                                     # Koordinaten wie im Programmsymbol (y nach unten), gespiegelt:
-    farbe(c, PAL["gans"])                               # die Gans schaut nach links zum Wort
-    _form(c, (84, 344), (54, 322, 38, 294, 44, 272), (72, 276, 104, 292, 128, 310))           # Schwanz
-    c.ellipse(60, 272, 396, 472, stroke=0, fill=1)                                             # Körper
-    _form(c, (300, 312), (292, 252, 306, 212, 332, 182), (402, 198), (382, 228, 372, 270, 380, 300),
-          (386, 322, 398, 345, 396, 372), (300, 372))                                          # Hals + Brust
-    farbe(c, PAL["gans_schatten"])                                                             # Flügel
-    _form(c, (312, 344), (284, 312, 196, 306, 112, 330), (150, 346, 180, 358, 204, 356),
-          (226, 372, 258, 374, 278, 364), (294, 370, 308, 360, 312, 344))
-    c.translate(368, 184)                                                                      # Kopf leicht geneigt
-    c.rotate(6)
-    c.translate(-368, -184)
-    farbe(c, PAL["gans"])
-    c.circle(368, 184, 54, stroke=0, fill=1)                                                   # Kopf
-    _form(c, (362, 134), (360, 112, 346, 100, 330, 102), (342, 110, 348, 120, 350, 136))       # Federschopf
-    farbe(c, PAL["orange"])
-    _form(c, (412, 170), (446, 166, 474, 176, 484, 190), (474, 204, 448, 210, 412, 204))       # Schnabel
-    farbe(c, PAL["orange_dunkel"], stroke=True)
-    c.setLineCap(1)
-    c.setLineWidth(4)
-    p = c.beginPath()
-    p.moveTo(414, 190)
-    p.curveTo(440, 192, 462, 192, 478, 188)
-    c.drawPath(p, stroke=1, fill=0)
-    farbe(c, PAL["wange"])
-    c.ellipse(372, 194, 394, 206, stroke=0, fill=1)                                            # Wange
-    farbe(c, PAL["auge"])
-    c.circle(386, 176, 10.5, stroke=0, fill=1)                                                 # Auge mit Glanzpunkt
-    farbe(c, "#FFFFFF")
-    c.circle(389.5, 172.5, 3.4, stroke=0, fill=1)
-    c.restoreState()
+    try:
+        import gans_figur
+    except ImportError:                                 # Testkopie ohne gans_figur.py: nur der Teich
+        gans_figur = None
+    if gans_figur:                                      # Wasserlinie 150, schaut nach links zum Wort
+        gans_figur.zeichne(c, *GANS_FIGUR, "schwimmen", "froh", gespiegelt=True, wasser=False)
     farbe(c, PAL["bg_dunkel"])                                                                 # Teich
     _form(c, (-1170, -40), (-1140, 70, -1070, 128, -960, 140), (-700, 165, -400, 150, -150, 160),
           (0, 165, 100, 158, 200, 150), (200, -100), (-1170, -100))

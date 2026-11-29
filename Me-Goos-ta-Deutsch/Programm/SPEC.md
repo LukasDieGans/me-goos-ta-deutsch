@@ -73,7 +73,7 @@ Fehlermeldungen (Abschnitt 9); **Start ohne Administratorrechte** trotz Windows-
 | | |
 |---|---|
 | **Name** | Me Goos-ta Deutsch (Wortspiel aus „me gusta“ – „gefällt mir“ – und „goose“) |
-| **Symbol** | weiße Gans mit Sombrero und bunter Sarape (`assets/me-goosta-symbol.svg`, `.png`, `.ico`) |
+| **Symbol** | weiße Cartoon-Gans mit Sombrero und bunter Sarape auf hellblauer Kachel `#BFDDF2` (`assets/me-goosta-symbol.svg`, `.png`, `-96.png`, `.ico` 16–256, `.icns`; seit Auftrag 29.11.2026 aus der Gänse-Figur `gans_figur.py` erzeugt von `werkstatt/zeichne_symbol.py`, 16–32 px als vereinfachtes Kopfmotiv) |
 | **Idee** | Deutsch lernen über den Wortwitz „Gans + Wort“ („Gans alt“ klingt wie „ganz alt“) |
 | **Lernende** | Muttersprache Spanisch → Rückseite auf Spanisch (gemeint ist immer das in Mexiko gesprochene Spanisch); mit dem Tool „Sprachen“ 14 weitere Sprachen für die Rückseite (Abschnitt 9.4) |
 | **Ergebnis** | PDF-Dateien zum Drucken (Druckerei oder Heimdruck) plus Prüfbogen |
@@ -90,10 +90,22 @@ füllt eine unscharfe Fortsetzung desselben Bildes die Restfläche. Mit `fit=cov
 Mexiko gesprochene Spanisch (Übersetzungslogik bevorzugt mexikanische Varianten; sichtbar heißt es nur „Spanisch“). Hauptwort groß, fett, mittig
 (Poppins Bold, Marineblau `#1B2D4F`); Alternativen (in der CSV mit „/“ getrennt) kleiner darunter (Poppins Medium,
 `#3F5C88`). Hintergrund: ruhige, einfarbige hellblaue Fläche `#BFDDF2` – hinter dem Wort steht nichts. **Gezeichnete
-Gans (seit 2.1):** die Gans des Programmsymbols (gespiegelt, ohne Sombrero/Sarape, weil die Rückseite für alle 15 Sprachen
-gilt; Koordinaten wie in `assets/me-goosta-symbol.svg`) schwimmt unten rechts in einem kleinen Teich (`#A6CCE8`, Wellen
-`#D6EBF9`) und schaut zum Wort: weißer Körper, Flügel `#E1EBF5`, Schnabel orange `#F6A94B`, Auge mit Glanzpunkt, Wange
-`#F9CDBE`, kleiner Federschopf, Kopf leicht geneigt. Platz: `wort_boxen()` liefert die Fläche jeder Textzeile (dieselbe
+Gans (seit 2.1, neue Figur seit Auftrag 29.11.2026):** die Gänse-Figur (`gans_figur.zeichne`, Pose „schwimmen“, Ausdruck
+„froh“, gespiegelt, ohne Sombrero/Sarape, weil die Rückseite für alle 15 Sprachen gilt; Lage `GANS_FIGUR` in Box-Einheiten)
+schwimmt unten rechts in einem kleinen Teich (`#A6CCE8`, Wellen `#D6EBF9`) und schaut zum Wort. Fehlt `gans_figur.py`
+(Testkopie), bleibt nur der Teich.
+
+**Gänse-Figur (`gans_figur.py`, eine Quelle für Symbol, Rückseite, Beispielbilder, Grammatikkarten):** Tropfenkörper,
+S-Hals, großer runder Kopf mit Federschopf, kurzer kräftiger Schnabel (oben `#F6A94B`, unten `#E0862E`), Füße mit
+Schwimmhäuten; Kontur Nachtblau `#1B2D4F` (2,2 % der Figurhöhe, runde Enden und Ecken – gezeichnet als doppelt breite
+Kontur unter allen Flächen, darum ohne Nähte); Flächen deckend ohne Verlauf (Körper weiß, eine Schattenfläche `#DCE7F2`
+am Bauch, Wange `#F9CDBE`); große Augen mit Glanzpunkt, die Augenbrauen tragen den Ausdruck. Lustig über Proportionen,
+Mimik und Posen – nie über Verzerrung; bei 16 px noch als Gans erkennbar (Kopfmotiv). Nur ReportLab-Zeichenbefehle →
+gleich auf ReportLab, `leinwand.Leinwand` und dem SVG-Schreiber `gans_figur.SVG` (`figur_svg()`). Posen: stehen,
+schwimmen, sitzen, laufen, zeigen (Flügel nach rechts zur Sprechblase), denken, winken, schlafen; Ausdrücke: froh,
+neutral, staunend, nachdenklich, frech, muede, wuetend, traurig, verliebt; Extras: sombrero, sarape, brille, fliege,
+krone, schal, buch, tasse, regenschirm, doktorhut, kopfhoerer, koffer, schild (Namen de/en/es in `KATALOG`). Die
+Lade-Ente der Oberfläche bleibt eine Ente. Platz: `wort_boxen()` liefert die Fläche jeder Textzeile (dieselbe
 Rechnung wie `zeichne_wort`, echte geformte Breite, Unterlänge der Schrift), `gans_box()` die größte Stufe von 34 % der
 Innenhöhe abwärts (31, 28, 25, 22, 20 %; Seitenverhältnis 1,17), die mit 3 % der Innenhöhe Abstand zu allen Zeilen
 passt – rechts und unten bündig mit der Innenfläche (auch bei rechts-nach-links-Sprachen; der Teich wird am Innenrand
@@ -1192,6 +1204,7 @@ Me-Goos-ta-Deutsch/
    ├─ uebersetzer.py            Übersetzungsvorschläge (Wiktionary, MyMemory, DeepL) mit Schutzmaßnahmen
    ├─ gans_ui.py                Oberfläche: Logik aller Adressen (verarbeite) + lokaler Server als Hülle
    ├─ leinwand.py               Pillow-Leinwand: Rückseiten-Vorschau ohne pypdfium2 (Web-App)
+   ├─ gans_figur.py             Gänse-Figur als Vektor (Posen, Ausdrücke, Extras; ReportLab, Leinwand, SVG)
    ├─ qr_code.py                QR-Code ohne Zusatzpaket (wie qrSvg() der Seite) für die Installationsdateien
    ├─ web_adresse.txt           Adresse der Handy-App (eine Zeile https://…; leer = nicht veröffentlicht)
    ├─ erweiterungen.py          Import/Export, Ideen, Programmstart, Deinstallieren, Handy-Zugang (von gans_ui.py eingebunden)

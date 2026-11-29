@@ -7,7 +7,8 @@ Ein kleiner Nachbau der ReportLab-Zeichenfläche (canvas) auf einem Pillow-Bild.
 der Druck (gans_lernkarten.zeichne_rueckseite) die Rückseiten-Vorschau, wenn pypdfium2 fehlt – vor allem in der
 Web-App (Pyodide), aber auch, wenn Windows die DLL von pypdfium2 sperrt.
 
-Unterstützt genau das, was die Kartenzeichnung braucht: saveState/restoreState, translate/scale/rotate, Füll-/Linienfarbe,
+Unterstützt genau das, was die Kartenzeichnung und die Gänse-Figur (gans_figur) brauchen: saveState/restoreState,
+translate/scale/rotate, Füll-/Linienfarbe, Linienenden und -ecken (setLineCap/setLineJoin),
 Rechteck (auch abgerundet), Kreis, Ellipse, Linie, Pfade mit Bézierkurven, Ausschnitt (clipPath), Bilder und Text mit
 TrueType-Schriften (Grundlinie wie in ReportLab). Gezeichnet wird 3-fach überabgetastet und dann verkleinert (weiche
 Kanten). Koordinaten wie in ReportLab: Punkte (1/72 Zoll), Ursprung links unten.
@@ -112,7 +113,7 @@ class Leinwand:
         self.groesse_px = (max(1, round(w * self.k)), max(1, round(h * self.k)))
         self.bild = Image.new("RGB", self.groesse_px, (255, 255, 255))
         self.zug = ImageDraw.Draw(self.bild)
-        self.z = dict(ctm=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0), fuell=(0, 0, 0), linie=(0, 0, 0), breite=1.0, kappe=0,
+        self.z = dict(ctm=(1.0, 0.0, 0.0, 1.0, 0.0, 0.0), fuell=(0, 0, 0), linie=(0, 0, 0), breite=1.0, kappe=0, gelenk=0,
                       font=None, schrift=10.0, maske=None, basis=None)
         self.stapel = []
         self._fonts = {}
@@ -161,6 +162,9 @@ class Leinwand:
     def setLineCap(self, kappe):
         self.z["kappe"] = int(kappe)
 
+    def setLineJoin(self, gelenk):                        # 1 = runde Ecken (auch geschlossene Pfade)
+        self.z["gelenk"] = int(gelenk)
+
     def setDash(self, *args, **kw):                         # gestrichelt: in der Vorschau durchgezogen
         pass
 
@@ -189,7 +193,8 @@ class Leinwand:
                 continue
             b = max(1, round(self.z["breite"] * self._mass()))
             if zu is None or zu[i]:
-                self.zug.line(pts + [pts[0]], fill=self.z["linie"], width=b)
+                self.zug.line(pts + [pts[0], pts[1]] if self.z["gelenk"] == 1 else pts + [pts[0]], fill=self.z["linie"],
+                              width=b, joint="curve" if self.z["gelenk"] == 1 else None)
             else:                                                # offener Linienzug (z. B. Welle): runde Gelenke
                 self.zug.line(pts, fill=self.z["linie"], width=b, joint="curve")
                 self._kappen(pts[0], pts[-1], b)

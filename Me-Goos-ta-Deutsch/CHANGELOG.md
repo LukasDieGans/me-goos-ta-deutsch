@@ -6,6 +6,11 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 
 ## [Unreleased]
 
+### Changed
+- A new, friendlier goose: the program icon and the goose on the card back are redrawn as one clean cartoon figure
+  (round head, big eyes with expressive eyebrows, S-shaped neck, webbed feet, crisp navy outline). The icon still wears
+  her sombrero and sarape; at 16–32 px it shows a simplified head so she stays recognizable.
+
 ## [2.6] – 2026-11-18
 
 ### Added

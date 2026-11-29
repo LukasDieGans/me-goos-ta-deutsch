@@ -2,6 +2,8 @@ PROGRAMMSYMBOL
 --------------
 me-goosta-symbol.svg / .png / -96.png / .ico / .icns   Symbol von „Me Goos-ta Deutsch“ (Gans mit Sombrero und
 Sarape). Wird von Oberfläche, Anleitung, Desktop-Symbol (Windows) und Mac-App benutzt – nicht auf den Karten.
+Alle fünf Dateien entstehen aus der Gänse-Figur (gans_figur.py) mit  werkstatt/zeichne_symbol.py  (nur im Quellbaum;
+16–32 px im .ico als vereinfachtes Kopfmotiv) – nicht von Hand ändern.
 
 EIGENE GANS FÜR DIE RÜCKSEITE (optional)
 ----------------------------------------

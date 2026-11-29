@@ -7948,6 +7948,101 @@ def test_stimmen_aufnahme(p, tmp):
         print("  (werkstatt/ und .github/ gibt es nur im Quellbaum – 1 Prüfung entfällt)")
 
 
+def test_gans_figur(tmp):
+    """E62 (G01, Auftrag 29.11.2026): Gänse-Figur gans_figur – jede Pose × Ausdruck und jedes Extra zeichnet auf ReportLab und
+    Leinwand, Leinwand ≈ pdfium, SVG gültig und reproduzierbar, Programmsymbol = Ausgabe von werkstatt/zeichne_symbol.py,
+    ICO 16–256, Rückseiten-Gans in ihrer Box."""
+    print("\n[E62] Gänse-Figur, Symbol, Rückseiten-Gans")
+    import xml.etree.ElementTree as ET
+    import numpy as np
+    import pypdfium2 as pdfium
+    from reportlab.pdfgen import canvas as rl_canvas
+    import gans_figur as gf
+    import gans_lernkarten as gl
+    import leinwand
+    kombis = [(p_, a, ()) for p_ in gf.POSEN for a in gf.AUSDRUECKE] + [("stehen", "froh", (e,)) for e in gf.EXTRAS] \
+        + [(p_, "froh", tuple(gf.EXTRAS)) for p_ in gf.POSEN]
+    fehler = []
+    pdf = tmp / "e62.pdf"
+    c = rl_canvas.Canvas(str(pdf), pagesize=(400, 400))
+    lw = leinwand.Leinwand(400, 400, dpi=36)
+    for p_, a, e in kombis:
+        for flaeche in (c, lw):
+            try:
+                gf.zeichne(flaeche, 200, 40, 300, p_, a, e, gespiegelt=p_ == "schwimmen")
+            except Exception as f:  # noqa: BLE001
+                fehler.append((type(flaeche).__name__, p_, a, e[:2], str(f)[:80]))
+    c.save()
+    pruefe(f"Jede Pose × Ausdruck ({len(gf.POSEN)} × {len(gf.AUSDRUECKE)}) und jedes Extra ({len(gf.EXTRAS)}) zeichnet auf ReportLab "
+           "und Leinwand ohne Fehler; Katalog nennt alles in de/en/es",
+           not fehler and len(kombis) == 72 + 13 + 8
+           and all(set(gf.KATALOG[k]) == set(v) and all(len(n) == 3 and all(n) for n in gf.KATALOG[k].values())
+                   for k, v in (("posen", gf.POSEN), ("ausdruecke", gf.AUSDRUECKE), ("extras", gf.EXTRAS))), str(fehler[:3]))
+
+    abw = []
+    for p_, a, e in (("stehen", "froh", ("sombrero", "sarape")), ("zeigen", "frech", ("brille", "fliege", "buch")),
+                     ("schwimmen", "staunend", ("krone", "regenschirm"))):
+        einzeln = tmp / "e62-einzeln.pdf"
+        c = rl_canvas.Canvas(str(einzeln), pagesize=(300, 300))
+        c.setFillColor("#BFDDF2")
+        c.rect(0, 0, 300, 300, stroke=0, fill=1)
+        gf.zeichne(c, 150, 30, 220, p_, a, e)
+        c.save()
+        d = pdfium.PdfDocument(str(einzeln))
+        x = np.asarray(d[0].render(scale=100 / 72).to_pil().convert("RGB")).astype(int)
+        d.close()
+        lw = leinwand.Leinwand(300, 300, dpi=100)
+        lw.setFillColor("#BFDDF2")
+        lw.rect(0, 0, 300, 300, stroke=0, fill=1)
+        gf.zeichne(lw, 150, 30, 220, p_, a, e)
+        y = np.asarray(lw.bild_fertig()).astype(int)
+        abw.append(round(float(np.abs(x - y).mean()), 2) if x.shape == y.shape else 99)
+    pruefe("Leinwand (Pillow) = pdfium für 3 Kombinationen mit Clip, Kreisen, offenen Linien (Abweichung < 4)", max(abw) < 4, str(abw))
+
+    svgs = [gf.figur_svg(p_, a, e) for p_, a, e in (("stehen", "froh", ("sombrero", "sarape")), ("schlafen", "verliebt", ()),
+                                                 ("winken", "wuetend", ("regenschirm", "doktorhut")))]
+    gueltig = []
+    for s in svgs:
+        try:
+            wurzel = ET.fromstring(s)
+            ids = [el.get("id") for el in wurzel.iter() if el.get("id")]
+            gueltig.append(wurzel.tag.endswith("svg") and len(ids) == len(set(ids)) and len(list(wurzel.iter())) > 30)
+        except ET.ParseError as f:
+            gueltig.append(str(f))
+    pruefe("figur_svg: gültiges XML, eindeutige Clip-IDs, gleiche Eingabe → gleicher Text",
+           all(g is True for g in gueltig) and svgs[0] == gf.figur_svg("stehen", "froh", ("sombrero", "sarape"))
+           and "clip-path" in svgs[0], str(gueltig))
+
+    a = HIER / "assets"
+    with Image.open(a / "me-goosta-symbol.ico") as ico:
+        groessen = set(ico.info.get("sizes", []))
+    with Image.open(a / "me-goosta-symbol.png") as im:
+        png_ok = im.size == (512, 512) and im.mode == "RGBA" and im.getpixel((0, 0))[3] == 0 and im.getpixel((256, 256))[3] == 255
+    with Image.open(a / "me-goosta-symbol.icns") as im:
+        icns_ok = im.size[0] >= 512
+    werk = HIER.parent.parent / "werkstatt" / "zeichne_symbol.py"
+    gleich = None
+    if werk.is_file():
+        r = subprocess.run([sys.executable, str(werk), "--pruefen"], capture_output=True, text=True, encoding="utf-8",
+                           errors="replace", timeout=300, env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+        gleich = r.returncode == 0
+    else:
+        print("  (werkstatt/zeichne_symbol.py liegt nur im Quellbaum – Vergleich mit der Ausgabe entfällt)")
+    pruefe("Programmsymbol: SVG = Ausgabe von werkstatt/zeichne_symbol.py, ICO 16/24/32/48/64/128/256, PNG 512 mit runden "
+           "Ecken, ICNS bis 512+", gleich is not False and {(n, n) for n in (16, 24, 32, 48, 64, 128, 256)} <= groessen
+           and png_ok and icns_ok and "<title>Me Goos-ta Deutsch</title>" in (a / "me-goosta-symbol.svg").read_text(encoding="utf-8"),
+           f"{gleich} {sorted(groessen)} {png_ok} {icns_ok}")
+
+    mx, wl, hoehe = gl.GANS_FIGUR
+    probe = gf.SVG(0, 0)                                  # misst die Figur in Box-Einheiten (y nach unten: −y)
+    gf.zeichne(probe, mx, wl, hoehe, "schwimmen", "froh", gespiegelt=True, wasser=False)
+    x0, y0, x1, y1 = probe.grenzen
+    rand = gf.KONTUR * hoehe / 1000
+    pruefe("Rückseiten-Gans liegt ganz in der Gans-Box (−1170…0 × 0…1000, mit Kontur), schaut nach links (Schnabel links)",
+           x0 - rand >= -1170 and x1 + rand <= 0 and -y0 + rand <= 1000 and -y1 >= -200
+           and x0 < mx - 300 and abs(x1 - mx) < abs(x0 - mx), [round(v) for v in (x0, y0, x1, y1)])
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -8025,6 +8120,7 @@ def main():
         test_aussprache_beide(Path(tmp))
         test_stimmen(p, Path(tmp))
         test_stimmen_aufnahme(p, Path(tmp))
+        test_gans_figur(Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):
