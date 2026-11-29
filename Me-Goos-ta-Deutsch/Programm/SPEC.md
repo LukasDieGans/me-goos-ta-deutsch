@@ -242,7 +242,9 @@ würden, lehnt die Oberfläche ab (Excel-Formeln). Kartennummer = Position unter
 `beispiel-bilder/` – keine `karten.csv` und keinen Ordner `bilder/`. Fehlt `karten.csv` (frisch entpackt), legt das
 Programm sie beim ersten Lesen als Kopie der Beispielliste an und kopiert die Beispielbilder nach `bilder/`; ein dort
 schon vorhandenes Bild wird nie ersetzt. So kann das Entpacken einer neuen Version über einen alten Ordner weder die
-eigene Kartenliste noch eigene Bilder überschreiben.
+eigene Kartenliste noch eigene Bilder überschreiben. Die 10 Beispielbilder (JPEG 1200 × 840, `gans-adelig.jpg` hochkant
+840 × 1200) zeichnet `werkstatt/zeichne_beispielbilder.py` mit der Gänse-Figur (`gans_figur`) auf der Pillow-Leinwand –
+klare Flächen, kein Zufall (zweimal erzeugen = gleiche Bytes); Namen und Größen bleiben (der Selbsttest nutzt sie).
 Zusätzliche, eigene Spalten bleiben beim Speichern erhalten; vor jedem Speichern durch die Oberfläche wird die vorige
 Fassung als `karten.bak.csv` gesichert. Gemeldet werden: fehlende Bilder, leere `es`-Spalte, doppelte Bilder,
 Bilder ohne CSV-Zeile, zu lange Texte, zu geringe Bildauflösung.

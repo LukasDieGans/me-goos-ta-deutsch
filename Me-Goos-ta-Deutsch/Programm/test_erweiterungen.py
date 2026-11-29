@@ -8042,6 +8042,52 @@ def test_gans_figur(tmp):
            x0 - rand >= -1170 and x1 + rand <= 0 and -y0 + rand <= 1000 and -y1 >= -200
            and x0 < mx - 300 and abs(x1 - mx) < abs(x0 - mx), [round(v) for v in (x0, y0, x1, y1)])
 
+BEISPIELBILDER = ("gans-abendlich", "gans-adelig", "gans-aggressive", "gans-alt", "gans-anders", "gans-anstaendig",
+                  "gans-antifaschistisch", "gans-arg-hunger", "gans-aufgeregt", "gans-aufmuepfig")
+
+
+def test_beispielbilder(tmp):
+    """E63 (G02, Auftrag 29.11.2026): Beispielbilder mit der neuen Gans – Namen und Größen wie bisher, das Skript
+    werkstatt/zeichne_beispielbilder.py nutzt gans_figur, ist deterministisch und erzeugt genau die mitgelieferten Bilder;
+    Download-Seite und Social Preview zeigen die Figur."""
+    print("\n[E63] Beispielbilder und Auftritt mit der neuen Gans")
+    ordner = HIER / "beispiel-bilder"
+    masse = {}
+    for n in BEISPIELBILDER:
+        try:
+            with Image.open(ordner / f"{n}.jpg") as im:
+                masse[n] = (im.format, im.size)
+        except OSError as f:
+            masse[n] = str(f)
+    pruefe("10 Beispielbilder: Namen wie bisher, JPEG 1200 × 840 (gans-adelig hochkant 840 × 1200), nichts weiter im Ordner",
+           all(masse[n] == ("JPEG", (840, 1200) if n == "gans-adelig" else (1200, 840)) for n in BEISPIELBILDER)
+           and sorted(q.name for q in ordner.iterdir()) == sorted(f"{n}.jpg" for n in BEISPIELBILDER), masse)
+    werk = HIER.parent.parent / "werkstatt"
+    skript = werk / "zeichne_beispielbilder.py"
+    if not skript.is_file():
+        print("  (werkstatt/ gibt es nur im Quellbaum – 2 Prüfungen entfallen)")
+        return
+    quelltext = skript.read_text(encoding="utf-8")
+    laeufe = []
+    for name in ("e63-a", "e63-b"):
+        r = subprocess.run([sys.executable, str(skript), str(HIER), str(tmp / name)], capture_output=True, text=True,
+                           encoding="utf-8", errors="replace", timeout=300, env=dict(os.environ, PYTHONIOENCODING="utf-8"))
+        laeufe.append((r.returncode, (r.stdout + r.stderr)[-300:]))
+    gleich = [n for n in BEISPIELBILDER if (tmp / "e63-a" / f"{n}.jpg").is_file()
+              and (tmp / "e63-a" / f"{n}.jpg").read_bytes() == (tmp / "e63-b" / f"{n}.jpg").read_bytes()
+              == (ordner / f"{n}.jpg").read_bytes()]
+    pruefe("zeichne_beispielbilder.py nutzt gans_figur (ohne Zufall); zweimal erzeugen = gleiche Bytes = mitgelieferte Bilder",
+           all(c == 0 for c, _ in laeufe) and len(gleich) == len(BEISPIELBILDER) and "import gans_figur" in quelltext
+           and "gf.zeichne(" in quelltext and "random" not in quelltext and "def gans(d," not in quelltext,
+           (laeufe, sorted(set(BEISPIELBILDER) - set(gleich))))
+    bau = (werk / "bau_webapp.py").read_text(encoding="utf-8")
+    sp = (werk / "zeichne_social_preview.py")
+    pruefe("Download-Seite: Beispielkarte zeigt die Figur (figur_svg vorn und hinten, je Sprache eigene IDs, keine alte "
+           "Teich-Gans); Social Preview kommt aus werkstatt/zeichne_social_preview.py mit gans_figur",
+           bau.count("bsp_gans(") == 3 and "gans_figur.figur_svg(" in bau and 'praefix=f"bsp{l}v"' in bau and 'praefix=f"bsp{l}h"' in bau
+           and "TEICH_GANS" not in bau and sp.is_file() and "gans_figur" in sp.read_text(encoding="utf-8"))
+
+
 
 def main():
     global ECHTES_KI_BILD, ECHT_DA
@@ -8121,6 +8167,7 @@ def main():
         test_stimmen(p, Path(tmp))
         test_stimmen_aufnahme(p, Path(tmp))
         test_gans_figur(Path(tmp))
+        test_beispielbilder(Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

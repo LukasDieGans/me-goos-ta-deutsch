@@ -10,6 +10,9 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 - A new, friendlier goose: the program icon and the goose on the card back are redrawn as one clean cartoon figure
   (round head, big eyes with expressive eyebrows, S-shaped neck, webbed feet, crisp navy outline). The icon still wears
   her sombrero and sarape; at 16–32 px it shows a simplified head so she stays recognizable.
+- The 10 example pictures are redrawn with the new goose (same names and sizes, calmer backgrounds): she swims into the
+  sunset, wears a crown, a bow tie or glasses, holds a sign “Alle zusammen ♥” and more. Existing cards and images stay as
+  they are – only fresh installations get the new examples. The download page and the social preview show her too.
 
 ## [2.6] – 2026-11-18
 

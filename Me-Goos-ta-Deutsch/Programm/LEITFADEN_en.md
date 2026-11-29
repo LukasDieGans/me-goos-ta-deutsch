@@ -62,7 +62,7 @@ The interface keeps running in the background even when the browser tab is close
 
 ## Installing a new version (update)
 
-Your work lives in the folder `Programm`: the card list `karten.csv`, the images in `bilder/`, your ideas in `ideen/`, print files and enhanced images in `ausgabe/`, the settings in `ui_einstellungen.json` and your own goose image in `assets/`. The download of a new version contains none of this – its example cards come as `beispiel-karten.csv` and `beispiel-bilder/` and are only used in a brand-new folder. So nothing gets lost during an update.
+Your work lives in the folder `Programm`: the card list `karten.csv`, the images in `bilder/`, your ideas in `ideen/`, print files and enhanced images in `ausgabe/`, the settings in `ui_einstellungen.json` and your own goose image in `assets/`. The download of a new version contains none of this – its example cards come as `beispiel-karten.csv` and `beispiel-bilder/` and are only used in a brand-new folder. So nothing gets lost during an update – not even when a new version brings redrawn example pictures: your existing cards and images stay exactly as they are; only a fresh installation gets the new examples.
 
 **Easiest: right inside the program (since 2.4).** Under **Tools → “Keep the program up to date”** – also at the bottom of the menu below the version number (“🔎 Check for updates”) and under **Help → “About this program”** – the **“🔎 Check for a new version”** button asks GitHub (api.github.com) once for the latest release: only when you click, never on its own, never in the background, with no data about you or your cards, and nothing is stored. “Goose up to date!” means you already have the newest one. If a newer goose is out:
 

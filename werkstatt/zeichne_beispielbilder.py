@@ -1,248 +1,431 @@
 #!/usr/bin/env python3
 """Zeichnet die 10 Beispielbilder von Me Goos-ta Deutsch selbst (lizenzfrei, MIT wie das Programm).
+Die Gans kommt aus Programm/gans_figur.py (dieselbe Figur wie Symbol, Rückseite und Grammatikkarten), gezeichnet auf der
+Pillow-Leinwand (Programm/leinwand.py); Hintergründe aus klaren Flächen, ohne Zufall – zweimal erzeugen = gleiche Bytes.
 Aufruf: python zeichne_beispielbilder.py <Programm-Ordner> [Zielordner]   (Standard: <Programm>/beispiel-bilder)"""
+import contextlib
 import math
-import random
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFilter, ImageFont
+from PIL import Image, ImageDraw, ImageFont
 
-PROGRAMM = Path(sys.argv[1])
+PROGRAMM = Path(sys.argv[1]).resolve() if len(sys.argv) > 1 else Path(__file__).resolve().parent.parent / "Me-Goos-ta-Deutsch" / "Programm"
 ZIEL = Path(sys.argv[2]) if len(sys.argv) > 2 else PROGRAMM / "beispiel-bilder"
 SCHRIFT = PROGRAMM / "schrift" / "Poppins-Bold.ttf"
+sys.path.insert(0, str(PROGRAMM))
+
+import gans_figur as gf  # noqa: E402
+import leinwand  # noqa: E402
+
 B, H = 1200, 840                                              # quer, etwa wie die Karte (957 × 661)
+NAVY = gf.FARBE["kontur"]
+BODEN = 196                                                   # Fußlinie der Gans (über dem Schriftzug „GANS …“)
+LW = 7                                                        # Konturstärke der Requisiten (≈ Gans bei Höhe 540)
 
 
-def verlauf(w, h, oben, unten):
-    im = Image.new("RGB", (w, h))
-    d = ImageDraw.Draw(im)
+# ---------- Zeichenhilfen (Koordinaten wie ReportLab: Punkte, y nach oben) ----------
+def rechteck(c, x, y, w, h, farbe, r=0, linie=None, b=LW):
+    c.setFillColor(farbe)
+    if linie:
+        c.setStrokeColor(linie)
+        c.setLineWidth(b)
+    if r:
+        c.roundRect(x, y, w, h, r, stroke=1 if linie else 0, fill=1)
+    else:
+        c.rect(x, y, w, h, stroke=1 if linie else 0, fill=1)
+
+
+def ellipse(c, cx, cy, rx, ry, farbe, linie=None, b=LW):
+    gf.oval(c, cx, cy, rx, ry, farbe, linie, b if linie else 0)
+
+
+def pfad(c, d, farbe=None, linie=None, b=LW):
+    gf.form(c, d, farbe, linie, b if linie else 0)
+
+
+def polygon(c, punkte, farbe, linie=None, b=LW):
+    pfad(c, "M " + " L ".join(f"{x:.1f} {y:.1f}" for x, y in punkte) + " Z", farbe, linie, b)
+
+
+def strich(c, d, farbe=NAVY, b=LW):
+    c.setLineCap(1)
+    c.setLineJoin(1)
+    gf.strich(c, d, farbe, b)
+
+
+def stab(c, d, farbe, b):
+    """Linie mit Kontur (wie die Beine der Gans): erst dick in Nachtblau, dann die Farbe."""
+    strich(c, d, NAVY, b + 2 * LW)
+    strich(c, d, farbe, b)
+
+
+def wolke(c, x, y, s=1.0, farbe="#FFFFFF"):
+    for dx, dy, r in ((-60, 0, 38), (-15, 18, 52), (40, 6, 44), (80, -4, 30)):
+        ellipse(c, x + dx * s, y + dy * s, r * s, r * s, farbe)
+    rechteck(c, x - 90 * s, y - 34 * s, 200 * s, 34 * s, farbe, r=17 * s)
+
+
+def tropfen(c, x, y, s=1.0, farbe=gf.FARBE["traene"]):
+    pfad(c, f"M {x} {y + 34 * s} C {x - 6 * s} {y + 16 * s} {x - 20 * s} {y + 6 * s} {x - 20 * s} {y - 8 * s} "
+            f"C {x - 20 * s} {y - 22 * s} {x - 10 * s} {y - 30 * s} {x} {y - 30 * s} C {x + 10 * s} {y - 30 * s} "
+            f"{x + 20 * s} {y - 22 * s} {x + 20 * s} {y - 8 * s} C {x + 20 * s} {y + 6 * s} {x + 6 * s} {y + 16 * s} {x} {y + 34 * s} Z",
+         farbe, NAVY, LW * 0.8)
+
+
+def stern(c, x, y, r, farbe):
+    punkte = []
+    for i in range(10):
+        a = math.pi / 2 + i * math.pi / 5
+        rr = r if i % 2 == 0 else r * 0.45
+        punkte.append((x + math.cos(a) * rr, y + math.sin(a) * rr))
+    polygon(c, punkte, farbe)
+
+
+def boden(c, w, farbe, y=BODEN + 40, wellig=60):
+    """Sanfter Hügel/Boden bis zur Höhe y."""
+    pfad(c, f"M -10 -10 L -10 {y} C {w * 0.3} {y + wellig} {w * 0.7} {y - wellig * 0.5} {w + 10} {y + wellig * 0.4} "
+            f"L {w + 10} -10 Z", farbe)
+
+
+def schatten(c, x, breite, farbe, y=BODEN + 2):
+    ellipse(c, x, y, breite, breite * 0.13, farbe)
+
+
+def gans(c, x, y=BODEN, hoehe=540, pose="stehen", ausdruck="froh", extras=(), blick=(0, 0), gespiegelt=False, wasser=True):
+    gf.zeichne(c, x, y, hoehe, pose, ausdruck, extras, blick, gespiegelt, wasser)
+
+
+@contextlib.contextmanager
+def gefieder(koerper, schattenfarbe=None):
+    """Gans in anderer Gefiederfarbe (nur für diese Zeichnung)."""
+    alt = dict(gf.FARBE)
+    gf.FARBE["koerper"] = koerper
+    if schattenfarbe:
+        gf.FARBE["schatten"] = schattenfarbe
+    try:
+        yield
+    finally:
+        gf.FARBE.clear()
+        gf.FARBE.update(alt)
+
+
+@contextlib.contextmanager
+def gehalten(name, zeichnen):
+    """Eigener Gegenstand in der Flügelspitze (z. B. Spazierstock): Flügel in Haltung „halten“; zeichnen(c, hx, hy)
+    malt ihn hinter die Gans, die Flügelspitze liegt darüber."""
+    extras, halten, vorher = gf.EXTRAS, gf.GEHALTEN, gf._gehalten
+
+    def neu(c, extra, hx, hy, hinten=False):
+        if extra == name:
+            if hinten:
+                zeichnen(c, hx, hy)
+        else:
+            vorher(c, extra, hx, hy, hinten)
+    gf.EXTRAS, gf.GEHALTEN, gf._gehalten = extras + (name,), halten + (name,), neu
+    try:
+        yield
+    finally:
+        gf.EXTRAS, gf.GEHALTEN, gf._gehalten = extras, halten, vorher
+
+
+def verlauf(lw, oben, unten):
+    """Senkrechter Farbverlauf als Grund der Leinwand."""
+    w, h = lw.groesse_px
+    im = Image.new("RGB", (1, h))
     for y in range(h):
-        t = y / (h - 1)
-        d.line([(0, y), (w, y)], fill=tuple(int(oben[i] + (unten[i] - oben[i]) * t) for i in range(3)))
-    return im
+        t = y / max(1, h - 1)
+        im.putpixel((0, y), tuple(round(oben[i] + (unten[i] - oben[i]) * t) for i in range(3)))
+    lw._setze_bild(im.resize((w, h)))
 
 
-def koerner(im, staerke=7, saat=1):
-    """Leichtes Papierkorn – wirkt wie gedruckt und gibt der KI-Vergrößerung Struktur."""
-    rnd = random.Random(saat)
-    rausch = Image.effect_noise(im.size, 40).point(lambda v: 128 + (v - 128) * staerke // 40)
-    rausch = rausch.filter(ImageFilter.GaussianBlur(0.6))
-    return Image.blend(im, Image.merge("RGB", (rausch, rausch, rausch)), 0.06 + rnd.random() * 0.02)
-
-
-def gans(d, x, y, s=1.0, koerper=(250, 250, 248), schnabel=(247, 160, 40), blick=0, wut=False, zunge=False,
-         brille=False, fliege=False, krone=False, tupfen=None, schweiss=False, haare=False):
-    """Gezeichnete Gans, (x, y) = Mitte des Körpers, s = Maßstab."""
-    k = lambda v: int(v * s)                                   # noqa: E731
-    umriss = (40, 45, 60)
-    # Beine
-    for dx in (-35, 25):
-        d.line([(x + k(dx), y + k(85)), (x + k(dx), y + k(160))], fill=schnabel, width=k(12))
-        d.polygon([(x + k(dx - 25), y + k(165)), (x + k(dx + 30), y + k(165)), (x + k(dx), y + k(150))], fill=schnabel)
-    # Körper und Schwanz
-    d.polygon([(x - k(175), y - k(10)), (x - k(235), y - k(70)), (x - k(150), y - k(40))], fill=koerper, outline=umriss)
-    d.ellipse([x - k(190), y - k(95), x + k(150), y + k(115)], fill=koerper, outline=umriss, width=k(5))
-    if tupfen:
-        rnd = random.Random(3)
-        for _ in range(14):
-            px, py = x + rnd.randint(-k(150), k(110)), y + rnd.randint(-k(60), k(80))
-            d.ellipse([px - k(14), py - k(14), px + k(14), py + k(14)], fill=tupfen)
-    # Flügel
-    d.chord([x - k(120), y - k(50), x + k(70), y + k(80)], 200, 360, fill=tuple(max(0, c - 18) for c in koerper),
-            outline=umriss, width=k(4))
-    # Hals und Kopf
-    hx, hy = x + k(120), y - k(170)
-    d.polygon([(x + k(70), y - k(60)), (x + k(140), y - k(55)), (hx + k(30), hy + k(10)), (hx - k(30), hy + k(5))],
-              fill=koerper)
-    d.line([(x + k(70), y - k(60)), (hx - k(30), hy + k(5))], fill=umriss, width=k(5))
-    d.line([(x + k(140), y - k(55)), (hx + k(30), hy + k(10))], fill=umriss, width=k(5))
-    d.ellipse([hx - k(55), hy - k(55), hx + k(60), hy + k(50)], fill=koerper, outline=umriss, width=k(5))
-    if haare:
-        for i in range(3):
-            d.arc([hx - k(20) + k(12) * i, hy - k(90), hx + k(20) + k(12) * i, hy - k(45)], 180, 330,
-                  fill=(150, 150, 150), width=k(5))
-    # Schnabel
-    d.polygon([(hx + k(45), hy - k(12)), (hx + k(120), hy + k(5)), (hx + k(45), hy + k(22))], fill=schnabel,
-              outline=umriss)
-    if zunge:
-        d.ellipse([hx + k(70), hy + k(8), hx + k(100), hy + k(40)], fill=(225, 80, 100), outline=umriss)
-    # Auge
-    ax, ay = hx + k(15), hy - k(12)
-    d.ellipse([ax - k(14), ay - k(14), ax + k(14), ay + k(14)], fill="white", outline=umriss, width=k(3))
-    d.ellipse([ax - k(6) + k(blick), ay - k(6), ax + k(6) + k(blick), ay + k(6)], fill=umriss)
-    if wut:
-        d.line([(ax - k(25), ay - k(30)), (ax + k(18), ay - k(14))], fill=umriss, width=k(8))
-    if brille:
-        d.ellipse([ax - k(24), ay - k(24), ax + k(24), ay + k(24)], outline=(60, 60, 70), width=k(5))
-        d.line([(ax - k(24), ay), (hx - k(50), hy - k(5))], fill=(60, 60, 70), width=k(4))
-    if fliege:
-        fy = hy + k(70)
-        d.polygon([(hx - k(40), fy - k(22)), (hx, fy), (hx - k(40), fy + k(22))], fill=(200, 40, 60), outline=umriss)
-        d.polygon([(hx + k(40), fy - k(22)), (hx, fy), (hx + k(40), fy + k(22))], fill=(200, 40, 60), outline=umriss)
-        d.ellipse([hx - k(9), fy - k(9), hx + k(9), fy + k(9)], fill=(160, 20, 40))
-    if krone:
-        kx, ky = hx, hy - k(55)
-        d.polygon([(kx - k(45), ky), (kx - k(45), ky - k(45)), (kx - k(22), ky - k(20)), (kx, ky - k(55)),
-                   (kx + k(22), ky - k(20)), (kx + k(45), ky - k(45)), (kx + k(45), ky)], fill=(245, 196, 60),
-                  outline=umriss)
-        for px in (-k(30), 0, k(30)):
-            d.ellipse([kx + px - k(6), ky - k(16), kx + px + k(6), ky - k(4)], fill=(210, 40, 70))
-    if schweiss:
-        for i, (px, py) in enumerate([(-k(80), -k(40)), (-k(95), k(5)), (k(75), -k(75))]):
-            d.polygon([(hx + px, hy + py - k(18)), (hx + px - k(9), hy + py), (hx + px + k(9), hy + py)],
-                      fill=(110, 180, 240))
-            d.ellipse([hx + px - k(9), hy + py - k(8), hx + px + k(9), hy + py + k(10)], fill=(110, 180, 240))
-    return hx, hy
+def schrift(g):
+    return ImageFont.truetype(str(SCHRIFT), g)
 
 
 def text(im, wort):
     d = ImageDraw.Draw(im)
     zeile = f"GANS {wort.upper()}"
     g = 120
-    font = ImageFont.truetype(str(SCHRIFT), g)
+    font = schrift(g)
     while d.textlength(zeile, font=font) > im.width * 0.9 and g > 40:
         g -= 4
-        font = ImageFont.truetype(str(SCHRIFT), g)
+        font = schrift(g)
     w = d.textlength(zeile, font=font)
     d.text(((im.width - w) / 2, im.height - g * 1.45), zeile, font=font, fill="white", stroke_width=max(4, g // 14),
-           stroke_fill=(30, 35, 55))
+           stroke_fill=NAVY)
 
 
-def sonne(d, x, y, r, farbe):
-    d.ellipse([x - r, y - r, x + r, y + r], fill=farbe)
+def schild_text(im, mitte, zeilen, g, winkel=0.0, farbe=NAVY):
+    """Mehrzeiliger Text (mitte in Bildpunkten, y nach unten), um winkel gedreht (gegen den Uhrzeigersinn)."""
+    font = schrift(g)
+    tw = max(ImageDraw.Draw(im).textlength(z, font=font) for z in zeilen)
+    lage = Image.new("RGBA", (int(tw + g), int(len(zeilen) * g * 1.15 + g)), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lage)
+    for i, z in enumerate(zeilen):
+        d.text((lage.width / 2, g * 0.5 + i * g * 1.15), z, font=font, fill=farbe, anchor="mt")
+    lage = lage.rotate(winkel, resample=Image.BICUBIC, expand=True)
+    im.paste(lage, (round(mitte[0] - lage.width / 2), round(mitte[1] - lage.height / 2)), lage)
 
 
-def bild(name, wort, hinter, szene, hochkant=False):
+def bild(name, wort, oben, unten, szene, hochkant=False):
     w, h = (H, B) if hochkant else (B, H)
-    im = verlauf(w, h, *hinter)
-    d = ImageDraw.Draw(im)
-    szene(d, w, h)
-    im = koerner(im, saat=len(name))
+    lw = leinwand.Leinwand(w, h, dpi=72, ueber=3)
+    verlauf(lw, oben, unten)
+    nach = szene(lw, w, h)
+    im = lw.bild_fertig().convert("RGB")
+    if nach:
+        nach(im)
     text(im, wort)
     ZIEL.mkdir(parents=True, exist_ok=True)
     im.save(ZIEL / name, "JPEG", quality=90, optimize=True)
     print("✓", name, im.size)
 
 
-def boden(d, w, h, farbe):
-    d.ellipse([-w // 4, h * 0.62, w * 1.25, h * 1.4], fill=farbe)
+# ---------- Szenen ----------
+def s_abendlich(c, w, h):
+    """Schwimmt im Abendrot: Sonne am Horizont, Spiegelung, erste Sterne."""
+    see = 300
+    for x, y, r in ((120, 760, 5), (300, 700, 4), (520, 780, 6), (690, 730, 4), (980, 790, 5), (1110, 700, 4)):
+        stern(c, x, y, r * 2.2, "#FFF6D8")
+    ellipse(c, 860, see + 20, 150, 150, "#FFD27A")
+    ellipse(c, 860, see + 20, 118, 118, "#FFC25C")
+    pfad(c, f"M -10 {see} C 120 {see + 70} 260 {see + 80} 380 {see} Z", "#6A3F7A")
+    pfad(c, f"M 1000 {see} C 1080 {see + 50} 1160 {see + 60} 1210 {see + 30} L 1210 {see} Z", "#6A3F7A")
+    rechteck(c, -10, -10, w + 20, see + 10, "#5B3C86")
+    for i, (bw, y) in enumerate(((260, see - 22), (200, see - 52), (150, see - 86), (100, see - 124), (60, see - 166))):
+        rechteck(c, 860 - bw / 2, y, bw, 12, "#F7A86A" if i % 2 else "#FFC25C", r=6)
+    gans(c, 440, see, 500, "schwimmen", "verliebt", blick=(0.9, 0.1), wasser=False)
+    pfad(c, f"M -10 -10 L -10 {see - 6} C 80 {see + 10} 160 {see + 10} 240 {see - 6} C 320 {see + 10} 400 {see + 10} "
+            f"480 {see - 6} C 560 {see + 10} 640 {see + 10} 720 {see - 6} L 720 -10 Z", "#5B3C86")
+    for x, y in ((150, see - 40), (520, see - 70), (300, see - 110)):
+        strich(c, f"M {x} {y} C {x + 20} {y + 12} {x + 40} {y + 12} {x + 60} {y}", "#8E6DB5", 8)
 
 
-def s_abendlich(d, w, h):
-    sonne(d, w * 0.78, h * 0.42, 110, (255, 196, 90))
-    for i in range(6):
-        d.line([(0, h * 0.5 + i * 14), (w, h * 0.5 + i * 14)], fill=(250, 150 - i * 12, 90 + i * 6), width=3)
-    boden(d, w, h, (70, 45, 90))
-    gans(d, int(w * 0.36), int(h * 0.56), 1.05, koerper=(245, 238, 230))
-    for sx, sy in [(120, 80), (260, 140), (520, 60), (640, 130), (900, 70)]:
-        d.ellipse([sx - 3, sy - 3, sx + 3, sy + 3], fill=(255, 250, 220))
+def s_adelig(c, w, h):
+    """Hochkant: Krone, Vorhang, Podest mit rotem Teppich."""
+    for x in range(0, w, 84):
+        rechteck(c, x + 30, 300, 24, h, "#C29BD0")
+    rechteck(c, -10, -10, w + 20, 330, "#7A2E5C")
+    pfad(c, f"M {w / 2 - 150} -10 L {w / 2 - 90} 300 L {w / 2 + 90} 300 L {w / 2 + 150} -10 Z", "#C8243F")
+    for seite in (1, -1):
+        x0 = 0 if seite == 1 else w
+        pfad(c, f"M {x0} {h} L {x0 + seite * 230} {h} C {x0 + seite * 170} {h - 260} {x0 + seite * 200} {h - 520} "
+                f"{x0 + seite * 120} {h - 760} C {x0 + seite * 80} {h - 840} {x0 + seite * 40} {h - 900} {x0} {h - 920} Z",
+             "#B21E3A", NAVY)
+        for k in (60, 120):
+            strich(c, f"M {x0 + seite * k} {h} C {x0 + seite * (k - 10)} {h - 300} {x0 + seite * (k - 30)} {h - 600} "
+                      f"{x0 + seite * (k - 50)} {h - 820}", "#8E1530", 6)
+        ellipse(c, x0 + seite * 118, h - 760, 22, 22, gf.FARBE["gold"], NAVY)
+    rechteck(c, -10, h - 70, w + 20, 80, "#B21E3A", linie=NAVY)
+    for i in range(9):
+        pfad(c, f"M {i * 100 - 10} {h - 70} C {i * 100 + 20} {h - 120} {i * 100 + 70} {h - 120} {i * 100 + 100} {h - 70} Z",
+             "#B21E3A", NAVY)
+    rechteck(c, 150, 330, w - 300, 90, gf.FARBE["gold"], r=18, linie=NAVY)
+    rechteck(c, 180, 404, w - 360, 34, "#C8243F", r=12, linie=NAVY)
+    gans(c, w / 2 - 20, 438, 600, "stehen", "neutral", ("krone",), blick=(0.6, 0.3))
 
 
-def s_adelig(d, w, h):
-    for i in range(0, w, 60):
-        d.rectangle([i, 0, i + 30, h], fill=(120, 60, 140))
-    d.rectangle([w * 0.1, h * 0.72, w * 0.9, h], fill=(170, 30, 60))
-    gans(d, int(w * 0.42), int(h * 0.55), 1.0, krone=True, fliege=False)
+def s_aggressiv(c, w, h):
+    """Grimmig im Sturmschritt vor Strahlen, mit Dampf über dem Kopf."""
+    cx, cy = 600, 470
+    for i in range(18):
+        if i % 2:
+            continue
+        a1, a2 = i * math.pi / 9, (i + 1) * math.pi / 9
+        polygon(c, [(cx, cy), (cx + math.cos(a1) * 1600, cy + math.sin(a1) * 1600),
+                    (cx + math.cos(a2) * 1600, cy + math.sin(a2) * 1600)], "#E8705A")
+    boden(c, w, "#9E3A3A")
+    schatten(c, 500, 230, "#7E2B2E")
+    gans(c, 480, hoehe=560, pose="laufen", ausdruck="wuetend", blick=(0.9, 0))
+    dampf = ((520, 770, 30), (556, 792, 36), (596, 776, 28), (430, 730, 22), (456, 748, 26))
+    for x, y, r in dampf:
+        ellipse(c, x, y, r, r, "#F4F1F4", NAVY, 5)
+    for x, y, r in dampf:
+        ellipse(c, x, y, r - 5, r - 5, "#F4F1F4")
+    for x, y in ((880, 640), (960, 600)):
+        rechteck(c, x, y, 34, 130, "#FFE680", r=17, linie=NAVY, b=6)
+        ellipse(c, x + 17, y - 40, 20, 20, "#FFE680", NAVY, 6)
 
 
-def s_aggressiv(d, w, h):
-    for i in range(12):
-        a = i / 12 * 2 * math.pi
-        d.line([(w * 0.5, h * 0.42), (w * 0.5 + math.cos(a) * w, h * 0.42 + math.sin(a) * w)], fill=(230, 70, 60),
-               width=40)
-    boden(d, w, h, (120, 40, 40))
-    gans(d, int(w * 0.4), int(h * 0.54), 1.1, wut=True, blick=4)
-    d.text((w * 0.72, h * 0.12), "!!", fill=(255, 240, 120), font=ImageFont.truetype(str(SCHRIFT), 150),
-           stroke_width=6, stroke_fill=(60, 20, 20))
+def _stock(c, hx, hy):
+    stab(c, f"M {hx + 40} 0 L {hx + 6} {hy + 40} C {hx} {hy + 120} {hx + 110} {hy + 130} {hx + 110} {hy + 60}",
+         gf.FARBE["braun"], 30)
 
 
-def s_alt(d, w, h):
-    boden(d, w, h, (180, 160, 120))
-    d.rectangle([w * 0.72, h * 0.18, w * 0.92, h * 0.5], fill=(150, 110, 70), outline=(80, 60, 40), width=6)
-    d.ellipse([w * 0.775, h * 0.25, w * 0.865, h * 0.43], fill=(250, 245, 230), outline=(80, 60, 40), width=5)
-    d.line([(w * 0.82, h * 0.34), (w * 0.82, h * 0.28)], fill=(40, 40, 40), width=5)
-    d.line([(w * 0.82, h * 0.34), (w * 0.85, h * 0.36)], fill=(40, 40, 40), width=5)
-    hx, hy = gans(d, int(w * 0.36), int(h * 0.56), 1.0, koerper=(236, 232, 226), brille=True, haare=True)
-    d.line([(w * 0.5, h * 0.52), (w * 0.53, h * 0.8)], fill=(110, 70, 40), width=12)
-    d.arc([w * 0.47, h * 0.47, w * 0.53, h * 0.55], 180, 360, fill=(110, 70, 40), width=12)
+def s_alt(c, w, h):
+    """Stube mit Pendeluhr: Brille, graues Gefieder, Spazierstock."""
+    for x in range(40, w, 120):
+        rechteck(c, x, 240, 8, h, "#E3D5B8")
+    rechteck(c, -10, -10, w + 20, 250, "#A9825A")
+    rechteck(c, -10, 236, w + 20, 18, "#8A6644")
+    ellipse(c, 420, 150, 360, 70, "#B4574A")
+    ellipse(c, 420, 150, 300, 52, "#C7695A")
+    rechteck(c, 880, 230, 180, 470, "#9A6A42", r=24, linie=NAVY)
+    ellipse(c, 970, 600, 70, 70, "#FFFDF6", NAVY)
+    strich(c, "M 970 600 L 970 645", NAVY, 8)
+    strich(c, "M 970 600 L 1000 585", NAVY, 8)
+    rechteck(c, 920, 290, 100, 200, "#7A5232", r=14, linie=NAVY)
+    strich(c, "M 970 490 L 940 350", gf.FARBE["gold_dunkel"], 8)
+    ellipse(c, 940, 340, 22, 22, gf.FARBE["gold"], NAVY, 5)
+    schatten(c, 400, 210, "#99493E", y=BODEN)
+    with gefieder("#ECEBEA", "#D2D3D8"), gehalten("stock", _stock):
+        gans(c, 380, hoehe=540, ausdruck="froh", extras=("brille", "stock"), blick=(0.6, 0.1))
 
 
-def s_anders(d, w, h):
-    boden(d, w, h, (90, 160, 90))
-    for fx in (0.12, 0.88):
-        gans(d, int(w * fx), int(h * 0.62), 0.55)
-    gans(d, int(w * 0.48), int(h * 0.55), 1.0, koerper=(120, 190, 250), tupfen=(250, 220, 80))
+def _tupfen(c, x, hoehe):
+    """Bunte Tupfen auf dem Körper (im Körper ausgeschnitten), danach der Flügel neu darüber."""
+    s = hoehe / 1000
+    c.saveState()
+    c.translate(x, BODEN)
+    c.scale(s, s)
+    c.saveState()
+    c.clipPath(gf._pfad(c, gf.KOERPER), stroke=0, fill=0)
+    farben = ("pink", "gelb", "tuerkis", "gruen", "orange", "rot")
+    for i, (tx, ty) in enumerate(((-250, 470), (-120, 520), (40, 480), (180, 430), (-300, 400), (230, 300), (110, 260),
+                                  (-30, 250), (-180, 270), (60, 360), (-90, 380), (170, 500))):
+        gf.oval(c, tx, ty, 38, 38, gf.FARBE[farben[i % len(farben)]])
+    c.restoreState()
+    gf.form(c, gf.FLUEGEL["angelegt"], gf.FARBE["koerper"], NAVY, gf.KONTUR * 0.85)
+    for d in gf.FEDERN["angelegt"]:
+        gf.strich(c, d, NAVY, gf.KONTUR * 0.4)
+    for i, (tx, ty) in enumerate(((-230, 400), (-80, 420), (60, 440))):
+        gf.oval(c, tx, ty, 30, 30, gf.FARBE[farben[(i + 2) % len(farben)]])
+    c.restoreState()
 
 
-def s_anstaendig(d, w, h):
-    boden(d, w, h, (200, 220, 235))
-    d.rectangle([w * 0.06, h * 0.12, w * 0.24, h * 0.5], fill=(250, 250, 250), outline=(120, 130, 150), width=5)
+def s_anders(c, w, h):
+    """Bunt getupft zwischen zwei staunenden weißen Gänsen."""
+    for x, y, s in ((220, 700, 1.0), (930, 740, 0.8), (620, 780, 0.6)):
+        wolke(c, x, y, s)
+    boden(c, w, "#7DBF7A", y=BODEN + 90, wellig=40)
+    for x in (140, 250, 960, 1080):
+        strich(c, f"M {x} {BODEN + 60} C {x - 6} {BODEN + 80} {x - 8} {BODEN + 92} {x - 14} {BODEN + 104}", "#5A9E5A", 6)
+    for x, gesp in ((190, False), (1010, True)):
+        schatten(c, x, 110, "#68A866", y=BODEN + 110)
+        gans(c, x, BODEN + 110, 300, "stehen", "staunend", blick=(-0.9 if gesp else 0.9, 0), gespiegelt=gesp)
+    schatten(c, 600, 220, "#68A866")
+    gans(c, 590, hoehe=540, ausdruck="frech", blick=(0.4, 0.2))
+    _tupfen(c, 590, 540)
+
+
+def s_anstaendig(c, w, h):
+    """Mit Fliege, höflich winkend, im aufgeräumten Zimmer."""
+    rechteck(c, -10, -10, w + 20, 250, "#C9D9E6")
+    rechteck(c, -10, 236, w + 20, 16, "#A9BCCB")
+    rechteck(c, 70, 420, 230, 280, "#FFFDF6", r=10, linie=NAVY)
+    rechteck(c, 92, 442, 186, 236, "#EAF2F8", r=6)
     for i in range(4):
-        d.line([(w * 0.09, h * (0.2 + i * 0.07)), (w * 0.21, h * (0.2 + i * 0.07))], fill=(150, 160, 180), width=6)
-    gans(d, int(w * 0.48), int(h * 0.56), 1.0, fliege=True)
+        rechteck(c, 120, 600 - i * 42, 130 - (i % 2) * 40, 12, "#9FB4C8", r=6)
+    ellipse(c, 185, 470, 26, 26, gf.FARBE["rot"], NAVY, 5)
+    rechteck(c, 960, 236, 110, 130, "#C98A55", r=14, linie=NAVY)
+    for dx, dy, r in ((-36, 440, 46), (36, 450, 50), (0, 500, 52)):
+        ellipse(c, 1015 + dx, dy, r, r, "#4FA36A", NAVY, 6)
+    schatten(c, 600, 210, "#AFC3D2")
+    gans(c, 600, hoehe=540, pose="winken", ausdruck="froh", extras=("fliege",), blick=(0.4, 0.3))
 
 
-def s_antifaschistisch(d, w, h):
-    boden(d, w, h, (230, 230, 230))
-    hx, hy = gans(d, int(w * 0.36), int(h * 0.58), 0.95)
-    sx, sy = int(w * 0.62), int(h * 0.12)
-    d.line([(sx + 200, sy + 260), (sx + 200, h * 0.75)], fill=(120, 80, 50), width=14)
-    d.rectangle([sx, sy, sx + 400, sy + 260], fill=(250, 250, 245), outline=(40, 45, 60), width=8)
-    f = ImageFont.truetype(str(SCHRIFT), 56)
-    for i, z in enumerate(("Alle", "zusammen", "♥")):
-        tw = d.textlength(z, font=f) if z != "♥" else 50
-        if z == "♥":
-            cx, cy = sx + 200, sy + 205
-            d.ellipse([cx - 44, cy - 34, cx - 2, cy + 6], fill=(220, 50, 70))
-            d.ellipse([cx + 2, cy - 34, cx + 44, cy + 6], fill=(220, 50, 70))
-            d.polygon([(cx - 42, cy - 6), (cx + 42, cy - 6), (cx, cy + 40)], fill=(220, 50, 70))
-        else:
-            d.text((sx + 200 - tw / 2, sy + 20 + i * 70), z, font=f, fill=(40, 45, 60))
+def _banner(c, hx, hy):
+    stab(c, f"M {hx - 10} {hy - 40} L {hx + 200} {hy + 700}", gf.FARBE["braun"], 30)
+    c.saveState()
+    c.translate(hx + 230, hy + 820)
+    c.rotate(3)
+    rechteck(c, -270, -170, 540, 340, gf.FARBE["papier"], r=36, linie=NAVY, b=gf.KONTUR * 0.8)
+    c.restoreState()
 
 
-def s_arg_hunger(d, w, h):
-    boden(d, w, h, (240, 200, 120))
-    d.ellipse([w * 0.66, h * 0.62, w * 0.9, h * 0.74], fill=(250, 250, 250), outline=(60, 60, 70), width=6)
-    d.ellipse([w * 0.69, h * 0.64, w * 0.87, h * 0.71], fill=(235, 235, 240))
-    gans(d, int(w * 0.38), int(h * 0.55), 1.0, blick=6)
-    bx, by = w * 0.6, h * 0.1
-    d.ellipse([bx, by, bx + 380, by + 180], fill="white", outline=(40, 45, 60), width=6)
-    d.polygon([(bx + 60, by + 150), (bx + 20, by + 220), (bx + 110, by + 160)], fill="white", outline=(40, 45, 60))
-    d.text((bx + 75, by + 48), "Mampf?", font=ImageFont.truetype(str(SCHRIFT), 60), fill=(40, 45, 60))
+def s_antifaschistisch(c, w, h):
+    """Mit Schild „Alle zusammen ♥“ und Freundinnen in vielen Farben."""
+    for i, x in enumerate(range(-20, w + 60, 90)):
+        y = 790 - 26 * math.sin((x + 20) / w * math.pi)
+        polygon(c, [(x, y), (x + 70, y - 6), (x + 32, y - 70)],
+                gf.FARBE[("rot", "gelb", "tuerkis", "pink", "gruen", "orange")[i % 6]], NAVY, 4)
+    strich(c, f"M -20 790 C {w * 0.3} 760 {w * 0.7} 760 {w + 20} 790", NAVY, 5)
+    boden(c, w, "#A9D4B0", y=BODEN + 60, wellig=30)
+    for x, farbe, schatten_f in ((150, "#F7D7E4", "#E9BACB"), (310, "#D8ECF8", "#B9D6EA")):
+        schatten(c, x, 90, "#8FC09A", y=BODEN + 70)
+        with gefieder(farbe, schatten_f):
+            gans(c, x, BODEN + 70, 270, "winken", "froh", blick=(0.6, 0.2))
+    hoehe, gx = 470, 680
+    s = hoehe / 1000
+    schatten(c, gx + 30, 190, "#8FC09A")
+    with gehalten("banner", _banner):
+        gans(c, gx, hoehe=hoehe, ausdruck="froh", extras=("banner",), blick=(0.3, 0.6))
+    mx, my = gx + (252 + 230) * s, BODEN + (318 + 820) * s
+    c.saveState()
+    c.translate(mx, my - 50)
+    gf.form(c, gf._herz_d(0, 0, 22), gf.FARBE["herz"], NAVY, 4)
+    c.restoreState()
+
+    def nach(im):
+        schild_text(im, (mx, h - my - 22), ["Alle", "zusammen"], 38, winkel=3)
+    return nach
 
 
-def s_aufgeregt(d, w, h):
-    for r in range(900, 0, -90):
-        d.ellipse([w / 2 - r, h * 0.45 - r, w / 2 + r, h * 0.45 + r], fill=(255, 230 - r // 12, 90 + r // 20))
-    gans(d, int(w * 0.42), int(h * 0.55), 1.05, schweiss=True, blick=-4)
-    f = ImageFont.truetype(str(SCHRIFT), 120)
-    for x, y in [(0.08, 0.1), (0.8, 0.08), (0.86, 0.4)]:
-        d.text((w * x, h * y), "!", font=f, fill=(230, 60, 60), stroke_width=5, stroke_fill="white")
+def s_arg_hunger(c, w, h):
+    """Arg Hunger: zeigt auf den leeren Teller, Schnabel offen."""
+    rechteck(c, -10, -10, w + 20, 250, "#E2B871")
+    rechteck(c, 760, 236, 380, 40, "#B9784A", r=12, linie=NAVY)
+    for x in (800, 1090):
+        rechteck(c, x, 0, 30, 240, "#9A5B32", linie=NAVY)
+    ellipse(c, 950, 290, 140, 30, "#FFFFFF", NAVY)
+    ellipse(c, 950, 294, 98, 18, "#E6EEF5")
+    stab(c, "M 790 300 L 790 360", "#C9D3DE", 10)
+    stab(c, "M 1110 300 L 1110 360", "#C9D3DE", 10)
+    schatten(c, 400, 200, "#C99D58", y=BODEN)
+    gans(c, 380, hoehe=540, pose="zeigen", ausdruck="staunend", blick=(0.9, -0.4))
+    bx, by = 860, 640
+    rechteck(c, bx - 170, by - 70, 340, 140, "#FFFFFF", r=60, linie=NAVY)
+    polygon(c, [(bx - 70, by - 64), (bx - 120, by - 140), (bx - 10, by - 64)], "#FFFFFF")
+    strich(c, f"M {bx - 70} {by - 70} L {bx - 120} {by - 140} L {bx - 10} {by - 70}", NAVY, LW)
+
+    def nach(im):
+        schild_text(im, (bx, h - by), ["Mampf?"], 64)
+    return nach
 
 
-def s_aufmuepfig(d, w, h):
-    boden(d, w, h, (110, 180, 120))
-    for i in range(7):
-        d.line([(w * 0.7 + i * 25, h * 0.1), (w * 0.7 + i * 25, h * 0.55)], fill=(150, 110, 70), width=10)
-    d.line([(w * 0.68, h * 0.2), (w * 0.98, h * 0.2)], fill=(150, 110, 70), width=10)
-    d.line([(w * 0.68, h * 0.45), (w * 0.98, h * 0.45)], fill=(150, 110, 70), width=10)
-    gans(d, int(w * 0.38), int(h * 0.55), 1.0, zunge=True, blick=5)
+def s_aufgeregt(c, w, h):
+    """Aufgeregt: Ringe wie ein Sonnenausbruch, Schweißtropfen, Ausrufezeichen."""
+    for i, r in enumerate(range(1000, 0, -110)):
+        ellipse(c, w / 2, 470, r, r, "#FFD166" if i % 2 else "#FFE29A")
+    boden(c, w, "#F2A65A", wellig=30)
+    schatten(c, 590, 210, "#D98C46")
+    gans(c, 560, hoehe=540, pose="winken", ausdruck="staunend", blick=(-0.2, 0.5))
+    for x, y, s in ((420, 720, 1.0), (380, 640, 0.75), (820, 700, 0.85)):
+        tropfen(c, x, y, s)
+    for x, y in ((110, 600), (1030, 640), (1090, 420)):
+        rechteck(c, x, y, 34, 130, gf.FARBE["rot"], r=17, linie=NAVY, b=6)
+        ellipse(c, x + 17, y - 40, 20, 20, gf.FARBE["rot"], NAVY, 6)
+
+
+def s_aufmuepfig(c, w, h):
+    """Aufmüpfig: frech durch das offene Gartentor."""
+    for x, y, s in ((250, 720, 0.9), (1000, 760, 0.7)):
+        wolke(c, x, y, s)
+    boden(c, w, "#86C487", y=BODEN + 70, wellig=30)
+    for x in range(780, 1220, 70):
+        rechteck(c, x, BODEN + 40, 40, 300, "#E9D7B8", linie=NAVY, b=6)
+        polygon(c, [(x, BODEN + 340), (x + 20, BODEN + 372), (x + 40, BODEN + 340)], "#E9D7B8", NAVY, 6)
+    for y in (BODEN + 120, BODEN + 260):
+        rechteck(c, 770, y, 460, 26, "#D6BE96", linie=NAVY, b=6)
+    rechteck(c, 720, BODEN + 40, 40, 340, "#D6BE96", linie=NAVY, b=6)
+    schatten(c, 420, 200, "#6DAA6E")
+    gans(c, 400, hoehe=540, pose="laufen", ausdruck="frech", blick=(0.7, 0.3))
 
 
 BILDER = [
-    ("gans-abendlich.jpg", "abendlich", ((60, 40, 110), (250, 140, 90)), s_abendlich, False),
-    ("gans-adelig.jpg", "adelig", ((150, 90, 170), (235, 210, 240)), s_adelig, True),
-    ("gans-aggressive.jpg", "aggressiv", ((250, 120, 90), (200, 50, 50)), s_aggressiv, False),
-    ("gans-alt.jpg", "alt", ((235, 225, 200), (215, 195, 160)), s_alt, False),
-    ("gans-anders.jpg", "anders", ((150, 210, 250), (220, 240, 255)), s_anders, False),
-    ("gans-anstaendig.jpg", "anständig", ((170, 200, 230), (235, 245, 250)), s_anstaendig, False),
-    ("gans-antifaschistisch.jpg", "antifaschistisch", ((200, 230, 210), (245, 250, 245)), s_antifaschistisch, False),
-    ("gans-arg-hunger.jpg", "arg Hunger", ((255, 225, 150), (250, 245, 220)), s_arg_hunger, False),
-    ("gans-aufgeregt.jpg", "aufgeregt", ((255, 240, 170), (250, 200, 120)), s_aufgeregt, False),
-    ("gans-aufmuepfig.jpg", "aufmüpfig", ((140, 200, 250), (220, 240, 255)), s_aufmuepfig, False),
+    ("gans-abendlich.jpg", "abendlich", (44, 36, 92), (246, 140, 96), s_abendlich, False),
+    ("gans-adelig.jpg", "adelig", (150, 96, 172), (232, 208, 238), s_adelig, True),
+    ("gans-aggressive.jpg", "aggressiv", (222, 86, 70), (232, 98, 78), s_aggressiv, False),
+    ("gans-alt.jpg", "alt", (240, 230, 206), (222, 204, 170), s_alt, False),
+    ("gans-anders.jpg", "anders", (150, 206, 246), (222, 240, 252), s_anders, False),
+    ("gans-anstaendig.jpg", "anständig", (196, 218, 236), (236, 244, 250), s_anstaendig, False),
+    ("gans-antifaschistisch.jpg", "antifaschistisch", (206, 232, 214), (246, 250, 244), s_antifaschistisch, False),
+    ("gans-arg-hunger.jpg", "arg Hunger", (255, 226, 160), (252, 244, 222), s_arg_hunger, False),
+    ("gans-aufgeregt.jpg", "aufgeregt", (255, 236, 170), (255, 214, 120), s_aufgeregt, False),
+    ("gans-aufmuepfig.jpg", "aufmüpfig", (146, 202, 248), (222, 240, 255), s_aufmuepfig, False),
 ]
 
 if __name__ == "__main__":
-    for name, wort, hinter, szene, hoch in BILDER:
-        bild(name, wort, hinter, szene, hoch)
+    for name, wort, oben, unten, szene, hoch in BILDER:
+        bild(name, wort, oben, unten, szene, hoch)

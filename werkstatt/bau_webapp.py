@@ -1252,7 +1252,7 @@ figure.bild { margin:0; position:relative; height:360px; }
 .bsp { position:absolute; width:206px; height:280px; border-radius:18px; background:var(--karte); border:1px solid var(--rand);
   box-shadow:0 18px 40px rgba(var(--schatten), .16); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:14px; }
 .bsp.vorne { left:2%; top:34px; transform:rotate(-6deg); z-index:1; }
-.bsp.vorne img { width:132px; height:132px; }
+.bsp.vorne svg { width:132px; height:132px; }
 .bsp.vorne span { font-weight:700; font-size:22px; }
 .bsp.hinten { right:2%; top:0; transform:rotate(5deg); background:#FDF3E1; color:#1B2D4F; }
 .bsp.hinten .wort { font-weight:700; font-size:34px; }
@@ -1315,7 +1315,7 @@ footer code { font-size:12.5px; word-break:break-all; }
 @media (max-width:900px) {
   .hero .breit { grid-template-columns:1fr; gap:12px; padding-bottom:48px; }
   figure.bild { height:300px; max-width:440px; width:100%; margin:0 auto; }
-  .bsp { width:168px; height:228px; } .bsp.vorne img { width:104px; height:104px; } .bsp.hinten .wort { font-size:28px; }
+  .bsp { width:168px; height:228px; } .bsp.vorne svg { width:104px; height:104px; } .bsp.hinten .wort { font-size:28px; }
   ol.schritte { grid-template-columns:1fr; }
   ol.schritte > li { display:grid; grid-template-columns:minmax(0, 1fr) 150px; grid-template-areas:"t s" "p s"; align-items:start; gap:8px 16px; }
   ol.schritte > li > h4 { grid-area:t; } ol.schritte > li > p { grid-area:p; } ol.schritte > li > svg { grid-area:s; align-self:center; }
@@ -1438,7 +1438,11 @@ def _mb(groesse, l):
 def downloadseite(version, zip_info, adresse):
     """(index.html, seite.js) der Download-Seite: Abschnitte de/es/en (Englisch zuletzt = Standard ohne Skript)."""
     sys.path.insert(0, str(QUELLE / "Programm"))
+    import gans_figur
     import qr_code
+
+    def bsp_gans(pose, extras=(), blick=(0, 0), **kw):              # Gans der Beispielkarte, inline ohne xmlns (nur eigene Quellen)
+        return gans_figur.figur_svg(pose, "froh", extras, blick, **kw).replace(' xmlns="http://www.w3.org/2000/svg"', "").strip()
     ad = download_adressen(adresse, version, zip_info)
     e = html_esc
     haupt = None
@@ -1492,8 +1496,8 @@ def downloadseite(version, zip_info, adresse):
 <div class="auch" data-nur-js hidden><span>{e(t["auch"])}</span>{chips}</div>
 </div>
 <figure class="bild" role="img" aria-label="{e(t["karte_aria"])}">
-<div class="bsp vorne" aria-hidden="true"><img src="../symbol.svg" alt=""><span>Gans alt</span></div>
-<div class="bsp hinten" aria-hidden="true"><span class="kuerzel">ES</span><span class="wort" lang="es">viejo</span>{TEICH_GANS}</div>
+<div class="bsp vorne" aria-hidden="true">{bsp_gans("stehen", ("brille",), (0.6, 0.1), hoehe=132, rand=4, praefix=f"bsp{l}v")}<span>Gans alt</span></div>
+<div class="bsp hinten" aria-hidden="true"><span class="kuerzel">ES</span><span class="wort" lang="es">viejo</span>{bsp_gans("schwimmen", hoehe=48, rand=2, praefix=f"bsp{l}h")}</div>
 <figcaption aria-hidden="true">{e(t["karte_unter"])}</figcaption>
 </figure></div></section>
 <section class="abschnitt hell" id="{l}-schritte"><div class="breit">
@@ -1561,14 +1565,6 @@ def downloadseite(version, zip_info, adresse):
 </html>
 """
     return html, DOWNLOAD_JS
-
-
-# kleine Teich-Gans für die Beispiel-Rückseite (wie auf den Karten unten rechts, vereinfacht)
-TEICH_GANS = ('<svg viewBox="0 0 64 48" aria-hidden="true"><ellipse cx="32" cy="40" rx="30" ry="7" fill="#BFDDF2"/>'
-              '<ellipse cx="30" cy="33" rx="17" ry="9" fill="#FFFFFF" stroke="#C9DCEB"/>'
-              '<path d="M38 30c-2-8 0-15 6-18" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"/>'
-              '<circle cx="45" cy="12" r="6" fill="#FFFFFF"/><path d="M50 10l9 2-9 3z" fill="#F6A94B"/>'
-              '<circle cx="46" cy="11" r="1.6" fill="#1B2D4F"/></svg>')
 
 
 def downloadseite_schreiben(out, version, zip_info, gefordert=False):
