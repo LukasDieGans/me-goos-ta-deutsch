@@ -8089,6 +8089,169 @@ def test_beispielbilder(tmp):
 
 
 
+def test_grammatik_bild(tmp):
+    """E64 (G03, Auftrag 29.11.2026): Kartenstandard der Grammatikkarten (grammatik_bild) – Beispielkarten vorn/hinten auf
+    ReportLab und Leinwand, Leinwand ≈ pdfium, Lücke immer gleich breit, überlange Sätze → Meldung statt Überlauf,
+    kein Artikel am Zeilenende, Stufenfarben, Maße, Zwischenspeicher, RTL/CJK mit echten Sprachpaketen (sonst übersprungen)."""
+    print("\n[E64] Grammatikkarten: Kartenstandard und Zeichnung")
+    import copy
+    import numpy as np
+    import pypdfium2 as pdfium
+    from reportlab.pdfgen import canvas as rl_canvas
+    import gans_lernkarten as gl
+    import gans_figur as gf
+    import grammatik_bild as gb
+    import leinwand
+    gl.registriere_schriften()
+    paket, themen = gb.lies_beispiele()
+    karten = paket["karten"]
+    stufen = [k["niveau"] for k in karten]
+    format_ok = (paket.get("art") == "me-goosta-grammatik" and paket.get("format") == 1 and paket.get("hilfen") == ["es", "en"]
+                 and len(karten) == 12 and all(stufen.count(n) == 4 for n in ("a1", "a2", "b1"))
+                 and len({k["id"] for k in karten}) == 12 and all(re.fullmatch(r"g-de-(a1|a2|b1)-9\d\d", k["id"]) for k in karten)
+                 and all(gb.teile(k["satz"]) and k["thema"] in themen and themen[k["thema"]]["symbol"] in gb.SYMBOLE
+                         and all(k[f].get(h) for f in ("glosse", "uebersetzung") for h in ("es", "en"))
+                         and all(0 < len(themen[k["thema"]]["regel"][h]) <= 140 for h in ("es", "en"))
+                         and k["motiv"].get("pose", "zeigen") in gf.POSEN and k["motiv"].get("ausdruck") in gf.AUSDRUECKE
+                         and set(k["motiv"].get("extras", [])) <= set(gf.EXTRAS) for k in karten))
+    fehler, meld = [], []
+    pdf = tmp / "e64.pdf"
+    c = rl_canvas.Canvas(str(pdf), pagesize=(88 * 2.835, 63 * 2.835))
+    for k in karten:
+        for h in ("es", "en"):
+            meld += [(k["id"], h, m["code"]) for m in gb.passt(k, themen[k["thema"]], h)]
+            for seite, fn in (("vorn", gb.zeichne_vorderseite), ("hinten", gb.zeichne_rueckseite)):
+                for flaeche in (c, leinwand.Leinwand(250, 179, dpi=40)):
+                    try:
+                        fn(flaeche, 0, 0, 249.4, 178.6, k, themen[k["thema"]], h)
+                        if flaeche is c:
+                            c.showPage()
+                    except Exception as f:  # noqa: BLE001
+                        fehler.append((k["id"], h, seite, type(flaeche).__name__, str(f)[:80]))
+    c.save()
+    pruefe("beispiel-grammatik.json: 12 Karten (je 4 A1/A2/B1), genau eine Lücke, Hilfe es + en, Themen mit Symbol und "
+           "Regel ≤ 140 Zeichen; jede Karte vorn/hinten auf ReportLab und Leinwand ohne Fehler und ohne Meldung",
+           format_ok and not fehler and not meld, str((fehler[:2], meld[:4])))
+
+    abw = []
+    for k in (karten[0], karten[10]):
+        for seite in ("vorn", "hinten"):
+            x = np.asarray(gb.bild(k, themen[k["thema"]], "es", seite, 400)).astype(int)
+            lw = leinwand.Leinwand(88 * 72 / 25.4, 63 * 72 / 25.4, dpi=400 / (88 / 25.4))
+            lw.setFillColor("#FFFFFF")
+            lw.rect(0, 0, lw.w, lw.h, stroke=0, fill=1)
+            (gb.zeichne_vorderseite if seite == "vorn" else gb.zeichne_rueckseite)(lw, 0, 0, lw.w, lw.h, k, themen[k["thema"]], "es")
+            y = np.asarray(lw.bild_fertig().convert("RGB")).astype(int)
+            abw.append(round(float(np.abs(x - y).mean()), 2) if x.shape == y.shape else 99)
+    pruefe("Leinwand (Pillow) = pdfium für 2 Karten vorn/hinten (Abweichung < 6)", max(abw) < 6, str(abw))
+
+    k0, t0 = copy.deepcopy(karten[0]), themen[karten[0]["thema"]]
+    kurz, lang = dict(k0, satz="Die Gans [x] in Berlin."), dict(k0, satz="Die Gans [wohnt seit vielen Jahren] in Berlin.")
+    b_kurz = gb.bild(kurz, t0, "es", "vorn", 300)
+    gleich = list(b_kurz.getdata()) == list(gb.bild(lang, t0, "es", "vorn", 300).getdata())
+    bs = gb.bausteine([("A ", "w", gl.F_BOLD), ("", "luecke", gl.F_BOLD), (" B", "w", gl.F_BOLD)], "de", gb._satz("de"))
+    pruefe("Lücke immer gleich breit (3,1 em): Vorderseiten mit kurzer und langer Lösung sind gleich, Hinten zeigt die Lösung",
+           gleich and [b["w"] for b in bs if b["art"] == "luecke"] == [gb.LUECKE["breite"]]
+           and list(gb.bild(kurz, t0, "es", "hinten", 300).getdata()) != list(gb.bild(lang, t0, "es", "hinten", 300).getdata()))
+
+    ueberlang = dict(k0, satz="Die Gans wohnt seit vielen, vielen Jahren mit ihrer ganzen großen Familie, drei Hunden und "
+                              "einer Katze in einem sehr kleinen Haus mitten in [Berlin] und ist dort glücklich.")
+    codes = [m["code"] for m in gb.passt(ueberlang, t0, "es")]
+    cfg = gl.Konfig()
+    ix, iy, iw, ih = gl._innen(0, 0, cfg.b * 2.83465, cfg.h * 2.83465, cfg)
+    lay = gb._layout_vorn(ix, iy, iw, ih, ueberlang, t0, "es")
+    sv = gb.VORN["satz"]
+    passt_rein = len(lay["zeilen"]) <= 3 and max(gb._breite(z, lay["raum"]) for z in lay["zeilen"]) * lay["s"] \
+        <= iw * (sv["w"] - 2 * sv["rand"]) + 0.01 and len(lay["zeilen"]) * lay["s"] * sv["abstand"] <= ih * sv["h"]
+    ohne = [m["code"] for m in gb.passt(dict(k0, satz="Die Gans wohnt in Berlin."), t0, "es")]
+    lange_regel = dict(t0, regel=dict(es="x " * 90))
+    pruefe("Überlanger Satz → Meldung g_satz_zu_lang, gezeichnet bleibt er in der Satzfläche (≤ 3 Zeilen, nie Überlauf); "
+           "ohne Lücke → g_luecke; Regel > 140 Zeichen → g_regel_zu_lang",
+           "g_satz_zu_lang" in codes and passt_rein and lay["s"] < gb.MIN_PT["satz"] and "g_luecke" in ohne
+           and "g_regel_zu_lang" in [m["code"] for m in gb.passt(k0, lange_regel, "es")], str((codes, lay["s"])))
+
+    s_ = gb._satz("de")
+    bs = gb.bausteine([("Die Gans gibt heute dem kleinen Hund ein großes Stück ", "w", s_.fett), ("", "luecke", s_.fett),
+                       (" und einen Apfel aus dem Garten.", "w", s_.fett)], "de", s_)
+    raum = s_.breite(" ", s_.fett, 10) / 10
+    _, zeilen, _ = gb.umbrechen(bs, raum, 190, 80, 18, 11)
+    enden = [z[-1]["t"] for z in zeilen[:-1]]
+    breiten = [gb._breite(z, raum) for z in zeilen]
+    pruefe("Umbruch: höchstens 3 Zeilen, kein Artikel/keine Präposition am Zeilenende, Zeilen etwa gleich lang",
+           1 < len(zeilen) <= 3 and not any(e.lower() in gb.NICHT_AM_ENDE["de"].split() for e in enden)
+           and min(breiten) > 0.6 * max(breiten), str([[b["t"] or "[ ]" for b in z] for z in zeilen]))
+
+    def kontrast(hexwert):
+        def lin(v):
+            v = int(hexwert[v:v + 2], 16) / 255
+            return v / 12.92 if v <= 0.03928 else ((v + 0.055) / 1.055) ** 2.4
+        lum = 0.2126 * lin(1) + 0.7152 * lin(3) + 0.0722 * lin(5)
+        return 1.05 / (lum + 0.05)
+    m = gb.masse()
+    pruefe("Stufenfarben A1 #2E7D50, A2 #215EA0, B1 #B05A14, B2 #6A4FA3, C1 #A3304E (weiße Schrift, Kontrast ≥ 4,5); masse() "
+           "liefert alle Maße als Anteile (JSON)",
+           [gb.STUFEN[n]["farbe"] for n in gb.NIVEAUS] == ["#2E7D50", "#215EA0", "#B05A14", "#6A4FA3", "#A3304E"]
+           and all(kontrast(gb.STUFEN[n]["farbe"]) >= 4.5 for n in gb.NIVEAUS) and m["luecke"]["breite"] == 3.1
+           and m["format_mm"] == [88.0, 63.0] and set(m) >= {"vorn", "hinten", "stufen", "min_pt", "symbole", "standard"}
+           and all(0 <= v <= 1 for teil in m["vorn"].values() for k, v in teil.items() if k in ("x", "y", "w", "h")),
+           str([round(kontrast(gb.STUFEN[n]["farbe"]), 2) for n in gb.NIVEAUS]))
+
+    cache = tmp / "e64-cache"
+    s1 = gb.cache_schluessel(k0, t0, "es", "vorn", 300)
+    a = gb.png(k0, t0, "es", "vorn", 300, cache_dir=cache)
+    datei = cache / f"grammatik-{s1}.png"
+    datei.write_bytes(a + b"#")                                     # zweiter Aufruf liest den Zwischenspeicher
+    pruefe("Zwischenspeicher: Schlüssel stabil (gleicher Inhalt = gleicher Schlüssel, andere Seite/Hilfe/Inhalt = anderer), "
+           "Datei ausgabe/.cache/grammatik-<schlüssel>.png wird wiederverwendet",
+           s1 == gb.cache_schluessel(copy.deepcopy(k0), dict(t0), "es", "vorn", 300) and len({s1, gb.cache_schluessel(k0, t0, "es", "hinten", 300),
+           gb.cache_schluessel(k0, t0, "en", "vorn", 300), gb.cache_schluessel(kurz, t0, "es", "vorn", 300)}) == 4
+           and a[:8] == b"\x89PNG\r\n\x1a\n" and gb.png(k0, t0, "es", "vorn", 300, cache_dir=cache) == a + b"#")
+
+    sp = _sprachpakete_e27()
+    if not sp:
+        return
+    alt = os.environ.get("MGD_DATEN")
+    os.environ["MGD_DATEN"] = str(sp)
+    try:
+        t_ar = dict(id="ar-a1-x", niveau="a1", etikett="المضارع", symbol="zeit", regel=dict(de="Präsens: Vorsilbe + Wurzel."))
+        k_ar = dict(id="g-ar-a1-001", ziel="ar", niveau="a1", thema="ar-a1-x", satz="الإوزة [تشرب] الماء.", hinweis="شرب",
+                    glosse=dict(de="trinken"), uebersetzung=dict(de="Die Gans trinkt Wasser."), umschrift="al-iwazza tashrab al-mā'",
+                    motiv=dict(ausdruck="froh"))
+        t_ja = dict(id="ja-a1-x", niveau="a2", etikett="助詞", symbol="fall", regel=dict(de="を markiert das direkte Objekt."))
+        k_ja = dict(id="g-ja-a2-001", ziel="ja", niveau="a2", thema="ja-a2-x", satz="ガチョウは毎日おいしい水[を]たくさん飲みますが、パンは食べません。",
+                    hinweis="目的語", glosse=dict(de="Objekt"), uebersetzung=dict(de="Die Gans trinkt jeden Tag viel Wasser."),
+                    umschrift="gachō wa mainichi …", motiv=dict(ausdruck="froh"))
+        b = np.asarray(gb.bild(k_ar, t_ar, "de", "vorn", 400).convert("RGB")).astype(int)
+        hoehe, breite = b.shape[:2]
+        farbe = np.array([0x2E, 0x7D, 0x50])
+        rechts = int((np.abs(b[int(hoehe * 0.06):int(hoehe * 0.16), breite // 2:] - farbe).sum(axis=2) < 30).sum())
+        links = int((np.abs(b[int(hoehe * 0.06):int(hoehe * 0.16), :breite // 2] - farbe).sum(axis=2) < 30).sum())
+        m_ar = [m["code"] for m in gb.passt(k_ar, t_ar, "de")]
+        lay = gb._layout_vorn(ix, iy, iw, ih, k_ja, t_ja, "de")
+        anfang = [z[0]["t"][:1] for z in lay["zeilen"][1:]]
+        m_ja = [m["code"] for m in gb.passt(k_ja, t_ja, "de")]
+        pdf_ar = tmp / "e64-ar.pdf"
+        c = rl_canvas.Canvas(str(pdf_ar), pagesize=(249.4, 178.6))
+        gb.zeichne_rueckseite(c, 0, 0, 249.4, 178.6, k_ar, t_ar, "de")
+        c.showPage()
+        gb.zeichne_vorderseite(c, 0, 0, 249.4, 178.6, k_ja, t_ja, "de")
+        c.save()
+        d = pdfium.PdfDocument(str(pdf_ar))
+        text_ja = d[1].get_textpage().get_text_range()
+        d.close()
+        pruefe("RTL (Lernsprache ar): Abzeichen rechts, Arabisch geformt ohne Meldung; CJK (ja): Umbruch zwischen Zeichen, nie "
+               "Satzzeichen am Zeilenanfang, Japanisch im PDF",
+               rechts > 200 and links < rechts / 10 and gb._satz("ar").rtl and not m_ar and not m_ja and len(lay["zeilen"]) >= 2
+               and not any(a in gl._KEIN_ZEILENANFANG for a in anfang) and "ガチョウ" in text_ja,
+               str((rechts, links, m_ar, m_ja, anfang)))
+    finally:
+        if alt is None:
+            os.environ.pop("MGD_DATEN", None)
+        else:
+            os.environ["MGD_DATEN"] = alt
+
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -8168,6 +8331,7 @@ def main():
         test_stimmen_aufnahme(p, Path(tmp))
         test_gans_figur(Path(tmp))
         test_beispielbilder(Path(tmp))
+        test_grammatik_bild(Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

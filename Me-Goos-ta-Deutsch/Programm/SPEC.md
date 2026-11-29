@@ -117,6 +117,47 @@ Produktname steht nur im Rand der Druckbögen und im Prüfbogen.
 **Rahmen (beide Seiten):** weißer Kartenrand 3,5 mm, darin die Gestaltungsfläche mit abgerundeten Ecken.
 **Orientierung:** Querformat; die Rückseite steht nach dem Wenden wie eine Buchseite richtig herum.
 
+### 2a. Grammatikkarten (Kartenstandard, seit Auftrag 29.11.2026)
+
+Eine **Grammatikkarte** ist eine eigene Kartenart (nicht in `karten.csv`): ein Satz der **Lernsprache** mit genau einer Lücke
+`[…]` (= Lösung). Beide Seiten zeichnet das Programm (`grammatik_bild.py`, Standard `STANDARD = "1"`) – nie ein Foto. Format,
+Rand, Eckenradius und Beschnitt wie die Vokabelkarte (88 × 63 mm, 3,5 mm Rand). Maße sind Anteile der Innenfläche
+(`masse()`, y von oben; daraus baut die Oberfläche die HTML-Karte).
+
+- **Vorderseite:** Fläche in der hellen Stufenfarbe mit Boden (gewellt, mittlere Stufenfarbe). Oben links das **Abzeichen**
+  (Kapsel in Stufenfarbe, weiße Schrift „B1 · Perfekt“: Stufe + Etikett des Themas in der Lernsprache, links ein Kreis mit dem
+  Themen-Piktogramm), oben rechts klein „DE › ES“ (Lern- › Hilfssprache). Darunter die **weiße Satzfläche** (mit Schatten in
+  Stufenfarbe): Satz fett, mittig, bis 3 Zeilen; die **Lücke** hat immer 3,1 em Breite (hellorange `#FFE8C8`, Rand `#F6A94B`)
+  und verrät die Länge der Lösung nicht. Unten links die **Gans** (`gans_figur`, Pose aus `motiv`, Standard „zeigen“, Ausdruck
+  und Extras aus `motiv`), rechts daneben die **Sprechblase** (weiß, Kontur Nachtblau, Spitze zum Schnabel): Zeile 1 Hinweis
+  (Lernsprache, fett), Zeile 2 Bedeutung (`glosse`, Hilfssprache).
+- **Rückseite:** Fläche wie die Vokabel-Rückseite (`#BFDDF2`), oben ein schmales **Stufenband** mit Piktogramm und „B1 · Thema“;
+  groß der vollständige Satz (Lösung fett + orange unterstrichen), darunter klein die `umschrift` (lateinisch, falls vorhanden),
+  dann die **Übersetzung** in der Hilfssprache (bis 2 Zeilen); unten links klein die **Regel** des Themas (Hilfssprache,
+  ≤ 140 Zeichen) + `notiz`, mit Akzentstrich in Stufenfarbe; die Gans im Teich unten rechts weicht allem Text aus (wie §2).
+- **Stufenfarben** (weiße Schrift, Kontrast ≥ 4,5): A1 `#2E7D50`, A2 `#215EA0`, B1 `#B05A14`, B2 `#6A4FA3`, C1 `#A3304E`;
+  je Stufe dazu eine helle Fläche und eine Bodenfarbe (`STUFEN`).
+- **Piktogramme** (`symbol` des Themas, weiße Vektorzeichen): zeit (Uhr), ort (Stecknadel), fall (Etikett), stellung
+  (Bausteine), verbindung (Ringe), form (Formen), wunsch (Stern), passiv (Kreispfeil), frage („?“), vergleich (Balken),
+  hoeflichkeit (Herz), zahl („#“).
+- **Satz:** größte Schrift (Schritte 0,25 pt) bis 3 Zeilen, möglichst gleich lange Zeilen; eine Zeile mehr nur, wenn die Schrift
+  dadurch um mehr als 25 % größer wird. Kein Artikel/keine Präposition am Zeilenende (Liste je Lernsprache `NICHT_AM_ENDE`, sonst
+  nur Ausgleich). Japanisch/Chinesisch brechen zwischen Zeichen um (nie Satzzeichen am Zeilenanfang), Arabisch läuft rechts nach
+  links (vorn gespiegelt: Abzeichen und Gans rechts, nach der Lernsprache; hinten nach der Hilfssprache: Regel rechts, Gans
+  links), Hindi und Arabisch werden über `satz(code)` geformt. „→“ (fehlt in Poppins) wird als Strich-Pfeil gezeichnet.
+  Text der Hilfssprache mit Zeichen der Lernsprache (z. B. „を“ in einer deutschen Regel) nimmt deren Schrift.
+- **Mindestgrößen im Druck:** Satz 11 pt, Hinweis 8 pt, Bedeutung 7,5 pt, Übersetzung 8 pt, Regel/Umschrift/Etikett 6,5 pt.
+  Passt etwas nicht, wird es kleiner gezeichnet (nie Überlauf) und `passt()` meldet es (`g_satz_zu_lang`,
+  `g_rueckseite_zu_lang`, `g_hinweis_zu_lang`, `g_glosse_zu_lang`, `g_regel_zu_lang`, `g_etikett_zu_lang`); dazu `g_luecke`
+  (nicht genau eine Lücke), `g_hilfe_fehlt` (Hinweis: Text der Hilfssprache fehlt, die Karte zeigt eine andere) und `g_zeichen`.
+- **Vorschau:** `png(karte, thema, hilfe, seite, breite)` rendert mit pypdfium2, ohne mit der Leinwand; Zwischenspeicher
+  `ausgabe/.cache/grammatik-<schlüssel>.png` (Schlüssel = Inhalt, Seite, Breite, Format, Programmversion, `STANDARD`).
+- **Datenformat** (Karte, Thema, Paket, IDs): Karte `{id, ziel, niveau, thema, satz, hinweis, glosse{hilfe},
+  uebersetzung{hilfe}, notiz{hilfe}, umschrift, auch[], motiv{pose, ausdruck, extras}}`, Thema `{id, niveau, etikett, symbol,
+  regel{hilfe}}`, Paket `{art: "me-goosta-grammatik", format: 1, id, ziel, niveau, version, hilfen, pruefung, themen, karten}`.
+- **Beispiele:** `beispiel-grammatik.json` (Release) – 12 Karten Deutsch A1–B1 (je 4, IDs `g-de-<stufe>-9nn`, Hilfe es + en,
+  Prüfstand maschinell) zum Ausprobieren ohne Download; Galerie: `werkstatt/zeichne_grammatik_galerie.py`.
+
 ## 3. Technische Daten
 
 | Merkmal | Wert |
@@ -1207,6 +1248,7 @@ Me-Goos-ta-Deutsch/
    ├─ gans_ui.py                Oberfläche: Logik aller Adressen (verarbeite) + lokaler Server als Hülle
    ├─ leinwand.py               Pillow-Leinwand: Rückseiten-Vorschau ohne pypdfium2 (Web-App)
    ├─ gans_figur.py             Gänse-Figur als Vektor (Posen, Ausdrücke, Extras; ReportLab, Leinwand, SVG)
+   ├─ grammatik_bild.py         Grammatikkarten zeichnen (Kartenstandard §2a, passt(), png(), masse())
    ├─ qr_code.py                QR-Code ohne Zusatzpaket (wie qrSvg() der Seite) für die Installationsdateien
    ├─ web_adresse.txt           Adresse der Handy-App (eine Zeile https://…; leer = nicht veröffentlicht)
    ├─ erweiterungen.py          Import/Export, Ideen, Programmstart, Deinstallieren, Handy-Zugang (von gans_ui.py eingebunden)
@@ -1219,6 +1261,7 @@ Me-Goos-ta-Deutsch/
    ├─ ui/index.html             Seite der Oberfläche (drei Sprachen)
    ├─ test_gans_lernkarten.py   Selbsttest
    ├─ beispiel-karten.csv       die 10 Beispielkarten (Vorlage für eine fehlende karten.csv)
+   ├─ beispiel-grammatik.json   12 Beispiel-Grammatikkarten Deutsch A1–B1 (Hilfe es + en)
    ├─ beispiel-bilder/          die Bilder der Beispielkarten (werden mit der Beispielliste nach bilder/ kopiert)
    ├─ karten.csv                eigene Kartenliste (entsteht beim ersten Start); karten.bak.csv = vorige Fassung
    ├─ requirements.txt          benötigte Python-Pakete (Spannen, für Entwickler)

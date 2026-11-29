@@ -14,6 +14,12 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   sunset, wears a crown, a bow tie or glasses, holds a sign “Alle zusammen ♥” and more. Existing cards and images stay as
   they are – only fresh installations get the new examples. The download page and the social preview show her too.
 
+### Added
+- Groundwork for grammar cards: a new card standard drawn by the program – a sentence with one gap on the front (level
+  badge A1–C1 in its own color, a topic pictogram, the goose pointing at a speech bubble with a hint), the full sentence
+  with the highlighted answer, a translation and a short rule on the back. Right-to-left scripts, Japanese/Chinese line
+  breaks and Hindi are supported. 12 example cards (German A1–B1, help in Spanish and English) are included.
+
 ## [2.6] – 2026-11-18
 
 ### Added

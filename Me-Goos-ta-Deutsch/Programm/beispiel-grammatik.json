@@ -1,0 +1,406 @@
+{
+ "art": "me-goosta-grammatik",
+ "format": 1,
+ "id": "de-beispiel",
+ "ziel": "de",
+ "niveau": "beispiel",
+ "version": 1,
+ "hilfen": [
+  "es",
+  "en"
+ ],
+ "pruefung": {
+  "es": "maschinell",
+  "en": "maschinell"
+ },
+ "themen": [
+  {
+   "id": "de-a1-praesens",
+   "niveau": "a1",
+   "etikett": "Präsens",
+   "symbol": "form",
+   "regel": {
+    "es": "Presente: raíz + terminación. Con er/sie/es se añade -t: wohnen → sie wohnt.",
+    "en": "Present tense: stem + ending. With er/sie/es add -t: wohnen → sie wohnt."
+   }
+  },
+  {
+   "id": "de-a1-akkusativ",
+   "niveau": "a1",
+   "etikett": "Akkusativ",
+   "symbol": "fall",
+   "regel": {
+    "es": "Acusativo (complemento directo): solo cambia el masculino: der → den, ein → einen.",
+    "en": "Accusative (direct object): only the masculine changes: der → den, ein → einen."
+   }
+  },
+  {
+   "id": "de-a1-modalverben",
+   "niveau": "a1",
+   "etikett": "Modalverben",
+   "symbol": "stellung",
+   "regel": {
+    "es": "Verbo modal en 2.ª posición, el infinitivo va al final: Sie kann gut schwimmen.",
+    "en": "Modal verb in 2nd position, the infinitive goes to the end: Sie kann gut schwimmen."
+   }
+  },
+  {
+   "id": "de-a1-negation",
+   "niveau": "a1",
+   "etikett": "Negation",
+   "symbol": "form",
+   "regel": {
+    "es": "kein niega sustantivos (kein, keine, keinen); nicht niega verbos y adjetivos.",
+    "en": "kein negates nouns (kein, keine, keinen); nicht negates verbs and adjectives."
+   }
+  },
+  {
+   "id": "de-a2-dativ",
+   "niveau": "a2",
+   "etikett": "Dativ",
+   "symbol": "fall",
+   "regel": {
+    "es": "Dativo: quien recibe algo. der/das → dem, die → der, plural → den + -n.",
+    "en": "Dative: whoever receives something. der/das → dem, die → der, plural → den + -n."
+   }
+  },
+  {
+   "id": "de-a2-wechselpraep",
+   "niveau": "a2",
+   "etikett": "Wechselpräpositionen",
+   "symbol": "ort",
+   "regel": {
+    "es": "Wo? (¿dónde?) → dativo. Wohin? (¿a dónde?) → acusativo. Así funcionan in, an, auf, unter, vor …",
+    "en": "Wo? (where?) → dative. Wohin? (where to?) → accusative. That's how in, an, auf, unter, vor … work."
+   }
+  },
+  {
+   "id": "de-a2-perfekt",
+   "niveau": "a2",
+   "etikett": "Perfekt",
+   "symbol": "zeit",
+   "regel": {
+    "es": "Perfekt: haben/sein + participio II al final. Movimiento de A a B → sein.",
+    "en": "Perfect: haben/sein + past participle at the end. Movement from A to B → sein."
+   }
+  },
+  {
+   "id": "de-a2-nebensatz",
+   "niveau": "a2",
+   "etikett": "Nebensatz",
+   "symbol": "verbindung",
+   "regel": {
+    "es": "weil, dass, wenn: en la oración subordinada el verbo conjugado va al final.",
+    "en": "weil, dass, wenn: in the subordinate clause the conjugated verb goes to the end."
+   }
+  },
+  {
+   "id": "de-b1-praeteritum",
+   "niveau": "b1",
+   "etikett": "Präteritum",
+   "symbol": "zeit",
+   "regel": {
+    "es": "Pretérito: verbos regulares raíz + -te (sie lebte); haben → hatte, sein → war.",
+    "en": "Simple past: regular verbs stem + -te (sie lebte); haben → hatte, sein → war."
+   }
+  },
+  {
+   "id": "de-b1-passiv",
+   "niveau": "b1",
+   "etikett": "Passiv",
+   "symbol": "passiv",
+   "regel": {
+    "es": "Pasiva: werden conjugado + participio II al final. Quién lo hace: von + dativo.",
+    "en": "Passive: conjugated werden + past participle at the end. Who does it: von + dative."
+   }
+  },
+  {
+   "id": "de-b1-konjunktiv",
+   "niveau": "b1",
+   "etikett": "Konjunktiv II",
+   "symbol": "wunsch",
+   "regel": {
+    "es": "Konjunktiv II para deseos e irrealidad: würde + infinitivo; haben → hätte, sein → wäre.",
+    "en": "Subjunctive II for wishes and unreal situations: würde + infinitive; haben → hätte, sein → wäre."
+   }
+  },
+  {
+   "id": "de-b1-relativsatz",
+   "niveau": "b1",
+   "etikett": "Relativsatz",
+   "symbol": "verbindung",
+   "regel": {
+    "es": "Pronombre relativo: género y número de la palabra, caso según su función. El verbo va al final.",
+    "en": "Relative pronoun: gender and number of the noun, case from its role. The verb goes to the end."
+   }
+  }
+ ],
+ "karten": [
+  {
+   "id": "g-de-a1-901",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "Die Gans [wohnt] in Berlin.",
+   "hinweis": "wohnen",
+   "glosse": {
+    "es": "vivir (en un lugar)",
+    "en": "to live (somewhere)"
+   },
+   "uebersetzung": {
+    "es": "La gansa vive en Berlín.",
+    "en": "The goose lives in Berlin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-902",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-akkusativ",
+   "satz": "Die Gans sieht [den] Hund.",
+   "hinweis": "der Hund",
+   "glosse": {
+    "es": "el perro (masculino)",
+    "en": "the dog (masculine)"
+   },
+   "uebersetzung": {
+    "es": "La gansa ve al perro.",
+    "en": "The goose sees the dog."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-903",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-modalverben",
+   "satz": "Die Gans [kann] gut schwimmen.",
+   "hinweis": "können",
+   "glosse": {
+    "es": "poder, saber hacer algo",
+    "en": "can, to be able to"
+   },
+   "uebersetzung": {
+    "es": "La gansa sabe nadar bien.",
+    "en": "The goose can swim well."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-904",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-negation",
+   "satz": "Die Gans hat [keine] Zeit.",
+   "hinweis": "die Zeit",
+   "glosse": {
+    "es": "no tener tiempo",
+    "en": "to have no time"
+   },
+   "uebersetzung": {
+    "es": "La gansa no tiene tiempo.",
+    "en": "The goose has no time."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a2-901",
+   "ziel": "de",
+   "niveau": "a2",
+   "thema": "de-a2-dativ",
+   "satz": "Die Gans gibt [dem] Hund Brot.",
+   "hinweis": "der Hund",
+   "glosse": {
+    "es": "al perro",
+    "en": "(to) the dog"
+   },
+   "uebersetzung": {
+    "es": "La gansa le da pan al perro.",
+    "en": "The goose gives the dog bread."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a2-902",
+   "ziel": "de",
+   "niveau": "a2",
+   "thema": "de-a2-wechselpraep",
+   "satz": "Die Gans sitzt auf [dem] Stuhl.",
+   "hinweis": "Wo? · der Stuhl",
+   "glosse": {
+    "es": "¿dónde? → dativo",
+    "en": "where? → dative"
+   },
+   "uebersetzung": {
+    "es": "La gansa está sentada en la silla.",
+    "en": "The goose is sitting on the chair."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a2-903",
+   "ziel": "de",
+   "niveau": "a2",
+   "thema": "de-a2-perfekt",
+   "satz": "Die Gans hat Pizza [gegessen].",
+   "hinweis": "essen",
+   "glosse": {
+    "es": "comer",
+    "en": "to eat"
+   },
+   "uebersetzung": {
+    "es": "La gansa comió pizza.",
+    "en": "The goose ate pizza."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a2-904",
+   "ziel": "de",
+   "niveau": "a2",
+   "thema": "de-a2-nebensatz",
+   "satz": "Die Gans bleibt zu Hause, weil sie krank [ist].",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "estar enferma",
+    "en": "to be sick"
+   },
+   "uebersetzung": {
+    "es": "La gansa se queda en casa porque está enferma.",
+    "en": "The goose stays at home because she is sick."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-901",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Früher [lebte] die Gans in Mexiko.",
+   "hinweis": "leben",
+   "glosse": {
+    "es": "vivir",
+    "en": "to live"
+   },
+   "uebersetzung": {
+    "es": "Antes la gansa vivía en México.",
+    "en": "The goose used to live in Mexico."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "sarape"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-902",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "Die Gans [wird] vom Tierarzt untersucht.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (voz pasiva)",
+    "en": "to be (passive)"
+   },
+   "uebersetzung": {
+    "es": "La gansa es revisada por el veterinario.",
+    "en": "The goose is examined by the vet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-903",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv",
+   "satz": "Wenn die Gans Geld hätte, [würde] sie reisen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "-ría (condicional)",
+    "en": "would"
+   },
+   "uebersetzung": {
+    "es": "Si la gansa tuviera dinero, viajaría.",
+    "en": "If the goose had money, she would travel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-904",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Das ist die Gans, [die] Deutsch lernt.",
+   "hinweis": "die Gans (Nominativ)",
+   "glosse": {
+    "es": "que",
+    "en": "who, that"
+   },
+   "uebersetzung": {
+    "es": "Esa es la gansa que aprende alemán.",
+    "en": "That's the goose who is learning German."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  }
+ ]
+}

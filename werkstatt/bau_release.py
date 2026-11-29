@@ -14,7 +14,7 @@ NAME = QUELLE.name                                             # „Me-Goos-ta-D
 OBEN = ("Me Goos-ta Deutsch - Windows.cmd", "Me Goos-ta Deutsch - Mac.command", "Me Goos-ta Deutsch - Linux.sh",
         "LIES MICH ZUERST.html", "README.md", "CHANGELOG.md", "LICENSE.txt",       # CHANGELOG seit 2.5
         "Me Goos-ta Deutsch - Android.html", "Me Goos-ta Deutsch - iPhone.html", "Me Goos-ta Deutsch - Google Pixel.html")
-PROGRAMM_DATEIEN = {".py", ".md", ".lock"} | {"beispiel-karten.csv", "requirements.txt", "web_adresse.txt"}   # .lock: Paketfassungen (2.5)
+PROGRAMM_DATEIEN = {".py", ".md", ".lock"} | {"beispiel-karten.csv", "beispiel-grammatik.json", "requirements.txt", "web_adresse.txt"}   # .lock: Paketfassungen (2.5)
 PROGRAMM_ORDNER = ("assets", "beispiel-bilder", "modelle", "schrift", "ui", "vorlagen", "werkzeuge")
 LEER = ("ausgabe",)                                            # leere Ordner, die das Programm erwartet
 MAX_MODELL = 5 * 1024 * 1024                                   # großes Real-ESRGAN-Modell lädt das Programm selbst
