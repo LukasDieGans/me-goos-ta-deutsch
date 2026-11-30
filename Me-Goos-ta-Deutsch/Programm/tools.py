@@ -48,6 +48,11 @@ try:
 except ImportError:                                  # Testkopie ohne die Datei → nur Spanisch
     sprachen = None
 
+try:
+    import grammatik  # noqa: E402
+except ImportError:                                  # Testkopie ohne die Datei → ohne Grammatikkarten
+    grammatik = None
+
 
 def L(de, en, es):
     return {"de": de, "en": en, "es": es}
@@ -418,6 +423,44 @@ if stimmen:
         belegt=lambda: sum(_groesse(p) for p in _st_dateien()), auftrag=lambda teil: None, entferne=_st_loeschen)
 
 
+# Grammatik lernen: nichts zu laden – Installieren = aktivieren. Deinstallieren löscht nur die heruntergeladenen
+# Pakete in <Projektordner>/grammatik/pakete; eigene Grammatikkarten (grammatik/eigene.json) bleiben. gans_ui setzt
+# dafür grammatik_projekt (Funktion → Projektordner). Lernen im Programm braucht zusätzlich „lernen“ (mit).
+grammatik_projekt = None
+
+
+def _gr_dateien():
+    return grammatik.paket_dateien(grammatik_projekt()) if grammatik and grammatik_projekt else []
+
+
+def _gr_loeschen(teil):
+    return grammatik.entferne_alle_pakete(grammatik_projekt()) if grammatik and grammatik_projekt else []
+
+
+if grammatik:
+    TOOLS["grammatik"] = dict(
+        symbol="🧩", art="aktivierung", mit=("lernen",),
+        titel=L("Grammatik lernen", "Learn grammar", "Aprender gramática"),
+        nutzen=L("Grammatikkarten mit Lücke: Die Gans zeigt einen Satz, du findest das fehlende Stück – hinten stehen der "
+                 "ganze Satz, die Übersetzung und eine kurze Regel. Fertige Pakete A1–C1 herunterladen oder eigene Karten "
+                 "bauen. Gans klar: Grammatik mit Spaß.",
+                 "Grammar cards with a gap: the goose shows a sentence, you find the missing piece – the back shows the "
+                 "whole sentence, its translation and a short rule. Download ready-made packs A1–C1 or build your own "
+                 "cards. Honk-tastic grammar fun.",
+                 "Cartas de gramática con hueco: el ganso muestra una frase y tú encuentras la pieza que falta; al reverso "
+                 "están la frase completa, la traducción y una regla corta. Descarga paquetes listos A1–C1 o crea tus "
+                 "propias cartas. Gramática divertida, palabra de ganso."),
+        groesse=0, platz=2 * MB, quelle="Me Goos-ta Deutsch (GitHub Pages), MIT",
+        dauer=L("sofort", "instantly", "al instante"),
+        loeschen=L("die heruntergeladenen Grammatik-Pakete (Ordner „grammatik/pakete“) – deine eigenen Grammatikkarten "
+                   "bleiben", "the downloaded grammar packs (folder “grammatik/pakete”) – your own grammar cards stay",
+                   "los paquetes de gramática descargados (carpeta «grammatik/pakete»); tus propias cartas de gramática "
+                   "se quedan"),
+        laden=(), nutzt=(),
+        ort=lambda: grammatik.ordner(grammatik_projekt()) if grammatik_projekt else daten_ordner(), da=lambda: False,
+        belegt=lambda: sum(_groesse(p) for p in _gr_dateien()), auftrag=lambda teil: None, entferne=_gr_loeschen)
+
+
 # =============================================================================================
 # Abfragen und Aktionen
 # =============================================================================================
@@ -497,7 +540,8 @@ def liste(zustand=None):
                         groesse=t["groesse"], platz=t["platz"], quelle=t["quelle"], dauer=t["dauer"],
                         loeschen=t["loeschen"], zustimmung=bool(t.get("zustimmung")), installiert=da, belegt=b,
                         angefangen=bool(t.get("fortsetzbar")) and not da and b > 0, ort=str(t["ort"]()),
-                        abgemeldet=tid in z["abgemeldet"], teile=teile_info(tid), aktiv_seit=z["aktiv"].get(tid)))
+                        abgemeldet=tid in z["abgemeldet"], teile=teile_info(tid), aktiv_seit=z["aktiv"].get(tid),
+                        mit=[m for m in t.get("mit", ()) if m in TOOLS]))
     return aus
 
 

@@ -1540,7 +1540,8 @@ de: {
   vl_art_entwurf_weg: "Neues Bild verworfen", vl_art_gans_bild: "Gänse-Bild geändert", vl_art_ki_bild: "KI-Bild übernommen", vl_art_gans: "Gans ergänzt",
   vl_art_werkzeug: "Werkzeug", vl_art_idee: "Idee geändert", vl_art_idee_weg: "Idee entfernt", vl_art_idee_karte: "Idee als Karte aufgenommen",
   vl_art_wortliste: "Wortliste", vl_art_import: "Import", vl_art_aenderung: "Änderung",
-  vl_art_stimmen_import: "Aufnahmen einlesen", vl_art_stimme_weg: "Aufnahme löschen", vl_art_stimmen_aufraeumen: "Aufnahmen aufräumen",
+  vl_art_stimmen_import: "Aufnahmen einlesen", vl_art_stimme_weg: "Aufnahme löschen", vl_art_stimmen_aufraeumen: "Aufnahmen aufräumen", vl_art_grammatik_karte: "Grammatikkarte",
+  gr_mit_lernen: "Zum Lernen der Grammatikkarten im Programm braucht die Gans auch das Tool „Karten lernen“.", gr_mit_lernen_ja: "Mit einschalten",
   gans_ergaenzen_knopf: "Gans ergänzen", h_gans_ergaenzen: "Setzt „Gans“ an den Anfang jeder Karte, deren deutscher Text noch keine Gans hat – lässt sich rückgängig machen",
   u_letzter: "Letzter Lauf", u_keiner: "noch keiner", u_erweitern: "Neue Funktionen ergänzen",
   u_erweitern_text: "Neue Schalter werden in gans_lernkarten.py in baue_parser() eingetragen und erscheinen in Schritt 3 automatisch. Eine neue Auswahl bei --nur wird automatisch zu einem Startknopf, neue Werkzeuge entstehen in gans_ui.py mit @werkzeug(…).",
@@ -1727,7 +1728,8 @@ en: {
   vl_art_entwurf_weg: "New image discarded", vl_art_gans_bild: "Goose image changed", vl_art_ki_bild: "AI image taken over", vl_art_gans: "Goose added",
   vl_art_werkzeug: "Tool", vl_art_idee: "Idea changed", vl_art_idee_weg: "Idea removed", vl_art_idee_karte: "Idea turned into a card",
   vl_art_wortliste: "Word list", vl_art_import: "Import", vl_art_aenderung: "Change",
-  vl_art_stimmen_import: "Import recordings", vl_art_stimme_weg: "Delete recording", vl_art_stimmen_aufraeumen: "Tidy up recordings",
+  vl_art_stimmen_import: "Import recordings", vl_art_stimme_weg: "Delete recording", vl_art_stimmen_aufraeumen: "Tidy up recordings", vl_art_grammatik_karte: "Grammar card",
+  gr_mit_lernen: "To learn grammar cards in the program, the goose also needs the “Learn cards” tool.", gr_mit_lernen_ja: "Turn it on too",
   gans_ergaenzen_knopf: "Add the goose", h_gans_ergaenzen: "Puts “Gans” at the start of every card whose German text has no goose yet – can be undone",
   u_letzter: "Last run", u_keiner: "none yet", u_erweitern: "Adding new features",
   u_erweitern_text: "New switches are added in gans_lernkarten.py in baue_parser() and appear in step 3 automatically. A new choice for --nur automatically becomes a start button; new tools are created in gans_ui.py with @werkzeug(…).",
@@ -1914,7 +1916,8 @@ es: {
   vl_art_entwurf_weg: "Imagen nueva descartada", vl_art_gans_bild: "Imagen del ganso cambiada", vl_art_ki_bild: "Imagen de IA adoptada", vl_art_gans: "Ganso añadido",
   vl_art_werkzeug: "Herramienta", vl_art_idee: "Idea cambiada", vl_art_idee_weg: "Idea quitada", vl_art_idee_karte: "Idea convertida en carta",
   vl_art_wortliste: "Lista de palabras", vl_art_import: "Importación", vl_art_aenderung: "Cambio",
-  vl_art_stimmen_import: "Importar grabaciones", vl_art_stimme_weg: "Eliminar grabación", vl_art_stimmen_aufraeumen: "Limpiar grabaciones",
+  vl_art_stimmen_import: "Importar grabaciones", vl_art_stimme_weg: "Eliminar grabación", vl_art_stimmen_aufraeumen: "Limpiar grabaciones", vl_art_grammatik_karte: "Carta de gramática",
+  gr_mit_lernen: "Para aprender las cartas de gramática en el programa, el ganso también necesita la herramienta «Aprender cartas».", gr_mit_lernen_ja: "Activarla también",
   gans_ergaenzen_knopf: "Añadir el ganso", h_gans_ergaenzen: "Pone «Gans» al principio de cada carta cuyo texto alemán aún no tiene ganso; se puede deshacer",
   u_letzter: "Última ejecución", u_keiner: "ninguna", u_erweitern: "Agregar funciones",
   u_erweitern_text: "Los interruptores nuevos se agregan en gans_lernkarten.py en baue_parser() y aparecen solos en el paso 3. Una opción nueva en --nur se convierte en un botón; las herramientas nuevas se crean en gans_ui.py con @werkzeug(…).",
@@ -5272,6 +5275,8 @@ async function toolInstallieren(id, { teil = null, knopf = null, weiter = null }
     await toolsAuffrischen(); ladeStatus();
     if (id === "lernen" && !r.lauf) lernAktiviert();
     if (id === "stimmen" && !r.lauf) stimmenAktiviert();
+    const fehlt = (x.mit || []).filter(m => toolInfo(m) && !toolInfo(m).installiert);   // z. B. Grammatik → Karten lernen
+    if (!r.lauf && fehlt.length) toast(t("gr_mit_lernen"), { aktion: { label: t("gr_mit_lernen_ja"), fn: () => { for (const m of fehlt) toolInstallieren(m); } } });
     return true;
   } catch (err) { fehlerToast(err); return false; }
   finally { if (knopf) knopf.disabled = false; }

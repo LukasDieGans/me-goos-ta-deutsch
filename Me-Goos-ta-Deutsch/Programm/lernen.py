@@ -18,7 +18,10 @@ geschrieben, die vorige Fassung bleibt als lernstand.bak.json und wird bei einer
 Ändert sich Deutsch-Text, Wort der Sprache oder Bild einer Karte, beginnt ihr Lernstand von vorn (abgleichen(): Bild
 → alle Sprachen, Wort → nur diese Sprache); die Notiz zählt nicht. Entfernte Karten behalten ihren Stand 90 Tage.
 Die Oberfläche (gans_ui) liefert die Karten als Liste von dicts {bild, aktiv, de, notiz, rueckseiten {code: Wort},
-pfad}. Selbsttest: test_erweiterungen.py (Abschnitt E28).
+pfad}. Grammatikkarten (Tool „grammatik“, seit G04 Auftrag 29.11.2026) kommen in derselben Liste als {art: "g", bild
+(= Karten-ID), hilfe, ziel, quelle, versteckt, pruef, de (Titel), aktiv, nr}: Lernkarte „<id>|<hilfe>|g“, eigene
+Tagesgrenze neu_grammatik_pro_tag, nur in den Grammatik-Stapeln („grammatik“ = alle der eingestellten Richtung,
+„g-eigen“, „g-<paket>“) – „Alle aktiven Karten“ und gespeicherte Stapel bleiben Vokabeln. Selbsttest: test_erweiterungen.py (Abschnitt E28).
 """
 from __future__ import annotations
 
@@ -54,7 +57,9 @@ RICHTUNGEN = {"vorwaerts": ("v",), "rueckwaerts": ("r",), "beide": ("v", "r")}
 NUR = ("", "neu", "faellig", "problem")
 STANDARD = dict(neu_pro_tag=20, wdh_pro_tag=200, behaltensquote=0.9, tageswechsel=4, lernschritte=[1, 10],
                 neulernschritte=[10], richtung="vorwaerts", sprache="", hoechstintervall=36500,
-                aussprache_beide=False)                  # 🔊 auch für die Kartensprache (sonst nur Deutsch), seit 2.6
+                aussprache_beide=False,                  # 🔊 auch für die Kartensprache (sonst nur Deutsch), seit 2.6
+                neu_grammatik_pro_tag=10)                # eigene Tagesgrenze der Grammatikkarten (seit G04, 29.11.2026)
+G_STAPEL = "grammatik"                                   # alle Grammatikkarten der Richtung; „g-eigen“, „g-<paket-id>“
 
 
 class LernFehler(Exception):
@@ -279,6 +284,8 @@ def einstellungen_pruefen(werte, alt=None):
     w = werte if isinstance(werte, dict) else {}
     if "neu_pro_tag" in w:
         e["neu_pro_tag"] = _zahl(w["neu_pro_tag"], 0, 9999, e["neu_pro_tag"])
+    if "neu_grammatik_pro_tag" in w:
+        e["neu_grammatik_pro_tag"] = _zahl(w["neu_grammatik_pro_tag"], 0, 9999, e["neu_grammatik_pro_tag"])
     if "wdh_pro_tag" in w:
         e["wdh_pro_tag"] = _zahl(w["wdh_pro_tag"], 0, 99999, e["wdh_pro_tag"])
     if "behaltensquote" in w:
@@ -303,7 +310,7 @@ def einstellungen_pruefen(werte, alt=None):
     return {k: e[k] for k in STANDARD}
 
 
-_ID = re.compile(r"[^|/\\\x00-\x1f]{1,200}\|[a-z]{2,3}\|[vr]")
+_ID = re.compile(r"[^|/\\\x00-\x1f]{1,200}\|[a-z]{2,3}\|[vrg]")
 
 
 def _karte_pruefen(k):
@@ -408,8 +415,9 @@ def dateien(ordner):
 class Lernstand:
     """Lernstand im Projektordner (neben karten.csv). zielsprache = Sprache, wenn in den Einstellungen keine gewählt ist."""
 
-    def __init__(self, ordner, zielsprache="es"):
+    def __init__(self, ordner, zielsprache="es", grammatik=None):
         self.ordner = Path(ordner)
+        self.grammatik = grammatik                    # {ziel, hilfe} der eingestellten Grammatik-Richtung (oder None)
         self.pfad, self.bak = self.ordner / DATEI, self.ordner / BAK
         self.zielsprache = zielsprache or "es"
         self.wiederhergestellt = False
@@ -487,6 +495,11 @@ class Lernstand:
     def stapel_finden(self, d, sid):
         if not sid or sid == "alle":
             return None
+        if sid == G_STAPEL or sid.startswith("g-"):          # Grammatik-Stapel (automatisch, nicht gespeichert)
+            if not self.grammatik:
+                raise LernFehler("stapel_fehlt", 404)
+            return dict(id=sid, art="g", ziel=self.grammatik["ziel"], hilfe=self.grammatik["hilfe"],
+                        quelle=None if sid == G_STAPEL else sid[2:])
         st = next((s for s in d["stapel"] if s["id"] == sid), None)
         if st is None:
             raise LernFehler("stapel_fehlt", 404)
@@ -495,13 +508,17 @@ class Lernstand:
     def lernkarten(self, karten, d, stapel=None, jetzt=None, alle_richtungen=False):
         """Lernkarten (Bild, Sprache, Richtung) eines Stapels: aktive Karten mit Bild und Wort in der Sprache."""
         e = d["einstellungen"]
+        st = stapel or {}
+        if st.get("art") == "g":
+            return self._g_lernkarten(karten, st, d, jetzt)
         code = self._sprache(d, stapel)
         richtungen = ("v", "r") if alle_richtungen else RICHTUNGEN[e["richtung"]]
-        st = stapel or {}
         auswahl = set(st["bilder"]) if st.get("bilder") else None
         notiz, suche = st.get("notiz", "").casefold(), st.get("suche", "").casefold()
         aus = []
         for nr, k in enumerate(karten):
+            if k.get("art") == "g":
+                continue
             wort = _norm((k.get("rueckseiten") or {}).get(code))
             if not (k.get("aktiv", True) and wort and k.get("bild")):
                 continue
@@ -527,6 +544,40 @@ class Lernstand:
             aus = [c for c in aus if self._passt_nur(c["k"], st["nur"], heute, jetzt or time.time(), e)]
         return aus
 
+    def _g_lernkarten(self, karten, st, d, jetzt):
+        """Grammatik-Lernkarten eines Grammatik-Stapels: Lernsprache + Hilfssprache der Richtung (ziel None = jede),
+        quelle None = alle außer versteckten Beispielen, sonst nur diese Quelle („eigen“ bzw. Paket-ID)."""
+        e = d["einstellungen"]
+        aus = []
+        for k in karten:
+            if k.get("art") != "g" or not k.get("aktiv", True) or not k.get("bild"):
+                continue
+            if (st.get("ziel") and k.get("ziel") != st["ziel"]) or k.get("hilfe") != st.get("hilfe"):
+                continue
+            if (st.get("quelle") is None and k.get("versteckt") and not st.get("alle")) or \
+                    (st.get("quelle") is not None and k.get("quelle") != st["quelle"]):
+                continue
+            kid = f"{k['bild']}|{k['hilfe']}|g"
+            zust = d["karten"].get(kid) or {}
+            if zust.get("pruef") and zust["pruef"] != k.get("pruef"):     # Inhalt geändert, noch nicht abgeglichen
+                zust = {}
+            aus.append(dict(id=kid, bild=k["bild"], sprache=k["hilfe"], richtung="g", de=_norm(k.get("de")), wort="",
+                            notiz="", nr=k.get("nr", 0), pruef=k.get("pruef", ""), k=zust, art="g", ziel=k.get("ziel"),
+                            quelle=k.get("quelle")))
+        if st.get("nur"):
+            heute = lerntag(jetzt or time.time(), e["tageswechsel"])
+            aus = [c for c in aus if self._passt_nur(c["k"], st["nur"], heute, jetzt or time.time(), e)]
+        return aus
+
+    def g_stapel(self, karten):
+        """Die automatischen Grammatik-Stapel der eingestellten Richtung: „grammatik“ (alle), „g-eigen“, je Paket."""
+        if not self.grammatik:
+            return []
+        g = [k for k in karten if k.get("art") == "g" and k.get("ziel") == self.grammatik["ziel"]
+             and k.get("hilfe") == self.grammatik["hilfe"]]
+        quellen = sorted({k["quelle"] for k in g if k.get("quelle") not in (None, "beispiel")}, key=lambda q: (q != "eigen", q))
+        return [G_STAPEL] + ["g-" + q for q in quellen] if g else []
+
     @staticmethod
     def _passt_nur(k, nur, heute, jetzt, e):
         z = k.get("zustand") or "neu"
@@ -542,23 +593,27 @@ class Lernstand:
             return lerntag(k["faellig"], e["tageswechsel"]) <= heute
         return k.get("zustand") in ("lernt", "neulernt") and k["faellig"] <= jetzt + voraus
 
-    def _heute(self, d, heute, e):
-        """Heute schon: neue Karten eingeführt, Wiederholungen gemacht, gelernte Karten (für die Geschwister)."""
+    def _heute(self, d, heute, e, art="v"):
+        """Heute schon: neue Karten eingeführt, Wiederholungen gemacht (je Kartenart: Vokabeln bzw. Grammatik „g“),
+        gelernte Karten (für die Geschwister)."""
         neu = wdh = 0
         gesehen = set()
         for p in reversed(d["protokoll"]):
             if lerntag(p["t"], e["tageswechsel"]) != heute:
                 break
-            neu += p["z"] == "neu"
-            wdh += p["z"] == "wiederholung"
+            if p["k"].endswith("|g") == (art == "g"):
+                neu += p["z"] == "neu"
+                wdh += p["z"] == "wiederholung"
             gesehen.add(p["k"])
         return neu, wdh, gesehen
 
-    def _schlange(self, lk, d, jetzt):
-        """→ (Lernschritte fällig, Wiederholungen fällig, neue, Lernschritte bald) – mit Tageslimits und Geschwistern."""
+    def _schlange(self, lk, d, jetzt, art="v"):
+        """→ (Lernschritte fällig, Wiederholungen fällig, neue, Lernschritte bald) – mit Tageslimits und Geschwistern.
+        art "g": Grammatik-Stapel (eigene Tagesgrenze für neue Karten)."""
         e = d["einstellungen"]
         heute = lerntag(jetzt, e["tageswechsel"])
-        neu_heute, wdh_heute, gesehen = self._heute(d, heute, e)
+        neu_heute, wdh_heute, gesehen = self._heute(d, heute, e, art)
+        neu_grenze = e["neu_grammatik_pro_tag"] if art == "g" else e["neu_pro_tag"]
         familie = {k.rsplit("|", 1)[0] for k in gesehen}
         lern, wdh, neu, bald = [], [], [], []
         for c in lk:
@@ -577,7 +632,7 @@ class Lernstand:
         wdh.sort(key=lambda c: (abrufwahrscheinlichkeit(c["k"]["s"], heute - lerntag(c["k"]["letzte"], e["tageswechsel"])),
                                 c["k"]["faellig"]))
         neu.sort(key=lambda c: (c["nr"], c["richtung"] != "v"))
-        return (lern, wdh[:max(0, e["wdh_pro_tag"] - wdh_heute)], neu[:max(0, e["neu_pro_tag"] - neu_heute)], bald,
+        return (lern, wdh[:max(0, e["wdh_pro_tag"] - wdh_heute)], neu[:max(0, neu_grenze - neu_heute)], bald,
                 neu_heute, wdh_heute)
 
     def _info(self, c, d, jetzt, sprache="en"):
@@ -588,6 +643,7 @@ class Lernstand:
         tage = heute - lerntag(k["letzte"], e["tageswechsel"]) if k.get("letzte") else None
         vorschau = {n: planen(k, n, e, tage, _zufall(c["id"], heute))[1] for n in NOTEN}
         return dict(id=c["id"], bild=c["bild"], sprache=c["sprache"], richtung=c["richtung"], de=c["de"], wort=c["wort"],
+                    art=c.get("art", "v"), ziel=c.get("ziel"),
                     notiz=c["notiz"], zustand=k.get("zustand") or "neu", anzahl=k.get("anzahl", 0),
                     fehler=k.get("fehler", 0), problem=k.get("fehler", 0) >= PROBLEM_AB,
                     vorschau=vorschau, vorschau_text={n: dauer_text(v, sprache) for n, v in vorschau.items()})
@@ -600,7 +656,8 @@ class Lernstand:
         with _lock:
             d = self.laden()
             st = self.stapel_finden(d, stapel)
-            lern, wdh, neu, bald, neu_heute, wdh_heute = self._schlange(self.lernkarten(karten, d, st, jetzt), d, jetzt)
+            lern, wdh, neu, bald, neu_heute, wdh_heute = self._schlange(self.lernkarten(karten, d, st, jetzt), d, jetzt,
+                                                                        (st or {}).get("art", "v"))
             c = None
             if lern:
                 c = lern[0]
@@ -612,7 +669,7 @@ class Lernstand:
                 c = bald[0]
             zaehler = dict(neu=len(neu), lernen=len(lern) + (len(bald) if c in bald else 0), wiederholen=len(wdh))
             aus = dict(karte=self._info(c, d, jetzt, sprache) if c else None, zaehler=zaehler, fertig=c is None,
-                       stapel=st["id"] if st else "alle")
+                       stapel=st["id"] if st else "alle", art=(st or {}).get("art", "v"))
             if c is None:
                 aus.update(self._danach(d, karten, st, jetzt))
             return aus
@@ -667,6 +724,8 @@ class Lernstand:
         teile = kid.split("|")
         if len(teile) != 3:
             return []
+        if teile[2] == "g":                                   # Grammatik: jede Lernsprache, auch versteckte Beispiele
+            return self.lernkarten(karten, d, dict(art="g", ziel=None, hilfe=teile[1], quelle=None, alle=True), jetzt)
         return self.lernkarten(karten, d, {"sprache": teile[1]}, jetzt, alle_richtungen=True)
 
     def rueckgaengig(self):
@@ -752,14 +811,37 @@ class Lernstand:
         if not self.existiert():
             return []
         jetzt = time.time() if jetzt is None else jetzt
-        nach_bild = {k["bild"]: k for k in karten if k.get("bild")}
+        nach_bild = {k["bild"]: k for k in karten if k.get("bild") and k.get("art") != "g"}
+        nach_g = {(k["bild"], k.get("hilfe")): k for k in karten if k.get("art") == "g" and k.get("bild")}
+        mit_g = bool(nach_g) or any(k.get("art") == "g" for k in karten)
         zurueck, summen = {}, {}
 
         def fn(d):
             aendern = False
             for kid in list(d["karten"]):
                 st = d["karten"][kid]
-                bild, code, _ = kid.split("|")
+                bild, code, r = kid.split("|")
+                if r == "g":                                  # Grammatik: Prüfwert aus Satz, Lösung, Übersetzung
+                    if not mit_g:                             # ohne Grammatikkarten in der Liste nichts entscheiden
+                        continue
+                    k = nach_g.get((bild, code))
+                    if k is None:
+                        if not st.get("entfernt"):
+                            st["entfernt"], aendern = jetzt, True
+                        elif jetzt - st["entfernt"] > AUFHEBEN_TAGE * 86400:
+                            d["karten"].pop(kid)
+                            aendern = True
+                        continue
+                    if st.pop("entfernt", None):
+                        aendern = True
+                    if st.get("pruef") and k.get("pruef") and k["pruef"] != st["pruef"]:
+                        d["karten"].pop(kid)
+                        _rueck_vergessen(d, {kid})
+                        eintrag = zurueck.setdefault(bild, dict(bild=bild, de=_norm(k.get("de")), sprachen=[], art="g"))
+                        if code not in eintrag["sprachen"]:
+                            eintrag["sprachen"].append(code)
+                        aendern = True
+                    continue
                 k = nach_bild.get(bild)
                 if k is None:
                     if not st.get("entfernt"):
@@ -822,7 +904,9 @@ class Lernstand:
         w = e["tageswechsel"]
         heute = lerntag(jetzt, w)
         prot = d["protokoll"]
-        heute_p = [p for p in prot if lerntag(p["t"], w) == heute]
+        vok = [p for p in prot if not p["k"].endswith("|g")]
+        heute_alle = [p for p in prot if lerntag(p["t"], w) == heute]
+        heute_p = [p for p in heute_alle if not p["k"].endswith("|g")]
         tage = {lerntag(p["t"], w) for p in prot}
         serie, t = 0, heute if heute in tage else heute - 1
         while t in tage:
@@ -830,10 +914,21 @@ class Lernstand:
         lk = self.lernkarten(karten, d, None, jetzt)
         faellig_tage = [lerntag(c["k"]["faellig"], w) - heute for c in lk if c["k"].get("zustand")]
         woche = [sum(1 for x in faellig_tage if (x <= 0 if i == 0 else x == i)) for i in range(7)]
-        wdh30 = [p for p in prot if p["z"] == "wiederholung" and heute - lerntag(p["t"], w) < 30]
+        wdh30 = [p for p in vok if p["z"] == "wiederholung" and heute - lerntag(p["t"], w) < 30]
         stufen = {"neu": 0, "lernt": 0, "jung": 0, "sicher": 0}
         for c in lk:
             stufen[_stufe(c["k"])] += 1
+        g_heute = [p for p in heute_alle if p["k"].endswith("|g")]
+        g_lk = self.lernkarten(karten, d, self.stapel_finden(d, G_STAPEL), jetzt) if self.grammatik else []
+        g_stufen = {"neu": 0, "lernt": 0, "jung": 0, "sicher": 0}
+        for c in g_lk:
+            g_stufen[_stufe(c["k"])] += 1
+        grammatik = dict(karten=len(g_lk), zustaende=g_stufen, heute=dict(
+            gelernt=len(g_heute), neu=sum(p["z"] == "neu" for p in g_heute),
+            wiederholt=sum(p["z"] == "wiederholung" for p in g_heute), richtig=sum(p["n"] > 1 for p in g_heute),
+            minuten=round(sum(p["ms"] for p in g_heute) / 60000, 1)),
+            faellig=sum(1 for c in g_lk if c["k"].get("zustand") and lerntag(c["k"]["faellig"], w) <= heute),
+            problem=sum(1 for c in g_lk if c["k"].get("fehler", 0) >= PROBLEM_AB))
         return dict(heute=dict(gelernt=len(heute_p), neu=sum(p["z"] == "neu" for p in heute_p),
                                wiederholt=sum(p["z"] == "wiederholung" for p in heute_p),
                                richtig=sum(p["n"] > 1 for p in heute_p), minuten=round(sum(p["ms"] for p in heute_p) / 60000, 1)),
@@ -841,7 +936,7 @@ class Lernstand:
                     behaltensquote=round(sum(p["n"] > 1 for p in wdh30) / len(wdh30), 3) if wdh30 else None,
                     behaltensquote_n=len(wdh30), zustaende=stufen, karten=len(lk),
                     problem=sum(1 for c in lk if c["k"].get("fehler", 0) >= PROBLEM_AB),
-                    bewertungen=len(prot))
+                    bewertungen=len(prot), grammatik=grammatik)
 
     def uebersicht(self, karten, jetzt=None):
         """Alles für die Lern-Übersicht: Einstellungen, Stapel mit fällig/neu, Statistik."""
@@ -853,7 +948,14 @@ class Lernstand:
                 lern, wdh, neu, _, _, _ = self._schlange(self.lernkarten(karten, d, st, jetzt), d, jetzt)
                 stapel.append(dict(st or dict(id="alle", name="", sprache="", notiz="", suche="", nur="", bilder=None),
                                    faellig=len(lern) + len(wdh), neu=len(neu), lernen=len(lern), wiederholen=len(wdh)))
-            return dict(einstellungen=d["einstellungen"], sprache=self._sprache(d), stapel=stapel,
+            g_stapel = []
+            for sid in self.g_stapel(karten):
+                st = self.stapel_finden(d, sid)
+                lk = self.lernkarten(karten, d, st, jetzt)
+                lern, wdh, neu, _, _, _ = self._schlange(lk, d, jetzt, "g")
+                g_stapel.append(dict(id=sid, quelle=st["quelle"], ziel=st["ziel"], hilfe=st["hilfe"], karten=len(lk),
+                                     faellig=len(lern) + len(wdh), neu=len(neu), lernen=len(lern), wiederholen=len(wdh)))
+            return dict(einstellungen=d["einstellungen"], sprache=self._sprache(d), stapel=stapel, grammatik_stapel=g_stapel,
                         statistik=self.statistik(karten, jetzt), wiederhergestellt=self.wiederhergestellt,
                         rueckgaengig=bool(d["protokoll"]) and "v" in d["protokoll"][-1])
 

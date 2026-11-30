@@ -19,6 +19,13 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   badge A1–C1 in its own color, a topic pictogram, the goose pointing at a speech bubble with a hint), the full sentence
   with the highlighted answer, a translation and a short rule on the back. Right-to-left scripts, Japanese/Chinese line
   breaks and Hindi are supported. 12 example cards (German A1–B1, help in Spanish and English) are included.
+- New tool “🧩 Learn grammar” (off by default, Tools section): grammar cards get their own storage next to your card list
+  (`grammatik/` – never mixed into `karten.csv`), your own grammar cards and installed packs, two directions (“Learn
+  German” with your card language as help, or “Learn {card language}” with German as help) and a level A1–C1. Learning
+  works with the same FSRS planner in its own decks (“Grammar”, “My grammar cards”, one per pack) with a separate daily
+  limit “New grammar cards per day” (10). “All active cards” stays vocabulary only. Grammar cards travel with the full
+  backup and the app backup; uninstalling the tool removes only downloaded packs – your own grammar cards stay. (The
+  screens follow in the next steps.)
 
 ## [2.6] – 2026-11-18
 

@@ -565,7 +565,7 @@ charset-normalizer aus der `pyodide-lock.json`, ReportLab 5.0.1 von PyPI – all
   vorher nach `update/alt`, jede Datei über `.tmp` + `os.replace`, Startdateien 0755; Fehler → alles zurück, neue
   Dateien wieder weg), schreibt `update/ergebnis.json` und startet die **Startdatei** (Windows eigenes Konsolenfenster,
   macOS/Linux ohne Terminal) – sie richtet bei Bedarf Python/Pakete ein wie beim ersten Start. Nie angefasst:
-  `karten.csv`, `karten.bak.csv`, `ui_einstellungen.json`, `ideen.json`, `lernstand*.json`, `bilder/`, `ideen/`,
+  `karten.csv`, `karten.bak.csv`, `ui_einstellungen.json`, `ideen.json`, `lernstand*.json`, `bilder/`, `ideen/`, `grammatik/`,
   `ausgabe/`, `_beispiele/`, eigenes Gänse-Bild, `modelle/realesrgan*.npz`. Nur in einem Programmordner
   (`programm_ordner_ok`: Startprogramm + Oberfläche, kein `.git` darin oder daneben, kein `werkstatt/bau_release.py` bzw. `bau_release.py` daneben = Quellbaum) und nur
   beschreibbar, sonst `update.moeglich = false` und nur der Link zur Download-Seite. `/api/status.update` = `{moeglich,
@@ -603,7 +603,7 @@ charset-normalizer aus der `pyodide-lock.json`, ReportLab 5.0.1 von PyPI – all
   `dragstart` verhindert, Regler mit `pointercancel`; allgemein ist alles, was aus der Seite selbst gezogen wird
   (`innenZieh`), nie eine neue Datei – nur Dateien von außen landen in Schritt 1 bzw. an einem Ablage-Ziel.
 - **App-Sicherung:** `GET /api/app-sicherung` (nur in der App) → ZIP mit Marke `me-goos-ta-deutsch-app-sicherung.json`,
-  `projekt/` (karten.csv, bilder/, ideen/, ideen.json, lernstand*.json, ui_einstellungen.json, entwuerfe/) und `daten/`
+  `projekt/` (karten.csv, bilder/, ideen/, ideen.json, lernstand*.json, ui_einstellungen.json, entwuerfe/, grammatik/) und `daten/`
   (Datenordner ohne Modelle und Pakete); `POST /api/app-sicherung` (rohe Bytes, ≤ 600 MB) prüft alles vorab (Marke,
   bekannte Orte, keine Ausbrüche, CRC) und ersetzt dann den ganzen Stand. Fremde ZIPs → Hinweis auf den Import.
 - **Import einer Komplettsicherung** (auch am Rechner): liegt `lernstand.json` neben `karten.csv` und ist das Tool
@@ -974,6 +974,49 @@ Handy-App (`SICHERUNG_ORDNER`, nur Namen `<sprache>/<16 hex>.<endung>`, Inhalt b
 geprüft); `stimmen/` ist Nutzerdaten (`aktualisieren.NUTZER`, `.gitignore`, nie im Release). **Deinstallieren** löscht
 nur die eigenen Audiodateien in `stimmen/` und danach leere Ordner (`tools.stimmen_dateien`, von `gans_ui` gesetzt).
 Fuzz-Ziel `stimmen` (`pruefe` + `aus_zip`).
+
+**Grammatik lernen (Tool `grammatik`, seit Auftrag 29.11.2026 G04, `grammatik.py`):** Aktivierungs-Tool (🧩, Standard aus,
+`mit: ["lernen"]` – nach dem Aktivieren bietet die Seite per Toast „Karten lernen“ mit an, Texte `gr_mit_lernen*`).
+Grammatikkarten (§2a) haben einen **eigenen Speicher** im Projektordner (Nutzerdaten, `aktualisieren.NUTZER`, `.gitignore`,
+nie im Release): `grammatik/eigene.json` `{art: "me-goosta-grammatik-eigene", format: 1, themen, karten}` und
+`grammatik/pakete/<ziel>-<stufe>.json` (installierte Pakete, geprüft gespeichert); dazu die eingebauten Beispiele
+`beispiel-grammatik.json` (Stufe „beispiel“, nur dort erlaubt). **Prüfung** (`pruefe_karte`/`pruefe_thema`/`pruefe_paket`,
+`GrammatikFehler(code, feld)` → Text `gr_<code>` de/en/es): nur bekannte Felder; Lernsprache `de` oder eine Kartensprache,
+Hilfssprachen bekannt und ≠ Lernsprache; Stufe a1–c1; Satz genau eine nicht leere Lücke `[…]`; Längen (Satz 200, Hinweis 60,
+Bedeutung 80, Übersetzung 240, Notiz 160, Umschrift 240, weitere Lösungen 5 × 60, Etikett 40, Regel 140); keine Steuerzeichen
+(auch U+2028/2029); kein Text beginnt mit `= + - @` (Tabellenformel) – außer Endungen wie „-ría“ (Bindestrich vor einem
+Buchstaben); Motiv nur aus `gans_figur` (Pose, Ausdruck, ≤ 4 verschiedene Extras); IDs `g-<ziel>-<stufe>-<nnn>` (Paket, passend zu
+Lernsprache und Stufe) bzw. `g-eigen-<12 hex>` (eigene, vom Server vergeben), Themen `[a-z0-9-]{3,60}`, eigene Themen
+`t-eigen-<8 hex>`; Paket: Art/Format, ID `<ziel>-<stufe>`, Version ≥ 1, Prüfstand `maschinell|muttersprachlich`, Karten
+eindeutig, jede mit Thema aus dem Paket, ≤ 1000 Karten, ≤ 200 Themen, Datei ≤ 2 MB. **Sammlung:** Beispiele + Pakete + eigene
+(`quelle` = `beispiel` | Paket-ID | `eigen`); Beispiele einer Lernsprache gelten als `versteckt`, sobald ein Paket dieser
+Lernsprache installiert ist. **Richtung** in `ui_einstellungen.json` → `grammatik {richtung: "de"|"zs", niveau: "A1".."C1"}`
+(Standard de/A1): „Deutsch lernen“ = Lernsprache de, Hilfe = Kartensprache; „{zs} lernen“ = Lernsprache = Kartensprache, Hilfe
+de. **API** (ohne Tool 409 `tool_fehlt`, `tool: grammatik`): `GET /api/grammatik` → `{einstellungen, ziel, hilfe, namen,
+zielsprache, pakete [{id, ziel, niveau, version, hilfen, pruefung, karten, themen}], karten [Karte + quelle, versteckt,
+vollstaendig] (nur die Lernsprache), themen {id: Thema}, zaehler {karten, eigene, beispiele, pakete, alle_eigenen}, lernen,
+stapel}`; `POST /api/grammatik-karte {aktion: speichern|pruefen|loeschen, karte, thema?, id?}` (speichern: neue oder gleiche
+ID ersetzt, optional eigenes Thema; pruefen speichert nichts) → Stand + `karte, thema, meldungen` (Prüfliste aus
+`grammatik_bild.passt` je Hilfssprache, mit `hilfe`); Fehler 400 `{fehler, code: gr_…, feld}`; `GET
+/api/grammatik-bild?id=&seite=vorn|hinten&hilfe=&breite=100–1600` → PNG (`ausgabe/.cache`); `POST
+/api/grammatik-einstellungen {richtung?, niveau?}` → Stand. `GET /api/gans.svg?pose=&ausdruck=&extras=a,b&gespiegelt=1` →
+die Gänse-Figur als SVG (`gans_figur.figur_svg`, nur Katalogwerte, sonst 400; zwischengespeichert, `max-age=86400`; auch
+ohne Tool – für die HTML-Karte der Oberfläche). `POST /api/grammatik-karte` ist ein Rückgängig-Schritt
+(`grammatik_karte`, `grammatik/eigene.json` gehört zum Bereich). **Lernen** (braucht zusätzlich „lernen“): Lernkarte
+`<karten-id>|<hilfe>|g` (`lernen._ID` `[vrg]`), Prüfwert aus Satz (mit Lösung), weiteren Lösungen und Übersetzung
+(`grammatik.pruefwert`); eigene Tagesgrenze `neu_grammatik_pro_tag` (Standard 10, gezählt über das `g`; Wiederholungen je
+Art getrennt gegen `wdh_pro_tag`); nur in den automatischen Stapeln `grammatik` (alle der eingestellten Richtung ohne
+versteckte Beispiele), `g-eigen` und `g-<paket-id>` (`/api/lernen` → `grammatik_stapel [{id, quelle, ziel, hilfe, karten,
+faellig, neu, lernen, wiederholen}]`) – „Alle aktiven Karten“ und gespeicherte Stapel bleiben Vokabeln. `/api/lernen-karte`
+liefert für `g`-Karten `art: "g", ziel` und `grammatik {id, ziel, hilfe, niveau, quelle, thema {id, etikett, symbol}, vorn {vor,
+nach, hinweis, glosse, motiv}, loesung, auch, loesungssatz, uebersetzung, regel, notiz, umschrift}` (+ mit Tool „stimmen“
+`stimme {lern, hilfe}` = Schlüssel von Lösungssatz und Übersetzung). Abgleich (`karten_daten`): geänderte Grammatikkarten
+beginnen frisch (Meldung nennt den Satz mit „…“); fehlen sie, gilt die Frist von 90 Tagen; ohne Grammatikkarten in der Liste
+(Testkopie ohne `grammatik.py`) bleibt ihr Stand unberührt. Statistik: Vokabel-Zahlen wie bisher (ohne `g`), dazu `grammatik
+{karten, zustaende, heute, faellig, problem}`. **Mitnehmen:** Sicherung der Handy-App (`SICHERUNG_ORDNER`, nur `eigene.json`
+und `pakete/<ziel>-<stufe>.json`), Komplettsicherung (Export „alles“: `grammatik/…`; Import übernimmt eigene Karten – gleiche ID
+ersetzt – und fehlende oder neuere Pakete). **Deinstallieren** löscht nur die installierten Pakete (`grammatik/pakete`),
+eigene Karten bleiben (`tools.grammatik_projekt`, von `gans_ui` gesetzt). Prüfungen E65.
 
 **Oberfläche:** Werkzeuge → Bereich „🧰 Tools“ ganz oben: Karte je Tool (Symbol, Name, Nutzen, Größe, Zustand mit
 Fortschritt, „Installieren“ bzw. Teil-Knopf `.knopf.teil` zweizeilig: fett „+ Schneller ×2“, klein „fast gleiche

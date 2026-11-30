@@ -286,6 +286,52 @@ TEXTE = {
                             "Esto no es un progreso de Me Goos-ta Deutsch (lernstand.json de «Exportar progreso»)."),
     "lern_ungueltig": L("Das hat nicht geklappt – bitte die Eingaben prüfen.", "That didn’t work – please check the input.",
                         "Eso no funcionó; revisa los datos."),
+    # Grammatikkarten (Tool „grammatik“, grammatik.py) – Codes aus grammatik.GrammatikFehler mit „gr_“ davor
+    "gr_fehlt": L("Bei „{feld}“ fehlt noch etwas – die Gans wartet gespannt.", "“{feld}” is still missing – the goose is "
+                  "waiting eagerly.", "Falta «{feld}»: el ganso espera con ganas."),
+    "gr_ungueltig": L("„{feld}“ passt so nicht – bitte kurz prüfen.", "“{feld}” doesn’t fit like this – please check it.",
+                      "«{feld}» no encaja así; revísalo, por favor."),
+    "gr_zeichen": L("„{feld}“ enthält unsichtbare Steuerzeichen – bitte neu eintippen.", "“{feld}” contains invisible "
+                    "control characters – please type it again.", "«{feld}» contiene caracteres de control invisibles; "
+                    "escríbelo de nuevo."),
+    "gr_formel": L("„{feld}“ darf nicht mit = + - @ beginnen (sonst hält eine Tabelle es für eine Formel).",
+                   "“{feld}” must not start with = + - @ (a spreadsheet would take it for a formula).",
+                   "«{feld}» no puede empezar con = + - @ (una hoja de cálculo lo tomaría por una fórmula)."),
+    "gr_zu_lang": L("„{feld}“ ist zu lang (höchstens {max} Zeichen) – kurz und knackig lernt es sich gans leicht.",
+                    "“{feld}” is too long (at most {max} characters) – short and snappy is easiest to learn.",
+                    "«{feld}» es demasiado largo (máximo {max} caracteres); corto y claro se aprende mejor."),
+    "gr_sprache": L("Die Sprache bei „{feld}“ passt nicht – Lern- und Hilfssprache müssen verschieden sein.",
+                    "The language of “{feld}” doesn’t fit – the language you learn and the help language must differ.",
+                    "El idioma de «{feld}» no encaja: el idioma que aprendes y el de ayuda deben ser distintos."),
+    "gr_niveau": L("Die Stufe muss A1, A2, B1, B2 oder C1 sein.", "The level must be A1, A2, B1, B2 or C1.",
+                   "El nivel debe ser A1, A2, B1, B2 o C1."),
+    "gr_luecke": L("Der Satz braucht genau eine Lücke in eckigen Klammern, z. B. „Die Gans [wohnt] in Berlin.“",
+                   "The sentence needs exactly one gap in square brackets, e.g. “Die Gans [wohnt] in Berlin.”",
+                   "La frase necesita exactamente un hueco entre corchetes, p. ej. «Die Gans [wohnt] in Berlin.»"),
+    "gr_motiv": L("Dieses Gans-Motiv kennt die Gans nicht – bitte aus der Auswahl nehmen.",
+                  "The goose doesn’t know this goose picture – please pick one from the list.",
+                  "El ganso no conoce este dibujo; elige uno de la lista, por favor."),
+    "gr_unbekannt": L("Unbekanntes Feld „{feld}“ – das ist keine Grammatikkarte von Me Goos-ta Deutsch.",
+                      "Unknown field “{feld}” – this isn’t a Me Goos-ta Deutsch grammar card.",
+                      "Campo desconocido «{feld}»: esta no es una carta de gramática de Me Goos-ta Deutsch."),
+    "gr_id": L("Die Kennung (ID) der Karte passt nicht.", "The card’s ID doesn’t fit.", "El identificador (ID) de la carta no encaja."),
+    "gr_thema": L("Das Thema der Karte fehlt oder ist unbekannt.", "The card’s topic is missing or unknown.",
+                  "Falta el tema de la carta o es desconocido."),
+    "gr_paket_fremd": L("Das ist kein Grammatik-Paket von Me Goos-ta Deutsch.", "This isn’t a Me Goos-ta Deutsch grammar pack.",
+                        "Esto no es un paquete de gramática de Me Goos-ta Deutsch."),
+    "gr_doppelt": L("Im Paket kommt etwas doppelt vor ({feld}).", "Something appears twice in the pack ({feld}).",
+                    "Algo aparece dos veces en el paquete ({feld})."),
+    "gr_zu_viele": L("Das sind zu viele Karten (höchstens {max}).", "That’s too many cards (at most {max}).",
+                     "Son demasiadas cartas (máximo {max})."),
+    "gr_paket_gross": L("Das Paket ist zu groß (höchstens {mb} MB).", "The pack is too big (at most {mb} MB).",
+                        "El paquete es demasiado grande (máximo {mb} MB)."),
+    "gr_paket_kaputt": L("Das Paket lässt sich nicht lesen – vielleicht ist der Download unvollständig.",
+                         "The pack can’t be read – maybe the download is incomplete.",
+                         "No se puede leer el paquete; quizá la descarga está incompleta."),
+    "gr_karte_fehlt": L("Diese Grammatikkarte gibt es nicht (mehr).", "This grammar card doesn’t exist (anymore).",
+                        "Esta carta de gramática ya no existe."),
+    "gr_paket_fehlt": L("Dieses Grammatik-Paket ist nicht installiert.", "This grammar pack isn’t installed.",
+                        "Este paquete de gramática no está instalado."),
     # Eigene Stimme (Tool „stimmen“, stimmen.py)
     "st_fehlt": L("Für dieses Wort gibt es noch keine eigene Aufnahme.", "There is no recording of your own for this word yet.",
                   "Todavía no hay una grabación propia para esta palabra."),
@@ -2891,7 +2937,7 @@ class Anfrage:
             if weg == "/api/lernen":
                 return self._senden(200, lernen_info())
             if weg == "/api/lernen-karte":
-                return self._senden(200, _mit_stimme(st.naechste_karte(_lern_karten(), eins("stapel") or None,
+                return self._senden(200, _mit_stimme(st.naechste_karte(_lern_alle(), eins("stapel") or None,
                                                                          sprache=gl.sprache())))
             if weg == "/api/lernen-export":
                 inhalt = json.dumps(st.export(), ensure_ascii=False, indent=1)
@@ -2900,6 +2946,18 @@ class Anfrage:
                                     {"Content-Disposition": f"attachment; filename*=UTF-8''{quote(name)}"})
         except lernen.LernFehler as e:
             raise _lern_meldung_fehler(e) from None
+        return self._fehler(404, tx("unbekannt"))
+
+    def _grammatik_get(self, weg, eins):
+        _grammatik_pruefen()
+        try:
+            if weg == "/api/grammatik":
+                return self._senden(200, grammatik_info())
+            if weg == "/api/grammatik-bild":
+                return self._senden(200, grammatik_png(eins("id"), eins("seite", "vorn"), eins("hilfe"), eins("breite", "600")),
+                                    "image/png", {"Cache-Control": "no-cache"})
+        except grammatik.GrammatikFehler as e:
+            raise _gr_fehler(e) from None
         return self._fehler(404, tx("unbekannt"))
 
     def _stimmen_get(self, weg, eins):
@@ -2941,6 +2999,12 @@ class Anfrage:
             return self._lernen_get(weg, eins)
         if weg.startswith("/api/stimme") and stimmen:
             return self._stimmen_get(weg, eins)
+        if weg.startswith("/api/grammatik") and grammatik:
+            return self._grammatik_get(weg, eins)
+        if weg == "/api/gans.svg":                            # Gänse-Figur als SVG (nur Katalogwerte, zwischengespeichert)
+            return self._senden(200, gans_svg(eins("pose", "stehen"), eins("ausdruck", "froh"), eins("extras"),
+                                              eins("gespiegelt") == "1"), "image/svg+xml; charset=utf-8",
+                                {"Cache-Control": "max-age=86400"})
         if weg == "/api/lauf":                                # laufender bzw. letzter Auftrag (oder ?id=)
             ab = int(eins("ab", "0") or 0)
             lauf = warteschlange.finde(eins("id")) if eins("id") else warteschlange.letzter
@@ -3082,6 +3146,8 @@ class Anfrage:
             return self._senden(200, lernen_post(weg, daten))
         if weg.startswith("/api/stimme") and stimmen:
             return self._senden(200, stimmen_post(weg, daten))
+        if weg.startswith("/api/grammatik") and grammatik:
+            return self._senden(200, grammatik_post(weg, daten))
         if weg == "/api/tools-erstabfrage" and tools:
             return self._senden(200, tools_erstabfrage(daten))
         if weg == "/api/oeffnen":
@@ -3404,7 +3470,7 @@ def web_anfrage(methode, weg, abfrage="", koerper=None, kopf_json="{}"):
 SICHERUNG_MARKE = "me-goos-ta-deutsch-app-sicherung.json"
 SICHERUNG_MAX = 600 * 1024 * 1024
 SICHERUNG_PROJEKT = ("karten.csv", "ideen.json", "lernstand.json", "lernstand.bak.json", "ui_einstellungen.json")
-SICHERUNG_ORDNER = ("bilder", "ideen", "stimmen")     # stimmen/: nur die eigenen Audiodateien (stimmen.name_ok)
+SICHERUNG_ORDNER = ("bilder", "ideen", "stimmen", "grammatik")   # stimmen/: nur eigene Audiodateien; grammatik/: eigene + Pakete
 SICHERUNG_DATEN_WEG = {"modelle", "_pakete"}        # große Downloads (Real-ESRGAN, Pakete) lädt das Tool neu
 
 
@@ -3426,10 +3492,18 @@ def _sicherung_dateien():
             rel = p.relative_to(basis)
             if ziel == "projekt/stimmen" and not _stimmen_rel_ok(rel.parts):
                 continue
+            if ziel == "projekt/grammatik" and not _grammatik_rel_ok(rel.parts):
+                continue
             if (p.is_file() and not p.is_symlink() and not (set(rel.parts) & SICHERUNG_DATEN_WEG)
                     and p.suffix not in (".part", ".tmp") and "_entfernt" not in rel.parts):
                 aus.append((p, f"{ziel}/{rel.as_posix()}"))
     return aus
+
+
+def _grammatik_rel_ok(teile):
+    """eigene.json oder pakete/<ziel>-<stufe>.json – nur diese Dateien liegen in grammatik/."""
+    return bool(grammatik) and (list(teile) == [grammatik.EIGENE] or (
+        len(teile) == 2 and teile[0] == "pakete" and re.fullmatch(r"[a-z]{2,3}-(a1|a2|b1|b2|c1)\.json", teile[1]) is not None))
 
 
 def _stimmen_rel_ok(teile):
@@ -3459,6 +3533,8 @@ def _sicherung_ziel(name):
     if teile[0] == "projekt" and len(teile) == 2 and teile[1] in SICHERUNG_PROJEKT:
         return HIER / teile[1]
     if teile[:2] == ["projekt", "stimmen"] and not _stimmen_rel_ok(teile[2:]):
+        return None
+    if teile[:2] == ["projekt", "grammatik"] and not _grammatik_rel_ok(teile[2:]):
         return None
     if teile[0] == "projekt" and len(teile) >= 3 and teile[1] in SICHERUNG_ORDNER + ("entwuerfe",):
         basis = ausgabe / ".entwuerfe" if teile[1] == "entwuerfe" else HIER / teile[1]
@@ -3657,6 +3733,11 @@ except ImportError:                                      # Datei fehlt (z. B. in
     stimmen = None
 
 try:
+    import grammatik  # noqa: E402
+except ImportError:                                      # Datei fehlt (z. B. in einer Testkopie) → ohne Grammatikkarten
+    grammatik = None
+
+try:
     import verlauf  # noqa: E402
 except ImportError:                                      # Datei fehlt (z. B. in einer Testkopie) → ohne Rückgängig
     verlauf = None
@@ -3680,7 +3761,7 @@ VERLAUF_WEGE = {"/api/karten": "karten", "/api/karte-speichern": "karte", "/api/
                 "/api/idee-aufnehmen": "idee_karte", "/api/wortliste-uebernehmen": "wortliste",
                 "/api/wortliste-rueckgaengig": "wortliste", "/api/import-uebernehmen": "import",
                 "/api/stimme": "stimme_neu", "/api/stimmen-import": "stimmen_import", "/api/stimme-loeschen": "stimme_weg",
-                "/api/stimmen-aufraeumen": "stimmen_aufraeumen"}
+                "/api/stimmen-aufraeumen": "stimmen_aufraeumen", "/api/grammatik-karte": "grammatik_karte"}
 _VERLAUF = None
 _verlauf_lock = threading.Lock()
 
@@ -3693,6 +3774,8 @@ def _verlauf_bereich():
     ordner = [bilder, ausgabe / ".entwuerfe", GANS_ORDNER / "_alt"]
     if stimmen:
         ordner.append(stimmen.ordner(csv_pfad.parent))
+    if grammatik:                                        # eigene Grammatikkarten (Pakete nicht – die lädt man neu)
+        dateien.append(grammatik.eigene_pfad(csv_pfad.parent))
     if erweiterungen:
         dateien.append(erweiterungen.IDEEN_DATEI)
         ordner.append(erweiterungen.IDEEN_ORDNER)
@@ -3840,7 +3923,26 @@ _lern_lokal = threading.local()                          # je Anfrage: zurückge
 
 
 def _lernstand():
-    return lernen.Lernstand(pfade()[0].parent, zielsprache())
+    g = None
+    if grammatik and (not tools or not tools.gibt_es("grammatik") or tool_da("grammatik")):
+        ziel, hilfe = grammatik_richtung()
+        g = dict(ziel=ziel, hilfe=hilfe)
+    return lernen.Lernstand(pfade()[0].parent, zielsprache(), grammatik=g)
+
+
+def _grammatik_lernkarten():
+    """Grammatikkarten für lernen.py (art "g", je Hilfssprache) – auch ohne Tool, damit der Abgleich stimmt."""
+    if not grammatik:
+        return []
+    try:
+        return grammatik.lernkarten(_projekt())
+    except (OSError, ValueError):
+        return []
+
+
+def _lern_alle():
+    """Vokabelkarten + Grammatikkarten (Lernen, Abgleich)."""
+    return _lern_karten() + _grammatik_lernkarten()
 
 
 def _lern_dateien():
@@ -3875,7 +3977,7 @@ def _lern_karten_info(zeilen, bilder):
     if not lernen:
         return None
     try:
-        karten = _lern_karten(zeilen, bilder)
+        karten = _lern_karten(zeilen, bilder) + _grammatik_lernkarten()
         st = _lernstand()
         if st.existiert():
             zurueck = st.abgleichen(karten)
@@ -3906,7 +4008,7 @@ def _lern_meldung_fehler(e):
 
 
 def lernen_info():
-    return _lernstand().uebersicht(_lern_karten())
+    return _lernstand().uebersicht(_lern_alle())
 
 
 def lernen_post(weg, daten):
@@ -3915,14 +4017,14 @@ def lernen_post(weg, daten):
     st = _lernstand()
     try:
         if weg == "/api/lernen-bewerten":
-            karten = _lern_karten()
+            karten = _lern_alle()
             erg = st.bewerten(karten, str(daten.get("id") or ""), daten.get("note"), daten.get("dauer_ms") or 0)
             if "stapel" in daten:                         # gleich die nächste Karte mitschicken
                 erg["naechste"] = _mit_stimme(st.naechste_karte(karten, daten.get("stapel") or None, sprache=gl.sprache()))
             return erg
         if weg == "/api/lernen-rueckgaengig":
             erg = st.rueckgaengig()
-            erg["naechste"] = _mit_stimme(st.naechste_karte(_lern_karten(), daten.get("stapel") or None,
+            erg["naechste"] = _mit_stimme(st.naechste_karte(_lern_alle(), daten.get("stapel") or None,
                                                             sprache=gl.sprache()))
             return erg
         if weg == "/api/lernen-einstellungen":
@@ -3989,6 +4091,17 @@ def _stimmen_fehler(e):
 def _mit_stimme(n):
     """Lernkarte um die Schlüssel der eigenen Aufnahmen ergänzen: stimme = {de, zs} (nur mit Tool „stimmen“)."""
     k = n.get("karte") if isinstance(n, dict) else None
+    if k and k.get("art") == "g":                         # Grammatik: Daten der HTML-Karte, Lösung, Übersetzung, Regel
+        if grammatik:
+            try:
+                karte, thema = grammatik.finde(_projekt(), k["bild"])
+                k["grammatik"] = gd = grammatik.lern_daten(karte, thema, k["sprache"])
+                if stimmen_da():
+                    k["stimme"] = dict(lern=stimmen.schluessel(gd["loesungssatz"]),
+                                       hilfe=stimmen.schluessel(gd["uebersetzung"]))
+            except grammatik.GrammatikFehler:
+                pass
+        return n
     if k and stimmen_da():
         k["stimme"] = dict(de=stimmen.schluessel(k.get("de")), zs=stimmen.schluessel(k.get("wort")))
     return n
@@ -4098,6 +4211,184 @@ def _tool_laeufe(tid):
     with warteschlange.lock:
         laeufe = [x for x in [warteschlange.aktiv, *warteschlange.wartend] if x]
     return [(x, g) for x in laeufe for g in [tools.gehoert(tid, x.art, x.befehl)] if g]
+
+
+# ---------- Grammatikkarten (Tool „grammatik“, grammatik.py): <Projektordner>/grammatik (Nutzerdaten) ----------
+GR_RICHTUNGEN = ("de", "zs")                            # „Deutsch lernen“ / „{zs} lernen“
+GR_NIVEAUS = ("A1", "A2", "B1", "B2", "C1")
+GR_FELDER = {"satz": L("Satz", "sentence", "frase"), "hinweis": L("Hinweis", "hint", "pista"),
+             "glosse": L("Bedeutung", "meaning", "significado"), "uebersetzung": L("Übersetzung", "translation", "traducción"),
+             "notiz": L("Notiz", "note", "nota"), "umschrift": L("Umschrift", "transliteration", "transliteración"),
+             "auch": L("weitere Lösungen", "other answers", "otras respuestas"), "etikett": L("Thema", "topic", "tema"),
+             "thema": L("Thema", "topic", "tema"), "regel": L("Regel", "rule", "regla"),
+             "motiv": L("Gans-Motiv", "goose picture", "dibujo del ganso"), "ziel": L("Lernsprache", "language you learn",
+                                                                                     "idioma que aprendes"),
+             "niveau": L("Stufe", "level", "nivel"), "hilfen": L("Hilfssprachen", "help languages", "idiomas de ayuda"),
+             "karten": L("Karten", "cards", "cartas"), "themen": L("Themen", "topics", "temas"),
+             "karte": L("Karte", "card", "carta")}
+_gans_svg_cache: dict = {}
+
+if tools and grammatik:
+    tools.grammatik_projekt = lambda: _projekt()
+
+
+def _gr_feld(feld):
+    teile = str(feld or "").split(".")
+    name = gl.text_in(GR_FELDER[teile[0]]) if teile[0] in GR_FELDER else teile[0]
+    return f"{name} ({teile[1].upper()})" if len(teile) > 1 and len(teile[1]) <= 3 else name
+
+
+def _gr_fehler(e):
+    code = "gr_" + e.code
+    werte = dict(e.werte, feld=_gr_feld(e.werte.get("feld")))
+    return Meldung(code if code in TEXTE else "gr_ungueltig", status=e.status, extra=dict(code=code, feld=e.werte.get("feld")),
+                   **werte)
+
+
+def _grammatik_pruefen():
+    if tools and tools.gibt_es("grammatik") and not tool_da("grammatik"):
+        _tool_fehlt("grammatik")
+
+
+def grammatik_einstellungen():
+    e = _lies_datei().get("grammatik")
+    e = e if isinstance(e, dict) else {}
+    return dict(richtung=e.get("richtung") if e.get("richtung") in GR_RICHTUNGEN else "de",
+                niveau=e.get("niveau") if e.get("niveau") in GR_NIVEAUS else "A1")
+
+
+def speichere_grammatik_einstellungen(werte):
+    """POST /api/grammatik-einstellungen {richtung: de|zs, niveau: A1..C1} (unter _einst_lock)."""
+    if not isinstance(werte, dict):
+        raise Meldung("ungueltig")
+    with _einst_lock:
+        d = _lies_datei()
+        e = grammatik_einstellungen()
+        if "richtung" in werte:
+            if werte["richtung"] not in GR_RICHTUNGEN:
+                raise Meldung("ungueltig")
+            e["richtung"] = werte["richtung"]
+        if "niveau" in werte:
+            n = str(werte["niveau"] or "").upper()
+            if n not in GR_NIVEAUS:
+                raise Meldung("gr_niveau")
+            e["niveau"] = n
+        d["grammatik"] = e
+        _schreibe_datei(d)
+    return e
+
+
+def grammatik_richtung():
+    """→ (Lernsprache, Hilfssprache): „Deutsch lernen“ = de mit Hilfe Kartensprache, sonst Kartensprache mit Hilfe de."""
+    zs = zielsprache()
+    return ("de", zs) if grammatik_einstellungen()["richtung"] == "de" else (zs, "de")
+
+
+def _sprach_name(code):
+    if code == "de":
+        return gl.text_in(L("Deutsch", "German", "alemán"))
+    return sprachen.name(code, gl.sprache()) if sprachen and code in sprachen.SPRACHEN else code
+
+
+def grammatik_info():
+    """GET /api/grammatik → Einstellungen, Richtung (Lern-/Hilfssprache mit Namen), installierte Pakete, Karten der
+    Lernsprache (eigene, Beispiele, Pakete) mit ihren Themen, Zähler und – mit Tool „lernen“ – die Grammatik-Stapel."""
+    projekt = _projekt()
+    s = grammatik.sammlung(projekt)
+    ziel, hilfe = grammatik_richtung()
+    karten = grammatik.liste(projekt, ziel, hilfe, s)
+    themen = {k["thema"]: grammatik.thema_fuer(k, s["themen"]) for k in karten}
+    info = dict(einstellungen=grammatik_einstellungen(), ziel=ziel, hilfe=hilfe,
+                namen={ziel: _sprach_name(ziel), hilfe: _sprach_name(hilfe)}, zielsprache=zielsprache(),
+                pakete=s["pakete"], karten=karten, themen=themen,
+                zaehler=dict(karten=sum(1 for k in karten if not k["versteckt"]),
+                             eigene=sum(1 for k in karten if k["quelle"] == "eigen"),
+                             beispiele=sum(1 for k in karten if k["quelle"] == "beispiel" and not k["versteckt"]),
+                             pakete=sum(1 for p in s["pakete"] if p["ziel"] == ziel), alle_eigenen=s["eigene"]),
+                lernen=bool(lernen) and tool_da("lernen"), stapel=[])
+    if info["lernen"]:
+        try:
+            info["stapel"] = _lernstand().uebersicht(_lern_alle())["grammatik_stapel"]
+        except (OSError, ValueError, lernen.LernFehler):
+            pass
+    return info
+
+
+def _gr_meldungen(karte, thema):
+    """Prüfliste aus grammatik_bild.passt je Hilfssprache (Platz, Zeichen) – leer, wenn alles passt."""
+    try:
+        import grammatik_bild as gb
+    except ImportError:
+        return []
+    aus = []
+    for h in karte.get("uebersetzung") or {}:
+        for m in gb.passt(karte, thema, h):
+            aus.append(dict(m, hilfe=h))
+    return aus
+
+
+def grammatik_post(weg, daten):
+    """POST /api/grammatik-karte {aktion: speichern|pruefen|loeschen, karte, thema?, id?} ·
+    /api/grammatik-einstellungen {richtung, niveau}."""
+    _grammatik_pruefen()
+    projekt = _projekt()
+    try:
+        if weg == "/api/grammatik-einstellungen":
+            speichere_grammatik_einstellungen(daten.get("werte") if isinstance(daten.get("werte"), dict) else daten)
+            return grammatik_info()
+        if weg == "/api/grammatik-karte":
+            aktion = daten.get("aktion") or "speichern"
+            if aktion == "loeschen":
+                kid = grammatik.loesche_eigene(projekt, str(daten.get("id") or ""), _sichere)
+                return dict(grammatik_info(), geloescht=kid)
+            thema = daten.get("thema") if isinstance(daten.get("thema"), dict) else None
+            if aktion == "pruefen":                            # nur prüfen (Editor), nichts speichern
+                k = daten.get("karte")
+                th = grammatik.pruefe_thema(thema, (k or {}).get("ziel") if isinstance(k, dict) else None, eigen=True) \
+                    if thema else None
+                k = grammatik.pruefe_karte(dict(k, thema=th["id"]) if th and isinstance(k, dict) else k, eigen=True)
+                th = th or grammatik.thema_fuer(k, grammatik.sammlung(projekt)["themen"])
+                return dict(karte=k, thema=th, meldungen=_gr_meldungen(k, th))
+            if aktion == "speichern":
+                k, th = grammatik.speichere_eigene(projekt, daten.get("karte"), thema, _sichere)
+                th = th or grammatik.thema_fuer(k, {})
+                return dict(grammatik_info(), karte=k, thema=th, meldungen=_gr_meldungen(k, th))
+            raise Meldung("ungueltig")
+    except grammatik.GrammatikFehler as e:
+        raise _gr_fehler(e) from None
+    raise Meldung("unbekannt", status=404)
+
+
+def grammatik_png(kid, seite, hilfe, breite):
+    """GET /api/grammatik-bild?id=&seite=vorn|hinten&hilfe=&breite= → PNG (Zwischenspeicher ausgabe/.cache)."""
+    if seite not in ("vorn", "hinten"):
+        raise Meldung("ungueltig")
+    try:
+        breite = min(max(int(breite), 100), 1600)
+    except (TypeError, ValueError):
+        raise Meldung("ungueltig") from None
+    karte, thema = grammatik.finde(_projekt(), str(kid or ""))
+    uebers = karte.get("uebersetzung") or {}
+    if hilfe not in uebers:
+        hilfe = grammatik_richtung()[1] if grammatik_richtung()[1] in uebers else next(iter(uebers))
+    import grammatik_bild as gb
+    karte = {k: v for k, v in karte.items() if k in grammatik.KARTE_FELDER}
+    return gb.png(karte, thema, hilfe, seite, breite, cache_dir=pfade()[2] / ".cache")
+
+
+def gans_svg(pose, ausdruck, extras, gespiegelt=False):
+    """GET /api/gans.svg?pose=&ausdruck=&extras=a,b&gespiegelt=1 – nur Werte aus gans_figur.KATALOG (sonst 400)."""
+    import gans_figur
+    ex = [x for x in str(extras or "").split(",") if x]
+    if pose not in gans_figur.POSEN or ausdruck not in gans_figur.AUSDRUECKE or len(ex) > 4 or len(set(ex)) != len(ex) \
+            or any(x not in gans_figur.EXTRAS for x in ex):
+        raise Meldung("ungueltig")
+    schl = (pose, ausdruck, tuple(ex), bool(gespiegelt))
+    if schl not in _gans_svg_cache:
+        if len(_gans_svg_cache) > 500:
+            _gans_svg_cache.clear()
+        _gans_svg_cache[schl] = gans_figur.figur_svg(pose, ausdruck, ex, gespiegelt=bool(gespiegelt))
+    return _gans_svg_cache[schl]
 
 
 def _tool_eintrag(e):

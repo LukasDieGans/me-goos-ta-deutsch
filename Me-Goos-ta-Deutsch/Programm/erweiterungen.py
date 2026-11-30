@@ -323,6 +323,9 @@ def export_zip(umfang="alle", inhalt="karten"):
         lernstand = csv_pfad.parent / "lernstand.json"
         if inhalt == "alles" and lernstand.is_file() and not lernstand.is_symlink():   # Komplettsicherung: Lernstand mit
             z.write(lernstand, "lernstand.json")       # (zurück über „Lernstand importieren“ im Lernen-Bereich)
+        if inhalt == "alles" and UI.grammatik:         # Komplettsicherung: eigene Grammatikkarten + Pakete
+            for name, daten in UI.grammatik.sicherung(csv_pfad.parent):
+                z.writestr(name, daten)
         z.writestr("LIES_MICH.txt", "Me Goos-ta Deutsch – export / Export / exportación\r\n"
                    "Import: Me Goos-ta Deutsch → My cards / Ideas → ⇅ Import / Export\r\n"
                    f"{time.strftime('%Y-%m-%d %H:%M')} · {zahl_karten} cards · {zahl_ideen} ideas\r\n")
@@ -675,10 +678,16 @@ def import_uebernehmen(daten):
                 _idee_importieren(e, bild)
                 zahl["ideen_ersetzt" if e["status"] == "konflikt" and e.get("ziel") else "ideen_neu"] += 1
             stand = _lernstand_aus(z) if z is not None and UI.lernen and UI.tool_da("lernen") else None
+            gr_daten = _grammatik_aus(z) if z is not None and UI.grammatik else None
         if stand is not None:                     # Komplettsicherung vom Rechner: Lernstand dazu (je Karte gilt der neuere)
             try:
                 zahl["lernstand"] = UI._lernstand().importieren(stand).get("karten", 0)
             except (UI.lernen.LernFehler, ValueError, OSError):
+                pass
+        if gr_daten:                              # Komplettsicherung: eigene Grammatikkarten dazu, Pakete (neuere)
+            try:
+                zahl["grammatik"] = UI.grammatik.uebernehmen(csv_pfad.parent, *gr_daten, sichere=_sichere)
+            except (ValueError, OSError):
                 pass
         if nehmen or weg_zeilen:
             with UI._csv_lock:
@@ -700,6 +709,20 @@ def import_uebernehmen(daten):
     if zahl.get("gans"):
         aus["gans_hinweis"] = UI.tx("gans_davor_n", n=zahl["gans"])
     return aus
+
+
+def _grammatik_aus(z):
+    """grammatik/eigene.json und grammatik/pakete/<id>.json aus einer Komplettsicherung → (eigene oder None, [Pakete])."""
+    eigene, pakete = None, []
+    for i in z.infolist():
+        if i.is_dir():
+            continue
+        if i.filename == "grammatik/eigene.json" and i.file_size <= MAX_CSV * 4:
+            eigene = z.read(i)
+        elif re.fullmatch(r"grammatik/pakete/[a-z]{2,3}-(a1|a2|b1|b2|c1)\.json", i.filename) and \
+                i.file_size <= UI.grammatik.MAX_PAKET_BYTES and len(pakete) < 100:
+            pakete.append(z.read(i))
+    return (eigene, pakete) if eigene or pakete else None
 
 
 def _lernstand_aus(z):

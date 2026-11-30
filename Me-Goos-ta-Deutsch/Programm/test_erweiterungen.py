@@ -8252,6 +8252,367 @@ def test_grammatik_bild(tmp):
 
 
 
+E65_PROZESS = r'''
+import io, json, os, re, shutil, sys, zipfile
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+os.environ.pop("MGD_IM_PROZESS", None)
+p = Path(sys.argv[1])
+import gans_ui as ui, gans_lernkarten as gl, grammatik as g, erweiterungen as er
+from PIL import Image
+gl.setze_sprache("de")
+E = []
+def ok(name, gut, detail=""):
+    E.append([name, bool(gut), str(detail)[:700]])
+KOPF, ROH = {}, b""
+def direkt(weg, daten=None, roh=None, abfrage="", methode="POST"):
+    global KOPF, ROH
+    koerper = roh if roh is not None else json.dumps(daten or {}).encode()
+    s, KOPF, ROH = ui.verarbeite(methode, weg, abfrage, koerper if methode == "POST" else b"",
+                                 {"X-GL-Sprache": "de", "Content-Type": "application/json"})
+    try:
+        return s, json.loads(ROH)
+    except ValueError:
+        return s, {}
+def kopf(name):
+    return {k.lower(): v for k, v in KOPF.items()}.get(name.lower(), "")
+def stand_lern():
+    return json.loads((p / "lernstand.json").read_text(encoding="utf-8"))["karten"]
+direkt("/api/zielsprache", {"zielsprache": "es"})
+ordner = p / "grammatik"
+
+# --- ohne Tool ---
+codes = [direkt(w, d, abfrage=a, methode=m)[0] for w, d, a, m in (
+    ("/api/grammatik", None, "", "GET"), ("/api/grammatik-karte", {"karte": {}}, "", "POST"),
+    ("/api/grammatik-bild", None, "id=g-de-a1-901", "GET"), ("/api/grammatik-einstellungen", {"richtung": "zs"}, "", "POST"))]
+_, r0 = direkt("/api/grammatik", methode="GET")
+sv, _ = direkt("/api/gans.svg", abfrage="pose=zeigen&ausdruck=froh&extras=brille,koffer", methode="GET")
+svg, svg_typ = ROH, kopf("Content-Type")
+sx = [direkt("/api/gans.svg", abfrage=a, methode="GET")[0] for a in ("pose=fliegen", "ausdruck=boese", "extras=laser",
+                                                                    "extras=brille,brille", "pose=<script>")]
+ok("Ohne Tool „grammatik“: jede Grammatik-Adresse 409 tool_fehlt, nichts angelegt; /api/gans.svg zeichnet die Figur auch ohne "
+   "Tool (nur Katalogwerte, sonst 400)",
+   codes == [409] * 4 and r0.get("code") == "tool_fehlt" and r0.get("tool") == "grammatik" and not ordner.exists()
+   and sv == 200 and svg.startswith(b"<svg") and "image/svg+xml" in svg_typ and sx == [400] * 5, (codes, sv, sx, svg_typ))
+
+# --- aktivieren ---
+sa, ra = direkt("/api/tool", {"id": "grammatik", "aktion": "installieren"})
+_, ti = direkt("/api/tools", methode="GET")
+te = next(x for x in ti["tools"] if x["id"] == "grammatik")
+si, info = direkt("/api/grammatik", methode="GET")
+ok("Aktivieren (sofort, ohne Download): „Deutsch lernen“ mit Hilfe = Kartensprache (es), Stufe A1, 12 Beispielkarten, ohne Tool "
+   "„lernen“ keine Stapel; das Tool nennt mit = [lernen] (die Seite bietet es an)",
+   sa == 200 and not ra.get("lauf") and ra["tool"]["installiert"] and te["mit"] == ["lernen"] and te["symbol"] == "🧩"
+   and si == 200 and info["ziel"] == "de" and info["hilfe"] == "es" and info["einstellungen"] == {"richtung": "de", "niveau": "A1"}
+   and info["zaehler"]["beispiele"] == 12 and info["zaehler"]["eigene"] == 0 and info["lernen"] is False and info["stapel"] == []
+   and info["namen"] == {"de": "Deutsch", "es": "Spanisch"} and len(info["themen"]) == 12, info.get("zaehler"))
+
+# --- eigene Karte: prüfen, speichern, Fehler, Rückgängig ---
+neu = {"ziel": "de", "niveau": "a2", "thema": "de-a2-dativ", "satz": "Die Gans gibt [dem] Hund Brot.", "hinweis": "der Hund",
+       "glosse": {"es": "el perro"}, "uebersetzung": {"es": "La gansa le da pan al perro."},
+       "motiv": {"pose": "zeigen", "ausdruck": "frech", "extras": ["brille"]}}
+sp, rp = direkt("/api/grammatik-karte", {"aktion": "pruefen", "karte": neu})
+nichts = not (ordner / "eigene.json").exists()
+s1, r1 = direkt("/api/grammatik-karte", {"karte": neu})
+kid = (r1.get("karte") or {}).get("id", "")
+st1 = json.loads(kopf("X-MGD-Verlauf") or "{}")
+sf, rf = direkt("/api/grammatik-karte", {"karte": dict(neu, satz="Die Gans gibt dem Hund Brot.")})
+sf2, rf2 = direkt("/api/grammatik-karte", {"karte": dict(neu, uebersetzung={"de": "x"})})
+sf3, rf3 = direkt("/api/grammatik-karte", {"karte": dict(neu, id="../../x")})
+ok("Eigene Karte: „pruefen“ speichert nichts; speichern vergibt g-eigen-<12 hex>, Prüfliste leer (passt), Rückgängig-Schritt "
+   "grammatik_karte; ohne Lücke → 400 gr_luecke mit verständlichem Text, Hilfe = Lernsprache → gr_sprache, fremde ID → gr_id",
+   sp == 200 and rp["meldungen"] == [] and nichts and s1 == 200 and re.fullmatch(r"g-eigen-[0-9a-f]{12}", kid)
+   and r1["meldungen"] == [] and r1["zaehler"]["eigene"] == 1 and any(k["id"] == kid and k["quelle"] == "eigen" for k in r1["karten"])
+   and st1.get("za") == "grammatik_karte" and sf == 400 and rf.get("code") == "gr_luecke" and "eckigen Klammern" in rf.get("fehler", "")
+   and sf2 == 400 and rf2.get("code") == "gr_sprache" and "Übersetzung (DE)" in rf2.get("fehler", "")
+   and sf3 == 400 and rf3.get("code") == "gr_id", (sp, rp.get("meldungen"), s1, kid, st1, rf, rf2, rf3))
+su, ru = direkt("/api/rueckgaengig")
+_, nach_r = direkt("/api/grammatik", methode="GET")
+sw, _ = direkt("/api/wiederholen")
+_, nach_w = direkt("/api/grammatik", methode="GET")
+ok("Rückgängig nimmt die neue eigene Karte zurück, Wiederholen bringt sie wieder (eigene.json im Verlauf-Bereich)",
+   su == 200 and ru.get("art") == "grammatik_karte" and nach_r["zaehler"]["eigene"] == 0 and sw == 200
+   and nach_w["zaehler"]["eigene"] == 1, (su, ru, nach_r["zaehler"], nach_w["zaehler"]))
+
+# --- Bild ---
+sb, _ = direkt("/api/grammatik-bild", abfrage=f"id={kid}&seite=hinten&hilfe=es&breite=300", methode="GET")
+png, png_typ = ROH, kopf("Content-Type")
+sb2, _ = direkt("/api/grammatik-bild", abfrage="id=g-eigen-000000000000", methode="GET")
+sb3, _ = direkt("/api/grammatik-bild", abfrage=f"id={kid}&seite=oben", methode="GET")
+breite = Image.open(io.BytesIO(png)).size[0] if sb == 200 else 0
+ok("/api/grammatik-bild: PNG der Karte (hinten, 300 px breit, Zwischenspeicher ausgabe/.cache); unbekannte Karte 404, falsche Seite 400",
+   sb == 200 and png[:8] == b"\x89PNG\r\n\x1a\n" and png_typ == "image/png" and breite == 300 and sb2 == 404 and sb3 == 400
+   and any((p / "ausgabe" / ".cache").glob("grammatik-*.png")), (sb, sb2, sb3, breite))
+
+# --- Richtung „{zs} lernen“ ---
+s_e, r_e = direkt("/api/grammatik-einstellungen", {"richtung": "zs", "niveau": "b2"})
+k_es = {"ziel": "es", "niveau": "a1", "thema": "x-x", "satz": "Yo [soy] de Berlín.", "uebersetzung": {"de": "Ich bin aus Berlin."}}
+s_es, r_es = direkt("/api/grammatik-karte", {"karte": k_es, "thema": {"niveau": "a1", "etikett": "Ser y estar", "symbol": "form",
+                                                                      "regel": {"de": "ser = dauerhaft, estar = Zustand."}}})
+th_es = (r_es.get("karte") or {}).get("thema", "")
+sbad, _ = direkt("/api/grammatik-einstellungen", {"niveau": "D1"})
+gespeichert = json.loads((p / "ui_einstellungen.json").read_text(encoding="utf-8")).get("grammatik")
+ok("Richtung „{zs} lernen“: Lernsprache es mit Hilfe de, Stufe B2 gespeichert; Liste nur Karten der Lernsprache (keine deutschen "
+   "Beispiele), eigenes Thema t-eigen-<8 hex>; falsche Stufe 400",
+   s_e == 200 and r_e["ziel"] == "es" and r_e["hilfe"] == "de" and r_e["einstellungen"] == {"richtung": "zs", "niveau": "B2"}
+   and r_e["karten"] == [] and s_es == 200 and [k["satz"] for k in r_es["karten"]] == ["Yo [soy] de Berlín."]
+   and re.fullmatch(r"t-eigen-[0-9a-f]{8}", th_es) and r_es["themen"][th_es]["etikett"] == "Ser y estar" and sbad == 400
+   and gespeichert == {"richtung": "zs", "niveau": "B2"}, (r_e.get("karten"), th_es, gespeichert))
+direkt("/api/grammatik-einstellungen", {"richtung": "de"})
+
+# --- Paket (Download kommt in G05) + Lernen ---
+roh = json.loads((p / "beispiel-grammatik.json").read_text(encoding="utf-8"))
+a1 = dict(roh, id="de-a1", niveau="a1", karten=[dict(k, id=k["id"].replace("-90", "-00")) for k in roh["karten"] if k["niveau"] == "a1"])
+g.installiere_paket(p, a1)
+sl0, _ = direkt("/api/lernen-karte", abfrage="stapel=grammatik", methode="GET")
+direkt("/api/tool", {"id": "lernen", "aktion": "installieren"})
+_, info = direkt("/api/grammatik", methode="GET")
+ids = [s["id"] for s in info["stapel"]]
+direkt("/api/lernen-einstellungen", {"werte": {"neu_grammatik_pro_tag": 2}})
+sl, nk = direkt("/api/lernen-karte", abfrage="stapel=grammatik", methode="GET")
+lk = nk.get("karte") or {}
+gd = lk.get("grammatik") or {}
+_, nv = direkt("/api/lernen-karte", methode="GET")
+vk = nv.get("karte") or {}
+ok("Lernen: Stapel „grammatik“, „g-eigen“, „g-de-a1“ automatisch (Beispiele versteckt, sobald ein de-Paket da ist); Lernkarte "
+   "<id>|es|g mit Daten der HTML-Karte (Lücke, Hinweis, Bedeutung, Motiv, Thema), Lösungssatz, Übersetzung, Regel; „Alle aktiven "
+   "Karten“ bleibt Vokabeln; ohne Tool „lernen“ 409",
+   sl0 == 409 and ids == ["grammatik", "g-eigen", "g-de-a1"] and info["zaehler"]["beispiele"] == 0 and sl == 200
+   and lk.get("art") == "g" and lk["id"].endswith("|es|g") and gd.get("loesung")
+   and gd["loesungssatz"] == gd["vorn"]["vor"] + gd["loesung"] + gd["vorn"]["nach"] and gd.get("uebersetzung") and gd.get("regel")
+   and gd["thema"].get("symbol") and gd["vorn"].get("glosse") and "motiv" in gd["vorn"]
+   and vk.get("art") == "v" and not vk.get("id", "|g").endswith("|g"), (ids, lk.get("id"), sorted(gd), vk.get("id")))
+
+s_b1, b1 = direkt("/api/lernen-bewerten", {"id": lk.get("id"), "note": 3, "stapel": "grammatik"})
+n2 = (b1.get("naechste") or {}).get("karte") or {}
+s_b2, b2 = direkt("/api/lernen-bewerten", {"id": n2.get("id"), "note": 3, "stapel": "grammatik"})
+z = (b2.get("naechste") or {}).get("zaehler") or {}
+_, li = direkt("/api/lernen", methode="GET")
+alle = next(s for s in li["stapel"] if s["id"] == "alle")
+gs = li["statistik"].get("grammatik") or {}
+ok("Eigene Tagesgrenze „Neue Grammatikkarten pro Tag“ (hier 2): danach keine neue Grammatikkarte mehr, Vokabeln unberührt; "
+   "Statistik zählt beide Arten getrennt; Übersicht liefert grammatik_stapel",
+   s_b1 == s_b2 == 200 and n2.get("art") == "g" and z.get("neu") == 0 and li["einstellungen"]["neu_grammatik_pro_tag"] == 2
+   and alle["neu"] > 0 and li["statistik"]["heute"]["gelernt"] == 0 and gs["heute"]["gelernt"] == 2 and gs["heute"]["neu"] == 2
+   and gs["karten"] == 5 and [s["id"] for s in li["grammatik_stapel"]] == ids, (z, alle, gs))
+
+_, ne = direkt("/api/lernen-karte", abfrage="stapel=g-eigen", methode="GET")
+eid = ((ne.get("karte") or {}).get("id")) or f"{kid}|es|g"
+direkt("/api/lernen-bewerten", {"id": eid, "note": 3})
+vorher = eid in stand_lern()
+direkt("/api/grammatik-karte", {"karte": dict(neu, id=kid, satz="Die Gans gibt [dem] Hund heute Brot.")})
+sk, kd = direkt("/api/karten", methode="GET")
+ok("Abgleich: geänderte Grammatikkarte (Satz) startet beim Lernen frisch, die Meldung nennt den Satz mit „…“",
+   vorher and eid not in stand_lern() and "Die Gans gibt … Hund heute Brot." in kd.get("lernstand_meldung", ""),
+   (vorher, kd.get("lernstand_meldung")))
+
+# --- Sicherungen ---
+(ordner / "notiz.txt").write_bytes(b"gehoert nicht dazu")
+roh_s, _ = ui.app_sicherung()
+namen = zipfile.ZipFile(io.BytesIO(roh_s)).namelist()
+eig_vorher, pk_vorher = (ordner / "eigene.json").read_bytes(), (ordner / "pakete" / "de-a1.json").read_bytes()
+ein = ui.app_sicherung_einspielen(roh_s)
+ok("Sicherung der Handy-App: grammatik/eigene.json und pakete/<id>.json reisen mit und kommen Byte für Byte zurück (fremde Dateien nicht)",
+   "projekt/grammatik/eigene.json" in namen and "projekt/grammatik/pakete/de-a1.json" in namen
+   and "projekt/grammatik/notiz.txt" not in namen and ein.get("ok") and (ordner / "eigene.json").read_bytes() == eig_vorher
+   and (ordner / "pakete" / "de-a1.json").read_bytes() == pk_vorher, sorted(n for n in namen if "grammatik" in n))
+roh_z, _ = er.export_zip("alle", "alles")
+zz = zipfile.ZipFile(io.BytesIO(roh_z))
+gdaten = er._grammatik_aus(zz)
+(ordner / "eigene.json").unlink()
+(ordner / "pakete" / "de-a1.json").unlink()
+erg = g.uebernehmen(p, *gdaten) if gdaten else {}
+erg2 = g.uebernehmen(p, *gdaten) if gdaten else {}
+ok("Komplettsicherung (Export „alles“): grammatik/ dabei; Import übernimmt eigene Karten und Pakete (ein zweites Mal: Karten "
+   "ersetzt, Paket nicht neu)",
+   "grammatik/eigene.json" in zz.namelist() and "grammatik/pakete/de-a1.json" in zz.namelist() and erg == {"karten": 2, "pakete": 1}
+   and erg2 == {"karten": 2, "pakete": 0} and len(g.eigene(p)["karten"]) == 2 and [d["id"] for d in g.pakete(p)] == ["de-a1"], (erg, erg2))
+
+# --- Deinstallieren ---
+_, ti = direkt("/api/tools", methode="GET")
+te = next(x for x in ti["tools"] if x["id"] == "grammatik")
+sdi, rdi = direkt("/api/tool", {"id": "grammatik", "aktion": "deinstallieren"})
+s_n, r_n = direkt("/api/grammatik", methode="GET")
+ok("Deinstallieren löscht nur die installierten Pakete (grammatik/pakete), eigene Karten und fremde Dateien bleiben; danach wieder 409",
+   te["installiert"] and te["belegt"] > 0 and "eigenen" in te["loeschen"] and sdi == 200 and len(rdi.get("geloescht", [])) == 1
+   and not (ordner / "pakete").exists() and len(g.eigene(p)["karten"]) == 2 and (ordner / "notiz.txt").is_file()
+   and s_n == 409 and r_n.get("tool") == "grammatik", (sdi, rdi, te.get("belegt")))
+shutil.rmtree(ordner)
+direkt("/api/tool", {"id": "lernen", "aktion": "deinstallieren"})
+print("#e65 " + json.dumps(E))
+'''
+
+
+def test_grammatik(p, tmp):
+    """E65 (G04, Auftrag 29.11.2026): Tool „Grammatik“ – grammatik.py (strenge Prüfung je Fehlerart, IDs, Pakete, Speicher,
+    Liste je Richtung), lernen.py (Lernkarte <id>|<hilfe>|g, eigene Tagesgrenze, Grammatik-Stapel, Abgleich, getrennte
+    Statistik), Katalog, Nutzerdaten; über verarbeite(): Adressen mit/ohne Tool, /api/gans.svg, Rückgängig, Lernen,
+    Sicherungen, Deinstallieren behält eigene Karten."""
+    print("\n[E65] Grammatikkarten: Datenmodell, Speicher, Lernen (Tool „grammatik“)")
+    import ast
+    import aktualisieren as ak
+    import grammatik as g
+    import lernen as ln
+    import tools as tl
+    quelle = (HIER / "grammatik.py").read_text(encoding="utf-8")
+    importe = {(n.names[0].name if isinstance(n, ast.Import) else n.module).split(".")[0] for n in ast.walk(ast.parse(quelle))
+               if isinstance(n, (ast.Import, ast.ImportFrom))}
+    pruefe("grammatik.py: nur Standardbibliothek (+ sprachen, gans_figur), keine Threads, kein Unterprozess (läuft auch in der Handy-App)",
+           importe <= {"__future__", "copy", "hashlib", "json", "os", "re", "secrets", "pathlib", "sprachen", "gans_figur"}
+           and "subprocess" not in quelle and "threading" not in quelle, importe)
+
+    b = g.beispiele()
+    k0 = dict(b["karten"][0])
+    eig = {k: v for k, v in k0.items() if k != "id"}
+    gut = g.pruefe_karte(dict(eig, hinweis="  wohnen ", glosse={"es": "-ría (condicional)", "en": ""}), eigen=True)
+
+    def code(fn, *a, **kw):
+        try:
+            fn(*a, **kw)
+            return "ok"
+        except g.GrammatikFehler as f:
+            return f"{f.code}:{f.werte.get('feld', '')}"
+    k = lambda **x: code(g.pruefe_karte, dict(eig, **x), eigen=True)        # noqa: E731
+    faelle = dict(
+        ohne_luecke=k(satz="Die Gans wohnt in Berlin."), zwei=k(satz="Die [Gans] [wohnt]."), leer=k(satz="Die Gans [ ] hier."),
+        formel=k(satz="=SUMME(A1) [x]"), plus=k(hinweis="+49"), minus_zahl=k(hinweis="-1"), at=k(hinweis="@x"),
+        steuer=k(hinweis="a\x07b"), umbruch=k(hinweis="a b"), lang=k(hinweis="x" * 61), satz_lang=k(satz="[a]" + "b" * 198),
+        unbekannt=k(bild="gans.png"), hilfe_ziel=k(uebersetzung={"de": "x"}), hilfe_fremd=k(uebersetzung={"xx": "x"}),
+        ohne_ueb=k(uebersetzung={}), niveau=k(niveau="d1"), pose=k(motiv={"pose": "fliegen"}), extras=k(motiv={"extras": ["laser"]}),
+        extras_doppelt=k(motiv={"extras": ["brille", "brille"]}), thema=k(thema="../x"), ziel=k(ziel="xx"), id_eigen=k(id="g-eigen-zz"),
+        id_paket=code(g.pruefe_karte, dict(k0, id="g-de-b1-001")), auch=k(auch=["a"] * 6), typ=k(satz=["[a]"]))
+    erwartet = dict(
+        ohne_luecke="luecke:satz", zwei="luecke:satz", leer="luecke:satz", formel="formel:satz", plus="formel:hinweis",
+        minus_zahl="formel:hinweis", at="formel:hinweis", steuer="zeichen:hinweis", umbruch="zeichen:hinweis",
+        lang="zu_lang:hinweis", satz_lang="zu_lang:satz", unbekannt="unbekannt:bild", hilfe_ziel="sprache:uebersetzung.de",
+        hilfe_fremd="sprache:uebersetzung.xx", ohne_ueb="fehlt:uebersetzung", niveau="niveau:niveau", pose="motiv:motiv.pose",
+        extras="motiv:motiv.extras", extras_doppelt="motiv:motiv.extras", thema="thema:thema", ziel="sprache:ziel", id_eigen="id:id",
+        id_paket="id:id", auch="ungueltig:auch", typ="ungueltig:satz")
+    pruefe("Prüfung der Karte je Fehlerart (Lücke genau eine, Formel-Anfang = + - @ außer Endungen wie „-ría“, Steuerzeichen, Längen, "
+           "unbekannte Felder, Sprachcodes, Stufe, Motiv nur aus dem Katalog, Thema, IDs); gültige Karte bereinigt (getrimmt, leere "
+           "Hilfstexte weg, ID g-eigen-<12 hex>)",
+           faelle == erwartet and re.fullmatch(r"g-eigen-[0-9a-f]{12}", gut["id"]) and gut["hinweis"] == "wohnen"
+           and gut["glosse"] == {"es": "-ría (condicional)"} and g.satz_teile(gut["satz"]) == ("Die Gans ", "wohnt", " in Berlin.")
+           and g.loesung("Ein [ Ei ].") == "Ei", {x: y for x, y in faelle.items() if erwartet.get(x) != y})
+
+    roh = json.loads((HIER / "beispiel-grammatik.json").read_text(encoding="utf-8"))
+    a1 = dict(roh, id="de-a1", niveau="a1", karten=[dict(x, id=x["id"].replace("-90", "-00")) for x in roh["karten"] if x["niveau"] == "a1"])
+    pk = lambda **x: code(g.pruefe_paket, dict(a1, **x))                 # noqa: E731
+    p_faelle = dict(
+        gut=pk(), fremd=pk(art="anki"), format=pk(format=2), id=pk(id="de-b1"), doppelt=pk(karten=a1["karten"] * 2),
+        thema=pk(themen=[]), stufe=code(g.pruefe_paket, dict(roh, id="de-a1", niveau="a1")), version=pk(version=0),
+        hilfen=pk(hilfen=["de"]), pruefung=pk(pruefung={"es": "geraten"}), beispiel=code(g.pruefe_paket, roh),
+        gross=code(g.paket_aus_bytes, b"{" + b" " * g.MAX_PAKET_BYTES + b"}"), kaputt=code(g.paket_aus_bytes, b"\xff{"),
+        unbekannt=pk(skript="x"))
+    pruefe("Prüfung des Pakets: Art/Format, ID = <ziel>-<stufe>, Karten eindeutig und von dieser Stufe, Themen vorhanden, Version, "
+           "Hilfssprachen ≠ Lernsprache, Prüfstand, Größe ≤ 2 MB, JSON; Stufe „beispiel“ nur für die eingebauten Beispiele",
+           p_faelle == dict(gut="ok", fremd="paket_fremd:", format="paket_fremd:", id="id:id", doppelt="doppelt:karten",
+                            thema="thema:thema", stufe="niveau:niveau", version="ungueltig:version", hilfen="sprache:hilfen",
+                            pruefung="ungueltig:pruefung", beispiel="niveau:niveau", gross="paket_gross:", kaputt="paket_kaputt:",
+                            unbekannt="unbekannt:skript") and b["niveau"] == "beispiel" and len(b["karten"]) == 12, p_faelle)
+
+    # ---------- Speicher, Liste je Richtung ----------
+    pr = Path(tmp) / "e65"
+    pr.mkdir()
+    k1, th1 = g.speichere_eigene(pr, dict(eig))
+    k2, th2 = g.speichere_eigene(pr, dict(ziel="es", niveau="a2", thema="x-x", satz="Ayer [comí] pan.",
+                                          uebersetzung={"de": "Gestern habe ich Brot gegessen."}),
+                                 thema=dict(niveau="a2", etikett="Pretérito", symbol="zeit", regel={"de": "Abgeschlossen → Pretérito."}))
+    m1 = g.installiere_paket(pr, a1)
+    m2 = g.installiere_paket(pr, json.dumps(dict(a1, version=2)).encode("utf-8"))
+    s = g.sammlung(pr)
+    l_de, l_es = g.liste(pr, "de", "es", s), g.liste(pr, "es", "de", s)
+    fremd_th = code(g.speichere_eigene, pr, dict(eig, thema="gibt-es-nicht"))
+    pruefe("Speicher: eigene Karten in grammatik/eigene.json (eigenes Thema t-eigen-…), Pakete in grammatik/pakete/<id>.json (zweites "
+           "Mal: alt = 1); Liste je Richtung (de: Beispiele versteckt, sobald ein de-Paket da ist; es: nur die eigene es-Karte); "
+           "unbekanntes Thema abgelehnt",
+           (pr / "grammatik" / "eigene.json").is_file() and (pr / "grammatik" / "pakete" / "de-a1.json").is_file()
+           and th1["id"] == "de-a1-praesens" and re.fullmatch(r"t-eigen-[0-9a-f]{8}", th2["id"]) and k2["thema"] == th2["id"]
+           and m1["alt"] is None and m2["alt"] == 1 and m2["version"] == 2 and [x["id"] for x in s["pakete"]] == ["de-a1"]
+           and [x["id"] for x in l_es] == [k2["id"]] and all(x["vollstaendig"] for x in l_es)
+           and sorted({x["quelle"] for x in l_de}) == ["beispiel", "de-a1", "eigen"]
+           and all(x["versteckt"] for x in l_de if x["quelle"] == "beispiel") and fremd_th == "thema:thema", (fremd_th, m2))
+
+    # ---------- Lernen ----------
+    (pr / "gans.jpg").write_bytes(b"\xff\xd8gans")
+    vok = [dict(bild="gans.jpg", aktiv=True, de="die Gans", notiz="", rueckseiten={"es": "el ganso"}, pfad=pr / "gans.jpg")]
+    lk = vok + g.lernkarten(pr)
+    st = ln.Lernstand(pr, "es", grammatik=dict(ziel="de", hilfe="es"))
+    st.einstellungen_setzen({"neu_grammatik_pro_tag": 2, "neu_pro_tag": 5})
+    t0 = time.time()
+    n_g = st.naechste_karte(lk, "grammatik", jetzt=t0)
+    st.bewerten(lk, n_g["karte"]["id"], 3, jetzt=t0)
+    n_g2 = st.naechste_karte(lk, "grammatik", jetzt=t0)
+    st.bewerten(lk, n_g2["karte"]["id"], 3, jetzt=t0)
+    n_g3 = st.naechste_karte(lk, "grammatik", jetzt=t0 + 1)
+    n_v = st.naechste_karte(lk, None, jetzt=t0 + 1)
+    eid = f"{k1['id']}|es|g"
+    st.bewerten(lk, eid, 3, jetzt=t0 + 2)
+    nur_vok = st.abgleichen(vok, jetzt=t0 + 3)
+    g_da = [x for x in st.laden()["karten"] if x.endswith("|g")]
+    g.speichere_eigene(pr, dict(k1, satz="Die Gans [wohnt] in Hamburg."))
+    zurueck = st.abgleichen(vok + g.lernkarten(pr), jetzt=t0 + 4)
+    u = st.uebersicht(vok + g.lernkarten(pr), jetzt=t0 + 5)
+    neu_st = ln.Lernstand(pr, "es")
+    pruefe("Lernen: Lernkarte <id>|<hilfe>|g nur in Grammatik-Stapeln, eigene Tagesgrenze (2 neue, dann keine – Vokabeln weiter neu), "
+           "Abgleich setzt geänderte Grammatikkarten zurück (ohne Grammatik in der Liste bleibt ihr Stand), Stapel grammatik/g-eigen/"
+           "g-<paket>, Statistik getrennt, Standard 10 neue Grammatikkarten pro Tag",
+           ln._ID.fullmatch("g-de-a1-001|es|g") and not ln._ID.fullmatch("g-de-a1-001|es|x")
+           and ln.einstellungen_pruefen({})["neu_grammatik_pro_tag"] == 10
+           and n_g["karte"]["art"] == "g" and n_g["karte"]["id"].endswith("|es|g") and n_g["zaehler"]["neu"] == 2 and n_g["art"] == "g"
+           and n_g3["zaehler"]["neu"] == 0 and n_v["karte"]["bild"] == "gans.jpg" and n_v["zaehler"]["neu"] == 1
+           and nur_vok == [] and len(g_da) == 3 and zurueck == [dict(bild=k1["id"], de="Die Gans … in Hamburg.", sprachen=["es"], art="g")]
+           and eid not in st.laden()["karten"] and [x["id"] for x in u["grammatik_stapel"]] == ["grammatik", "g-eigen", "g-de-a1"]
+           and u["statistik"]["grammatik"]["heute"]["gelernt"] == 3 and u["statistik"]["heute"]["gelernt"] == 0
+           and u["statistik"]["karten"] == 1 and neu_st.uebersicht(lk)["grammatik_stapel"] == []
+           , (n_g["zaehler"], n_g3["zaehler"], n_v["zaehler"], zurueck, g_da, u["grammatik_stapel"]))
+    try:
+        neu_st.naechste_karte(lk, "grammatik")
+        ohne = "ok"
+    except ln.LernFehler as f:
+        ohne = f.code
+    pruefe("Ohne eingestellte Grammatik-Richtung (Tool aus) gibt es keinen Grammatik-Stapel (404 stapel_fehlt)", ohne == "stapel_fehlt", ohne)
+
+    # ---------- Katalog, Nutzerdaten ----------
+    t = tl.TOOLS.get("grammatik") or {}
+    gi = HIER.parent.parent / ".gitignore"
+    qb = HIER.parent.parent / "werkstatt" / "quellbaum.py"
+    pruefe("Katalog: Tool grammatik (Aktivierung, 🧩, Standard aus, mit = lernen, Texte de/en/es mit Gans, Deinstallieren nennt Pakete "
+           "und dass eigene Karten bleiben); grammatik/ = Nutzerdaten (NUTZER, .gitignore, quellbaum.NIE, Web-App-Bau)",
+           t.get("art") == "aktivierung" and t.get("symbol") == "🧩" and t.get("mit") == ("lernen",) and t["da"]() is False
+           and t.get("groesse") == 0 and all(len(t[x]) == 3 and all(t[x].values()) for x in ("titel", "nutzen", "loeschen", "dauer"))
+           and "Gans" in t["nutzen"]["de"] and "eigenen Grammatikkarten" in t["loeschen"]["de"] and "own grammar" in t["loeschen"]["en"]
+           and ak.NUTZER.match("Programm/grammatik/eigene.json") and ak.NUTZER.match("Programm/grammatik/pakete/de-a1.json")
+           and not ak.NUTZER.match("Programm/grammatik.py") and not ak.NUTZER.match("Programm/beispiel-grammatik.json")
+           and (not gi.is_file() or "/Me-Goos-ta-Deutsch/Programm/grammatik/" in gi.read_text(encoding="utf-8"))
+           and (not qb.is_file() or '"grammatik/eigene.json"' in qb.read_text(encoding="utf-8")), str(t.get("mit")))
+
+    # ---------- Adressen, Lernen, Sicherung, Deinstallieren (im Prozess über verarbeite) ----------
+    for name in ("grammatik.py", "grammatik_bild.py", "gans_figur.py", "beispiel-grammatik.json"):
+        shutil.copy2(HIER / name, p / name)
+    daten = Path(tmp) / "daten-e65"
+    daten.mkdir()
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", MGD_DATEN=str(daten), MGD_START_ID="test")
+    env.pop("MGD_IM_PROZESS", None)
+    r = subprocess.run([sys.executable, "-c", E65_PROZESS, str(p)], cwd=p, env=env,
+                       capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=300)
+    m = re.search(r"^#e65 (.*)$", r.stdout, re.M)
+    if not m:
+        print((r.stdout + r.stderr)[-3000:])
+        pruefe("E65-Prozess lief durch", False, (r.stdout + r.stderr)[-600:])
+    else:
+        for name, gut_, detail in json.loads(m.group(1)):
+            pruefe(name, gut_, detail)
+    g_ui = (HIER / "gans_ui.py").read_text(encoding="utf-8")
+    ui = (HIER / "ui" / "index.html").read_text(encoding="utf-8")
+    spec = (HIER / "SPEC.md").read_text(encoding="utf-8")
+    pruefe("Adressen in der SPEC-Adressliste, Rückgängig-Weg mit Text vl_art_grammatik_karte (de/en/es), Seite bietet beim "
+           "Aktivieren das mitgebrauchte Tool an (gr_mit_lernen de/en/es)",
+           all(w in spec for w in ("/api/grammatik-karte", "/api/grammatik-bild", "/api/grammatik-einstellungen", "/api/gans.svg"))
+           and '"/api/grammatik-karte": "grammatik_karte"' in g_ui and ui.count("vl_art_grammatik_karte:") == 3
+           and ui.count("gr_mit_lernen:") == 3 and ui.count("gr_mit_lernen_ja:") == 3 and "(x.mit || [])" in ui)
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -8332,6 +8693,7 @@ def main():
         test_gans_figur(Path(tmp))
         test_beispielbilder(Path(tmp))
         test_grammatik_bild(Path(tmp))
+        test_grammatik(p, Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):
