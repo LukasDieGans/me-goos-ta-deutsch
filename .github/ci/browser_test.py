@@ -1148,6 +1148,53 @@ def b2_lernen_sicherung(s, u):
                              f"Karten {karten}", t0=t0)
 
 
+def b2_grammatik(s, u):
+    """G07: Grammatik in der App – Tool einschalten, eine Beispielkarte lernen; Suche nach Paketen fragt dieselbe Herkunft
+    (nachgebildeter Index im statischen Server) und weist einen Index ohne gültige Signatur freundlich ab (nichts installiert)."""
+    t0 = time.time()
+    _ansicht(s, "grammatik")
+    s.page.click("#gr-inhalt [data-gr='aktivieren']")
+    s.page.click("#tool-fenster [data-tool-dlg='installieren']")
+    s.warte("() => !!document.querySelector(\"#gr-inhalt [data-gr='lernen'][data-stapel='grammatik']\")", zeit=ZEIT_APP)
+    vorher = s.js("async () => (await api('/api/lernen')).statistik.grammatik.heute.gelernt")
+    s.page.click("#gr-inhalt [data-gr='lernen'][data-stapel='grammatik']")
+    if s.js("() => !document.getElementById('tool-fenster').hidden"):      # „Karten lernen“ fehlt noch → einschalten
+        s.page.click("#tool-fenster [data-tool-dlg='installieren']")
+    s.warte("() => !!document.querySelector('#lern-inhalt .gr-lern .gr-luecke')", zeit=ZEIT_APP)
+    s.page.click("#lern-inhalt [data-ln='zeigen']")
+    s.page.wait_for_selector("#lern-inhalt [data-ln='note'][data-note='3']", state="visible", timeout=15000)
+    s.page.click("#lern-inhalt [data-ln='note'][data-note='3']")
+    try:
+        s.warte("n => api('/api/lernen').then(r => r.statistik.grammatik.heute.gelernt === n)", vorher + 1)
+    finally:
+        s.js("() => { if (typeof lernBeenden === 'function' && LS) lernBeenden(); }")
+    pruefe(f"[{s.kurz}] B2 Web-App Grammatik: Tool einschalten, eine Beispielkarte lernen", True, f"gelernt {vorher} → {vorher + 1}", t0=t0)
+    if u.get("live") or not u.get("server"):
+        log(f"· [{s.kurz}] B2 Grammatik-Index: nur gegen den lokalen statischen Server (Live-Lauf: echte Pakete) – übersprungen")
+        return
+    t0 = time.time()
+    gr = Path(u["server"].ordner) / "grammatik"
+    neu = not gr.exists()
+    gr.mkdir(exist_ok=True)
+    index = json.dumps({"art": "me-goosta-grammatik-index", "format": 1, "erstellt": "2026-11-30", "pakete": []}).encode()
+    (gr / "index.json").write_bytes(index)
+    (gr / "index.json.minisig").write_text("untrusted comment: falsch\nRWQAAAAAAAAAAAAA\n", encoding="utf-8")
+    try:
+        st = s.js("async () => (await api('/api/grammatik-paket', { methode: 'POST', daten: { aktion: 'suchen' } })).lauf")
+        s.warte("id => api(url('/api/lauf', { id, ab: 0 })).then(r => r.code !== null && r.code !== undefined)", st["id"], zeit=ZEIT_APP)
+        r = s.js("async id => await api(url('/api/lauf', { id, ab: 0 }))", st["id"])
+        info = s.js("async () => { const g = await api('/api/grammatik'); return { geholt: g.angebot.geholt, pakete: g.pakete.length }; }")
+    finally:
+        for n in ("index.json", "index.json.minisig"):
+            (gr / n).unlink(missing_ok=True)
+        if neu:
+            gr.rmdir()
+    text = " ".join(str(z) for z in (r.get("zeilen") or []))
+    pruefe(f"[{s.kurz}] B2 Web-App Grammatik: Suche fragt dieselbe Herkunft, Index ohne gültige Signatur → freundlich abgelehnt, "
+           "nichts installiert", r.get("code") not in (0, None) and re.search(r"signat|firma", text, re.I) is not None
+           and not info["geholt"] and info["pakete"] == 0, f"Code {r.get('code')} · {text[-200:]} · {info}", t0=t0)
+
+
 def b2_offline(s, u):
     t0 = time.time()
     if u.get("live"):
@@ -1208,6 +1255,7 @@ ABLAEUFE = [
     ("B2", ALLE, ("handy",), b2_start),
     ("B2", ALLE, ("handy",), b2_drucken),
     ("B2", ALLE, ("handy",), b2_lernen_sicherung),
+    ("B2", ALLE, ("handy",), b2_grammatik),
     ("B2", ("webkit", "chromium"), ("handy",), b2_wortliste),
     ("B2", ALLE, ("handy",), b2_offline),
     ("B2", ALLE, ("handy",), b2_konsole),

@@ -600,6 +600,328 @@ def schreibe_tabellen(karten, ziel: Path, deck: str, code: str = "es") -> Path:
     return ordner
 
 
+# --------------------------------------------------------------------------- Grammatikkarten (seit G07)
+# Eigene Wege für Grammatikkarten (gezeichnet von grammatik_bild): Anki-Notiztyp „Me Goos-ta Deutsch – Grammatik“ mit
+# Stapel je Paket, eigene Lernseite LERNSEITE_GRAMMATIK (LERNSEITE bleibt Byte für Byte gleich), Bildschirm-PDF, Tabellen.
+# Dateinamen „Me-Goos-ta-Deutsch_Grammatik_<tag>_…“ (tag wie im Generator: <ziel>-<teil>[_<hilfe>]).
+GR_MODELLNAME = "Me Goos-ta Deutsch – Grammatik"
+GR_MODELL_SCHLUESSEL = "me-goosta-grammatik-v1"
+GR_FELDER = ["Satz", "Bild", "Lösung", "Lösungssatz", "Übersetzung", "Regel", "Stufe", "Thema", "Hinweis"]
+GR_QFMT = "<div class=\"bild\">{{Bild}}</div>"
+GR_AFMT = ("{{FrontSide}}<hr id=answer><div class=\"rueck\"><div class=\"satz\" dir=\"auto\">{{Lösungssatz}}</div>"
+           "<div class=\"ueb\" dir=\"auto\">{{Übersetzung}}</div>{{#Regel}}<div class=\"regel\" dir=\"auto\">{{Regel}}</div>"
+           "{{/Regel}}<div class=\"stufe\">{{Stufe}}{{#Thema}} · {{Thema}}{{/Thema}}</div></div>")
+GR_CSS = (CSS + ".satz { font-size: 26px; font-weight: bold; } .satz b { color: #C0560F; }\n"
+          ".ueb { font-size: 18px; color: #3F5C88; margin-top: 8px; }\n"
+          ".regel { font-size: 15px; background: #FFF6E0; border-radius: 10px; padding: 8px; margin-top: 10px; }\n"
+          ".stufe { font-size: 13px; opacity: .75; margin-top: 8px; }\n"
+          ".nightMode .regel, .night_mode .regel { background: #3A3320; }\n")
+GR_STAPEL = {"eigen": {"de": "Eigene", "en": "Own", "es": "Propias"},
+             "beispiel": {"de": "Beispiele", "en": "Examples", "es": "Ejemplos"}}
+GR_WORT = {"de": "Grammatik", "en": "Grammar", "es": "Gramática"}
+
+
+def _gr_bild(k, seite, cfg, cache_dir, breite=720, qualitaet=85) -> bytes:
+    """Gezeichnete Kartenseite als JPEG (über grammatik_bild.png mit Zwischenspeicher)."""
+    import grammatik_bild as gb
+    from PIL import Image
+    roh = gb.png(k["gr"], k["thema"], k["hilfe"], seite, breite, cache_dir=cache_dir, cfg=cfg)
+    with Image.open(io.BytesIO(roh)) as im:
+        puffer = io.BytesIO()
+        im.convert("RGB").save(puffer, "JPEG", quality=qualitaet, optimize=True)
+        return puffer.getvalue()
+
+
+def _gr_texte(k) -> dict:
+    """Texte einer Grammatikkarte: Satz mit Lücke, Lösung, Lösungssatz (HTML mit fetter Lösung), Übersetzung, Regel …"""
+    import grammatik_bild as gb
+    karte, thema, hilfe = k["gr"], k["thema"], k["hilfe"]
+    vor, loe, nach = gb.teile(karte.get("satz")) or ("", karte.get("satz") or "", "")
+    auch = [a for a in karte.get("auch") or [] if a]
+    return dict(satz=f"{vor}___{nach}", loesung=" / ".join([loe, *auch]), vor=vor, loe=loe, nach=nach,
+                loesungssatz=f"{vor}{loe}{nach}", uebersetzung=(karte.get("uebersetzung") or {}).get(hilfe, ""),
+                regel=(thema.get("regel") or {}).get(hilfe, ""), stufe=str(karte.get("niveau") or "").upper(),
+                thema=thema.get("etikett") or "", hinweis=karte.get("hinweis") or "",
+                glosse=(karte.get("glosse") or {}).get(hilfe, ""))
+
+
+def _gr_stapel(deck, aus, k, ui, pakete) -> str:
+    q = pakete.get(k["gr"]["id"], "eigen")
+    teil = GR_STAPEL[q][ui] if q in GR_STAPEL else q.upper().replace("-", " ")
+    return f"{deck}::{teil}"
+
+
+def schreibe_apkg_grammatik(karten, ziel: Path, deck: str, aus: dict, cfg, cache_dir, ui="en", quellen=None) -> Path:
+    """Anki-Paket der Grammatikkarten: Notiztyp „Me Goos-ta Deutsch – Grammatik“ (Bild vorn = gezeichnete Vorderseite;
+    Satz mit Lücke, Lösung, Lösungssatz, Übersetzung, Regel, Stufe, Thema, Hinweis), ein Unterstapel je Paket bzw. eigene/
+    Beispiele. Feste IDs je Karte + Hilfssprache: erneuter Import aktualisiert statt zu verdoppeln."""
+    jetzt = time.time()
+    ms = int(jetzt * 1000)
+    ids = itertools.count(ms)
+    modell_id = stabile_id(GR_MODELL_SCHLUESSEL)
+    modell = {"css": GR_CSS, "did": stabile_id("deck:" + deck),
+              "flds": [{"name": n, "ord": i, "font": "Arial", "media": [], "rtl": False, "size": 20, "sticky": False}
+                       for i, n in enumerate(GR_FELDER)],
+              "id": str(modell_id), "latexPost": "\\end{document}", "latexPre": LATEX_PRE, "latexsvg": False,
+              "mod": int(jetzt), "name": GR_MODELLNAME, "req": [[0, "all", [GR_FELDER.index("Bild")]]], "sortf": 0,
+              "tags": [], "tmpls": [{"name": "Grammatik", "ord": 0, "qfmt": GR_QFMT, "afmt": GR_AFMT, "bafmt": "",
+                                     "bqfmt": "", "bfont": "", "bsize": 0, "did": None}],
+              "type": 0, "usn": -1, "vers": []}
+    decks = {"1": STANDARD_DECK}
+
+    def stapel(name):
+        did = stabile_id("deck:" + name)
+        decks.setdefault(str(did), {"collapsed": False, "conf": 1, "desc": "Me Goos-ta Deutsch", "dyn": 0, "extendNew": 0,
+                                    "extendRev": 50, "id": did, "lrnToday": [0, 0], "mod": int(jetzt), "name": name,
+                                    "newToday": [0, 0], "revToday": [0, 0], "timeToday": [0, 0], "usn": -1})
+        return did
+
+    stapel(deck)
+    conf = {"activeDecks": [1], "addToCur": True, "collapseTime": 1200, "curDeck": 1, "curModel": str(modell_id),
+            "dueCounts": True, "estTimes": True, "newBury": True, "newSpread": 0, "nextPos": len(karten) + 1,
+            "sortBackwards": False, "sortType": "noteFld", "timeLim": 0}
+    notizen, kartenzeilen, medien = [], [], []
+    for pos, k in enumerate(karten, 1):
+        t = _gr_texte(k)
+        name = re.sub(r"[^\w.\-]", "_", f"mgd-{k['gr']['id']}-{k['hilfe']}") + ".jpg"
+        medien.append((name, _gr_bild(k, "vorn", cfg, cache_dir)))
+        felder = [esc(t["satz"]), f'<img src="{esc(name)}">', esc(t["loesung"]),
+                  esc(t["vor"]) + "<b>" + esc(t["loe"]) + "</b>" + esc(t["nach"]), esc(t["uebersetzung"]),
+                  esc(t["regel"]), esc(t["stufe"]), esc(t["thema"]), esc(t["hinweis"])]
+        nid = next(ids)
+        notizen.append((nid, guid_fuer(f"me-goosta:g:{k['gr']['id']}:{k['hilfe']}"), modell_id, int(jetzt), -1,
+                        f" grammatik {k['gr']['ziel']}-{k['gr'].get('niveau', '')} ", "\x1f".join(felder),
+                        esc(t["satz"]), feld_checksumme(esc(t["satz"])), 0, ""))
+        did = stapel(_gr_stapel(deck, aus, k, ui, quellen or {}))
+        kartenzeilen.append((next(ids), nid, did, 0, int(jetzt), -1, 0, 0, pos, 0, 0, 0, 0, 0, 0, 0, 0, ""))
+    with tempfile.TemporaryDirectory() as td:
+        db = Path(td) / "collection.anki2"
+        con = sqlite3.connect(db)
+        con.executescript(SCHEMA)
+        con.execute("INSERT INTO col VALUES(null,?,?,?,?,?,?,?,?,?,?,?,?)",
+                    (1411124400, ms, ms, 11, 0, 0, 0, json.dumps(conf), json.dumps({str(modell_id): modell}),
+                     json.dumps(decks), json.dumps({"1": STANDARD_DCONF}), "{}"))
+        con.executemany("INSERT INTO notes VALUES(?,?,?,?,?,?,?,?,?,?,?)", notizen)
+        con.executemany("INSERT INTO cards VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)", kartenzeilen)
+        con.commit()
+        con.close()
+        pfad = ziel / f"Me-Goos-ta-Deutsch_Grammatik_{aus['tag']}_Anki.apkg"
+        tmp = pfad.with_name(pfad.name + ".tmp")
+        with zipfile.ZipFile(tmp, "w", zipfile.ZIP_STORED) as z:
+            z.write(db, "collection.anki2")
+            z.writestr("media", json.dumps({str(i): n for i, (n, _) in enumerate(medien)}))
+            for i, (_, daten) in enumerate(medien):
+                z.writestr(str(i), daten)
+        tmp.replace(pfad)
+    return pfad
+
+
+LERNSEITE_GRAMMATIK_TEXTE = {
+    "de": dict(titel="Grammatikkarten", umdrehen="Tippen zum Umdrehen", gewusst="Gewusst ✓", nochmal="Nochmal ↺",
+               mischen="Mischen", neu="Von vorn", fertig="Alles gewusst – gans großartig! 🎉",
+               stand="{g} von {n} sitzen schon – weiter so!", vorlesen="Satz vorlesen", neu_frage="Lernstand zurücksetzen?",
+               tipp="Leertaste = umdrehen · → gewusst · ← nochmal", loesung="Lösung"),
+    "en": dict(titel="Grammar cards", umdrehen="Tap to flip", gewusst="Got it ✓", nochmal="Again ↺", mischen="Shuffle",
+               neu="Start over", fertig="You know them all – simply gooseome! 🎉", stand="{g} of {n} mastered – keep it up!",
+               vorlesen="Read the sentence aloud", neu_frage="Reset your progress?",
+               tipp="Space = flip · → got it · ← again", loesung="Answer"),
+    "es": dict(titel="Cartas de gramática", umdrehen="Toca para voltear", gewusst="¡La sé! ✓", nochmal="Otra vez ↺",
+               mischen="Mezclar", neu="Empezar de nuevo", fertig="¡Las sabes todas, ganso genial! 🎉",
+               stand="{g} de {n} dominadas. ¡Sigue así!", vorlesen="Leer la frase en voz alta",
+               neu_frage="¿Reiniciar tu progreso?", tipp="Espacio = voltear · → la sé · ← otra vez", loesung="Solución"),
+}
+
+LERNSEITE_GRAMMATIK = r"""<!doctype html>
+<html lang="__LANG__"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>__TITEL__</title>
+<style>
+:root { --wasser: #BFDDF2; --nacht: #1B2D4F; --nacht2: #3F5C88; --himmel: #E8F2FA; --gut: #1E8A50; --schnabel: #F6A94B; }
+* { box-sizing: border-box; } html, body { margin: 0; }
+body { font-family: "Poppins", "Segoe UI", system-ui, -apple-system, Arial, sans-serif; background: var(--himmel); color: var(--nacht);
+  min-height: 100vh; display: flex; flex-direction: column; align-items: center; padding: 12px; }
+header { width: min(720px, 100%); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; justify-content: space-between; }
+h1 { font-size: 18px; margin: 4px 0; }
+.leiste { display: flex; gap: 6px; flex-wrap: wrap; }
+button { font: inherit; border: 1px solid #C9DCEB; background: #fff; color: var(--nacht); border-radius: 10px; padding: 8px 12px; cursor: pointer; min-height: 44px; }
+button:focus-visible { outline: 3px solid var(--schnabel); outline-offset: 2px; }
+.stand { width: min(720px, 100%); margin: 8px 0; font-size: 14px; color: var(--nacht2); }
+.balken { height: 8px; background: #fff; border-radius: 4px; overflow: hidden; margin-top: 4px; }
+.balken span { display: block; height: 100%; background: var(--gut); width: 0; transition: width .3s; }
+#buehne { width: min(720px, 100%); }
+.karte { width: 100%; aspect-ratio: 88 / 63; perspective: 1400px; margin: 6px 0 12px; cursor: pointer; }
+.innen { position: relative; width: 100%; height: 100%; transition: transform .45s; transform-style: preserve-3d; }
+.karte.um .innen { transform: rotateY(180deg); }
+.seite { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden; border-radius: 18px;
+  overflow: hidden; background: #fff; box-shadow: 0 8px 28px rgba(27,45,79,.18); }
+.seite img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.hinten { transform: rotateY(180deg); }
+.text { width: min(720px, 100%); text-align: center; font-size: 15px; color: var(--nacht2); min-height: 1.4em; margin-bottom: 8px; }
+.knoepfe { display: flex; gap: 10px; width: min(720px, 100%); }
+.knoepfe button { flex: 1; font-size: 17px; padding: 14px; font-weight: 700; }
+.knoepfe .gut { background: var(--gut); border-color: var(--gut); color: #fff; }
+.tipp { font-size: 12px; color: var(--nacht2); margin-top: 10px; text-align: center; }
+.fertig { font-size: 22px; font-weight: 700; text-align: center; padding: 40px 10px; }
+@media (prefers-color-scheme: dark) { body { background: #12203A; color: #EEF4FB; }
+  button { background: #22365C; color: #EEF4FB; border-color: #3B5582; } .stand, .tipp, .text { color: #BFD3EA; } }
+@media (prefers-reduced-motion: reduce) { .innen { transition: none; } }
+</style></head><body>
+<header><h1 id="titel"></h1><div class="leiste"><button id="mischen"></button><button id="neu"></button></div></header>
+<div class="stand"><span id="standtext"></span><div class="balken"><span id="balken"></span></div></div>
+<div id="buehne"></div>
+<div class="text" id="text"></div>
+<div class="knoepfe" id="knoepfe"><button id="nochmal"></button><button id="sprechen" title=""></button><button id="gewusst" class="gut"></button></div>
+<p class="tipp" id="tipp"></p>
+<script type="application/json" id="daten">__DATEN__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("daten").textContent), T = D.texte, $ = s => document.getElementById(s);
+const SCHLUESSEL = "mgd-grammatik-" + D.deck_id;
+let stand = {}; try { stand = JSON.parse(localStorage.getItem(SCHLUESSEL) || "{}"); } catch (e) { stand = {}; }
+let reihe = [], aktuell = null;
+const kasten = id => stand[id] || 1;
+function speichern() { try { localStorage.setItem(SCHLUESSEL, JSON.stringify(stand)); } catch (e) { /* privat */ } }
+function mischen(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function neueReihe() { reihe = mischen(D.karten.filter(k => kasten(k.id) < 5)).sort((a, b) => kasten(a.id) - kasten(b.id)); }
+function text(el, t) { el.textContent = t; return el; }
+function seite(src, alt, klasse) { const s = document.createElement("div"); s.className = "seite" + (klasse ? " " + klasse : ""); const i = new Image(); i.alt = alt; i.src = src; s.append(i); return s; }
+function umgedreht() { const k = document.querySelector(".karte"); return !!(k && k.classList.contains("um")); }
+function zeigeText() { const t = $("text"); t.lang = D.ziel; t.dir = "auto"; text(t, aktuell && umgedreht() ? aktuell.loesungssatz : ""); knopfStimme(); }
+function zeige() {
+  const n = D.karten.length, g = D.karten.filter(k => kasten(k.id) >= 5).length;
+  text($("standtext"), T.stand.replace("{g}", g).replace("{n}", n)); $("balken").style.width = (n ? 100 * g / n : 0) + "%";
+  const b = $("buehne"); b.innerHTML = "";
+  if (!reihe.length) neueReihe();
+  aktuell = reihe[0] || null;
+  $("knoepfe").style.visibility = aktuell ? "visible" : "hidden";
+  if (!aktuell) { b.append(text(document.createElement("div"), T.fertig)); b.firstChild.className = "fertig"; zeigeText(); return; }
+  const k = aktuell, karte = document.createElement("div"); karte.className = "karte"; karte.title = T.umdrehen;
+  const innen = document.createElement("div"); innen.className = "innen";
+  innen.append(seite(k.vorn, k.satz, ""), seite(k.hinten, T.loesung + ": " + k.loesungssatz, "hinten"));
+  karte.append(innen); b.append(karte);
+  karte.addEventListener("click", () => { karte.classList.toggle("um"); zeigeText(); });
+  zeigeText();
+}
+function weiter(gewusst) {
+  if (!aktuell) return;
+  stand[aktuell.id] = gewusst ? Math.min(5, kasten(aktuell.id) + 1) : 1; speichern();
+  reihe.shift(); if (!gewusst) reihe.splice(Math.min(3, reihe.length), 0, aktuell);
+  zeige();
+}
+// Vorlesen: nur mit einer Stimme des Systems (offline, localService), erst nach dem Umdrehen – der ganze Satz in der Lernsprache
+function stimmeFuer(code) {
+  if (!window.speechSynthesis || !speechSynthesis.getVoices) return null;
+  const l = v => String(v.lang || "").toLowerCase().replace("_", "-"), ziel = code === "no" ? ["nb", "no", "nn"] : [code];
+  const st = speechSynthesis.getVoices().filter(v => v.localService !== false && ziel.includes(l(v).split("-")[0]));
+  return st.find(v => l(v) === (code === "es" ? "es-mx" : code + "-" + code)) || st[0] || null;
+}
+let stimme = stimmeFuer(D.ziel);
+function knopfStimme() { $("sprechen").hidden = !(stimme && aktuell && umgedreht()); }
+function sprich() {
+  if (!aktuell || !stimme || !umgedreht()) return;
+  const u = new SpeechSynthesisUtterance(aktuell.loesungssatz); u.voice = stimme; u.lang = stimme.lang; speechSynthesis.cancel(); speechSynthesis.speak(u);
+}
+if (window.speechSynthesis && speechSynthesis.addEventListener) speechSynthesis.addEventListener("voiceschanged", () => { stimme = stimmeFuer(D.ziel); knopfStimme(); });
+text($("titel"), D.titel); document.title = D.titel;
+text($("nochmal"), T.nochmal); text($("gewusst"), T.gewusst); text($("sprechen"), "🔊"); $("sprechen").title = T.vorlesen;
+$("sprechen").setAttribute("aria-label", T.vorlesen); $("sprechen").hidden = true; $("sprechen").onclick = sprich;
+text($("mischen"), T.mischen); text($("neu"), T.neu); text($("tipp"), T.tipp);
+$("gewusst").onclick = () => weiter(true); $("nochmal").onclick = () => weiter(false);
+$("mischen").onclick = () => { neueReihe(); zeige(); };
+$("neu").onclick = () => { if (confirm(T.neu_frage)) { stand = {}; speichern(); neueReihe(); zeige(); } };
+document.addEventListener("keydown", e => {
+  if (e.key === " ") { e.preventDefault(); const k = document.querySelector(".karte"); if (k) { k.classList.toggle("um"); zeigeText(); } }
+  if (e.key === "ArrowRight") weiter(true); if (e.key === "ArrowLeft") weiter(false);
+});
+neueReihe(); zeige();
+</script></body></html>
+"""
+
+
+def schreibe_lernseite_grammatik(karten, ziel: Path, deck: str, sprache: str, aus: dict, cfg, cache_dir) -> Path:
+    """Lernseite der Grammatikkarten: beide Seiten als gezeichnete Bilder (data:), Lösungssatz als Text (🔊 offline)."""
+    texte = dict(LERNSEITE_GRAMMATIK_TEXTE.get(sprache, LERNSEITE_GRAMMATIK_TEXTE["en"]))
+    daten = dict(titel=f"{deck} · {texte['titel']}", deck_id=stabile_id("deck:" + deck), texte=texte, karten=[],
+                 ziel=aus["ziel"], hilfe=aus["hilfe"])
+    for k in karten:
+        t = _gr_texte(k)
+        daten["karten"].append(dict(id=hashlib.sha1(f"{k['gr']['id']}|{k['hilfe']}".encode()).hexdigest()[:10],
+                                    satz=t["satz"], loesungssatz=t["loesungssatz"],
+                                    vorn="data:image/jpeg;base64," + base64.b64encode(_gr_bild(k, "vorn", cfg, cache_dir, 720, 80)).decode(),
+                                    hinten="data:image/jpeg;base64," + base64.b64encode(_gr_bild(k, "hinten", cfg, cache_dir, 720, 80)).decode()))
+    roh = json.dumps(daten, ensure_ascii=False).replace("<", "\\u003c").replace(">", "\\u003e").replace("&", "\\u0026")
+    seite = (LERNSEITE_GRAMMATIK.replace("__LANG__", sprache if sprache in LERNSEITE_GRAMMATIK_TEXTE else "en")
+             .replace("__TITEL__", esc(daten["titel"])).replace("__DATEN__", roh))
+    pfad = ziel / f"Me-Goos-ta-Deutsch_Grammatik_{aus['tag']}_Lernseite.html"
+    tmp = pfad.with_name(pfad.name + ".tmp")
+    tmp.write_text(seite, encoding="utf-8")
+    tmp.replace(pfad)
+    return pfad
+
+
+def schreibe_bildschirm_pdf_grammatik(karten, ziel: Path, cfg, gl, aus: dict) -> Path:
+    from reportlab.lib.units import mm
+    pfad = ziel / f"Me-Goos-ta-Deutsch_Grammatik_{aus['tag']}_Bildschirm_{cfg.kuerzel}.pdf"
+    tmp = pfad.with_name(pfad.name + ".tmp")
+    w, h = cfg.b * mm, cfg.h * mm
+    c = gl.neues_pdf(tmp, (w, h), f"{gl.PRODUKT} – Grammatik – Bildschirm", None)
+    for k in karten:
+        for art in ("vorn", "hinten"):
+            gl.zeichne_seite(c, 0, 0, w, h, k, cfg, art)
+            c.showPage()
+    c.save()
+    tmp.replace(pfad)
+    return pfad
+
+
+def schreibe_tabellen_grammatik(karten, ziel: Path, deck: str, aus: dict, cfg, cache_dir) -> Path:
+    ordner = ziel / f"tabellen_grammatik_{aus['tag']}"
+    (ordner / "bilder").mkdir(parents=True, exist_ok=True)
+    zeilen_anki, zeilen_mochi, zeilen_text = [], [], []
+    for k in karten:
+        t = _gr_texte(k)
+        name = re.sub(r"[^\w.\-]", "_", f"mgd-{k['gr']['id']}-{k['hilfe']}") + ".jpg"
+        (ordner / "bilder" / name).write_bytes(_gr_bild(k, "vorn", cfg, cache_dir))
+        rueck = " · ".join(x for x in (t["loesungssatz"], t["uebersetzung"], t["regel"]) if x)
+        rueck_html = "<br>".join([esc(t["vor"]) + "<b>" + esc(t["loe"]) + "</b>" + esc(t["nach"]),
+                                  f"<i>{esc(t['uebersetzung'])}</i>"] + ([esc(t["regel"])] if t["regel"] else []))
+        zeilen_anki.append([f'<img src="{esc(name)}">', rueck_html])
+        zeilen_mochi.append([f"![]({name})", _sicher(rueck)])
+        zeilen_text.append([_sicher(t["satz"]), _sicher(rueck)])
+    _tsv(ordner / "anki_import.txt", zeilen_anki, f"#separator:tab\n#html:true\n#notetype:Basic\n#deck:{deck}\n")
+    _tsv(ordner / "mochi_import.csv", zeilen_mochi, trenner=",")
+    _tsv(ordner / "karten_text.tsv", zeilen_text)
+    (ordner / "LIES_MICH.txt").write_text(
+        "anki_import.txt  – Anki: Bilder aus „bilder“ in den Ordner collection.media kopieren, dann Datei → Importieren\n"
+        "mochi_import.csv – Mochi: als CSV importieren, dabei die CSV und alle Bilder aus „bilder“ gemeinsam wählen\n"
+        "karten_text.tsv  – Quizlet, Brainscape, Knowt …: Satz mit Lücke (___) und Lösung (Trenner Tab, eine Karte je Zeile)\n",
+        encoding="utf-8")
+    return ordner
+
+
+def erzeuge_grammatik(karten, cfg, ausgabe: Path, auswahl: str, deck: str, sprache: str, gl, aus: dict, melde=print):
+    """Digitale Grammatikkarten nach ausgabe/digital/ (Formate wie erzeuge). → [(Format, Pfad, Anzahl)]"""
+    ziel = ausgabe / ORDNER
+    ziel.mkdir(parents=True, exist_ok=True)
+    ui = sprache if sprache in ("de", "en", "es") else "en"
+    deck = " ".join(str(deck or "Me Goos-ta Deutsch").split())[:80] or "Me Goos-ta Deutsch"
+    deck = f"{deck} – {GR_WORT[ui]} {aus['ziel'].upper()} › {aus['hilfe'].upper()}"
+    cache_dir = ausgabe / ".cache"
+    quellen = aus.get("quellen") or {}
+    erzeugt = []
+    for fmt in AUSWAHL.get(auswahl, AUSWAHL["empfohlen"]):
+        if fmt == "apkg":
+            p = schreibe_apkg_grammatik(karten, ziel, deck, aus, cfg, cache_dir, ui, quellen)
+        elif fmt == "html":
+            p = schreibe_lernseite_grammatik(karten, ziel, deck, sprache, aus, cfg, cache_dir)
+        elif fmt == "pdf":
+            p = schreibe_bildschirm_pdf_grammatik(karten, ziel, cfg, gl, aus)
+        else:
+            p = schreibe_tabellen_grammatik(karten, ziel, deck, aus, cfg, cache_dir)
+        erzeugt.append((fmt, p, len(karten)))
+    return erzeugt
+
+
 # --------------------------------------------------------------------------- Einstieg für den Generator
 def erzeuge(karten, cfg, ausgabe: Path, auswahl: str, deck: str, sprache: str, gl, melde=print, projekt=None):
     """Schreibt die gewählten Formate nach ausgabe/digital/. Gibt die Liste der Zeilen für „Erzeugt“ zurück.

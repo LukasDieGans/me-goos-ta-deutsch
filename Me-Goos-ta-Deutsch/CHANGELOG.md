@@ -37,6 +37,12 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   translation suggestion for the whole sentence, goose picture, live preview of front and back, checklist) and learn them:
   “What goes in the gap?” – the learning overview now shows Vocabulary and Grammar side by side, with its own setting
   “New grammar cards per day”. User guides (DE/EN/ES) have a new section “Learning grammar (tool)”.
+- Print and take along your grammar cards: in “Create” choose “Which cards?” → “🧩 Grammar cards”, then the direction, a level
+  (or all, only your own, the examples) and the helper language – everything for print (print-shop PDF, home print A4/Letter,
+  proof sheet, single images) and the digital formats work just like for vocabulary cards: an Anki package with its own note
+  type “Me Goos-ta Deutsch – Grammatik” (one sub-deck per pack), a study page that runs offline, a screen PDF and tables for other
+  apps. File names start with `…_Grammatik_…`, so your vocabulary files stay untouched. Command line: `--grammatik de-b1`
+  (`--hilfe en`). In the phone app, grammar works too – packs come from the same website as the app itself.
 
 ## [2.6] – 2026-11-18
 

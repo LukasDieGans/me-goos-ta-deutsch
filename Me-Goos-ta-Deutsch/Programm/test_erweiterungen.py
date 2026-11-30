@@ -8855,12 +8855,36 @@ ok("Satz-Übersetzung (🌐 im Editor): nur Satz-Dienste (MyMemory, kein Wörter
    r_s["vorschlag"] == "Tengo hambre." and r_s["dienst"] == "mymemory" and q0 == "Ich habe Hunger." and len(q1) <= 160
    and all("mymemory" in u for u in urls) and ue.MAX_SATZ == 160 and ue.MAX_VORSCHLAG == 60 and "zustimmung" in str(zust),
    (q0, len(q1), zust), E7)
+# --- E68: Grammatikkarten drucken über verarbeite (Lauf „generator“ mit grammatik/hilfe) ---
+E8 = []
+_, bf = direkt("/api/befehl", abfrage="nur=alles&grammatik=de-b1&hilfe=es", methode="GET")
+s8, st8 = direkt("/api/lauf", {"art": "generator", "nur": "pruefbogen", "grammatik": "de-b1"})
+fertig8 = warte_lauf(st8)
+aus8 = ui.pfade()[2]
+pb8 = aus8 / "Me-Goos-ta-Deutsch_Grammatik_de-b1_Pruefbogen.pdf"
+erg8 = ui.ergebnisse()
+erg8 = erg8.get("dateien", []) if isinstance(erg8, dict) else erg8
+titel8 = next((d["titel"] for d in erg8 if d.get("name") == pb8.name), "")
+sl, rl = direkt("/api/lauf", {"art": "generator", "nur": "alles", "grammatik": "de-c1"})
+sv, rv = direkt("/api/lauf", {"art": "generator", "nur": "vorlagen", "grammatik": "de-b1"})
+ok("Druckauftrag mit Grammatikkarten: Befehl zeigt --grammatik/--hilfe, Lauf erzeugt …_Grammatik_de-b1_Pruefbogen.pdf, Ergebnisliste "
+   "kennzeichnet „🧩 Grammatik DE B1“; leere Auswahl → 409 gr_druck_leer, Vorlagen mit Grammatik → 400; Einstellungen merken die "
+   "Auswahl nicht",
+   "--grammatik=de-b1" in bf.get("befehl", "") and "--hilfe=es" in bf.get("befehl", "") and s8 == 200
+   and fertig8.get("code") == 0 and pb8.is_file() and titel8.startswith("🧩") and "DE B1" in titel8
+   and sl == 409 and rl.get("code") == "gr_druck_leer" and sv == 400
+   and "grammatik" not in ui.lade_einstellungen() and "hilfe" not in ui.lade_einstellungen(),
+   (bf.get("befehl"), s8, fertig8.get("code"), titel8, sl, rl.get("code"), sv, (fertig8.get("zeilen") or [])[-3:]), E8)
 direkt("/api/tool", {"id": "lernen", "aktion": "deinstallieren"})
 direkt("/api/tool", {"id": "grammatik", "aktion": "deinstallieren"})
+so, ro = direkt("/api/lauf", {"art": "generator", "nur": "alles", "grammatik": "de-b1"})
+ok("Ohne Tool „Grammatik lernen“: Druckauftrag mit Grammatikkarten → 409 tool_fehlt (die Seite fragt nach dem Tool)",
+   so == 409 and ro.get("code") == "tool_fehlt" and ro.get("tool") == "grammatik", (so, ro), E8)
 shutil.rmtree(ordner, ignore_errors=True)
 srv.shutdown()
 print("#e66 " + json.dumps(E))
 print("#e67 " + json.dumps(E7))
+print("#e68 " + json.dumps(E8))
 '''
 
 
@@ -8878,6 +8902,8 @@ def _e66_prozess(p, tmp):
         r = subprocess.run([sys.executable, "-c", E66_PROZESS, str(p), str(web)], cwd=p, env=env,
                            capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
         m6, m7 = re.search(r"^#e66 (.*)$", r.stdout, re.M), re.search(r"^#e67 (.*)$", r.stdout, re.M)
+        m8 = re.search(r"^#e68 (.*)$", r.stdout, re.M)
+        _e66_prozess.e68 = json.loads(m8.group(1)) if m8 else None
         _e66_prozess.erg = (json.loads(m6.group(1)), json.loads(m7.group(1))) if m6 and m7 else (None, (r.stdout + r.stderr)[-3000:])
     return _e66_prozess.erg
 
@@ -9030,6 +9056,166 @@ def test_grammatik_oberflaeche(p, tmp):
                                      and "b1_grammatik)," in bt.read_text(encoding="utf-8"))))
 
 
+def _e68_pdf(pfad):
+    """(Seitenzahl, Seitengröße der 1. Seite in pt, Titel) eines PDFs."""
+    import pypdfium2 as pdfium
+    pdf = pdfium.PdfDocument(str(pfad))
+    try:
+        return len(pdf), tuple(round(x) for x in pdf[0].get_size()), pdf.get_metadata_dict().get("Title", "")
+    finally:
+        pdf.close()
+
+
+def test_grammatik_druck(p, tmp):
+    """E68 (G07, Auftrag 29.11.2026): Grammatikkarten drucken und exportieren – Generator --grammatik/--hilfe (Druckerei-PDF,
+    Heimdruck A4/Letter, Prüfbogen, Einzelbilder, hochkant), Dateinamen …_Grammatik_<ziel>-<teil>[_<hilfe>]…, Vokabel-Namen
+    unverändert; Leinwand = Druck; Anki (Notiztyp, Felder, Medien, Stapel je Paket), Lernseite ohne Netz, Bildschirm-PDF, Tabellen;
+    LERNSEITE unverändert (E61); Oberfläche (Kachel, Auswahl, Texte); Handy-App-Positivliste; über verarbeite (im E66-Prozess)."""
+    print("\n[E68] Grammatikkarten: Druck, Exporte, Handy-App")
+    import hashlib
+    import sqlite3
+    import gans_lernkarten as gl
+    import grammatik as g
+    import grammatik_bild as gb
+    import leinwand
+    import lernkarten_digital as ld
+    from PIL import ImageChops, ImageStat
+    from reportlab.lib.units import mm
+    e66 = getattr(_e66_prozess, "e68", None)
+    if e66 is None:
+        pruefe("E68-Teil im E66-Prozess lief durch", False, "keine #e68-Zeile")
+    else:
+        for name, gut_, detail in e66:
+            pruefe(name, gut_, detail)
+    o = Path(tmp) / "e68"
+    o.mkdir()
+    csv = o / "karten.csv"                                    # Projekt ohne grammatik/: nur die 12 eingebauten Beispiele
+    aus = o / "aus"
+    env = dict(os.environ, PYTHONIOENCODING="utf-8", MGD_SPRACHE="de")
+
+    def gen(*args):
+        return subprocess.run([sys.executable, str(HIER / "gans_lernkarten.py"), "--csv", str(csv), "--ausgabe", str(aus),
+                               "--vorlagen-ordner", str(o / "vorl"), *args], capture_output=True, text=True, encoding="utf-8",
+                              errors="replace", env=env, timeout=600)
+    r1 = gen("--grammatik", "alle", "--nur", "alles")
+    n = len(g.beispiele()["karten"])
+    dr, bo, pb = (aus / f"Me-Goos-ta-Deutsch_Grammatik_de-alle_{x}" for x in ("Druckerei_88x63.pdf", "Heimdruck_A4_88x63.pdf",
+                                                                             "Pruefbogen.pdf"))
+    einzel = sorted(x.name for x in (aus / "einzelbilder_grammatik_de-alle").glob("*.png")) if (aus / "einzelbilder_grammatik_de-alle").is_dir() else []
+    i_dr, i_bo, i_pb = (_e68_pdf(x) if x.is_file() else (0, (0, 0), "") for x in (dr, bo, pb))
+    pruefe("Generator --grammatik alle: Druckerei-PDF (2 Seiten je Karte, Endformat + Beschnitt), Heimdruck A4 (je Bogen vorn + hinten), "
+           "Prüfbogen (Titel „Prüfbogen Grammatik DE › ES“), Einzelbilder 01_vorn.png …; keine Vokabel-Dateien, kein bericht.json",
+           r1.returncode == 0 and i_dr[0] == 2 * n and i_dr[1] == (round((88 + 6) * mm), round((63 + 6) * mm))
+           and i_bo[0] == 2 * -(-n // 8) and i_bo[1] == (595, 842) and i_pb[0] >= 1 and "Grammatik DE › ES" in i_pb[2]
+           and len(einzel) == 2 * n and einzel[:2] == ["01_hinten.png", "01_vorn.png"]
+           and not (aus / "bericht.json").exists() and not list(aus.glob("Me-Goos-ta-Deutsch_Druckerei_*")),
+           (r1.returncode, i_dr, i_bo, i_pb, len(einzel), r1.stdout[-400:] + r1.stderr[-400:]))
+    r2 = gen("--grammatik", "a2", "--hilfe", "en", "--nur", "bogen", "--papier", "letter")
+    r3 = gen("--grammatik", "de-a1", "--nur", "druckerei", "--hochkant", "--ohne-png", "--karten", "1-2")
+    r4 = gen("--grammatik", "es-a1", "--nur", "pruefbogen")
+    r5 = gen("--grammatik", "xx", "--nur", "pruefbogen")
+    let = aus / "Me-Goos-ta-Deutsch_Grammatik_de-a2_en_Heimdruck_Letter_88x63.pdf"
+    hk = aus / "Me-Goos-ta-Deutsch_Grammatik_de-a1_Druckerei_88x63_hochkant.pdf"
+    a2 = sum(1 for k in g.beispiele()["karten"] if k["niveau"] == "a2" and "en" in k["uebersetzung"])
+    i_let, i_hk = (_e68_pdf(x) if x.is_file() else (0, (0, 0), "") for x in (let, hk))
+    cfg = gl.Konfig()
+    pruefe("Auswahl und Namen: Stufe + Hilfssprache en → …_de-a2_en_Heimdruck_Letter…, Paket-ID de-a1 hochkant mit --karten 1-2 "
+           "(4 Seiten, Hochformat), Lernsprache ohne Karten → freundlicher Abbruch, unbekannte Auswahl → Parserfehler; Vokabel-Namen "
+           "unverändert",
+           r2.returncode == 0 and a2 > 0 and i_let[0] == 2 * -(-a2 // 8) and i_let[1] == (612, 792)
+           and r3.returncode == 0 and i_hk[0] == 4 and i_hk[1][0] < i_hk[1][1]
+           and r4.returncode == 1 and "es-a1" in r4.stdout and r5.returncode == 2
+           and gl.ausgabe_namen(cfg) == dict(druckerei="Me-Goos-ta-Deutsch_Druckerei_88x63.pdf",
+                                             bogen="Me-Goos-ta-Deutsch_Heimdruck_A4_88x63.pdf",
+                                             pruefbogen="Me-Goos-ta-Deutsch_Pruefbogen.pdf", einzelbilder="einzelbilder")
+           and g.druck_auswahl(o, "b1", "de", "fr")["tag"] == "fr-b1" and g.druck_auswahl(o, "b1", None, "fr")["tag"] == "de-b1_fr",
+           (r2.returncode, a2, i_let, r3.returncode, i_hk, r4.returncode, r4.stdout[-200:], r5.returncode))
+    gl.registriere_schriften()
+    b = g.beispiele()
+    th = {x["id"]: x for x in b["themen"]}
+    w, h = cfg.b * mm, cfg.h * mm
+    abw = []
+    for k in b["karten"][:4]:
+        for seite in ("vorn", "hinten"):
+            a = gb.bild(k, th[k["thema"]], "es", seite, 600, cfg)
+            lw = leinwand.Leinwand(w, h, 600 * 72 / w)
+            gl.farbe(lw, "#FFFFFF")
+            lw.rect(0, 0, w, h, stroke=0, fill=1)
+            (gb.zeichne_vorderseite if seite == "vorn" else gb.zeichne_rueckseite)(lw, 0, 0, w, h, k, th[k["thema"]], "es", cfg)
+            c = lw.bild_fertig().convert("RGB").resize(a.size)
+            abw.append(max(ImageStat.Stat(ImageChops.difference(a.convert("RGB"), c)).mean))
+    pruefe("Leinwand = Druck: Grammatikkarten auf der Pillow-Leinwand (Handy-App) weichen von der PDF-Zeichnung im Mittel < 8 von "
+           "255 ab", max(abw) < 8, [round(x, 2) for x in abw])
+    r6 = gen("--grammatik", "alle", "--nur", "digital", "--digital", "alle", "--deck", "E68")
+    dig = aus / "digital"
+    apkg = dig / "Me-Goos-ta-Deutsch_Grammatik_de-alle_Anki.apkg"
+    modell, felder, notizen, medien, stapel, tags = {}, [], 0, 0, [], set()
+    if apkg.is_file():
+        with zipfile.ZipFile(apkg) as z:
+            medien = len(json.loads(z.read("media")))
+            db = o / "e68.anki2"
+            db.write_bytes(z.read("collection.anki2"))
+        con = sqlite3.connect(db)
+        modelle = json.loads(con.execute("SELECT models FROM col").fetchone()[0])
+        modell = next(iter(modelle.values()))
+        felder = [f["name"] for f in modell["flds"]]
+        stapel = sorted(d["name"] for d in json.loads(con.execute("SELECT decks FROM col").fetchone()[0]).values())
+        notizen = con.execute("SELECT count(*) FROM notes").fetchone()[0]
+        tags = {x[0].strip() for x in con.execute("SELECT tags FROM notes")}
+        con.close()
+    pruefe("Anki-Paket: Notiztyp „Me Goos-ta Deutsch – Grammatik“ (Bild vorn, Satz mit Lücke, Lösung, Lösungssatz, Übersetzung, Regel, "
+           "Stufe …), je Karte eine Notiz + gezeichnete Vorderseite, Unterstapel je Paket (hier „Beispiele“), Schlagwort grammatik",
+           r6.returncode == 0 and modell.get("name") == ld.GR_MODELLNAME and felder == ld.GR_FELDER
+           and "{{Bild}}" in modell["tmpls"][0]["qfmt"] and "{{Lösungssatz}}" in modell["tmpls"][0]["afmt"]
+           and notizen == n and medien == n and "E68 – Grammatik DE › ES::Beispiele" in stapel
+           and all(x.startswith("grammatik de-") for x in tags),
+           (r6.returncode, modell.get("name"), felder, notizen, medien, stapel, r6.stdout[-300:] + r6.stderr[-300:]))
+    seite = (dig / "Me-Goos-ta-Deutsch_Grammatik_de-alle_Lernseite.html")
+    s = seite.read_text(encoding="utf-8") if seite.is_file() else ""
+    m = re.search(r'<script type="application/json" id="daten">(.*?)</script>', s, re.S)
+    daten = json.loads(m.group(1)) if m else {}
+    skripte = re.findall(r"<script(?![^>]*application/json)[^>]*>(.*?)</script>", s, re.S)
+    pruefe("Lernseite Grammatik: eigene Vorlage (CSP default-src 'none', nur data:-Bilder), startet ohne Netz (kein http, fetch, XHR, "
+           "Import), beide Seiten als Bild + Lösungssatz; LERNSEITE der Vokabeln unverändert (E61)",
+           "default-src 'none'; img-src data:" in s and not re.search(r"""(src|href)=["']https?:""", s)
+           and not any(w in "".join(skripte) for w in ("fetch(", "XMLHttpRequest", "import(", "http://", "https://"))
+           and len(daten.get("karten", [])) == n and all(k["vorn"].startswith("data:image/jpeg;base64,")
+                                                         and k["hinten"].startswith("data:image/jpeg;base64,") for k in daten["karten"])
+           and daten.get("ziel") == "de" and "___" in daten["karten"][0]["satz"]
+           and ld.LERNSEITE_GRAMMATIK != ld.LERNSEITE
+           and hashlib.sha256(ld.LERNSEITE.encode("utf-8")).hexdigest() == "82512e35c7f92d78fc2110c14b2ddb7a3f1ecc47b42350d151d2101c1194850a",
+           (len(s), len(daten.get("karten", []))))
+    bs = dig / "Me-Goos-ta-Deutsch_Grammatik_de-alle_Bildschirm_88x63.pdf"
+    tab = dig / "tabellen_grammatik_de-alle"
+    zeilen = (tab / "karten_text.tsv").read_text(encoding="utf-8").splitlines() if (tab / "karten_text.tsv").is_file() else []
+    pruefe("Bildschirm-PDF (vorn + hinten je Karte, Endformat) und Tabellen (Satz mit ___, Lösung · Übersetzung · Regel; Bilder) für "
+           "Grammatikkarten",
+           bs.is_file() and _e68_pdf(bs)[0] == 2 * n and _e68_pdf(bs)[1] == (round(88 * mm), round(63 * mm)) and len(zeilen) == n
+           and all("___" in z.split("\t")[0] for z in zeilen) and len(list((tab / "bilder").glob("*.jpg"))) == n,
+           (bs.is_file(), len(zeilen)))
+    ui = (HIER / "ui" / "index.html").read_text(encoding="utf-8")
+    gu = (HIER / "gans_ui.py").read_text(encoding="utf-8")
+    akt = {a.dest: a for a in gl.baue_parser()._actions}
+    werk = HIER.parent.parent / "werkstatt" / "bau_webapp.py"
+    app_ok, app_info = True, "ohne Quellbaum"
+    if werk.is_file():
+        sys.path.insert(0, str(werk.parent))
+        import bau_webapp
+        _, namen = bau_webapp.programm_zip()
+        noetig = {"grammatik.py", "grammatik_bild.py", "gans_figur.py", "beispiel-grammatik.json", "lernkarten_digital.py",
+                  "leinwand.py", "signatur.py"}
+        app_ok, app_info = noetig <= set(namen), sorted(noetig - set(namen))
+    quelle_ld = (HIER / "lernkarten_digital.py").read_text(encoding="utf-8")
+    pruefe("Oberfläche: Kachel „Kartenart“ (Vokabel-/Grammatikkarten) in Schritt 1, Auswahl Richtung/Stufe/Hilfssprache in Schritt 3, "
+           "ohne Tool Rückfrage; Schalter --grammatik/--hilfe intern; Handy-App-Positivliste enthält alle Grammatik-Module, "
+           "Exporte ohne Threads/Unterprozesse",
+           'id="kartenart"' in ui and "function grDruckWahl()" in ui and 'brauchtTool("grammatik", () => { ladeGrammatik(); setze(); })' in ui
+           and 'err.daten.tool === "grammatik"' in ui and all(f"gr_ez_{x}:" in ui for x in ("art", "grammatik", "auswahl", "hilfe"))
+           and akt["grammatik"].ui_intern and akt["hilfe"].ui_intern and "gr_druck_leer" in gu and '"grammatik", "hilfe"}' in gu
+           and app_ok and "threading" not in quelle_ld and "subprocess" not in quelle_ld,
+           app_info)
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -9113,6 +9299,7 @@ def main():
         test_grammatik(p, Path(tmp))
         test_grammatik_pakete(p, Path(tmp))
         test_grammatik_oberflaeche(p, Path(tmp))
+        test_grammatik_druck(p, Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

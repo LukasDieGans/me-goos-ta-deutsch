@@ -521,6 +521,8 @@ Con la herramienta **«🧩 Aprender gramática»** practicas gramática con **c
 
 **Privacidad:** Solo se conecta a internet cuando haces clic: una consulta a GitHub Pages, sin datos sobre ti ni tus cartas. Cada paquete está firmado (clave de Me Goos-ta Deutsch) y se revisa con suma de verificación. Desinstalar borra solo los paquetes descargados; tus cartas de gramática propias se quedan.
 
+**Imprimir y llevar contigo:** En **Crear**, en **«¿Qué cartas?»**, elige el mosaico **«🧩 Cartas de gramática»**. En el paso 3 eliges la dirección, la selección (**Todas**, un nivel **A1–C1**, **Solo las mías** o **Ejemplos**) y, si aprendes alemán con varios idiomas de cartas, el **idioma de ayuda**. Después todo funciona igual que con las cartas de vocabulario: Todo para imprimir, PDF para imprenta, impresión en casa (A4 o Carta), hoja de control y tarjetas digitales. Los archivos se llaman `…_Grammatik_de-b1_…`; tus archivos de vocabulario no cambian.
+
 ## Estudiar en digital
 
 ¿Ganas de estudiar en cualquier lugar? Elige **«Tarjetas digitales»** en Generar; el resultado queda en `ausgabe/digital/`:
@@ -533,6 +535,8 @@ Con la herramienta **«🧩 Aprender gramática»** practicas gramática con **c
 | Tablas (CSV) | para Quizlet, Brainscape, Mochi y más; elige «Tablas para otras apps» en los ajustes finos |
 
 En «Revisar e imprimir» obtienes cada archivo con «Descargar», por ejemplo para mandarlo a tu celular. Aún más práctico en el celular: la app (ver «Como app en el celular»), para estudiar tus cartas incluso sin conexión.
+
+**Cartas de gramática en digital:** Con **«🧩 Cartas de gramática»** (ver «Aprender gramática (herramienta)») obtienes un paquete de Anki propio (tipo de nota «Me Goos-ta Deutsch – Grammatik», un submazo por paquete), una página de estudio propia con la frase con hueco al frente y la solución atrás, un PDF de pantalla y tablas; nombres de archivo con `…_Grammatik_…`.
 
 ## Importar y exportar cartas e ideas
 

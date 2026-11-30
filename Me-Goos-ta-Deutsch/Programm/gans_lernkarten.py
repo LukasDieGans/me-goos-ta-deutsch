@@ -1704,6 +1704,19 @@ def rotationen(cfg):
     return v, (r + 180) % 360 if cfg.rs_drehen else r
 
 
+def zeichne_seite(c, x, y, w, h, k, cfg, art):
+    """Eine Kartenseite (art „vorn“/„hinten“) – Vokabelkarte wie immer, Grammatikkarte (k["gr"], seit G07) über
+    grammatik_bild mit Thema und Hilfssprache."""
+    if k.get("gr") is not None:
+        import grammatik_bild as gb
+        zeichne = gb.zeichne_vorderseite if art == "vorn" else gb.zeichne_rueckseite
+        zeichne(c, x, y, w, h, k["gr"], k["thema"], k["hilfe"], cfg)
+    elif art == "vorn":
+        zeichne_vorderseite(c, x, y, w, h, k["front_jpg"], cfg)
+    else:
+        zeichne_rueckseite(c, x, y, w, h, k, cfg)
+
+
 def baue_druckerei(cfg, karten, pfad, vorlage=False):
     cw, ch, bl = cfg.b * mm, cfg.h * mm, cfg.beschnitt * mm
     W, H = cw + 2 * bl, ch + 2 * bl
@@ -1716,10 +1729,8 @@ def baue_druckerei(cfg, karten, pfad, vorlage=False):
             drehe(c, rot, W, H)
             if vorlage:
                 zeichne_vorlage_karte(c, bl, bl, cw, ch, cfg, art)
-            elif art == "vorn":
-                zeichne_vorderseite(c, bl, bl, cw, ch, k["front_jpg"], cfg)
             else:
-                zeichne_rueckseite(c, bl, bl, cw, ch, k, cfg)
+                zeichne_seite(c, bl, bl, cw, ch, k, cfg, art)
             c.restoreState()
             trim = (bl, bl, bl + ch, bl + cw) if rot in (90, 270) else (bl, bl, bl + cw, bl + ch)
             c.setTrimBox(trim)                              # Endformat
@@ -1763,14 +1774,14 @@ def baue_bogen(cfg, karten, pfad, vorlage=False):
                 if vorlage:
                     zeichne_vorlage_karte(c, x, y, cw, ch, cfg, art, nummer=idx + 1, mit_beschnitt=False)
                 elif art == "vorn":
-                    zeichne_vorderseite(c, x, y, cw, ch, karten[idx]["front_jpg"], cfg)
+                    zeichne_seite(c, x, y, cw, ch, karten[idx], cfg, art)
                 else:
                     c.saveState()
                     if cfg.rs_drehen:
                         c.translate(x + cw / 2, y + ch / 2)
                         c.rotate(180)
                         c.translate(-(x + cw / 2), -(y + ch / 2))
-                    zeichne_rueckseite(c, x, y, cw, ch, karten[idx], cfg)
+                    zeichne_seite(c, x, y, cw, ch, karten[idx], cfg, art)
                     c.restoreState()
             schnittmarken(c, x0, y0, sp, ze, cw, ch, gap)
             hinweis = (f"{PRODUKT} · Bogen {bogen + 1}/{boegen} · {'VORDERSEITEN' if art == 'vorn' else 'RÜCKSEITEN'} · "
@@ -1793,13 +1804,18 @@ def baue_pruefbogen(cfg, karten, pfad):
     code = cfg.sprache or "es"
     s_ = satz(code)
     titel = f"{PRODUKT} – Prüfbogen" + (f" ({zs_name('de', code)})" if code != "es" else "")
+    gr = karten[0].get("gr") is not None if karten else False
+    if gr:                                                 # Grammatikkarten (seit G07): Lernsprache › Hilfssprache
+        titel = f"{PRODUKT} – Prüfbogen Grammatik {karten[0]['gr']['ziel'].upper()} › {karten[0]['hilfe'].upper()}"
     c = neues_pdf(pfad, (pb * mm, ph * mm), titel, code)
     for s in range(seiten):
         oben = ph * mm - rand
         beschrifte(c, titel, rand, oben - 6 * mm, 15, PAL["text"], F_BOLD)
-        beschrifte(c, f"{len(karten)} Karten · Format {zahl(cfg.b)} × {zahl(cfg.h)} mm · Bildqualität „{cfg.qualitaet}“ · "
+        beschrifte(c, f"{len(karten)} Karten · Format {zahl(cfg.b)} × {zahl(cfg.h)} mm · " +
+                      ("" if gr else f"Bildqualität „{cfg.qualitaet}“ · ") +
                       f"Seite {s + 1}/{seiten} · {time.strftime('%d.%m.%Y')}", rand, oben - 12 * mm, 7.5)
-        beschrifte(c, "Bitte prüfen: Übersetzung richtig? Bild scharf genug? Erst dann drucken.",
+        beschrifte(c, "Bitte prüfen: Lösung, Übersetzung und Regel richtig? Erst dann drucken." if gr else
+                   "Bitte prüfen: Übersetzung richtig? Bild scharf genug? Erst dann drucken.",
                    rand, oben - 17 * mm, 7.5, PAL["text2"])
         for pos, k in enumerate(karten[s * pro_seite:(s + 1) * pro_seite]):
             y = oben - kopf - (pos + 1) * zeile_h + 3 * mm
@@ -1811,41 +1827,26 @@ def baue_pruefbogen(cfg, karten, pfad):
                 farbe(c, "#D5DBE3", stroke=True)
                 c.setLineWidth(0.6 / skala)
                 c.rect(0, 0, cfg.b * mm, cfg.h * mm, stroke=1, fill=0)
-                if art == "vorn":
-                    zeichne_vorderseite(c, 0, 0, cfg.b * mm, cfg.h * mm, k["front_jpg"], cfg)
-                else:
-                    zeichne_rueckseite(c, 0, 0, cfg.b * mm, cfg.h * mm, k, cfg)
+                zeichne_seite(c, 0, 0, cfg.b * mm, cfg.h * mm, k, cfg, art)
                 c.restoreState()
             tx = rand + 2 * kw + 10 * mm
             ty = y + kh - 4 * mm
-            info = k["bild_info"]
             beschrifte(c, f"Karte {k['nr']}", tx, ty, 10, PAL["text"], F_BOLD)
-            zeilen = [(f"DE: {k['de'] or '–'}", PAL["text"]),
-                      ((f"{code.upper()}: ", k["es"]), PAL["text"]),
-                      (k["bild"], PAL["grau"]),
-                      (f"Bildinhalt {info['inhalt'][0]} × {info['inhalt'][1]} px · vergrößert ×{zahl(info['faktor'])}", PAL["grau"]),
-                      (f"{info['ppi']} ppi im Druck: {info['bewertung']}",
-                       PAL["rot"] if info["ppi"] < 120 else PAL["gruen"] if info["ppi"] >= 180 else PAL["text2"]),
-                      (info["methode"], PAL["grau"])]
-            if k.get("text_warnung"):
-                zeilen.append(("! " + k["text_warnung"], PAL["rot"]))
-            if k.get("uebersetzung") == "auto":
-                zeilen.append((f"! {code.upper()} wurde automatisch übersetzt – bitte prüfen", PAL["rot"]))
-            elif k.get("uebersetzung") == "geprueft":
-                zeilen.append(("Übersetzung von Hand geprüft", PAL["gruen"]))
+            zeilen = pruef_zeilen_grammatik(k) if gr else pruef_zeilen(k, code)
             for i, (t, col) in enumerate(zeilen):
                 breite = pb * mm - rand - tx
                 g = 7
-                if isinstance(t, tuple):                      # Wort der Rückseite in der Schrift seiner Sprache
-                    vor, wort = t
-                    while _breite(vor, F_MED, g) + s_.breite(wort, s_.normal, g) > breite and g > 5:
+                if isinstance(t, tuple):                      # Text in der Schrift seiner Sprache
+                    vor, wort = t[0], t[1]
+                    sx = satz(t[2]) if len(t) > 2 else s_
+                    while _breite(vor, F_MED, g) + sx.breite(wort, sx.normal, g) > breite and g > 5:
                         g -= 0.25
                     yy = ty - 5.2 * mm - i * 3.6 * mm
                     beschrifte(c, vor, tx, yy, g, col)
                     farbe(c, col)
-                    c.setFont(s_.normal, g)
-                    w = s_.breite(wort, s_.normal, g)
-                    s_.zeichne_mitte(c, tx + _breite(vor, F_MED, g) + w / 2, yy, wort, s_.normal, g)
+                    c.setFont(sx.normal, g)
+                    w = sx.breite(wort, sx.normal, g)
+                    sx.zeichne_mitte(c, tx + _breite(vor, F_MED, g) + w / 2, yy, wort, sx.normal, g)
                     continue
                 while _breite(t, F_MED, g) > breite and g > 5:
                     g -= 0.25
@@ -1856,6 +1857,49 @@ def baue_pruefbogen(cfg, karten, pfad):
             beschrifte(c, "geprüft", tx + 4.5 * mm, y + 1.3 * mm, 7)
         c.showPage()
     c.save()
+
+
+def pruef_zeilen(k, code):
+    """Textspalte des Prüfbogens für eine Vokabelkarte."""
+    info = k["bild_info"]
+    zeilen = [(f"DE: {k['de'] or '–'}", PAL["text"]),
+              ((f"{code.upper()}: ", k["es"]), PAL["text"]),
+              (k["bild"], PAL["grau"]),
+              (f"Bildinhalt {info['inhalt'][0]} × {info['inhalt'][1]} px · vergrößert ×{zahl(info['faktor'])}", PAL["grau"]),
+              (f"{info['ppi']} ppi im Druck: {info['bewertung']}",
+               PAL["rot"] if info["ppi"] < 120 else PAL["gruen"] if info["ppi"] >= 180 else PAL["text2"]),
+              (info["methode"], PAL["grau"])]
+    if k.get("text_warnung"):
+        zeilen.append(("! " + k["text_warnung"], PAL["rot"]))
+    if k.get("uebersetzung") == "auto":
+        zeilen.append((f"! {code.upper()} wurde automatisch übersetzt – bitte prüfen", PAL["rot"]))
+    elif k.get("uebersetzung") == "geprueft":
+        zeilen.append(("Übersetzung von Hand geprüft", PAL["gruen"]))
+    return zeilen
+
+
+def pruef_zeilen_grammatik(k):
+    """Textspalte des Prüfbogens für eine Grammatikkarte: Lösungssatz, Übersetzung, Regel, Herkunft, Platz-Meldungen."""
+    import grammatik_bild as gb
+    karte, thema, hilfe = k["gr"], k["thema"], k["hilfe"]
+    vor, loe, nach = gb.teile(karte.get("satz")) or ("", karte.get("satz") or "", "")
+    ziel = karte.get("ziel") or "de"
+    code_z, code_h = ("es" if ziel == "de" else ziel), ("es" if hilfe == "de" else hilfe)
+    zeilen = [((f"{ziel.upper()}: ", f"{vor}{loe}{nach}", code_z), PAL["text"]),
+              ((f"{hilfe.upper()}: ", (karte.get("uebersetzung") or {}).get(hilfe, "") or "–", code_h), PAL["text"]),
+              (("Regel: ", _kurz((thema.get("regel") or {}).get(hilfe, "") or "–", 64), code_h), PAL["text2"]),
+              (f"{str(karte.get('niveau', '')).upper()} · {thema.get('etikett') or thema.get('id') or '–'} · {karte.get('id')}",
+               PAL["grau"])]
+    if k.get("pruefung") == "maschinell":
+        zeilen.append(("Prüfstand: maschinell – bitte gegenlesen", PAL["text2"]))
+    for m in gb.passt(karte, thema, hilfe)[:2]:
+        zeilen.append(("! " + m["text"], PAL["rot"]))
+    return zeilen
+
+
+def _kurz(text, n):
+    text = " ".join(str(text or "").split())
+    return text if len(text) <= n else text[:n - 1].rstrip() + "…"
 
 
 def exportiere_png(pdf_pfad, ziel, karten, dpi, alle=True):
@@ -2037,6 +2081,16 @@ def parse_auswahl(text):
     return nummern or None
 
 
+def parse_grammatik(text):
+    """--grammatik: Auswahl der Grammatikkarten ([<lernsprache>-]<a1…c1|eigene|beispiel|alle>)."""
+    t = str(text or "").strip().lower()
+    if not re.fullmatch(r"(?:[a-z]{2,3}-)?(?:a1|a2|b1|b2|c1|eigene|beispiel|alle)", t):
+        raise argparse.ArgumentTypeError(T(f"Auswahl '{text}' nicht verstanden – Beispiele: b1, de-a2, eigene, alle",
+                                           f"Selection '{text}' not understood – examples: b1, de-a2, eigene, alle",
+                                           f"No se entendió la selección '{text}'; ejemplos: b1, de-a2, eigene, alle"))
+    return t
+
+
 def baue_parser():
     """Alle Schalter des Generators. Die Oberfläche (gans_ui.py) liest diese Liste aus und baut daraus ihre
     Bedienelemente – ein neuer Schalter hier erscheint dort automatisch. Gruppen = Abschnitte der Oberfläche;
@@ -2048,6 +2102,9 @@ def baue_parser():
                                       "solo las cartas 11 a 14 (p. ej. nuevas)")),
                  ("--sprache ja", L("Rückseite auf Japanisch (Sprachpaket nötig)", "back in Japanese (language pack needed)",
                                     "reverso en japonés (requiere paquete de idioma)")),
+                 ("--grammatik de-b1", L("Grammatikkarten Deutsch B1 (Tool „Grammatik lernen“)",
+                                         "grammar cards German B1 (tool “Learn grammar”)",
+                                         "cartas de gramática alemán B1 (herramienta «Aprender gramática»)")),
                  ("--ki fsrcnn", L("schnelle statt beste KI-Vergrößerung", "fast instead of best AI upscaling",
                                    "ampliación con IA rápida en vez de la mejor")),
                  ("--hochkant", L("Druckerei-Datei im Hochformat (wenn die Vorlage der Druckerei das verlangt)",
@@ -2101,6 +2158,20 @@ def baue_parser():
         label=L("Nur diese Karten", "Only these cards", "Solo estas cartas"),
         help=L("Kartennummern, z. B. 1,3,5-8 – leer = alle Karten", "card numbers, e.g. 1,3,5-8 – empty = all cards",
                "números de carta, p. ej. 1,3,5-8; vacío = todas"))
+    opt(g, "--grammatik", type=parse_grammatik, default=None, metavar="AUSWAHL", intern=True,
+        label=L("Grammatikkarten", "Grammar cards", "Cartas de gramática"),
+        help=L("statt der Vokabelkarten Grammatikkarten erzeugen: Stufe (a1 … c1), eigene, beispiel oder alle – mit "
+               "Lernsprache davor auch z. B. de-b1 oder es-a2 (Paket-ID)",
+               "make grammar cards instead of the vocabulary cards: level (a1 … c1), eigene (own), beispiel (examples) "
+               "or alle (all) – with the learning language in front also e.g. de-b1 or es-a2 (pack ID)",
+               "crear cartas de gramática en lugar de las de vocabulario: nivel (a1 … c1), eigene (propias), beispiel "
+               "(ejemplos) o alle (todas); con el idioma de estudio delante también p. ej. de-b1 o es-a2 (ID del paquete)"))
+    opt(g, "--hilfe", choices=["de"] + [c for c in _sprach_codes() if c != "de"], default=None, metavar="CODE",
+        intern=True, label=L("Hilfssprache", "Helper language", "Idioma de ayuda"),
+        help=L("Sprache von Übersetzung und Regel der Grammatikkarten (Standard: Kartensprache, beim Lernen einer "
+               "anderen Sprache Deutsch)", "language of the translation and rule on grammar cards (default: card "
+               "language; when learning another language, German)", "idioma de la traducción y la regla de las cartas "
+               "de gramática (predeterminado: idioma de las cartas; al estudiar otro idioma, alemán)"))
     opt(g, "--bild", type=parse_bildname, action="append", default=None, metavar="DATEI", intern=True,
         label=L("Nur diese Bilder", "Only these images", "Solo estas imágenes"),
         help=L("Dateiname eines Bildes aus dem Bilderordner, mehrfach möglich (z. B. --bild gans-alt.jpg) – "
@@ -2354,6 +2425,102 @@ def ausgabe_namen(cfg):
                 pruefbogen=f"{DATEI_PRAEFIX}_Pruefbogen{e}.pdf", einzelbilder=f"einzelbilder{e}")
 
 
+def ausgabe_namen_grammatik(cfg, tag):
+    """Dateinamen der Grammatik-Druckdateien (seit G07): …_Grammatik_<ziel>-<teil>[_<hilfe>]_… – Vokabel-Namen bleiben."""
+    g = f"{DATEI_PRAEFIX}_Grammatik_{tag}"
+    return dict(druckerei=f"{g}_Druckerei_{cfg.kuerzel}{'_hochkant' if cfg.hochkant else ''}.pdf",
+                bogen=f"{g}_Heimdruck_{papier_mm(cfg)[2]}_{cfg.kuerzel}.pdf", pruefbogen=f"{g}_Pruefbogen.pdf",
+                einzelbilder=f"einzelbilder_grammatik_{tag}")
+
+
+def grammatik_karten(a, cfg):
+    """(Auswahl-dict, Karten für die Druckwege) aus --grammatik/--hilfe; Projekt = Ordner der Kartenliste."""
+    import grammatik
+    aus = grammatik.druck_auswahl(Path(a.csv).resolve().parent, a.grammatik, a.hilfe, cfg.sprache or "es")
+    karten = []
+    for nr, (k, th) in enumerate(aus["karten"], 1):
+        karten.append(dict(nr=nr, gr=k, thema=th, hilfe=aus["hilfe"], bild=k["id"], de=grammatik.titel(k),
+                           es=(k.get("uebersetzung") or {}).get(aus["hilfe"], ""), pruefung=aus["pruefung"].get(k["id"])))
+    return aus, karten
+
+
+def nur_grammatik(a, cfg, ausgabe, melde, t0):
+    """--grammatik: Druckerei-PDF, Heimdruck, Prüfbogen, Einzelbilder bzw. (--nur digital) Anki, Lernseite, Bildschirm-PDF,
+    Tabellen – gezeichnet von grammatik_bild. Kein Bericht (bericht.json bleibt bei den Vokabelkarten)."""
+    try:
+        aus, karten = grammatik_karten(a, cfg)
+    except ImportError:
+        melde(T("Achtung: grammatik.py fehlt – Grammatikkarten gibt es mit dem Tool „Grammatik lernen“.",
+                "Heads-up: grammatik.py is missing – grammar cards come with the tool “Learn grammar”.",
+                "Atención: falta grammatik.py; las cartas de gramática vienen con la herramienta «Aprender gramática»."))
+        return 1
+    except Exception as e:  # noqa: BLE001 – GrammatikFehler (Auswahl/Hilfssprache)
+        melde(T(f"Achtung: Auswahl passt nicht ({e}).", f"Heads-up: the selection doesn’t fit ({e}).",
+                f"Atención: la selección no encaja ({e})."))
+        return 1
+    if a.karten:
+        karten = [k for k in karten if k["nr"] in a.karten]
+    if not karten:
+        melde(T(f"Achtung: noch keine gültigen Karten für „{aus['tag']}“ – lade ein Paket oder schreib eigene "
+                "Grammatikkarten.",
+                f"Heads-up: no valid cards for “{aus['tag']}” yet – download a pack or write your own grammar cards.",
+                f"Atención: todavía no hay cartas válidas para «{aus['tag']}»; descarga un paquete o escribe tus "
+                "propias cartas de gramática."))
+        return 1
+    namen = ausgabe_namen_grammatik(cfg, aus["tag"])
+    zh = f"{aus['ziel'].upper()} › {aus['hilfe'].upper()}"
+    melde(T(f"  🧩 {len(karten)} Grammatikkarten ({zh}, Auswahl „{aus['teil']}“)",
+            f"  🧩 {len(karten)} grammar cards ({zh}, selection “{aus['teil']}”)",
+            f"  🧩 {len(karten)} cartas de gramática ({zh}, selección «{aus['teil']}»)"))
+    for code in sorted({aus["ziel"], aus["hilfe"]} - {"de", "es"}):
+        s_ = satz(code)
+        if not s_.voll:
+            melde("  ! " + meldung("schrift_fehlt", zs=zs_name(code=code))["text"])
+        elif s_.braucht_formen and not s_.hb:
+            melde("  ! " + meldung("formen_fehlt", zs=zs_name(code=code))["text"])
+    erzeugt = []
+    if a.nur == "digital":
+        import lernkarten_digital
+        namen_digital = {"apkg": T("Anki (.apkg):   ", "Anki (.apkg):   ", "Anki (.apkg):   "),
+                         "html": T("Lernseite:      ", "Study page:     ", "Página estudio: "),
+                         "pdf": T("Bildschirm-PDF: ", "Screen PDF:     ", "PDF pantalla:   "),
+                         "csv": T("Tabellen:       ", "Tables:         ", "Tablas:         ")}
+        for fmt, pfad, anzahl in lernkarten_digital.erzeuge_grammatik(karten, cfg, ausgabe, a.digital, a.deck, sprache(),
+                                                                      sys.modules[__name__], aus, melde):
+            erzeugt.append(namen_digital[fmt] + f"{ausgabe.name}/{lernkarten_digital.ORDNER}/{pfad.name}" +
+                           T(f"  ({anzahl} Karten)", f"  ({anzahl} cards)", f"  ({anzahl} cartas)"))
+    if a.nur in ("alles", "druckerei"):
+        p = ausgabe / namen["druckerei"]
+        baue_druckerei(cfg, karten, p)
+        erzeugt.append(T("Druckerei-PDF:  ", "Print-shop PDF: ", "PDF imprenta:   ") + p.name +
+                       T(f"  ({2 * len(karten)} Seiten, abwechselnd Vorder-/Rückseite)",
+                         f"  ({2 * len(karten)} pages, alternating front/back)",
+                         f"  ({2 * len(karten)} páginas, anverso y reverso alternados)"))
+        if not a.ohne_png:
+            if exportiere_png(p, ausgabe / namen["einzelbilder"], karten, cfg.dpi, alle=not a.karten):
+                erzeugt.append(T("Einzelbilder:   ", "Single images:  ", "Imágenes:       ") +
+                               f"{ausgabe.name}/{namen['einzelbilder']}/  ({2 * len(karten)} PNG, {cfg.dpi} dpi)")
+            else:
+                melde("  ! " + meldung("png_fehlt")["text"])
+    if a.nur in ("alles", "bogen"):
+        p = ausgabe / namen["bogen"]
+        baue_bogen(cfg, karten, p)
+        sp, ze, *_ = raster(cfg)
+        pname = papier_mm(cfg)[2]
+        erzeugt.append(T("Heimdruck-PDF:  ", "Home-print PDF: ", "PDF casa:       ") + p.name +
+                       T(f"  ({sp} × {ze} = {sp * ze} Karten je {pname}-Bogen)",
+                         f"  ({sp} × {ze} = {sp * ze} cards per {pname} sheet)",
+                         f"  ({sp} × {ze} = {sp * ze} cartas por hoja {pname})"))
+    if a.nur in ("alles", "pruefbogen"):
+        p = ausgabe / namen["pruefbogen"]
+        baue_pruefbogen(cfg, karten, p)
+        erzeugt.append(T("Prüfbogen:      ", "Proof sheet:    ", "Hoja control:   ") + p.name)
+    melde("\n".join("  " + e for e in erzeugt))
+    melde(T(f"Fertig in {time.time() - t0:.1f} s – super gemacht!", f"Done in {time.time() - t0:.1f} s – well done!",
+            f"Listo en {time.time() - t0:.1f} s. ¡Bien hecho!"))
+    return 0
+
+
 def main(argv=None):
     t0 = time.time()
     for strom in (sys.stdout, sys.stderr):                # Umlaute & Sonderzeichen auch in alten Windows-Konsolen
@@ -2391,6 +2558,8 @@ def main(argv=None):
 
     if a.nur == "verbessern":
         return nur_verbessern(a, cfg, ausgabe, melde, t0)
+    if getattr(a, "grammatik", None):
+        return nur_grammatik(a, cfg, ausgabe, melde, t0)
 
     karten, meldungen = lies_karten(a.csv, a.bilder, sprache=cfg.sprache)
     if cfg.sprache != "es":

@@ -521,6 +521,8 @@ With the **“🧩 Learn grammar”** tool you practise grammar with **gap-sente
 
 **Privacy:** It only goes online when you click – one request to GitHub Pages, with no data about you or your cards. Every pack is signed (Me Goos-ta Deutsch key) and checked by checksum. Uninstalling deletes only the downloaded packs; your own grammar cards stay.
 
+**Print and take along:** In **Create**, under **“Which cards?”**, choose the tile **“🧩 Grammar cards”**. In step 3 you set the direction, the selection (**All**, one level **A1–C1**, **Only my own** or **Examples**) and – when learning German with several card languages – the **helper language**. After that everything works just like for vocabulary cards: Everything for print, print-shop PDF, home print (A4 or Letter), proof sheet and digital flashcards. The files are called `…_Grammatik_de-b1_…` – your vocabulary files stay untouched.
+
 ## Studying digitally
 
 Fancy studying on the go? Choose **“Digital flashcards”** in Generate – the result is in `ausgabe/digital/`:
@@ -533,6 +535,8 @@ Fancy studying on the go? Choose **“Digital flashcards”** in Generate – th
 | Tables (CSV) | for Quizlet, Brainscape, Mochi & co. – choose “Tables for other apps” in fine-tuning |
 
 In “Check & print” you get every file with “Download”, e.g. to send it to your phone. Even handier on the phone: the phone app (see “Get it as a phone app”) – with card studying, offline too.
+
+**Grammar cards, digital:** With **“🧩 Grammar cards”** (see “Learning grammar (tool)”) you get a separate Anki package (note type “Me Goos-ta Deutsch – Grammatik”, one sub-deck per pack), a separate study page with the gap sentence on the front and the answer on the back, a screen PDF and tables – file names with `…_Grammatik_…`.
 
 ## Importing and exporting cards and ideas
 

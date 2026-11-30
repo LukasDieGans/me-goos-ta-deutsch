@@ -611,6 +611,51 @@ def lernkarten(projekt, s=None):
     return aus
 
 
+# =============================================================================================
+# Druck und Exporte (seit G07): Auswahl für gans_lernkarten.py --grammatik <wahl> [--hilfe <code>]
+# =============================================================================================
+RE_DRUCK_WAHL = re.compile(r"(?:(?P<ziel>[a-z]{2,3})-)?(?P<teil>a1|a2|b1|b2|c1|eigene|beispiel|alle)")
+
+
+def standard_hilfe(ziel, zs="es"):
+    """Hilfssprache, wenn keine gewählt ist: „Deutsch lernen“ → Kartensprache, sonst Deutsch."""
+    return (zs if zs and zs != "de" else "es") if ziel == "de" else "de"
+
+
+def druck_auswahl(projekt, wahl, hilfe=None, zs="es", s=None):
+    """wahl = [<ziel>-]<a1…c1|eigene|beispiel|alle> (eine Paket-ID wie „de-b1“ ist dasselbe wie Lernsprache + Stufe) →
+    dict(ziel, hilfe, teil, tag, karten=[(Karte nur mit Kartenfeldern, Thema)]). Ohne Lernsprache: Deutsch (bzw. die
+    Kartensprache, wenn die Hilfssprache Deutsch ist). Nur Karten mit Übersetzung in der Hilfssprache, keine versteckten
+    Beispiele; tag = Teil der Dateinamen („de-b1“, mit „_<hilfe>“, wenn nicht die Standard-Hilfssprache)."""
+    m = RE_DRUCK_WAHL.fullmatch(str(wahl or "").strip().lower())
+    if not m:
+        raise GrammatikFehler("auswahl", feld="grammatik")
+    zs = zs if zs and zs != "de" else "es"
+    ziel = m.group("ziel") or ("de" if hilfe != "de" else zs)
+    if ziel not in LERNSPRACHEN:
+        raise GrammatikFehler("auswahl", feld="grammatik")
+    hilfe = hilfe or standard_hilfe(ziel, zs)
+    if hilfe == ziel:
+        raise GrammatikFehler("auswahl", feld="hilfe")
+    teil = m.group("teil")
+    s = s or sammlung(projekt)
+    karten = []
+    for k in s["karten"]:
+        if k["ziel"] != ziel or k.get("versteckt") or hilfe not in (k.get("uebersetzung") or {}):
+            continue
+        if (teil in NIVEAUS and k["niveau"] != teil) or (teil == "eigene" and k["quelle"] != "eigen") \
+                or (teil == "beispiel" and k["quelle"] != "beispiel"):
+            continue
+        karten.append(({f: v for f, v in k.items() if f in KARTE_FELDER}, thema_fuer(k, s["themen"])))
+    karten.sort(key=lambda kt: NIVEAUS.index(kt[0]["niveau"]) if kt[0]["niveau"] in NIVEAUS else 0)
+    tag = f"{ziel}-{teil}" + ("" if hilfe == standard_hilfe(ziel) else f"_{hilfe}")
+    stand = {p["id"]: p["pruefung"] for p in s["pakete"]}
+    pruefung = {k["id"]: stand.get(k["quelle"], "eigen" if k["quelle"] == "eigen" else "maschinell")
+                for k in s["karten"] if k["ziel"] == ziel}
+    quellen = {k["id"]: k["quelle"] for k in s["karten"] if k["ziel"] == ziel}
+    return dict(ziel=ziel, hilfe=hilfe, teil=teil, tag=tag, karten=karten, pruefung=pruefung, quellen=quellen)
+
+
 def lern_daten(karte, thema, hilfe):
     """Alles, was die Oberfläche für eine g-Lernkarte braucht (HTML-Karte vorn, Lösung hinten, 🔊)."""
     vor, loe, nach = satz_teile(karte["satz"]) or ("", "", "")
@@ -686,10 +731,27 @@ def quelle():
     test = os.environ.get("MGD_GRAMMATIK_QUELLE", "")
     if RE_TEST_QUELLE.fullmatch(test) and test.endswith("/"):
         return test
+    import sys
+    if sys.platform == "emscripten":                 # Handy-App (seit G07): dieselbe Herkunft wie die App selbst
+        b = _app_basis()
+        if b:
+            return b + "grammatik/"
     a = web_adresse()
     if not a:
         raise GrammatikFehler("netz_adresse")
     return a + "grammatik/"
+
+
+def _app_basis():
+    """Web-App: Ordner der App (aus der Adresse des Web-Workers, z. B. https://…/me-goos-ta-deutsch/) – nur https oder der
+    lokale Test-Server http://127.0.0.1:<port>/…; sonst "" (dann gilt web_adresse.txt)."""
+    try:
+        import js                                    # nur in Pyodide
+        href = str(js.location.href).split("?")[0].split("#")[0]
+    except Exception:  # noqa: BLE001
+        return ""
+    basis = href.rsplit("/", 1)[0] + "/"
+    return basis if basis.startswith("https://") or RE_TEST_QUELLE.fullmatch(basis) else ""
 
 
 def _signatur():

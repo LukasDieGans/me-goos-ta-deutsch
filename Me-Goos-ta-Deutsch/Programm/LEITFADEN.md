@@ -521,6 +521,8 @@ Mit dem Tool **„🧩 Grammatik lernen“** übst du Grammatik mit **Lückensat
 
 **Datenschutz:** Ins Internet geht es nur, wenn du klickst – eine Anfrage an GitHub Pages, ohne Daten über dich oder deine Karten. Jedes Paket ist signiert (Schlüssel von Me Goos-ta Deutsch) und per Prüfsumme geprüft. Deinstallieren löscht nur die geladenen Pakete; deine eigenen Grammatikkarten bleiben.
 
+**Drucken und mitnehmen:** In **Erzeugen** wählst du unter **„Welche Karten?“** die Kachel **„🧩 Grammatikkarten“**. In Schritt 3 stellst du Richtung, Auswahl (**Alle**, eine Stufe **A1–C1**, **Nur eigene** oder **Beispiele**) und – beim Deutschlernen mit mehreren Kartensprachen – die **Hilfssprache** ein. Danach funktioniert alles wie bei den Vokabelkarten: Alles zum Drucken, Druckerei-PDF, Heimdruck (A4 oder Letter), Prüfbogen und Digitale Lernkarten. Die Dateien heißen `…_Grammatik_de-b1_…` – deine Vokabel-Dateien bleiben unberührt.
+
 ## Digital lernen
 
 Lust, auch unterwegs zu lernen? Wähle in Erzeugen **„Digitale Lernkarten“** – das Ergebnis liegt in `ausgabe/digital/`:
@@ -533,6 +535,8 @@ Lust, auch unterwegs zu lernen? Wähle in Erzeugen **„Digitale Lernkarten“**
 | Tabellen (CSV) | für Quizlet, Brainscape, Mochi & Co. – im Feinschliff „Tabellen für andere Apps“ wählen |
 
 In „Prüfen & drucken“ lädst du jede Datei mit „Herunterladen“ herunter, um sie z. B. aufs Handy zu schicken. Noch bequemer am Handy: die Handy-App (siehe „Als App aufs Handy“) – mit Karten lernen, auch offline.
+
+**Grammatikkarten digital:** Mit **„🧩 Grammatikkarten“** (siehe „Grammatik lernen (Tool)“) entstehen ein eigenes Anki-Paket (Notiztyp „Me Goos-ta Deutsch – Grammatik“, ein Unterstapel je Paket), eine eigene Lernseite mit Lückensatz vorn und Lösung hinten, ein Bildschirm-PDF und Tabellen – Dateinamen mit `…_Grammatik_…`.
 
 ## Karten und Ideen importieren und exportieren
 

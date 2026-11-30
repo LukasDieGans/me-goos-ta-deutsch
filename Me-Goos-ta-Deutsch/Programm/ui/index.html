@@ -670,6 +670,7 @@ table.kompakt { width: 100%; border-collapse: collapse; table-layout: fixed; fon
 .schritt-kopf { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin: 0 0 12px; font-size: 19px; }
 .schritt-kopf small { font-size: 13px; font-weight: 400; color: var(--nacht-3); }
 .ziel-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.kartenart { margin-top: 14px; } .kartenart-titel { font-size: 14px; margin: 0 0 8px; }
 .ziel-karte { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 10px; align-items: start; padding: 12px;
   border: 2px solid var(--linie); border-radius: var(--radius-gross); background: var(--feder); cursor: pointer; }
 .ziel-karte:hover { border-color: var(--nacht-3); }
@@ -1334,6 +1335,7 @@ mark.gr-loesung { background: var(--gr-luecke); color: var(--gr-text); font-weig
           <section class="flaeche">
             <h2 class="schritt-kopf"><span class="schritt-nr">1</span><span data-t="ez_s1"></span></h2>
             <div class="ziel-raster" id="ziel-raster" role="radiogroup" data-t-attr="aria-label:ez_s1"></div>
+            <div class="kartenart" id="kartenart" hidden></div>
           </section>
           <section class="flaeche abstand">
             <h2 class="schritt-kopf"><span class="schritt-nr">2</span><span data-t="ez_s2"></span> <small data-t="ez_s2_unter"></small></h2>
@@ -3835,6 +3837,13 @@ Object.assign(TXT.de, {
   gr_loeschen: "Löschen", gr_geloescht: "Grammatikkarte gelöscht.", gr_luecke: "Lücke", gr_auch: "Auch richtig:",
   gr_frage: "Was gehört in die Lücke?", h_gr_vorlesen: s => `Satz vorlesen (${s})`,
   gr_neu_tag: "Neue Grammatikkarten pro Tag", gr_bereich_vokabeln: "Vokabeln", gr_bereich_grammatik: "Grammatik",
+  gr_ez_art: "Welche Karten?", gr_ez_vokabeln: "Vokabelkarten", gr_ez_vokabeln_text: "Bild vorn, Wort hinten",
+  h_gr_ez_vokabeln: "Deine Karten aus der Kartenliste: Bild vorn, Wort in der Kartensprache hinten",
+  gr_ez_grammatik: "Grammatikkarten", gr_ez_grammatik_text: "Lückensätze mit Gans – Pakete und eigene",
+  h_gr_ez_grammatik: "Grammatikkarten drucken oder exportieren: Lückensatz vorn, Lösung, Übersetzung und Regel hinten (Tool „Grammatik lernen“)",
+  gr_ez_auswahl: "Grammatikkarten", h_gr_ez_auswahl: "Welche Grammatikkarten: alle, eine Stufe (aus Paket und eigenen Karten), nur eigene oder die Beispiele",
+  gr_ez_alle: "Alle", gr_ez_eigene: "Nur eigene", gr_ez_beispiele: "Beispiele", gr_ez_hilfe: "Hilfssprache",
+  h_gr_ez_hilfe: "In welcher Sprache Übersetzung und Regel auf der Rückseite stehen", gr_ez_tipp: "Dateinamen beginnen mit „…_Grammatik_“ – deine Vokabelkarten bleiben unberührt.",
 });
 Object.assign(TXT.en, {
   nav_grammatik: "Grammar", h_nav_grammatik: "🧩 Learn grammar: download ready-made card packs A1–C1 or build your own gap-sentence cards",
@@ -3883,6 +3892,13 @@ Object.assign(TXT.en, {
   gr_loeschen: "Delete", gr_geloescht: "Grammar card deleted.", gr_luecke: "gap", gr_auch: "Also correct:",
   gr_frage: "What goes in the gap?", h_gr_vorlesen: s => `Read the sentence aloud (${s})`,
   gr_neu_tag: "New grammar cards per day", gr_bereich_vokabeln: "Vocabulary", gr_bereich_grammatik: "Grammar",
+  gr_ez_art: "Which cards?", gr_ez_vokabeln: "Vocabulary cards", gr_ez_vokabeln_text: "Picture on the front, word on the back",
+  h_gr_ez_vokabeln: "Your cards from the card list: picture on the front, word in the card language on the back",
+  gr_ez_grammatik: "Grammar cards", gr_ez_grammatik_text: "Gap sentences with the goose – packs and your own",
+  h_gr_ez_grammatik: "Print or export grammar cards: gap sentence on the front, answer, translation and rule on the back (tool “Learn grammar”)",
+  gr_ez_auswahl: "Grammar cards", h_gr_ez_auswahl: "Which grammar cards: all, one level (from packs and your own cards), only your own or the examples",
+  gr_ez_alle: "All", gr_ez_eigene: "Only my own", gr_ez_beispiele: "Examples", gr_ez_hilfe: "Helper language",
+  h_gr_ez_hilfe: "Which language the translation and rule on the back are in", gr_ez_tipp: "File names start with “…_Grammatik_” – your vocabulary cards stay untouched.",
 });
 Object.assign(TXT.es, {
   nav_grammatik: "Gramática", h_nav_grammatik: "🧩 Aprender gramática: descarga paquetes de cartas A1–C1 o crea tus propias cartas con huecos",
@@ -3931,6 +3947,13 @@ Object.assign(TXT.es, {
   gr_loeschen: "Eliminar", gr_geloescht: "Carta de gramática eliminada.", gr_luecke: "hueco", gr_auch: "También es correcto:",
   gr_frage: "¿Qué va en el hueco?", h_gr_vorlesen: s => `Leer la frase en voz alta (${s})`,
   gr_neu_tag: "Cartas de gramática nuevas por día", gr_bereich_vokabeln: "Vocabulario", gr_bereich_grammatik: "Gramática",
+  gr_ez_art: "¿Qué cartas?", gr_ez_vokabeln: "Cartas de vocabulario", gr_ez_vokabeln_text: "Imagen al frente, palabra atrás",
+  h_gr_ez_vokabeln: "Tus cartas de la lista: imagen al frente, palabra en el idioma de las cartas atrás",
+  gr_ez_grammatik: "Cartas de gramática", gr_ez_grammatik_text: "Frases con hueco y ganso: paquetes y propias",
+  h_gr_ez_grammatik: "Imprimir o exportar cartas de gramática: frase con hueco al frente; solución, traducción y regla atrás (herramienta «Aprender gramática»)",
+  gr_ez_auswahl: "Cartas de gramática", h_gr_ez_auswahl: "Qué cartas de gramática: todas, un nivel (de paquetes y propias), solo las tuyas o los ejemplos",
+  gr_ez_alle: "Todas", gr_ez_eigene: "Solo las mías", gr_ez_beispiele: "Ejemplos", gr_ez_hilfe: "Idioma de ayuda",
+  h_gr_ez_hilfe: "En qué idioma van la traducción y la regla del reverso", gr_ez_tipp: "Los nombres de archivo empiezan con «…_Grammatik_»; tus cartas de vocabulario no cambian.",
 });
 /* ----- Kartensprache (Tool „Sprachen“): {zs} in Texten = Name der Zielsprache in der Sprache der Oberfläche ----- */
 const ZS_STANDARD = { code: "es", kurz: "ES", namen: { de: "Spanisch", en: "Spanish", es: "español" }, richtung: "ltr",
@@ -4973,6 +4996,45 @@ function gruppenHTML(reiter, filter = () => true) {
       : `<section class="flaeche gruppe abstand"><h2>${esc(g.titel)}${unter}</h2>${inhalt}</section>`;
   }).join("");
 }
+/* Grammatikkarten drucken/exportieren (seit G07): Kartenart in Schritt 1, Auswahl + Richtung + Hilfssprache in Schritt 3 */
+S.grDruck = { an: false, teil: "alle", richtung: "de", hilfe: "" };
+try { Object.assign(S.grDruck, JSON.parse(localStorage.getItem("mgd-gr-druck") || "{}")); } catch (e) { /* Standard */ }
+function grDruckMerken() { try { localStorage.setItem("mgd-gr-druck", JSON.stringify(S.grDruck)); } catch (e) { /* egal */ } }
+function grDruckAn() { return !!(S.grDruck.an && S.ziel !== "vorlagen" && grDa()); }
+function grDruckWahl() {                                     // → { grammatik: "de-b1", hilfe: "es" } für /api/lauf und /api/befehl
+  const g = S.grDruck, ziel = g.richtung === "zs" ? ZS.code : "de";
+  const hilfe = ziel === "de" ? (g.hilfe && (ZS.installiert || ["es"]).includes(g.hilfe) ? g.hilfe : ZS.code) : "de";
+  return { grammatik: `${ziel}-${g.teil || "alle"}`, hilfe };
+}
+function kartenartHTML() {
+  if (S.ziel === "vorlagen") return "";
+  const k = (wert, sym, titel, text, hover) => `<label class="ziel-karte" title="${esc(t(hover))}">
+      <input type="radio" name="kartenart" value="${wert}"${(wert === "g") === grDruckAn() ? " checked" : ""}>
+      <span class="ziel-symbol" aria-hidden="true">${sym}</span>
+      <span class="ziel-text"><b>${esc(t(titel))}</b><span class="klein">${esc(t(text))}</span></span></label>`;
+  return `<h3 class="kartenart-titel">${esc(t("gr_ez_art"))}</h3><div class="ziel-raster" role="radiogroup" aria-label="${esc(t("gr_ez_art"))}">`
+    + k("v", "🖼️", "gr_ez_vokabeln", "gr_ez_vokabeln_text", "h_gr_ez_vokabeln") + k("g", "🧩", "gr_ez_grammatik", "gr_ez_grammatik_text", "h_gr_ez_grammatik") + "</div>";
+}
+function grDruckHTML() {
+  if (!grDruckAn()) return "";
+  const g = S.grDruck, opt = (w, l, a) => `<option value="${esc(w)}"${w === a ? " selected" : ""}>${esc(l)}</option>`;
+  const teile = [["alle", t("gr_ez_alle")], ...["a1", "a2", "b1", "b2", "c1"].map(n => [n, n.toUpperCase()]), ["eigene", t("gr_ez_eigene")], ["beispiel", t("gr_ez_beispiele")]];
+  const inst = ZS.installiert || ["es"], w = grDruckWahl();
+  return `<label class="f"><span>${esc(t("gr_richtung"))}</span><select id="gr-druck-richtung" title="${esc(t("h_gr_richtung"))}">
+      ${opt("de", t("gr_r_de"), g.richtung)}${opt("zs", t("gr_r_zs", zsName()), g.richtung)}</select></label>
+    <label class="f"><span>${esc(t("gr_ez_auswahl"))}</span><select id="gr-druck-teil" title="${esc(t("h_gr_ez_auswahl"))}">
+      ${teile.map(([wert, l]) => opt(wert, l, g.teil)).join("")}</select></label>
+    ${g.richtung !== "zs" && inst.length > 1 ? `<label class="f"><span>${esc(t("gr_ez_hilfe"))}</span><select id="gr-druck-hilfe" title="${esc(t("h_gr_ez_hilfe"))}">
+      ${inst.map(c => opt(c, zsName(c), w.hilfe)).join("")}</select></label>` : ""}
+    <p class="klein" style="margin:0 0 10px">${esc(t("gr_ez_tipp"))}</p>`;
+}
+$("#kartenart").addEventListener("change", e => {
+  if (e.target.name !== "kartenart") return;
+  const an = e.target.value === "g";
+  const setze = () => { S.grDruck.an = an; grDruckMerken(); zeichneOptionen(); zeigeBefehl(); };
+  if (an && !grDa()) { e.target.checked = false; return brauchtTool("grammatik", () => { ladeGrammatik(); setze(); }); }
+  setze();
+});
 function zeichneOptionen() {
   const nur = feldNach("nur"), karten = feldNach("karten");
   const ziele = nur ? nur.auswahl.filter(a => !NUR_ANDERSWO.includes(a.wert)) : [];
@@ -4985,7 +5047,8 @@ function zeichneOptionen() {
   $("#startknoepfe").innerHTML = gewaehlt ? `<button class="knopf haupt gross" data-start="${esc(gewaehlt.wert)}" title="${esc(t("ziel_titel_" + gewaehlt.wert))}">▶ ${esc(t("ez_los", gewaehlt.label))}</button>` : "";
   $("#auswahlzeile").innerHTML = (karten ? `<label class="f"><span>${esc(karten.label)}</span>
     <input id="kartenauswahl" value="${esc(S.auswahl)}" placeholder="${esc(t("auswahl_ph"))}" title="${esc(t("auswahl_tipp"))}"></label>` : "")
-    + druckSpracheHTML() + (karten ? `<p class="klein" style="margin:0 0 10px">${esc(satz(karten.hilfe))}</p>` : "");
+    + (grDruckAn() ? grDruckHTML() : druckSpracheHTML() + (karten ? `<p class="klein" style="margin:0 0 10px">${esc(satz(karten.hilfe))}</p>` : ""));
+  $("#kartenart").innerHTML = kartenartHTML(); $("#kartenart").hidden = !$("#kartenart").innerHTML;
   zeigeKiHinweis();
   $("#gruppen").innerHTML = gruppenHTML("erzeugen", gruppePasst) || `<p class="klein">${esc(t("ez_nichts_einstellen"))}</p>`;
   $("#gruppen-weitere").innerHTML = gruppenHTML("erzeugen", g => !gruppePasst(g));
@@ -5013,7 +5076,8 @@ const speichereOptionen = entprellt(async () => {
 }, 400);
 async function zeigeBefehl(fehlerVorab) {
   try {
-    const r = await api(url("/api/befehl", { nur: S.ziel || "alles", karten: S.auswahl, sprache: zsMehrere() && S.druckSprache !== "alle" ? S.druckSprache : "" }));
+    const r = await api(url("/api/befehl", Object.assign({ nur: S.ziel || "alles", karten: S.auswahl, sprache: zsMehrere() && S.druckSprache !== "alle" ? S.druckSprache : "" },
+      grDruckAn() ? grDruckWahl() : {})));
     $("#befehl").textContent = r.befehl;
     const fehler = fehlerVorab || r.fehler;
     $("#befehl-fehler").hidden = !fehler; $("#befehl-fehler").textContent = fehler ? t("bitte_pruefen") + fehler : "";
@@ -5032,7 +5096,11 @@ $("#gruppen").addEventListener("input", optionGeaendert);
 $("#gruppen-weitere").addEventListener("input", optionGeaendert);
 $("#gruppen-verbesserung").addEventListener("input", optionGeaendert);
 $("#auswahlzeile").addEventListener("input", entprellt(e => { if (e.target.id === "kartenauswahl") { S.auswahl = e.target.value.trim(); zeigeBefehl(); } }, 300));
-$("#auswahlzeile").addEventListener("change", e => { if (e.target.id === "druck-sprache") { S.druckSprache = e.target.value; zeigeBefehl(); } });
+$("#auswahlzeile").addEventListener("change", e => {
+  if (e.target.id === "druck-sprache") { S.druckSprache = e.target.value; zeigeBefehl(); }
+  const gr = { "gr-druck-richtung": "richtung", "gr-druck-teil": "teil", "gr-druck-hilfe": "hilfe" }[e.target.id];
+  if (gr) { S.grDruck[gr] = e.target.value; grDruckMerken(); if (gr === "richtung") zeichneOptionen(); zeigeBefehl(); }
+});
 /* Sprache der Rückseite beim Erzeugen (Tool „Sprachen“): Standard = Zielsprache, „alle“ = ein Auftrag je Sprache */
 S.druckSprache = "";
 function druckSpracheHTML() {
@@ -5068,13 +5136,15 @@ $("#startknoepfe").addEventListener("click", async e => {
   delete b.dataset.staJa;
   const los = async (ohne_tool = false) => {
     const sprache = nur !== "vorlagen" && zsMehrere() ? S.druckSprache || undefined : undefined;
+    const gr = grDruckAn() && nur !== "vorlagen" ? grDruckWahl() : {};
     try {
-      const st = await api("/api/lauf", { methode: "POST", daten: { art: "generator", nur, karten, ohne_tool, sprache } });
+      const st = await api("/api/lauf", { methode: "POST", daten: Object.assign({ art: "generator", nur, karten, ohne_tool, sprache: gr.grammatik ? undefined : sprache }, gr) });
       if (st.auftraege > 1) toast(t("ez_druck_eingereiht", st.auftraege));
       starteBeobachtung(st);
     }
     catch (err) {
       if (!ohne_tool && toolFehlt(err) && err.daten.tool === "sprachen") return toolInstallieren("sprachen", { teil: err.daten.teil, weiter: () => los() });
+      if (toolFehlt(err) && err.daten.tool === "grammatik") return brauchtTool("grammatik", () => los(ohne_tool));
       if (!ohne_tool && toolFehlt(err)) return brauchtTool(err.daten.tool, () => los(), { alternativ: () => los(true), alternativText: t("verb_ohne_tool") });
       fehlerToast(err);
     }

@@ -250,6 +250,7 @@ Druckwegs. Das Programm nennt bewusst keine Firmen: Angebote, Preise und Vorgabe
 | **Vorgestanzte Kartenbögen** (Bürobedarf) | Heimdruck-PDF mit angepasstem Raster | Maße des Bogens messen und `--format`, `--spalten`, `--zeilen`, `--abstand`, `--versatz-x/-y` einstellen |
 | **Digital** | `ausgabe/digital/` | Anki-Paket, Lernseite, Bildschirm-PDF, Tabellen (CSV) (`lernkarten_digital.py`, Schalter `--nur digital --digital …`) – Bedienung im Leitfaden, Abschnitt „Digital lernen“ |
 | ✗ Dienste mit **einer gemeinsamen Rückseite** für alle Karten | – | ungeeignet: die Rückseite trägt hier das Wort |
+| **Grammatikkarten** (seit G07, Tool „Grammatik lernen“) | `…_Grammatik_<ziel>-<teil>[_<hilfe>]_Druckerei_…pdf`, `…_Heimdruck_…`, `…_Pruefbogen.pdf`, `einzelbilder_grammatik_<tag>/`, digital `…_Grammatik_<tag>_Anki.apkg` / `_Lernseite.html` / `_Bildschirm_…pdf`, `tabellen_grammatik_<tag>/` | dieselben Wege wie oben (`--grammatik`, Abschnitt 8); gezeichnet von `grammatik_bild.py` (§2a); Vokabel-Dateien bleiben unberührt |
 
 Vor jeder Bestellung die aktuelle Vorlage des Dienstes laden und mit Abschnitt 3 vergleichen; Probedruck prüfen.
 
@@ -329,10 +330,28 @@ und Prüfbogen bleiben immer gleich (Deutsch).
 | `--abstand`, `--spalten`, `--zeilen`, `--versatz-x`, `--versatz-y` | Heimdruck-Raster anpassen |
 | `--ohne-png` · `--ohne-cache` | keine Einzelbilder · alles neu berechnen |
 | `--csv`, `--bilder`, `--ausgabe`, `--vorlagen-ordner` | andere Pfade |
+| `--grammatik <wahl>` (intern) | statt der Vokabelkarten **Grammatikkarten** (seit G07): `wahl` = `[<lernsprache>-]<a1…c1\|eigene\|beispiel\|alle>` – eine Paket-ID wie `de-b1` ist Lernsprache + Stufe (Paket und eigene Karten dieser Stufe); ohne Lernsprache Deutsch (bzw. die Kartensprache, wenn `--hilfe de`). Nur Karten mit Übersetzung in der Hilfssprache, keine versteckten Beispiele; Projekt = Ordner der Kartenliste (`grammatik/`). Wirkt mit `--nur alles/druckerei/bogen/pruefbogen/digital` und `--karten` (Nummern in der Auswahl); Dateinamen `…_Grammatik_<ziel>-<teil>[_<hilfe>]…` (`_<hilfe>` nur, wenn nicht die Standard-Hilfssprache: es beim Deutschlernen, sonst de); kein `bericht.json` |
+| `--hilfe <code>` (intern) | Hilfssprache der Grammatikkarten (Übersetzung, Regel); Standard: Kartensprache beim Deutschlernen, sonst `de` |
 
 Beschriftungen der Schalter stehen dreisprachig im Parser (`L(deutsch, englisch, spanisch)`); die Oberfläche liest sie aus.
 Zusätzlich im Parser: `ui_art` (eigenes Bedienelement, z. B. `gansbild` = Knopf mit Vorschau), `intern` (nur für die
-Oberfläche, kein Feld – `--bild`) und je Gruppe `reiter` (`erzeugen` oder `bildverbesserung`).
+Oberfläche, kein Feld – `--bild`, `--sprache`, `--grammatik`, `--hilfe`) und je Gruppe `reiter` (`erzeugen` oder `bildverbesserung`).
+
+**Grammatikkarten drucken und exportieren (seit G07):** `grammatik.druck_auswahl(projekt, wahl, hilfe, zs)` liefert Lern-/
+Hilfssprache, Dateinamen-Teil und die Karten (Kartenfelder + Thema); `gans_lernkarten.zeichne_seite()` zeichnet je Karte über
+`grammatik_bild` (sonst wie bisher), damit gelten Druckerei-PDF (auch `--hochkant`, `--rs-drehen`), Heimdruck (A4/Letter, Raster,
+Versatz), Einzelbilder und Bildschirm-PDF unverändert. Der Prüfbogen zeigt je Grammatikkarte Lösungssatz, Übersetzung, Regel
+(gekürzt), Stufe · Thema · ID, Prüfstand „maschinell“ und bis zu zwei Platz-Meldungen aus `passt()`. Digital
+(`lernkarten_digital.erzeuge_grammatik`): Anki-Notiztyp „Me Goos-ta Deutsch – Grammatik“ (Felder Satz [mit ___], Bild [gezeichnete
+Vorderseite], Lösung, Lösungssatz [Lösung fett], Übersetzung, Regel, Stufe, Thema, Hinweis; GUID je Karte + Hilfssprache;
+Stapel „<Deck> – Grammatik DE › ES“ mit Unterstapel je Paket bzw. „Eigene“/„Beispiele“), Lernseite als eigene Vorlage
+`LERNSEITE_GRAMMATIK` (beide Seiten als Bild, Lösungssatz als Text, 🔊 offline; `LERNSEITE` bleibt byte-gleich), Tabellen
+(`karten_text.tsv`: Satz mit ___ · Lösungssatz · Übersetzung · Regel). Oberfläche: Schritt 1 „Welche Karten?“ (Vokabel- oder
+Grammatikkarten; ohne Tool Rückfrage), Schritt 3 Richtung, Auswahl (Alle, A1–C1, Nur eigene, Beispiele) und Hilfssprache;
+`POST /api/lauf {art: "generator", nur, grammatik, hilfe}` (leere Auswahl → 409 `gr_druck_leer`, ohne Tool → 409 `tool_fehlt`),
+`GET /api/befehl?…&grammatik=&hilfe=`; die Ergebnisliste kennzeichnet die Dateien mit „🧩 Grammatik DE B1 · …“. Handy-App: alles
+läuft in Pyodide (Zeichnung über die Leinwand); Paket-Suche und -Download fragen dieselbe Herkunft wie die App
+(`grammatik._app_basis()`), Sicherung enthält `grammatik/`.
 
 ## 9. Oberfläche `gans_ui.py` + `ui/index.html`
 

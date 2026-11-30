@@ -355,6 +355,14 @@ TEXTE = {
                           "Todavía no hay cartas de gramática propias; empieza con «+ Nueva carta de gramática»."),
     "gr_laden": L("Grammatikkarten laden: {stufe}", "Download grammar cards: {stufe}", "Descargar cartas de gramática: {stufe}"),
     "gr_suchen": L("Nach neuen Grammatikkarten suchen", "Look for new grammar cards", "Buscar cartas de gramática nuevas"),
+    "gr_druck_leer": L("Für diese Auswahl gibt es noch keine Grammatikkarten – lade ein Paket oder schreib eigene.",
+                       "There are no grammar cards for this selection yet – download a pack or write your own.",
+                       "Todavía no hay cartas de gramática para esta selección; descarga un paquete o escribe las tuyas."),
+    "gr_druck_titel": L("Grammatik {ziel} {teil}", "Grammar {ziel} {teil}", "Gramática {ziel} {teil}"),
+    "gr_teil_alle": L("alle", "all", "todas"),
+    "gr_teil_eigene": L("eigene", "own", "propias"),
+    "gr_teil_beispiel": L("Beispiele", "examples", "ejemplos"),
+    "gr_ergebnis": L("Grammatik", "Grammar", "Gramática"),
     # Eigene Stimme (Tool „stimmen“, stimmen.py)
     "st_fehlt": L("Für dieses Wort gibt es noch keine eigene Aufnahme.", "There is no recording of your own for this word yet.",
                   "Todavía no hay una grabación propia para esta palabra."),
@@ -511,7 +519,7 @@ def alle_felder():
 # =============================================================================================
 _einst_lock = threading.RLock()     # Lesen + Ändern + Schreiben am Stück (gleichzeitige Anfragen verlieren sonst eine Änderung)
 PFAD_FELDER = {"csv", "bilder", "ausgabe", "vorlagen_ordner", "gans_bild"}
-NICHT_SPEICHERN = {"nur", "karten", "bild", "sprache"}   # gelten nur für einen Lauf (Sprache: Zielsprache bzw. Auswahl)
+NICHT_SPEICHERN = {"nur", "karten", "bild", "sprache", "grammatik", "hilfe"}   # gelten nur für einen Lauf (Sprache: Zielsprache bzw. Auswahl)
 
 
 def _lies_datei():
@@ -2214,8 +2222,31 @@ def druck_sprachen(wahl):
     raise Meldung("ungueltig")
 
 
+def _grammatik_druck(nur, karten, wahl, hilfe, sprache):
+    """Generator-Auftrag für Grammatikkarten (seit G07): --grammatik <wahl> [--hilfe <code>]; Auswahl vorher prüfen."""
+    _grammatik_pruefen()
+    if not grammatik or nur in ("vorlagen", "verbessern"):
+        raise Meldung("ungueltig")
+    try:
+        aus = grammatik.druck_auswahl(_projekt(), str(wahl or ""), hilfe or None, zielsprache())
+    except grammatik.GrammatikFehler as e:
+        raise _gr_fehler(e) from None
+    if not aus["karten"]:
+        raise Meldung("gr_druck_leer", status=409, extra=dict(code="gr_druck_leer"))
+    extra = {"nur": nur or "alles", "karten": karten or "", "grammatik": str(wahl), "hilfe": aus["hilfe"]}
+    argv = argv_aus(lade_einstellungen(), extra)
+    _, fehler = parse(argv)
+    if fehler:
+        raise ValueError(fehler)
+    befehl = [sys.executable, "-u", str(HIER / "gans_lernkarten.py"), *argv]
+    felder = alle_felder()
+    titel = next((a["label"] for a in felder["nur"]["auswahl"] if a["wert"] == (nur or "alles")), tx("erzeugen"))
+    titel += f" · 🧩 {tx('gr_druck_titel', ziel=_sprach_name(aus['ziel']), teil=aus['teil'].upper() if aus['teil'] in grammatik.NIVEAUS else tx('gr_teil_' + aus['teil']))}"
+    return Lauf("generator", titel, befehl, befehlszeile(argv), nur or "alles", sprache)
+
+
 def starte_lauf(art, nur=None, karten=None, modell=None, bilder=None, alle=False, ki=None, ohne_tool=False, code=None,
-                sprache_wahl=None):
+                sprache_wahl=None, grammatik_wahl=None, hilfe=None):
     """Baut und prüft den Auftrag sofort (Fehler gleich zurück) und reiht ihn ein. Bei leerer Schlange startet er
     sofort (Antwort wie bisher mit „laeuft“), sonst kommt „wartet“ mit Platz zurück. Fehlt ein nötiges Tool → 409
     tool_fehlt (ohne_tool: Bildverbesserung mit dem eingebauten FSRCNN)."""
@@ -2240,6 +2271,8 @@ def starte_lauf(art, nur=None, karten=None, modell=None, bilder=None, alle=False
         befehl = [sys.executable, "-u", str(HIER / "gans_lernkarten.py"), *argv]
         anzahl = len(namen) if namen else len(gl.bilder_der_karten(pfade()[0], ordner))
         lauf = Lauf(art, tx("verbessern", n=anzahl), befehl, befehlszeile(argv), "verbessern", sprache)
+    elif art == "generator" and grammatik_wahl:
+        lauf = _grammatik_druck(nur, karten, grammatik_wahl, hilfe, sprache)
     elif art == "generator":
         if (nur or "alles") == "verbessern":
             raise Meldung("ungueltig")
@@ -2360,6 +2393,12 @@ def ergebnisse():
             for muster, t, b in BESCHREIBUNG:
                 if re.fullmatch(muster, p.name):
                     titel, text = _mit_sprache(gl.text_in(t), p.name), gl.text_in(b)
+                    m = re.search(r"_Grammatik_([a-z]{2,3})-([a-z0-9]+)(?:_([a-z]{2,3}))?_", p.name)
+                    if m:                                  # Grammatikkarten (seit G07): „🧩 Grammatik DE B1 · Prüfbogen“
+                        teil = m.group(2).upper() if m.group(2) in ("a1", "a2", "b1", "b2", "c1") else \
+                            gl.text_in(TEXTE.get("gr_teil_" + m.group(2), m.group(2)))
+                        titel = (f"🧩 {gl.text_in(TEXTE['gr_ergebnis'])} {m.group(1).upper()} {teil}"
+                                 + (f" › {m.group(3).upper()}" if m.group(3) else "") + f" · {titel}")
                     break
             st = p.stat()
             dateien.append(dict(name=p.name, gruppe=gruppe, titel=titel, beschreibung=text, groesse=st.st_size,
@@ -2374,6 +2413,12 @@ def ergebnisse():
             for muster, t, b in BESCHREIBUNG:
                 if re.fullmatch(muster, p.name):
                     titel, text = _mit_sprache(gl.text_in(t), p.name), gl.text_in(b)
+                    m = re.search(r"_Grammatik_([a-z]{2,3})-([a-z0-9]+)(?:_([a-z]{2,3}))?_", p.name)
+                    if m:                                  # Grammatikkarten (seit G07): „🧩 Grammatik DE B1 · Prüfbogen“
+                        teil = m.group(2).upper() if m.group(2) in ("a1", "a2", "b1", "b2", "c1") else \
+                            gl.text_in(TEXTE.get("gr_teil_" + m.group(2), m.group(2)))
+                        titel = (f"🧩 {gl.text_in(TEXTE['gr_ergebnis'])} {m.group(1).upper()} {teil}"
+                                 + (f" › {m.group(3).upper()}" if m.group(3) else "") + f" · {titel}")
                     break
             st = p.stat()
             dateien.append(dict(name=p.name, gruppe="digital", titel=titel, beschreibung=text, groesse=st.st_size,
@@ -3059,7 +3104,9 @@ class Anfrage:
             return self._senden(200, warteschlange.uebersicht())
         if weg == "/api/befehl":
             extra = {"nur": eins("nur", "alles"), "karten": eins("karten")}
-            if extra["nur"] != "vorlagen":                     # Rückseite in der gewählten Sprache (Standard Zielsprache)
+            if eins("grammatik") and extra["nur"] not in ("vorlagen", "verbessern"):   # Grammatikkarten (seit G07)
+                extra.update(grammatik=eins("grammatik"), hilfe=eins("hilfe"))
+            elif extra["nur"] != "vorlagen":                   # Rückseite in der gewählten Sprache (Standard Zielsprache)
                 wahl = eins("sprache")
                 extra["sprache"] = wahl if wahl and sprachen and wahl in sprachen.SPRACHEN else zielsprache()
             argv = argv_aus(lade_einstellungen(), extra)
@@ -3183,7 +3230,10 @@ class Anfrage:
                                                  ki=daten, ohne_tool=daten.get("ohne_tool") is True,
                                                  sprache_wahl=daten.get("sprache") if isinstance(daten.get("sprache"),
                                                                                                 str) else None,
-                                                 code=daten.get("code") if isinstance(daten.get("code"), str) else None))
+                                                 code=daten.get("code") if isinstance(daten.get("code"), str) else None,
+                                                 grammatik_wahl=daten.get("grammatik") if isinstance(daten.get("grammatik"),
+                                                                                                    str) else None,
+                                                 hilfe=daten.get("hilfe") if isinstance(daten.get("hilfe"), str) else None))
         if weg == "/api/ki-bild-uebernehmen" and ki_bild:
             return self._senden(200, ki_bild_uebernehmen(daten))
         if weg == "/api/lauf-stopp":
