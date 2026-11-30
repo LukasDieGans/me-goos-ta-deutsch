@@ -45,7 +45,10 @@ ZEIT_APP = 300_000                                               # erster Start 
 ZEIT = 60_000                                                    # sonst je Schritt höchstens, ms
 KANAL: dict = {}                                                 # --kanal chrome|msedge: lokal ohne Playwright-Download
 # Konsolenmeldungen der Stufe „error“, die kein Fehler des Programms sind: [(Regex, Grund)] – Programmfehler nie.
-ERLAUBT: list = []
+ERLAUBT: list = [   # (Muster, Grund) – Meldungen, die keine Fehler der Seite sind
+    (r"^pageerror: \S*/api/[a-z-]+ due to access control checks\.$",
+     "WebKit meldet eine Anfrage der eigenen Seite, die ein gewolltes Neuladen abbricht (Fund G05/G06, B1 Aufnahme macOS)"),
+]
 # Systemerkennung der Download-Seite: (User-Agent, navigator.platform, erwartet)
 GERAETE_UA = {
     "Windows": ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.0.0 "
@@ -517,6 +520,35 @@ def b1_lernen(s, u):
            f"heute gelernt {gelernt}", t0=t0)
 
 
+def b1_grammatik(s, u):
+    """G06: Tool „Grammatik lernen“ einschalten, eigene Karte mit Lücke bauen (Vorschau), speichern, eine Karte lernen."""
+    t0 = time.time()
+    _ansicht(s, "grammatik")
+    s.page.click("#gr-inhalt [data-gr='aktivieren']")
+    s.page.click("#tool-fenster [data-tool-dlg='installieren']")
+    s.page.click("#gr-inhalt [data-gr='neu']")
+    s.page.fill("#gr-fenster [data-gf='satz']", "Die Gans gibt [dem] Hund Brot.")
+    s.page.fill("#gr-fenster [data-gf='uebersetzung']", "La gansa le da pan al perro.")
+    s.warte("() => !!document.querySelector('#gr-fenster .gr-vorschau .gr-luecke') && "
+            "(document.querySelector('#gr-fenster .gr-vorschau mark.gr-loesung') || {}).textContent === 'dem'")
+    s.page.click("#gr-fenster [data-gr-form] button[type=submit]")
+    s.warte("() => document.getElementById('gr-fenster').hidden")
+    eigene = s.js("async () => (await api('/api/grammatik')).zaehler.eigene")
+    vorher = s.js("async () => (await api('/api/lernen')).statistik.grammatik.heute.gelernt")   # eigene Zahl der Grammatik
+    s.page.click("#gr-inhalt [data-gr='lernen'][data-stapel='g-eigen']")
+    s.warte("() => !!document.querySelector('#lern-inhalt .gr-lern .gr-luecke')")
+    s.page.click("#lern-inhalt [data-ln='zeigen']")
+    s.page.wait_for_selector("#lern-inhalt [data-ln='note'][data-note='3']", state="visible", timeout=15000)
+    loesung = s.js("() => (document.querySelector('#lern-inhalt mark.gr-loesung') || {}).textContent")
+    s.page.click("#lern-inhalt [data-ln='note'][data-note='3']")
+    try:
+        s.warte("n => api('/api/lernen').then(r => r.statistik.grammatik.heute.gelernt === n)", vorher + 1)
+    finally:                                                   # Sitzung immer beenden – sonst hängen die nächsten Abläufe
+        s.js("() => { if (typeof lernBeenden === 'function' && LS) lernBeenden(); }")
+    pruefe(f"[{s.kurz}] B1 Grammatik: Tool einschalten, eigene Karte mit Lücke (Vorschau), speichern, eine Karte lernen",
+           eigene == 1 and loesung == "dem", f"eigene {eigene} · Lösung {loesung!r}", t0=t0)
+
+
 def b1_farben(s, u):
     t0 = time.time()
     _ansicht(s, "werkzeuge")
@@ -785,8 +817,8 @@ def b1_aufnahme(s, u):
            and gespielt == ["blob:", "stimme_neu"] and knopf == [False, knopf[1], True, True] and knopf[1] >= 2
            and schritte[0][0].startswith("1") and schritte[1][0].startswith("2") and all(x[2] for x in schritte)
            and frei == [3, 3] and hinweis is True and editor == 2 and breite is True and echt_ok and not fehler,
-           f"gesperrt {gesperrt} · WAV {wav} · Mikrofon {mikro} · gespielt {gespielt} · Runde {knopf} {schritte} · frei {frei} · "
-           f"Hinweis {hinweis} · Editor {editor} · Breite {breite} · echt {echt} · Konsole {fehler[:3]}", t0=t0)
+           f"Konsole {fehler[:3]} · echt {echt} · gesperrt {gesperrt} · WAV {wav} · Mikrofon {mikro} · gespielt {gespielt} · Runde {knopf} {schritte} · frei {frei} · "
+           f"Hinweis {hinweis} · Editor {editor} · Breite {breite}", t0=t0)
 
 
 def b1_stimmen(s, u):
@@ -1160,6 +1192,7 @@ ABLAEUFE = [
     ("B1", ALLE, ("rechner",), b1_willkommen),
     ("B1", ALLE, ("rechner",), b1_karten),
     ("B1", ALLE, ("rechner",), b1_lernen),
+    ("B1", ALLE, ("rechner",), b1_grammatik),
     ("B1", ALLE, ("rechner",), b1_farben),
     ("B1", ALLE, ("rechner",), b1_hilfe),
     ("B1", ALLE, ("rechner",), b1_aussprache),

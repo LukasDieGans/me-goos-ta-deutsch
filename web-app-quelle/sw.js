@@ -9,7 +9,7 @@ const DATEIEN = __DATEIEN__;                                   // [[Pfad, Größ
 const CACHE = "mgd-app-" + VERSION;
 const BASIS = new URL("./", self.location).pathname;           // z. B. /me-goos-ta-deutsch/
 const APP_WEGE = /^(api|bild|datei)\//;
-const EIGENE_SEITEN = /^download(\/|$)/;                       // Download-Seite (für den Rechner): nie die App, nie aus dem Vorrat
+const EIGENE_SEITEN = /^(download|grammatik)(\/|$)/;           // Download-Seite + Grammatik-Pakete: nie die App, nie aus dem Vorrat
 const ISOLIERT = { "Cross-Origin-Opener-Policy": "same-origin", "Cross-Origin-Embedder-Policy": "require-corp",
   "Cross-Origin-Resource-Policy": "same-origin" };
 const TYPEN = { html: "text/html; charset=utf-8", js: "text/javascript; charset=utf-8", mjs: "text/javascript; charset=utf-8",

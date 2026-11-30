@@ -67,6 +67,9 @@ TEXTE = {
     "import_gross": L("Die Datei ist größer als {mb} MB – teil sie am besten in kleinere Exporte auf.",
                       "The file is larger than {mb} MB – best split it into smaller exports.",
                       "El archivo pesa más de {mb} MB; mejor divídelo en exportaciones más pequeñas."),
+    "import_grammatik": L("Das ist ein Grammatik-Paket – spiel es unter 🧩 Grammatik → „Paket einspielen …“ ein.",
+                          "That’s a grammar pack – add it under 🧩 Grammar → “Add pack …”.",
+                          "Es un paquete de gramática: añádelo en 🧩 Gramática → «Añadir paquete …»."),
     "import_ohne_csv": L("In dieser ZIP-Datei stecken weder Karten (karten.csv) noch Ideen (ideen.json) – war es "
                          "vielleicht eine andere Datei?",
                          "This ZIP file holds neither cards (karten.csv) nor ideas (ideen.json) – was it maybe a "
@@ -422,6 +425,8 @@ def _import_lesen(pfad):
             jsons = sorted((i for i in nutzbar if i.filename.lower().rsplit("/", 1)[-1] == "ideen.json"),
                            key=lambda i: i.filename.count("/"))
             if not csvs and not jsons:
+                if any(i.filename.rsplit("/", 1)[-1] in ("paket.json", "eigene.json") for i in nutzbar):
+                    raise ValueError(tx("import_grammatik"))     # Grammatik-Paket bzw. eigene Grammatikkarten (G05)
                 raise ValueError(tx("import_ohne_csv"))
             for info in csvs[:1] + jsons[:1]:
                 if info.file_size > MAX_CSV:

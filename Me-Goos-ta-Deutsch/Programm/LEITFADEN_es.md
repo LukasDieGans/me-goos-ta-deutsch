@@ -20,6 +20,7 @@ Siempre a tu lado:
 - **Tabla**: anverso y reverso de todas las cartas lado a lado, ideal para revisar las traducciones.
 - **Mejora de imagen**: mejora imágenes por adelantado y compara antes/después.
 - **Ideas**: guarda ideas a medias y termínalas después con calma.
+- **🧩 Gramática**: cartas con frases de huecos A1–C1; descarga paquetes listos o crea los tuyos (herramienta, ver «Aprender gramática (herramienta)»).
 - **Herramientas** y **Ayuda**: todo lo demás, desde el acceso desde el celular hasta la autoprueba.
 - **Desinstalar**: la última pestaña, por si algún día quieres despedirte (¡ojalá que no!).
 
@@ -357,6 +358,7 @@ Algunos extras ocupan mucho espacio o envían algo a internet. Por eso son **her
 | 🗣 Idiomas (reverso) | más idiomas para el reverso, cada uno por separado (ver «Más idiomas») | 0–17 MB por idioma |
 | 🎓 Aprender cartas | aprende tus cartas como con Anki (planificador FSRS); instalar aquí significa: activarla; desinstalar borra tu progreso (expórtalo antes si quieres conservarlo) | sin descarga |
 | 🎙 Tu propia voz | elegir voz, velocidad y tono por idioma e importar tus propias grabaciones, que cada 🔊 reproduce primero (ver «Tu propia voz»); instalar aquí significa activarla; desinstalar borra tus grabaciones | sin descarga |
+| 🧩 Aprender gramática | cartas con frases de huecos y ganso: «Aprender alemán» o aprender el idioma de las cartas, paquetes listos A1–C1 (del sitio web solo al hacer clic) o cartas propias; instalar aquí significa: activar; desinstalar borra solo los paquetes descargados, tus cartas se quedan | sin descarga (paquetes de unos 50 KB) |
 
 - **La primera vez que abres el programa** pregunta una sola vez qué herramientas descargar de inmediato; no hay nada preseleccionado y «Después» está perfecto.
 - **Herramientas → Herramientas opcionales** muestra cada una con su estado (no instalada · en espera · descargando … % · instalada) y el espacio que ocupa. «Instalar» la descarga por la **fila de espera**; mientras, sigues trabajando.
@@ -497,6 +499,28 @@ Solo se lee en voz alta con voces que trae tu sistema y que funcionan sin intern
 
 Si el programa sigue diciendo «todavía no hay voz local», tu navegador solo ofrece esa voz en línea; el programa no la usa a propósito, para cuidar tu privacidad. ¿Prefieres oír tu propia voz, o que la voz del sistema hable más despacio? Para eso está la herramienta **«Tu propia voz»** (sección «Tu propia voz» en «Herramientas opcionales»).
 
+## Aprender gramática (herramienta)
+
+Con la herramienta **«🧩 Aprender gramática»** practicas gramática con **cartas de frases con huecos**: adelante una frase con exactamente un hueco, y el ganso tiene una pista en su globo; atrás la frase completa con la solución resaltada, la traducción y una regla corta. Al principio la herramienta está apagada: basta un clic en **«Gramática»** en el menú y en **«Activar aprender gramática»** (no se descarga nada). Tus cartas de vocabulario se quedan igual.
+
+**Elige la dirección:** Arriba hay dos interruptores grandes. **«Aprender alemán»** muestra frases en alemán con ayuda en el idioma de las cartas. **«Aprender …»** (el idioma de las cartas) muestra frases en ese idioma con ayuda en alemán. Al lado eliges **«Mi nivel»** (A1–C1); el nivel de arriba se ilumina como **«Lo siguiente»**.
+
+| Sección | Qué encuentras ahí |
+| --- | --- |
+| Cartas listas | cinco mosaicos A1–C1 en los colores de cada nivel: número de cartas, estado (aún sin descargar · descargado · hay actualización) y el botón **«Descargar cartas B2»**; «Aún sin revisar por hablantes nativos» significa: hecho a máquina y revisado con cuidado, pero todavía sin la mirada de un hablante nativo |
+| Buscar cartas de gramática nuevas | pregunta una vez al sitio web qué paquetes hay |
+| Añadir paquete … | elige un ZIP de paquete descargado o cartas compartidas (en la computadora también arrastrando) |
+| Mis cartas de gramática | tus cartas (✎ editar, 🗑 eliminar), ejemplos como plantilla, **«Exportar las mías»** como ZIP para compartir |
+| Aprender ahora | mazos «Todas las cartas de gramática», «Mis cartas de gramática» y uno por paquete, con cartas pendientes y nuevas |
+
+**Crea tu propia carta:** **«+ Nueva carta de gramática»** abre el editor. Escribe la frase y pon la solución entre corchetes: `Die Gans gibt [dem] Hund Brot.` El botón **[ … ]** pone entre corchetes la palabra marcada, y la barra de abajo tiene los caracteres especiales del idioma. Añade una pista (p. ej. la forma base), el significado, la traducción (🌐 la sugiere para la frase completa si la herramienta «Traducción automática» está activa), nivel, tema con una regla corta, una nota y el dibujo del ganso (pose, cara, hasta cuatro extras). La vista previa muestra anverso y reverso en vivo, y la **lista de revisión** te dice con amabilidad qué falta: exactamente un hueco, espacio en la carta, caracteres de la letra.
+
+**Aprender:** Con la herramienta **«Aprender cartas»** practicas estas cartas como tu vocabulario: «¿Qué va en el hueco?»; primero piensa, luego **«Mostrar respuesta»** y califica con sinceridad. El 🔊 lee en voz alta la frase con la solución; con **«🔊 Pronunciación en ambos idiomas»**, también la traducción. En el resumen de aprendizaje aparecen **Vocabulario** y **Gramática** por separado; en los ajustes eliges **«Cartas de gramática nuevas por día»** (por defecto 10).
+
+**Paquetes del sitio web:** En la página de descarga, la sección «Cartas de gramática» tiene cada nivel como archivo ZIP, práctico si la computadora no tiene internet. Descarga el archivo (sin descomprimirlo) y luego **«Añadir paquete …»**. Un paquete con firma válida se instala; los archivos sin firma válida solo se muestran como vista previa y, si quieres, se añaden como cartas propias.
+
+**Privacidad:** Solo se conecta a internet cuando haces clic: una consulta a GitHub Pages, sin datos sobre ti ni tus cartas. Cada paquete está firmado (clave de Me Goos-ta Deutsch) y se revisa con suma de verificación. Desinstalar borra solo los paquetes descargados; tus cartas de gramática propias se quedan.
+
 ## Estudiar en digital
 
 ¿Ganas de estudiar en cualquier lugar? Elige **«Tarjetas digitales»** en Generar; el resultado queda en `ausgabe/digital/`:
@@ -567,6 +591,7 @@ Se probaron cinco modelos libres contra el más sencillo FSRCNN con fotos peque�
 - La traducción automática solo envía datos con tu permiso y solo la palabra a traducir (en la imagen IA, al hacer clic, la descripción corta), cifrada, a tres servicios fijos.
 - «Buscar una versión nueva» solo pregunta cuando haces clic en el botón: una consulta a api.github.com, sin datos sobre ti ni tus cartas. El programa nunca busca actualizaciones por sí solo.
 - La página de descarga y la app del celular están en GitHub Pages: como todo servidor web, GitHub registra datos técnicos como la dirección IP. El proyecto no usa rastreadores, publicidad ni estadísticas; tus cartas nunca salen de tu dispositivo.
+- El programa descarga paquetes de gramática solo cuando haces clic («Buscar cartas de gramática nuevas», «Descargar cartas B2», «Actualizar»): consultas a GitHub Pages (el sitio web de Me Goos-ta Deutsch), sin datos sobre ti ni tus cartas. Cada paquete está firmado y se revisa con suma de verificación; los paquetes son solo datos, nunca código del programa.
 - Leer en voz alta (🔊) solo usa voces de tu sistema que funcionan sin conexión; ningún texto va a internet para eso.
 - El modelo de imágenes IA trabaja por completo en tu computadora; las descripciones y las imágenes no salen de ella.
 - Los textos que Excel tomaría como fórmula (que empiezan con = + - @) se rechazan, también al importar. Las imágenes se revisan y se guardan sin metadatos.

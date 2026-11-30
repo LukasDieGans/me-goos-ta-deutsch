@@ -35,7 +35,8 @@ KERN_DATEIEN = ("pyodide.mjs", "pyodide.asm.mjs", "pyodide.asm.wasm", "python_st
 PAKETE = ("numpy", "pillow", "charset-normalizer")               # + Abhängigkeiten laut pyodide-lock.json
 REPORTLAB = ("reportlab", "5.0.1", "1c36e6bb0e71780c72331eba60da7f602e8d4389a8723825af71342e49d791e8")
 # Programm-Paket (py/programm.zip): alle Module außer diesen, dazu die Ordner/Dateien unten
-MODULE_WEG = {"starter.py", "ki_bild.py", "aktualisieren.py", "signatur.py"}   # App aktualisiert sich über ihren Service Worker
+MODULE_WEG = {"starter.py", "ki_bild.py", "aktualisieren.py"}   # App aktualisiert sich über ihren Service Worker;
+#   signatur.py ist seit G05 dabei (Grammatik-Pakete prüfen)
 PROGRAMM_ORDNER = ("assets", "beispiel-bilder", "schrift", "vorlagen")
 PROGRAMM_DATEIEN = ("beispiel-karten.csv", "LEITFADEN.md", "LEITFADEN_en.md", "LEITFADEN_es.md", "SPEC.md", "DRITTLIZENZEN.md",
                     "STIMMEN_EXTERN.md", "STIMMEN_EXTERN_en.md", "STIMMEN_EXTERN_es.md", "web_adresse.txt",
@@ -293,8 +294,25 @@ def bauen(ziel, ohne_pyodide=False, ohne_modelle=False, cache=None, release_zip=
     (out / ".nojekyll").write_bytes(b"")                       # GitHub Pages: Dateien unverändert ausliefern
     for n, (d, _) in modelle.items():
         (out / "modelle" / n).write_bytes(d)
-    seite = downloadseite_schreiben(out, version, zip_info, release_zip is not None)   # nicht in der Liste des Service Workers
+    gr_ordner, gr_index = grammatik_bau()                    # Grammatik-Pakete (bau_grammatik.py), nicht im Offline-Paket
+    if gr_ordner:
+        shutil.copytree(gr_ordner, out / "grammatik")
+    seite = downloadseite_schreiben(out, version, zip_info, release_zip is not None, gr_index)   # nicht in der Liste des SW
     return out, app_version, liste, zip_namen, modelle, seite
+
+
+GRAMMATIK_BAU = HIER.parent / "grammatik-bau"                 # bau_grammatik.py --bauen (git-ignoriert)
+
+
+def grammatik_bau(ziel=None):
+    """Vorhandener, geprüfter Grammatik-Bau → (Ordner grammatik/, Index) oder (None, None)."""
+    ziel = Path(ziel or GRAMMATIK_BAU)
+    if not (ziel / "grammatik" / "index.json").is_file():
+        return None, None
+    sys.path.insert(0, str(QUELLE / "Programm"))
+    sys.path.insert(0, str(HIER))
+    import bau_grammatik
+    return bau_grammatik.lade_bau(ziel)
 
 
 # ---------- Installationsdateien Android / iPhone / Google Pixel (statisch, ohne JavaScript, de/en/es) ----------
@@ -877,10 +895,23 @@ DT = {   # Texte der Download-Seite (dürfen <b>/<code> enthalten); gleiche Schl
                    ("Das Programm", "geht nur ins Internet, wenn es nötig ist: einmal bei der Einrichtung (python.org, pypi.org, "
                     "github.com), wenn du ein Tool installierst (github.com bzw. huggingface.co) und wenn du „Nach neuer Version "
                     "suchen“ klickst – eine Anfrage an api.github.com, ohne Daten über dich oder deine Karten."),
+                   ("Grammatik-Pakete", "lädt das Programm nur, wenn du klickst – von dieser Webseite (GitHub Pages), geprüft per Signatur, ohne Daten über dich oder deine Karten."),
                    ("Übersetzungsvorschläge", "sind aus, bis du zustimmst. Dann geht nur das einzelne Wort an den gewählten "
                     "Dienst (Wiktionary, MyMemory oder DeepL) – nie deine Karten oder Bilder."),
                    ("Handy-Zugang im WLAN", "ist aus und PIN-geschützt. Er ist nur fürs eigene Heimnetz gedacht: Die Verbindung "
                     "im WLAN ist unverschlüsselt – nie in öffentlichen Netzen einschalten.")],
+        gr_titel='Grammatik-Karten A1–C1',
+        gr_lead='Fertige Lückensatz-Karten mit Gans, Lösung, Übersetzung und kurzer Regel – je Sprache und Stufe ein signiertes Paket. Im Programm geht es mit einem Klick (🧩 Grammatik), hier zum Mitnehmen.',
+        gr_wahl='Ich lerne …',
+        gr_lerne='{sprache} lernen',
+        gr_karten='{n} Karten',
+        gr_hilfe='Hilfe: {hilfen}',
+        gr_pruef='Noch nicht von Muttersprachlern geprüft',
+        gr_pruef_ok='Von Muttersprachlern geprüft',
+        gr_laden='{stufe}-Karten herunterladen',
+        gr_leer='Die ersten Grammatik-Pakete watscheln bald hierher – schau gern wieder vorbei.',
+        gr_so='So spielst du sie ein',
+        gr_schritte=[('Herunterladen', 'Die ZIP-Datei deiner Stufe laden – <b>nicht entpacken</b>.'), ('Grammatik öffnen', 'Im Programm <b>🧩 Grammatik</b> öffnen (das Tool ist mit einem Klick an).'), ('Einspielen', '<b>Paket einspielen …</b> → die ZIP-Datei wählen. Die Gans prüft die Signatur und legt los.')],
         faq_titel="Fragen? Antworten!",
         faq=[("Ist das sicher?", "Gans sicher. Me Goos-ta Deutsch ist Open Source unter der MIT-Lizenz – jede Zeile steht auf "
               "GitHub. Die ZIP-Datei enthält keinen Installer und keine versteckten Extras. Beim ersten Start lädt sie nur "
@@ -978,10 +1009,23 @@ DT = {   # Texte der Download-Seite (dürfen <b>/<code> enthalten); gleiche Schl
                    ("The program", "only goes online when it has to: once during setup (python.org, pypi.org, github.com), "
                     "when you install a tool (github.com or huggingface.co) and when you click “Check for a new version” – one "
                     "request to api.github.com, with no data about you or your cards."),
+                   ("Grammar packs", "are downloaded by the program only when you click – from this website (GitHub Pages), checked by signature, with no data about you or your cards."),
                    ("Translation suggestions", "are off until you agree. Then only the single word goes to the service you "
                     "picked (Wiktionary, MyMemory or DeepL) – never your cards or images."),
                    ("Phone access in your Wi-Fi", "is off and protected by a PIN. It is meant for your own home network only: "
                     "the connection in the Wi-Fi is unencrypted – never switch it on in public networks.")],
+        gr_titel='Grammar cards A1–C1',
+        gr_lead='Ready-made gap-sentence cards with the goose, answer, translation and a short rule – one signed pack per language and level. In the program it’s one click (🧩 Grammar); here to take along.',
+        gr_wahl='I’m learning …',
+        gr_lerne='Learn {sprache}',
+        gr_karten='{n} cards',
+        gr_hilfe='Help: {hilfen}',
+        gr_pruef='Not yet checked by native speakers',
+        gr_pruef_ok='Checked by native speakers',
+        gr_laden='Download {stufe} cards',
+        gr_leer='The first grammar packs are waddling over soon – do check back.',
+        gr_so='How to add them',
+        gr_schritte=[('Download', 'Get the ZIP file for your level – <b>don’t unzip it</b>.'), ('Open Grammar', 'Open <b>🧩 Grammar</b> in the program (the tool is on with one click).'), ('Add it', '<b>Add pack …</b> → pick the ZIP file. The goose checks the signature and off it goes.')],
         faq_titel="Questions? Answers!",
         faq=[("Is it safe?", "Yes. Me Goos-ta Deutsch is open source under the MIT license – every line is on GitHub. The ZIP "
               "holds no installer and no hidden extras. On the first start it only fetches Python and packages from the "
@@ -1083,10 +1127,23 @@ DT = {   # Texte der Download-Seite (dürfen <b>/<code> enthalten); gleiche Schl
                    ("El programa", "solo se conecta cuando hace falta: una vez al instalarse (python.org, pypi.org, github.com), "
                     "cuando instalas una herramienta (github.com o huggingface.co) y cuando haces clic en «Buscar una versión "
                     "nueva»: una consulta a api.github.com, sin datos sobre ti ni tus cartas."),
+                   ("Paquetes de gramática", "el programa los descarga solo cuando haces clic, de este sitio (GitHub Pages), revisados por firma, sin datos sobre ti ni tus cartas."),
                    ("Sugerencias de traducción", "están apagadas hasta que aceptes. Entonces solo la palabra va al servicio "
                     "elegido (Wiktionary, MyMemory o DeepL), nunca tus cartas ni tus imágenes."),
                    ("Acceso desde el celular por wifi", "está apagado y protegido con PIN. Es solo para tu propia red de casa: "
                     "la conexión en la wifi no va cifrada; nunca lo actives en redes públicas.")],
+        gr_titel='Cartas de gramática A1–C1',
+        gr_lead='Cartas listas con frase de huecos, ganso, solución, traducción y una regla corta: un paquete firmado por idioma y nivel. En el programa es un clic (🧩 Gramática); aquí, para llevar.',
+        gr_wahl='Aprendo …',
+        gr_lerne='Aprender {sprache}',
+        gr_karten='{n} cartas',
+        gr_hilfe='Ayuda: {hilfen}',
+        gr_pruef='Aún sin revisar por hablantes nativos',
+        gr_pruef_ok='Revisado por hablantes nativos',
+        gr_laden='Descargar cartas {stufe}',
+        gr_leer='Los primeros paquetes de gramática llegan pronto; vuelve a echar un vistazo.',
+        gr_so='Así los añades',
+        gr_schritte=[('Descargar', 'Baja el archivo ZIP de tu nivel; <b>no lo descomprimas</b>.'), ('Abrir Gramática', 'Abre <b>🧩 Gramática</b> en el programa (la herramienta se activa con un clic).'), ('Añadir', '<b>Añadir paquete …</b> → elige el archivo ZIP. El ganso revisa la firma y listo.')],
         faq_titel="¿Preguntas? ¡Respuestas!",
         faq=[("¿Es seguro?", "Sí. Me Goos-ta Deutsch es de código abierto con licencia MIT: cada línea está en GitHub. El ZIP "
               "no trae instalador ni extras ocultos. En el primer inicio solo descarga Python y paquetes de las fuentes "
@@ -1287,6 +1344,24 @@ svg.skizze text.mono { font-family:ui-monospace,Consolas,Menlo,monospace; font-w
 .kasten { background:var(--kasten); border:1px solid var(--kastenrand); border-radius:14px; padding:14px 18px; }
 .kasten h4 { margin-bottom:4px; }
 .kasten p { margin:0; }
+.gr-wahl { display:flex; flex-wrap:wrap; gap:8px; margin:22px 0 8px; }
+.gr-gruppe h3 { margin:26px 0 12px; }
+html.js .gr-gruppe:not(.an) { display:none; }
+.gr-kacheln { display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); gap:14px; }
+.gr-kachel { --st:#2E7D50; background:var(--karte); border:1px solid var(--rand); border-top:6px solid var(--st); border-radius:16px; padding:14px; display:flex; flex-direction:column; gap:8px; }
+.gr-kachel.st-a2 { --st:#215EA0; } .gr-kachel.st-b1 { --st:#B05A14; } .gr-kachel.st-b2 { --st:#6A4FA3; } .gr-kachel.st-c1 { --st:#A3304E; }
+.gr-kachel img { width:100%; height:auto; border-radius:10px; border:1px solid var(--rand); }
+.gr-stufe { align-self:flex-start; background:var(--st); color:#fff; font-weight:700; border-radius:999px; padding:2px 12px; }
+.gr-kachel p { margin:0; font-size:14px; color:var(--leise); }
+.gr-kachel .knopf2 { margin-top:auto; justify-content:center; }
+.gr-kachel .knopf2 svg { width:18px; height:18px; }
+.gr-so { margin-top:34px; }
+.gr-schritte { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:14px; padding:0; list-style:none; counter-reset:gr; }
+.gr-schritte li { background:var(--karte); border:1px solid var(--rand); border-radius:14px; padding:16px; counter-increment:gr; }
+.gr-schritte h4::before { content:counter(gr) ". "; }
+.gr-schritte p { margin:0; color:var(--leise); }
+@media (max-width: 900px) { .gr-kacheln { grid-template-columns:repeat(2, minmax(0, 1fr)); } .gr-schritte { grid-template-columns:1fr; } }
+@media (max-width: 420px) { .gr-kacheln { grid-template-columns:1fr; } }
 .drin { display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:18px; margin-top:26px; }
 .drin article { background:var(--karte); border:1px solid var(--rand); border-radius:18px; padding:22px; }
 .drin .symbol { width:46px; height:46px; border-radius:12px; background:var(--flaeche); color:var(--akzent); display:grid; place-items:center; margin-bottom:14px; }
@@ -1342,7 +1417,7 @@ DOWNLOAD_JS = """/* Me Goos-ta Deutsch – Download-Seite (gebaut von bau_webapp
   var h = document.documentElement, SPRACHEN = ["en", "de", "es"], SCHLUESSEL = "mgd-download-sprache";
   function gemerkt() { try { return localStorage.getItem(SCHLUESSEL); } catch (e) { return null; } }
   function merken(l) { try { localStorage.setItem(SCHLUESSEL, l); } catch (e) { /* privates Fenster: dann eben nicht */ } }
-  function anker() { var a = (location.hash || "").slice(1).toLowerCase(); return SPRACHEN.indexOf(a) >= 0 ? a : null; }
+  function anker() { var a = (location.hash || "").slice(1).toLowerCase().split("-")[0]; return SPRACHEN.indexOf(a) >= 0 ? a : null; }
   function system() {
     var ua = navigator.userAgent || "", p = (navigator.userAgentData && navigator.userAgentData.platform) || navigator.platform || "";
     if (/Android|iPhone|iPad|iPod/i.test(ua) || (/Mac/i.test(p) && navigator.maxTouchPoints > 1)) return "handy";
@@ -1384,6 +1459,19 @@ DOWNLOAD_JS = """/* Me Goos-ta Deutsch – Download-Seite (gebaut von bau_webapp
       if (neu) neu.focus();
     } else os(z.getAttribute("data-os-wahl"));
   });
+  function gr(z) {                                   // Grammatik-Karten: Wahl „Ich lerne …“ (ohne Skript: alle Gruppen)
+    var k = document.querySelectorAll("[data-gr-wahl]"), g = document.querySelectorAll("[data-gr-teil]"), j;
+    if (!z && k.length) z = k[0].getAttribute("data-gr-wahl");
+    for (j = 0; j < k.length; j++) k[j].setAttribute("aria-pressed", String(k[j].getAttribute("data-gr-wahl") === z));
+    for (j = 0; j < g.length; j++) g[j].classList.toggle("an", g[j].getAttribute("data-gr-teil") === z);
+  }
+  gr("");
+  document.addEventListener("click", function (e) {
+    var z = e.target && e.target.closest ? e.target.closest("[data-gr-wahl]") : null;
+    if (z) gr(z.getAttribute("data-gr-wahl"));
+  });
+  var ziel = (location.hash || "").slice(1);
+  if (/^(en|de|es)-/.test(ziel) && document.getElementById(ziel)) document.getElementById(ziel).scrollIntoView();
   window.addEventListener("hashchange", function () { var l = anker(); if (l) { sprache(l); merken(l); } });
   try { sessionStorage.removeItem("mgd-download-rettung"); } catch (e) { /* egal */ }   // Seite ist da: Rettung fertig
 })();
@@ -1436,7 +1524,48 @@ def _mb(groesse, l):
     return s.replace(".", ",") if l == "de" else s
 
 
-def downloadseite(version, zip_info, adresse):
+GR_STUFEN = ("a1", "a2", "b1", "b2", "c1")
+
+
+def _sprachname(code, l):
+    if code == "de":
+        return {"de": "Deutsch", "en": "German", "es": "alemán"}[l]
+    import sprachen
+    return sprachen.name(code, l) if code in sprachen.SPRACHEN else code.upper()
+
+
+def grammatik_abschnitt(t, l, gr_index):
+    """Abschnitt „Grammatik-Karten“ der Download-Seite: Wahl „Ich lerne …“, Stufen als Kacheln, drei Schritte."""
+    e = html_esc
+    pakete = (gr_index or {}).get("pakete") or []
+    ziele = list(dict.fromkeys(p["ziel"] for p in pakete))
+    chips = "".join(f'<button type="button" class="chip" data-gr-wahl="{z}" aria-pressed="{str(i == 0).lower()}">'
+                    f'{e(t["gr_lerne"].format(sprache=_sprachname(z, l)))}</button>' for i, z in enumerate(ziele))
+    gruppen = []
+    for z in ziele:
+        kacheln = []
+        for p in sorted((p for p in pakete if p["ziel"] == z), key=lambda p: GR_STUFEN.index(p["niveau"])):
+            hilfen = ", ".join(_sprachname(h, l) for h in p["hilfen"])
+            geprueft = all(v == "muttersprachlich" for v in p["pruefung"].values())
+            bild = (f'<img src="../grammatik/{e(p["vorschau"])}" alt="" loading="lazy" width="240" height="152">'
+                    if p.get("vorschau") else "")
+            kacheln.append(f'<article class="gr-kachel st-{p["niveau"]}"><span class="gr-stufe">{p["niveau"].upper()}</span>{bild}'
+                           f'<p class="gr-zahl">{e(t["gr_karten"].format(n=p["karten"]))} · {e(t["gr_hilfe"].format(hilfen=hilfen))}</p>'
+                           f'<p class="gr-pruef">{e(t["gr_pruef_ok"] if geprueft else t["gr_pruef"])}</p>'
+                           f'<a class="knopf2" href="../grammatik/pakete/{e(p["datei"])}" download>{PFEIL}<span>'
+                           f'{e(t["gr_laden"].format(stufe=p["niveau"].upper()))}</span></a>'
+                           f'<p class="gr-meta">{e(_mb(p["groesse"], l))} · v{p["version"]}</p></article>')
+        gruppen.append(f'<div class="gr-gruppe" data-gr-teil="{z}"><h3>{e(t["gr_lerne"].format(sprache=_sprachname(z, l)))}</h3>'
+                       f'<div class="gr-kacheln">{"".join(kacheln)}</div></div>')
+    schritte = "".join(f"<li><h4>{e(k)}</h4><p>{x}</p></li>" for k, x in t["gr_schritte"])
+    inhalt = (f'<div class="gr-wahl" data-nur-js hidden role="group" aria-label="{e(t["gr_wahl"])}">{chips}</div>{"".join(gruppen)}'
+              if pakete else f'<p class="kasten">{e(t["gr_leer"])}</p>')
+    return (f'<section class="abschnitt" id="{l}-grammatik"><div class="breit">'
+            f'<h2>{e(t["gr_titel"])}</h2><p class="unter">{e(t["gr_lead"])}</p>{inhalt}'
+            f'<h3 class="gr-so">{e(t["gr_so"])}</h3><ol class="gr-schritte">{schritte}</ol></div></section>')
+
+
+def downloadseite(version, zip_info, adresse, gr_index=None):
     """(index.html, seite.js) der Download-Seite: Abschnitte de/es/en (Englisch zuletzt = Standard ohne Skript)."""
     sys.path.insert(0, str(QUELLE / "Programm"))
     import gans_figur
@@ -1511,6 +1640,7 @@ def downloadseite(version, zip_info, adresse):
 <h2>{e(t["drin_titel"])}</h2>
 <div class="drin">{drin}</div>
 </div></section>
+{grammatik_abschnitt(t, l, gr_index)}
 <section class="abschnitt hell" id="{l}-handy"><div class="breit handy"><div>
 <h2>{e(t["handy_titel"])}</h2>
 <p>{e(t["handy_text"])}</p>
@@ -1568,7 +1698,7 @@ def downloadseite(version, zip_info, adresse):
     return html, DOWNLOAD_JS
 
 
-def downloadseite_schreiben(out, version, zip_info, gefordert=False):
+def downloadseite_schreiben(out, version, zip_info, gefordert=False, gr_index=None):
     """Schreibt web-app/download/ (index.html + seite.js + app.js = Rettung bei alter App); ohne Adresse in web_adresse.txt
     entfällt die Seite."""
     pfad = QUELLE / "Programm" / "web_adresse.txt"
@@ -1578,7 +1708,7 @@ def downloadseite_schreiben(out, version, zip_info, gefordert=False):
         if gefordert:
             sys.exit(f"Keine Adresse in {pfad} – ohne sie gibt es keine Download-Seite.")
         return None
-    html, js = downloadseite(version, zip_info, adresse)
+    html, js = downloadseite(version, zip_info, adresse, gr_index)
     ziel = out / "download"
     ziel.mkdir(parents=True, exist_ok=True)
     (ziel / "index.html").write_bytes(html.encode("utf-8"))

@@ -71,6 +71,7 @@ Alternatively, phone access in your own Wi-Fi lets you use the program running o
 - **Internet only when needed:** the one-time setup (python.org, pypi.org, github.com), tools you install yourself, the
   update check when *you* click it, and – only after your consent – translation suggestions (just the single word).
   The download page and the phone app are hosted on GitHub Pages, which logs technical data such as IP addresses.
+  Grammar packs are fetched from there only when you click – signed and checked, with no data about you or your cards.
 - **Signed releases:** `SHA256SUMS.txt` of every release is signed (minisign/Ed25519, key ID `6885AC6ACBF317E0`); the
   program installs an update only with a valid signature. Releases come from signed tags and are immutable.
 - **Pinned packages:** the setup installs the Python packages in exact versions with a SHA-256 checksum for every file

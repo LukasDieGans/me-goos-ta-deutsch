@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Grammatikkarten: Format, Prüfung, Speicher                     Version 2.6 (18.11.2026)
+ME GOOS-TA DEUTSCH – Grammatikkarten: Format, Prüfung, Speicher, Pakete                   Version 2.6 (18.11.2026)
 =============================================================================================
 Grammatikkarten sind eine eigene Kartenart (Tool „grammatik“, SPEC „Grammatikkarten“) mit eigenem Speicher – nie in
 karten.csv. Nur Standardbibliothek; läuft auch in der Web-App (ohne Nebenläufigkeit, ohne Unterprozesse).
@@ -13,6 +13,10 @@ karten.csv. Nur Standardbibliothek; läuft auch in der Web-App (ohne Nebenläufi
     installiere_paket / entferne_paket  geprüfte Pakete in <projekt>/grammatik/pakete/<id>.json
     lernkarten(projekt)        Karten für lernen.py (art "g", eine je Hilfssprache)
     pruefwert(karte, hilfe)    ändert sich, sobald Satz, Lösung oder Übersetzung sich ändern
+    paket_laden(projekt, id)   Paket von der Webseite (Index signiert → SHA-256 → Paket-Signatur) installieren (seit G05)
+    index_laden / angebot      Angebot der Webseite holen bzw. zuletzt geholtes lesen (grammatik/angebot.json)
+    einspielen(projekt, bytes) Datei: signierte Paket-ZIP installieren, sonst als eigene Karten (Vorschau/übernehmen)
+    export_eigene(projekt)     eigene Karten als ZIP zum Teilen
 
 Karte  {"id", "ziel", "niveau", "thema", "satz" (genau ein "[…]" = Lösung), "hinweis", "glosse" {hilfe},
         "uebersetzung" {hilfe}, "notiz" {hilfe}, "umschrift", "auch" [...], "motiv" {"pose", "ausdruck", "extras"}}
@@ -32,6 +36,10 @@ import secrets
 from pathlib import Path
 
 HIER = Path(__file__).resolve().parent
+if __name__ == "__main__":                       # als Lauf gestartet: eingebettetes Python (._pth) kennt den eigenen Ordner nicht
+    import sys
+    if str(HIER) not in sys.path:
+        sys.path.insert(0, str(HIER))
 ART = "me-goosta-grammatik"
 ART_EIGENE = "me-goosta-grammatik-eigene"
 FORMAT = 1
@@ -155,15 +163,16 @@ def _motiv(m):
         raise GrammatikFehler("motiv", feld="motiv")
     aus = {}
     if m.get("pose") is not None:
-        if m["pose"] not in POSEN:
+        if not isinstance(m["pose"], str) or m["pose"] not in POSEN:
             raise GrammatikFehler("motiv", feld="motiv.pose")
         aus["pose"] = m["pose"]
     if m.get("ausdruck") is not None:
-        if m["ausdruck"] not in AUSDRUECKE:
+        if not isinstance(m["ausdruck"], str) or m["ausdruck"] not in AUSDRUECKE:
             raise GrammatikFehler("motiv", feld="motiv.ausdruck")
         aus["ausdruck"] = m["ausdruck"]
     ex = m.get("extras") or []
-    if not isinstance(ex, list) or len(ex) > MAX_EXTRAS or any(e not in EXTRAS for e in ex) or len(set(ex)) != len(ex):
+    if not isinstance(ex, list) or len(ex) > MAX_EXTRAS or any(not isinstance(e, str) or e not in EXTRAS for e in ex) \
+            or len(set(ex)) != len(ex):
         raise GrammatikFehler("motiv", feld="motiv.extras")
     if ex:
         aus["extras"] = list(ex)
@@ -260,7 +269,8 @@ def pruefe_paket(d, beispiel=False):
     if not isinstance(v, int) or isinstance(v, bool) or not 1 <= v <= 1_000_000:
         raise GrammatikFehler("ungueltig", feld="version")
     hilfen = d.get("hilfen")
-    if not isinstance(hilfen, list) or not hilfen or len(set(hilfen)) != len(hilfen) or ziel in hilfen:
+    if not isinstance(hilfen, list) or not hilfen or not all(isinstance(h, str) for h in hilfen) \
+            or len(set(hilfen)) != len(hilfen) or ziel in hilfen:
         raise GrammatikFehler("sprache", feld="hilfen")
     for h in hilfen:
         _code(h, "hilfen")
@@ -521,6 +531,11 @@ def entferne_alle_pakete(projekt):
     for p in paket_dateien(projekt):
         p.unlink()
         weg.append(p)
+    for n in ("angebot.json", "angebot.json.minisig"):  # zuletzt geladenes Angebot der Webseite
+        p = ordner(projekt) / n
+        if p.is_file() and not p.is_symlink():
+            p.unlink()
+            weg.append(p)
     try:
         pakete_ordner(projekt).rmdir()                  # nur, wenn jetzt leer (nie rekursiv)
     except OSError:
@@ -607,3 +622,436 @@ def lern_daten(karte, thema, hilfe):
                 uebersetzung=(karte.get("uebersetzung") or {}).get(hilfe, ""),
                 regel=(thema.get("regel") or {}).get(hilfe, ""), notiz=(karte.get("notiz") or {}).get(hilfe, ""),
                 umschrift=karte.get("umschrift", ""))
+
+
+# =============================================================================================
+# Pakete aus dem Netz und als Datei (seit G05): signierte ZIP mgd-grammatik-<id>.zip, Index auf GitHub Pages
+# =============================================================================================
+# Webseite: <web_adresse>grammatik/index.json (+ .minisig), grammatik/pakete/<datei>, grammatik/vorschau/<id>.png.
+# Netz nur auf Klick (Lauf der Warteschlange: python3 grammatik.py --laden <id> | --index), nur zum Host der web_adresse.
+# Prüfung: Signatur des Index (Kommentar KOMMENTAR_INDEX) → SHA-256 + Größe der ZIP aus dem Index → Signatur von paket.json
+# in der ZIP (Kommentar nennt id + version, keine vertauschten Pakete) → pruefe_paket → installieren. Daten, nie Programmcode.
+INDEX_ART = "me-goosta-grammatik-index"
+INDEX_DATEI, ANGEBOT_DATEI = "index.json", "angebot.json"
+KOMMENTAR_INDEX = "me-goos-ta-deutsch grammatik-index"
+KOMMENTAR_PAKET = "me-goos-ta-deutsch grammatik {id} v{version}"
+ZIP_NAME = "mgd-grammatik-{id}.zip"
+ZIP_INHALT = ("paket.json", "paket.json.minisig", "LIESMICH.txt")
+MAX_INDEX, MAX_SIG, MAX_ZIP = 256 * 1024, 4096, MAX_PAKET_BYTES + 256 * 1024
+MAX_EINTRAEGE = 400
+RE_PAKET_ID = re.compile(r"[a-z]{2,3}-(a1|a2|b1|b2|c1)")
+RE_TEST_QUELLE = re.compile(r"http://127\.0\.0\.1:\d{2,5}/[A-Za-z0-9._/-]*")
+ZEITLIMIT = 60
+LIESMICH = """Me Goos-ta Deutsch – Grammatikkarten · Grammar cards · Cartas de gramática
+=============================================================================
+
+DE  Paket {id} (Version {version}, {karten} Karten). Einspielen: Me Goos-ta Deutsch öffnen → 🧩 Grammatik →
+    „Paket einspielen …“ → diese ZIP-Datei wählen (nicht entpacken). Die Signatur (paket.json.minisig) zeigt, dass
+    das Paket von Me Goos-ta Deutsch stammt. Lizenz MIT · © Eine Gans namens Lukas.
+
+EN  Pack {id} (version {version}, {karten} cards). To add it: open Me Goos-ta Deutsch → 🧩 Grammar →
+    “Add pack …” → pick this ZIP file (don’t unzip it). The signature (paket.json.minisig) shows the pack
+    comes from Me Goos-ta Deutsch. MIT License · © Eine Gans namens Lukas.
+
+ES  Paquete {id} (versión {version}, {karten} cartas). Para añadirlo: abre Me Goos-ta Deutsch → 🧩 Gramática →
+    «Añadir paquete …» → elige este archivo ZIP (sin descomprimirlo). La firma (paket.json.minisig) muestra que
+    el paquete viene de Me Goos-ta Deutsch. Licencia MIT · © Eine Gans namens Lukas.
+"""
+LIESMICH_EIGENE = """Me Goos-ta Deutsch – eigene Grammatikkarten · own grammar cards · cartas de gramática propias
+=============================================================================================
+
+DE  {karten} eigene Karten zum Teilen. Einspielen: 🧩 Grammatik → „Paket einspielen …“ → diese ZIP-Datei wählen.
+EN  {karten} own cards to share. To add them: 🧩 Grammar → “Add pack …” → pick this ZIP file.
+ES  {karten} cartas propias para compartir. Para añadirlas: 🧩 Gramática → «Añadir paquete …» → elige este ZIP.
+"""
+
+
+def _t(de, en, es):
+    s = (os.environ.get("MGD_SPRACHE") or "en")[:2].lower()
+    return {"en": en, "es": es}.get(s, de)
+
+
+def web_adresse():
+    """Adresse der Handy-App/Webseite (web_adresse.txt, https, endet auf /) oder ""."""
+    try:
+        z = (HIER / "web_adresse.txt").read_text(encoding="utf-8").strip().splitlines()
+    except OSError:
+        return ""
+    a = z[0].strip() if z else ""
+    return a if a.startswith("https://") and a.endswith("/") else ""
+
+
+def quelle():
+    """Basis der Pakete: <web_adresse>grammatik/. Nur automatische Tests dürfen MGD_GRAMMATIK_QUELLE (http://127.0.0.1)."""
+    test = os.environ.get("MGD_GRAMMATIK_QUELLE", "")
+    if RE_TEST_QUELLE.fullmatch(test) and test.endswith("/"):
+        return test
+    a = web_adresse()
+    if not a:
+        raise GrammatikFehler("netz_adresse")
+    return a + "grammatik/"
+
+
+def _signatur():
+    import sys
+    if str(HIER) not in sys.path:                    # eingebettetes Python (._pth): eigener Ordner fehlt im Pfad
+        sys.path.insert(0, str(HIER))
+    import signatur
+    return signatur
+
+
+def schluessel(q=None):
+    """Vertraute Schlüssel (signatur.SCHLUESSEL); MGD_GRAMMATIK_TESTSCHLUESSEL gilt nur zusammen mit einer Test-Quelle."""
+    signatur = _signatur()
+    test = os.environ.get("MGD_GRAMMATIK_TESTSCHLUESSEL", "")
+    if test and not q:
+        try:
+            q = quelle()
+        except GrammatikFehler:
+            q = ""
+    if test and RE_TEST_QUELLE.fullmatch(q):
+        return [("test", *signatur.schluessel_lesen(test))]
+    return signatur.vertraut()
+
+
+def pruefe_signatur(daten, minisig, kommentar, keys=None):
+    """→ Schlüssel-ID; sonst GrammatikFehler("signatur")."""
+    try:
+        signatur = _signatur()
+        return signatur.pruefe(daten, minisig, keys if keys is not None else schluessel(), kommentar)["id"]
+    except ImportError:
+        raise GrammatikFehler("signatur", grund="signatur.py") from None
+    except ValueError as e:                          # SignaturFehler
+        raise GrammatikFehler("signatur", grund=str(e)) from None
+
+
+def hole(url, max_bytes, q=None):
+    """GET nur zum Host der Quelle (https; Tests: http://127.0.0.1), keine Weiterleitungen, Zertifikat geprüft → Bytes."""
+    import urllib.parse
+    q = q or quelle()
+    a, b = urllib.parse.urlsplit(url), urllib.parse.urlsplit(q)
+    test = bool(RE_TEST_QUELLE.fullmatch(q))
+    if (a.scheme, a.hostname, a.port) != (b.scheme, b.hostname, b.port) or a.scheme != ("http" if test else "https") \
+            or a.username or a.password or a.fragment or a.query or not a.path.startswith(b.path) or ".." in a.path:
+        raise GrammatikFehler("netz_adresse")
+    import sys
+    if sys.platform == "emscripten":                 # Web-App: synchrones XMLHttpRequest im Web-Worker (gleiche Herkunft)
+        return _hole_browser(url, max_bytes)
+    import urllib.error
+    import urllib.request
+
+    class _Keine(urllib.request.HTTPRedirectHandler):
+        def redirect_request(self, *_a, **_k):
+            raise GrammatikFehler("netz_adresse")
+    kontexte = [None]
+    if not test:
+        try:
+            import uebersetzer
+            kontexte = uebersetzer._ssl_kontexte()
+        except Exception:  # noqa: BLE001
+            import ssl
+            kontexte = [ssl.create_default_context()]
+    for i, kontext in enumerate(kontexte):
+        handler = [urllib.request.HTTPSHandler(context=kontext)] if kontext else []
+        oeffner = urllib.request.build_opener(*handler, _Keine())
+        anfrage = urllib.request.Request(url, headers={"User-Agent": "Me-Goos-ta-Deutsch", "Accept-Encoding": "identity"})
+        try:
+            with oeffner.open(anfrage, timeout=ZEITLIMIT) as r:
+                roh = r.read(max_bytes + 1)
+        except urllib.error.HTTPError as e:
+            raise GrammatikFehler("netz_fehlt" if e.code == 404 else "netz", code=e.code) from None
+        except urllib.error.URLError as e:
+            grund = getattr(e, "reason", None)
+            if isinstance(grund, GrammatikFehler):
+                raise grund from None
+            if "CERTIFICATE" in str(grund).upper() and i < len(kontexte) - 1:
+                continue
+            raise GrammatikFehler("netz") from None
+        except GrammatikFehler:
+            raise
+        except (OSError, ValueError):
+            if i < len(kontexte) - 1:
+                continue
+            raise GrammatikFehler("netz") from None
+        if len(roh) > max_bytes:
+            raise GrammatikFehler("paket_gross", status=413, mb=max(1, max_bytes // (1024 * 1024)))
+        return roh
+    raise GrammatikFehler("netz")
+
+
+def _hole_browser(url, max_bytes):
+    import js                                        # nur in Pyodide
+    x = js.XMLHttpRequest.new()
+    x.open("GET", url, False)
+    try:
+        x.overrideMimeType("text/plain; charset=x-user-defined")   # Bytes als Zeichen 0–255 (auch synchron erlaubt)
+    except Exception:  # noqa: BLE001
+        pass
+    try:
+        x.send()
+    except Exception:  # noqa: BLE001
+        raise GrammatikFehler("netz") from None
+    if x.status != 200:
+        raise GrammatikFehler("netz_fehlt" if x.status == 404 else "netz", code=x.status)
+    text = str(x.responseText)
+    if len(text) > max_bytes:
+        raise GrammatikFehler("paket_gross", status=413, mb=max(1, max_bytes // (1024 * 1024)))
+    return bytes(ord(c) & 0xFF for c in text)
+
+
+def pruefe_index(d):
+    """Index der Webseite streng prüfen → bereinigte Kopie {art, format, erstellt, pakete: [Eintrag]}."""
+    if not isinstance(d, dict) or d.get("art") != INDEX_ART or d.get("format") != FORMAT \
+            or not isinstance(d.get("pakete"), list) or len(d["pakete"]) > MAX_EINTRAEGE:
+        raise GrammatikFehler("index")
+    aus = []
+    for e in d["pakete"]:
+        if not isinstance(e, dict) or not RE_PAKET_ID.fullmatch(str(e.get("id") or "")):
+            raise GrammatikFehler("index")
+        ziel, niveau = e["id"].rsplit("-", 1)
+        if e.get("ziel") != ziel or e.get("niveau") != niveau or ziel not in LERNSPRACHEN:
+            raise GrammatikFehler("index")
+        hilfen = e.get("hilfen")
+        pr = e.get("pruefung") or {}
+        if not isinstance(hilfen, list) or not hilfen or any(not isinstance(h, str) or h not in LERNSPRACHEN or h == ziel
+                                                             for h in hilfen) or len(set(hilfen)) != len(hilfen) \
+                or not isinstance(pr, dict) or set(pr) - set(hilfen) or any(x not in PRUEFSTAND for x in pr.values()):
+            raise GrammatikFehler("index")
+        zahlen = [e.get(k) for k in ("version", "karten", "themen", "groesse")]
+        if any(not isinstance(z, int) or isinstance(z, bool) or z < 0 for z in zahlen) or not 1 <= e["version"] <= 1_000_000 \
+                or e["groesse"] > MAX_ZIP or e["karten"] > MAX_KARTEN:
+            raise GrammatikFehler("index")
+        if e.get("datei") != ZIP_NAME.format(id=e["id"]) or not re.fullmatch(r"[0-9a-f]{64}", str(e.get("sha256") or "")):
+            raise GrammatikFehler("index")
+        vs = e.get("vorschau") or ""
+        if vs and vs != f"vorschau/{e['id']}.png":
+            raise GrammatikFehler("index")
+        aus.append(dict(id=e["id"], ziel=ziel, niveau=niveau, version=e["version"], hilfen=list(hilfen),
+                        pruefung={h: pr.get(h, "maschinell") for h in hilfen}, karten=e["karten"], themen=e["themen"],
+                        groesse=e["groesse"], sha256=e["sha256"], datei=e["datei"], vorschau=vs))
+    if len({e["id"] for e in aus}) != len(aus):
+        raise GrammatikFehler("index")
+    return dict(art=INDEX_ART, format=FORMAT, erstellt=str(d.get("erstellt") or "")[:10], pakete=aus)
+
+
+def index_aus(roh, minisig, keys=None):
+    """Index-Bytes + Signatur → geprüfter Index (Signatur Pflicht)."""
+    if len(roh) > MAX_INDEX or len(minisig) > MAX_SIG:
+        raise GrammatikFehler("index")
+    pruefe_signatur(roh, minisig, KOMMENTAR_INDEX, keys)
+    try:
+        d = json.loads(roh.decode("utf-8"))
+    except (UnicodeDecodeError, ValueError):
+        raise GrammatikFehler("index") from None
+    return pruefe_index(d)
+
+
+def index_laden(projekt=None, q=None):
+    """Index von der Webseite holen und prüfen; mit projekt als Angebot speichern (grammatik/angebot.json + .minisig)."""
+    q = q or quelle()
+    roh = hole(q + INDEX_DATEI, MAX_INDEX, q)
+    sig = hole(q + INDEX_DATEI + ".minisig", MAX_SIG, q)
+    idx = index_aus(roh, sig, schluessel(q))
+    if projekt is not None:
+        _atomar(ordner(projekt) / (ANGEBOT_DATEI + ".minisig"), sig)
+        _atomar(ordner(projekt) / ANGEBOT_DATEI, roh)
+    return idx
+
+
+def angebot(projekt):
+    """Zuletzt geladener Index (bei jedem Lesen erneut geprüft) oder None – ohne Netz."""
+    p = ordner(projekt) / ANGEBOT_DATEI
+    try:
+        sig = (ordner(projekt) / (ANGEBOT_DATEI + ".minisig")).read_bytes()
+        return copy.deepcopy(_gelesen(p, lambda b: index_aus(b, sig)))
+    except (OSError, GrammatikFehler):
+        return None
+
+
+def _zip_lesen(roh):
+    """ZIP-Bytes → {name: bytes} der erlaubten Dateien (Größen, Anzahl, keine Pfade) oder None, wenn es keine ZIP ist."""
+    import io
+    import zipfile
+    if len(roh) > MAX_ZIP:
+        raise GrammatikFehler("paket_gross", status=413, mb=MAX_ZIP // (1024 * 1024))
+    if not roh.startswith(b"PK"):
+        return None
+    try:
+        z = zipfile.ZipFile(io.BytesIO(roh))
+    except zipfile.BadZipFile:
+        raise GrammatikFehler("paket_kaputt") from None
+    with z:
+        infos = [i for i in z.infolist() if not i.is_dir() and "__MACOSX" not in i.filename]
+        if len(infos) > 10 or sum(i.file_size for i in infos) > MAX_PAKET_BYTES + 64 * 1024:
+            raise GrammatikFehler("paket_gross", status=413, mb=MAX_PAKET_BYTES // (1024 * 1024))
+        aus = {}
+        for i in infos:
+            name = i.filename.rsplit("/", 1)[-1]
+            if i.filename.count("/") <= 1 and name in ZIP_INHALT + (EIGENE,) and name not in aus:
+                try:
+                    aus[name] = z.read(i)
+                except (zipfile.BadZipFile, OSError, RuntimeError, ValueError):
+                    raise GrammatikFehler("paket_kaputt") from None
+        return aus
+
+
+def paket_aus_zip(roh, keys=None):
+    """Signierte Paket-ZIP → geprüftes Paket. Signatur Pflicht (Kommentar nennt id und version)."""
+    teile = _zip_lesen(roh)
+    if not teile or "paket.json" not in teile:
+        raise GrammatikFehler("paket_kaputt")
+    if "paket.json.minisig" not in teile:
+        raise GrammatikFehler("signatur", grund="fehlt")
+    d = paket_aus_bytes(teile["paket.json"])
+    pruefe_signatur(teile["paket.json"], teile["paket.json.minisig"], KOMMENTAR_PAKET.format(id=d["id"], version=d["version"]),
+                    keys)
+    return d
+
+
+def paket_zip_bauen(paket_roh, minisig):
+    """Paket-ZIP mit fester Zeit (gleicher Inhalt = gleiche Prüfsumme): paket.json, paket.json.minisig, LIESMICH.txt."""
+    import io
+    import zipfile
+    d = json.loads(paket_roh.decode("utf-8"))
+    puffer = io.BytesIO()
+    with zipfile.ZipFile(puffer, "w", zipfile.ZIP_DEFLATED) as z:
+        for name, daten in (("paket.json", paket_roh), ("paket.json.minisig", minisig),
+                            ("LIESMICH.txt", LIESMICH.format(id=d["id"], version=d["version"], karten=len(d["karten"]))
+                             .encode("utf-8"))):
+            info = zipfile.ZipInfo(name, (2026, 1, 1, 0, 0, 0))
+            info.compress_type, info.external_attr = zipfile.ZIP_DEFLATED, 0o644 << 16
+            z.writestr(info, daten)
+    return puffer.getvalue()
+
+
+def paket_laden(projekt, pid, melde=print, q=None):
+    """Lädt ein Paket von der Webseite (Index → ZIP), prüft alles und installiert es. → Meta mit alt."""
+    if not isinstance(pid, str) or not RE_PAKET_ID.fullmatch(pid):
+        raise GrammatikFehler("paket_fehlt", status=404)
+    q = q or quelle()
+    melde(_t("Frage die Webseite nach den Grammatik-Paketen …", "Asking the website for the grammar packs …",
+             "Consultando el sitio web por los paquetes de gramática …"))
+    idx = index_laden(projekt, q)
+    e = next((x for x in idx["pakete"] if x["id"] == pid), None)
+    if e is None:
+        raise GrammatikFehler("netz_fehlt", status=404)
+    kb = max(1, e["groesse"] // 1024)
+    melde(_t(f"Lade {e['datei']} ({kb} KB) …", f"Downloading {e['datei']} ({kb} KB) …", f"Descargando {e['datei']} ({kb} KB) …"))
+    roh = hole(q + "pakete/" + e["datei"], e["groesse"], q)
+    if len(roh) != e["groesse"] or hashlib.sha256(roh).hexdigest() != e["sha256"]:
+        raise GrammatikFehler("pruefsumme")
+    d = paket_aus_zip(roh, schluessel(q))
+    if (d["id"], d["version"]) != (e["id"], e["version"]):
+        raise GrammatikFehler("pruefsumme")
+    meta = installiere_paket(projekt, d)
+    melde(_t(f"Fertig: {len(d['karten'])} Grammatikkarten ({pid.upper()}, Version {d['version']}) sind da.",
+             f"Done: {len(d['karten'])} grammar cards ({pid.upper()}, version {d['version']}) are here.",
+             f"Listo: {len(d['karten'])} cartas de gramática ({pid.upper()}, versión {d['version']}) ya están aquí."))
+    return meta
+
+
+def _als_eigene(d):
+    """Karten eines (unsignierten) Pakets → eigene Karten (IDs fest aus der Paket-ID abgeleitet: erneutes Einspielen ersetzt)."""
+    def h(t, n):
+        return hashlib.sha256(t.encode("utf-8")).hexdigest()[:n]
+    tmap = {t["id"]: dict(t, id="t-eigen-" + h(d["id"] + "/" + t["id"], 8)) for t in d["themen"]}
+    karten = [dict(k, id="g-eigen-" + h(k["id"], 12), thema=tmap[k["thema"]]["id"]) for k in d["karten"]]
+    return dict(art=ART_EIGENE, format=FORMAT, themen=list(tmap.values()), karten=karten)
+
+
+def einspielen(projekt, roh, speichern=False, sichere=None):
+    """Datei aus „Paket einspielen …“: signierte Paket-ZIP → installieren ({art: "paket", …}). Ohne gültige Signatur (oder
+    eigene Karten aus „Eigene exportieren“) → Vorschau {art: "eigene", karten, beispiele, grund}; mit speichern als eigene
+    Karten übernehmen (gleiche ID wird ersetzt)."""
+    teile = _zip_lesen(roh)
+    grund, eig = "export", None
+    if teile is None:                                # einzelne JSON-Datei
+        teile = {EIGENE if b'"' + ART_EIGENE.encode() + b'"' in roh[:4096] else "paket.json": roh}
+    if "paket.json" in teile:
+        if "paket.json.minisig" in teile:
+            try:
+                d = paket_aus_bytes(teile["paket.json"])
+                pruefe_signatur(teile["paket.json"], teile["paket.json.minisig"],
+                                KOMMENTAR_PAKET.format(id=d["id"], version=d["version"]))
+                return dict(art="paket", **installiere_paket(projekt, d))
+            except GrammatikFehler as e:
+                if e.code != "signatur":
+                    raise
+                grund = "signatur_falsch"
+        else:
+            grund = "ohne_signatur"
+        eig = _als_eigene(paket_aus_bytes(teile["paket.json"]))
+    elif EIGENE in teile:
+        try:
+            eig = _eigene_aus(teile[EIGENE])
+        except (ValueError, UnicodeDecodeError):
+            raise GrammatikFehler("paket_kaputt") from None
+    if not eig or not eig["karten"]:
+        raise GrammatikFehler("paket_kaputt")
+    aus = dict(art="eigene", grund=grund, karten=len(eig["karten"]),
+               beispiele=[titel(k) for k in eig["karten"][:5]], ziele=sorted({k["ziel"] for k in eig["karten"]}))
+    if speichern:
+        aus["uebernommen"] = uebernehmen(projekt, json.dumps(eig, ensure_ascii=False).encode("utf-8"), (), sichere)["karten"]
+    return aus
+
+
+def export_eigene(projekt):
+    """Eigene Karten als ZIP zum Teilen (eigene.json + LIESMICH.txt) → (Bytes, Anzahl)."""
+    import io
+    import zipfile
+    d = eigene(projekt)
+    if not d["karten"]:
+        raise GrammatikFehler("keine_eigenen", status=404)
+    puffer = io.BytesIO()
+    with zipfile.ZipFile(puffer, "w", zipfile.ZIP_DEFLATED) as z:
+        z.writestr(EIGENE, json.dumps(dict(art=ART_EIGENE, format=FORMAT, themen=d["themen"], karten=d["karten"]),
+                                      ensure_ascii=False, indent=1))
+        z.writestr("LIESMICH.txt", LIESMICH_EIGENE.format(karten=len(d["karten"])))
+    return puffer.getvalue(), len(d["karten"])
+
+
+def _fehler_text(e):
+    t = {"netz": ("Die Webseite ist gerade nicht erreichbar – prüf das Internet und versuch es gleich noch einmal.",
+                  "The website can’t be reached right now – check the internet and try again in a moment.",
+                  "El sitio web no responde ahora; revisa el internet y vuelve a intentarlo en un momento."),
+         "netz_fehlt": ("Dieses Paket liegt (noch) nicht auf der Webseite.", "This pack isn’t on the website (yet).",
+                        "Este paquete (todavía) no está en el sitio web."),
+         "netz_adresse": ("Unerwartete Adresse – die Gans lädt nur von der eigenen Webseite. Nichts geändert.",
+                          "Unexpected address – the goose only downloads from its own website. Nothing changed.",
+                          "Dirección inesperada: el ganso solo descarga de su propio sitio web. No se cambió nada."),
+         "signatur": ("Achtung: Die Signatur passt nicht zum Schlüssel von Me Goos-ta Deutsch – so ein Paket übernimmt die "
+                      "Gans nicht. Nichts geändert.", "Heads-up: the signature doesn’t match the Me Goos-ta Deutsch key – the "
+                      "goose won’t take a pack like that. Nothing changed.", "Atención: la firma no coincide con la clave "
+                      "de Me Goos-ta Deutsch; el ganso no acepta un paquete así. No se cambió nada."),
+         "pruefsumme": ("Prüfsumme stimmt nicht – Datei beschädigt oder verändert. Nichts geändert.",
+                        "Checksum mismatch – file damaged or altered. Nothing changed.",
+                        "La suma de verificación no coincide: archivo dañado o alterado. No se cambió nada.")}
+    return _t(*t.get(e.code, ("Das Paket passt so nicht – nichts geändert.", "The pack doesn’t fit like this – nothing "
+                              "changed.", "El paquete no encaja así; no se cambió nada.")))
+
+
+def main(argv=None):
+    """python3 grammatik.py --index --projekt <ordner> | --laden <ziel>-<stufe> --projekt <ordner> (Lauf der Warteschlange)."""
+    import argparse
+    ap = argparse.ArgumentParser(description="Me Goos-ta Deutsch – Grammatik-Pakete laden (nur von der eigenen Webseite)")
+    ap.add_argument("--index", action="store_true", help="Angebot der Webseite holen (index.json, signiert)")
+    ap.add_argument("--laden", metavar="ID", help="Paket laden und installieren, z. B. de-b2")
+    ap.add_argument("--projekt", required=True, help="Projektordner (dort liegt grammatik/)")
+    a = ap.parse_args(argv)
+    try:
+        if a.laden:
+            paket_laden(a.projekt, a.laden)
+        else:
+            print(_t("Frage die Webseite nach den Grammatik-Paketen …", "Asking the website for the grammar packs …",
+                     "Consultando el sitio web por los paquetes de gramática …"))
+            idx = index_laden(a.projekt)
+            print(_t(f"Fertig: {len(idx['pakete'])} Pakete im Angebot.", f"Done: {len(idx['pakete'])} packs available.",
+                     f"Listo: {len(idx['pakete'])} paquetes disponibles."))
+    except GrammatikFehler as e:
+        print("✕ " + _fehler_text(e))
+        return 1
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

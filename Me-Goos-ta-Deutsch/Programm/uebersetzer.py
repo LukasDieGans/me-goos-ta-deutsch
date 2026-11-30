@@ -54,6 +54,7 @@ ZEITLIMIT = 10                    # Sekunden je Anfrage
 MAX_ANTWORT = 1_500_000           # Bytes (eine Wiktionary-Seite hat selten mehr als 200 KB)
 MAX_QUELLE = 80                   # Zeichen, die höchstens gesendet werden
 MAX_VORSCHLAG = 60                # Zeichen je vorgeschlagener Übersetzung
+MAX_SATZ = 160                    # Grammatikkarten (seit G06): ganze Sätze – eigene Grenze, MAX_VORSCHLAG bleibt für Wörter
 MIN_ABSTAND = 0.35                # Sekunden zwischen zwei Anfragen an denselben Dienst
 MAX_JE_MINUTE = 40                # Anfragen je Dienst und Minute
 CACHE_EINTRAEGE = 3000
@@ -1186,6 +1187,52 @@ def uebersetze(de, dienst=None, abruf=None, einstellungen=None, cache=True, rich
     if fehler and len(fehler) == len(folge):
         raise fehler[0]
     return dict(quelle=quelle, dienst=folge[-1] if folge else None, vorschlag="", alternativen=[], aus_cache=False)
+
+
+def uebersetze_satz(satz, richtung="de-es", dienst=None, abruf=None, einstellungen=None, cache=True):
+    """Vorschlag für einen ganzen Satz einer Grammatikkarte (Lücke „[…]“ wird mitgelesen): nur Satz-Dienste (MyMemory,
+    DeepL – kein Wörterbuch), höchstens MAX_SATZ Zeichen hin und zurück; gleiche Schutzregeln wie bei Wörtern."""
+    e = einstellungen or lade_einstellungen()
+    if not e.get("zugestimmt"):
+        raise UebersetzungsFehler("zustimmung")
+    code, rueck = _richtung(richtung)
+    t = "".join(c for c in str(satz or "") if unicodedata.category(c)[0] != "C")
+    quelle = pruefe_quelle(" ".join(t.replace("[", "").replace("]", "").split())[:MAX_SATZ].strip())
+    abruf = abruf or http_json
+    folge = [d for d in reihenfolge(dienst or e.get("dienst") or "auto", quelle + " . .", e.get("deepl"), code, rueck)
+             if DIENSTE[d]["art"] != "woerterbuch"]
+    if not folge:
+        raise UebersetzungsFehler("sprache_dienst")
+    fehler = []
+    for d in folge:
+        cs = f"{d}|satz|{richtung}|{quelle}"
+        if cache:
+            alt = _cache_holen(cs)
+            if alt and alt.get("vorschlag"):
+                return dict(alt, aus_cache=True)
+        try:
+            if d == "mymemory":
+                roh = _mymemory_es_de(quelle, abruf, code) if rueck else _mymemory(quelle, abruf, code)
+            else:
+                roh = _deepl_es_de(quelle, abruf, e.get("deepl"), code) if rueck else _deepl(quelle, abruf, e.get("deepl"), code)
+        except UebersetzungsFehler as f:
+            fehler.append(f)
+            continue
+        texte = []
+        for r in roh:
+            s = " ".join(_vorreinigen(r.get("text")).split())
+            neu = s.casefold() != quelle.casefold() and s.casefold() not in (x.casefold() for x in texte)
+            if s and len(s) <= MAX_SATZ and s[0] not in _GEFAEHRLICH_ANFANG and re.search(r"[^\W\d_]", s) and neu:
+                texte.append(s)
+        if not texte:
+            continue
+        ergebnis = dict(quelle=quelle, dienst=d, vorschlag=texte[0], alternativen=[dict(text=x, hinweis="") for x in texte[:5]])
+        if cache:
+            _cache_ablegen(cs, ergebnis)
+        return dict(ergebnis, aus_cache=False)
+    if fehler and len(fehler) == len(folge):
+        raise fehler[0]
+    return dict(quelle=quelle, dienst=folge[-1], vorschlag="", alternativen=[], aus_cache=False)
 
 
 def dienst_titel(dienst, sprache="en"):

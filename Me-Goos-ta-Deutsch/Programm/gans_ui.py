@@ -332,6 +332,29 @@ TEXTE = {
                         "Esta carta de gramática ya no existe."),
     "gr_paket_fehlt": L("Dieses Grammatik-Paket ist nicht installiert.", "This grammar pack isn’t installed.",
                         "Este paquete de gramática no está instalado."),
+    "gr_netz": L("Die Webseite ist gerade nicht erreichbar – prüf das Internet und versuch es gleich noch einmal.",
+                 "The website can’t be reached right now – check the internet and try again in a moment.",
+                 "El sitio web no responde ahora; revisa el internet y vuelve a intentarlo en un momento."),
+    "gr_netz_fehlt": L("Dieses Paket liegt (noch) nicht auf der Webseite.", "This pack isn’t on the website (yet).",
+                       "Este paquete (todavía) no está en el sitio web."),
+    "gr_netz_adresse": L("Unerwartete Adresse – die Gans lädt nur von der eigenen Webseite. Nichts geändert.",
+                         "Unexpected address – the goose only downloads from its own website. Nothing changed.",
+                         "Dirección inesperada: el ganso solo descarga de su propio sitio web. No se cambió nada."),
+    "gr_signatur": L("Achtung: Die Signatur passt nicht zum Schlüssel von Me Goos-ta Deutsch – so ein Paket übernimmt die "
+                     "Gans nicht. Nichts geändert.", "Heads-up: the signature doesn’t match the Me Goos-ta Deutsch key – "
+                     "the goose won’t take a pack like that. Nothing changed.", "Atención: la firma no coincide con la "
+                     "clave de Me Goos-ta Deutsch; el ganso no acepta un paquete así. No se cambió nada."),
+    "gr_pruefsumme": L("Prüfsumme stimmt nicht – Datei beschädigt oder verändert. Nichts geändert.",
+                       "Checksum mismatch – file damaged or altered. Nothing changed.",
+                       "La suma de verificación no coincide: archivo dañado o alterado. No se cambió nada."),
+    "gr_index": L("Das Angebot der Webseite lässt sich nicht lesen – bitte später noch einmal versuchen.",
+                  "The website’s list of packs can’t be read – please try again later.",
+                  "No se puede leer la lista de paquetes del sitio web; inténtalo más tarde."),
+    "gr_keine_eigenen": L("Noch keine eigenen Grammatikkarten – leg los mit „+ Neue Grammatikkarte“.",
+                          "No grammar cards of your own yet – get going with “+ New grammar card”.",
+                          "Todavía no hay cartas de gramática propias; empieza con «+ Nueva carta de gramática»."),
+    "gr_laden": L("Grammatikkarten laden: {stufe}", "Download grammar cards: {stufe}", "Descargar cartas de gramática: {stufe}"),
+    "gr_suchen": L("Nach neuen Grammatikkarten suchen", "Look for new grammar cards", "Buscar cartas de gramática nuevas"),
     # Eigene Stimme (Tool „stimmen“, stimmen.py)
     "st_fehlt": L("Für dieses Wort gibt es noch keine eigene Aufnahme.", "There is no recording of your own for this word yet.",
                   "Todavía no hay una grabación propia para esta palabra."),
@@ -1549,6 +1572,12 @@ def uebersetzen(daten):
     ziel = str(daten.get("ziel") or "") or zielsprache()
     if ziel != "es" and not (sprachen and sprachen.installiert(ziel)):
         ziel = zielsprache()
+    if daten.get("satz") is True:                       # Grammatikkarte: ganzer Satz (seit G06), Richtung de-zs oder zs-de
+        richtung = f"{ziel}-de" if daten.get("rueck") is True else f"de-{ziel}"
+        erg = uebersetzer.uebersetze_satz(str(daten.get("de") or "")[:uebersetzer.MAX_SATZ + 2], richtung, dienst)
+        erg["ziel"] = ziel
+        erg["dienst_name"] = uebersetzer.dienst_titel(erg.get("dienst"), gl.sprache())
+        return erg
     erg = uebersetzer.uebersetze(str(daten.get("de") or "")[:200], dienst, richtung=f"de-{ziel}")
     erg["ziel"] = ziel
     erg["dienst_name"] = uebersetzer.dienst_titel(erg.get("dienst"), gl.sprache())
@@ -2245,6 +2274,16 @@ def starte_lauf(art, nur=None, karten=None, modell=None, bilder=None, alle=False
         befehl = [sys.executable, "-u", str(HIER / "sprachen.py"), "--laden", code]
         lauf = Lauf(art, tx("sprache_laden", name=sprachen.name(code, sprache)), befehl,
                     f"python3 sprachen.py --laden {code}", sprache=sprache)
+    elif art == "grammatik-paket" and grammatik and (code == "index" or grammatik.RE_PAKET_ID.fullmatch(str(code or ""))):
+        _grammatik_pruefen()                                # Netz nur auf Klick, nur zur eigenen Webseite (grammatik.hole)
+        projekt = str(_projekt())
+        if code == "index":
+            befehl = [sys.executable, "-u", str(HIER / "grammatik.py"), "--index", "--projekt", projekt]
+            titel = tx("gr_suchen")
+        else:
+            befehl = [sys.executable, "-u", str(HIER / "grammatik.py"), "--laden", code, "--projekt", projekt]
+            titel = tx("gr_laden", stufe=f"{_sprach_name(code.split('-')[0])} {code.split('-')[1].upper()}")
+        lauf = Lauf(art, titel, befehl, " ".join(["python3 grammatik.py", *befehl[3:-2]]), code, sprache=sprache)
     elif art == "ki-bild-laden" and ki_bild:
         befehl = [sys.executable, "-u", str(HIER / "ki_bild.py"), "--laden"]
         lauf = Lauf(art, tx("ki_bild_laden"), befehl, "python3 ki_bild.py --laden", sprache=sprache)
@@ -2953,6 +2992,11 @@ class Anfrage:
         try:
             if weg == "/api/grammatik":
                 return self._senden(200, grammatik_info())
+            if weg == "/api/grammatik-export":           # eigene Karten als ZIP zum Teilen
+                inhalt, _ = grammatik.export_eigene(_projekt())
+                name = f"{gl.DATEI_PRAEFIX}_Grammatik_eigene_{time.strftime('%Y-%m-%d')}.zip"
+                return self._senden(200, inhalt, "application/zip",
+                                    {"Content-Disposition": f"attachment; filename*=UTF-8''{quote(name)}"})
             if weg == "/api/grammatik-bild":
                 return self._senden(200, grammatik_png(eins("id"), eins("seite", "vorn"), eins("hilfe"), eins("breite", "600")),
                                     "image/png", {"Cache-Control": "no-cache"})
@@ -3103,6 +3147,12 @@ class Anfrage:
                 raise Meldung("st_zip_gross", status=413, mb=stimmen.MAX_ZIP // (1024 * 1024))
             roh = self.rfile.read(n) if n > 0 else b""
             return self._senden(200, stimmen_import(roh, q.get("name", [""])[0]))
+        if weg == "/api/grammatik-einspielen" and grammatik:  # Paket-ZIP oder eigene Karten als rohe Bytes
+            n = int(self.headers.get("Content-Length") or 0)
+            if n > grammatik.MAX_ZIP:
+                raise _gr_fehler(grammatik.GrammatikFehler("paket_gross", status=413, mb=grammatik.MAX_ZIP // (1024 * 1024)))
+            return self._senden(200, grammatik_einspielen(self.rfile.read(n) if n > 0 else b"",
+                                                          q.get("speichern", [""])[0] == "1"))
         if erweiterungen and weg in erweiterungen.ROH_WEGE and erweiterungen.post_roh(self, weg, q):
             return
         daten = self._json()
@@ -3132,7 +3182,8 @@ class Anfrage:
                                                  daten.get("karten"), bilder=bilder, alle=daten.get("alle") is True,
                                                  ki=daten, ohne_tool=daten.get("ohne_tool") is True,
                                                  sprache_wahl=daten.get("sprache") if isinstance(daten.get("sprache"),
-                                                                                                str) else None))
+                                                                                                str) else None,
+                                                 code=daten.get("code") if isinstance(daten.get("code"), str) else None))
         if weg == "/api/ki-bild-uebernehmen" and ki_bild:
             return self._senden(200, ki_bild_uebernehmen(daten))
         if weg == "/api/lauf-stopp":
@@ -3761,7 +3812,8 @@ VERLAUF_WEGE = {"/api/karten": "karten", "/api/karte-speichern": "karte", "/api/
                 "/api/idee-aufnehmen": "idee_karte", "/api/wortliste-uebernehmen": "wortliste",
                 "/api/wortliste-rueckgaengig": "wortliste", "/api/import-uebernehmen": "import",
                 "/api/stimme": "stimme_neu", "/api/stimmen-import": "stimmen_import", "/api/stimme-loeschen": "stimme_weg",
-                "/api/stimmen-aufraeumen": "stimmen_aufraeumen", "/api/grammatik-karte": "grammatik_karte"}
+                "/api/stimmen-aufraeumen": "stimmen_aufraeumen", "/api/grammatik-karte": "grammatik_karte",
+                "/api/grammatik-einspielen": "grammatik_karte"}
 _VERLAUF = None
 _verlauf_lock = threading.Lock()
 
@@ -4305,13 +4357,69 @@ def grammatik_info():
                              eigene=sum(1 for k in karten if k["quelle"] == "eigen"),
                              beispiele=sum(1 for k in karten if k["quelle"] == "beispiel" and not k["versteckt"]),
                              pakete=sum(1 for p in s["pakete"] if p["ziel"] == ziel), alle_eigenen=s["eigene"]),
-                lernen=bool(lernen) and tool_da("lernen"), stapel=[])
+                lernen=bool(lernen) and tool_da("lernen"), stapel=[], angebot=grammatik_angebot(projekt, s["pakete"]),
+                webseite=(grammatik.web_adresse() + "download/") if grammatik.web_adresse() else "",
+                laden=[x.status() for x, _ in _grammatik_laeufe()], motive=_gr_motive(), stufen=_gr_stufen(),
+                eigene_themen=[th for th in grammatik.eigene(projekt)["themen"]])
     if info["lernen"]:
         try:
             info["stapel"] = _lernstand().uebersicht(_lern_alle())["grammatik_stapel"]
         except (OSError, ValueError, lernen.LernFehler):
             pass
     return info
+
+
+def _gr_motive():
+    """Gans-Motive für den Editor (Bildauswahl): {posen|ausdruecke|extras: [[id, Name]]} in der Sprache der Oberfläche."""
+    try:
+        import gans_figur
+    except ImportError:
+        return dict(posen=[], ausdruecke=[], extras=[])
+    s = gl.sprache()
+    return {k: [[i, n[("de", "en", "es").index(s) if s in ("de", "en", "es") else 1]] for i, n in v.items()]
+            for k, v in gans_figur.KATALOG.items()}
+
+
+def _gr_stufen():
+    try:
+        import grammatik_bild as gb
+        return {n: dict(farbe=s["farbe"], hell=s["hell"]) for n, s in gb.STUFEN.items()}
+    except ImportError:
+        return {}
+
+
+def _grammatik_laeufe():
+    with warteschlange.lock:
+        laeufe = [x for x in [warteschlange.aktiv, *warteschlange.wartend] if x]
+    return [(x, x.nur) for x in laeufe if x.art == "grammatik-paket"]
+
+
+def grammatik_angebot(projekt, installiert):
+    """Angebot der Webseite (zuletzt geholter, signierter Index) je Stufe mit Zustand: nicht | geladen | neu (Aktualisierung)."""
+    idx = grammatik.angebot(projekt)
+    da = {p["id"]: p["version"] for p in installiert}
+    if not idx:
+        return dict(geholt=False, erstellt="", pakete=[])
+    pakete = []
+    for e in idx["pakete"]:
+        v = da.get(e["id"])
+        pakete.append(dict(e, installiert=v, zustand="nicht" if v is None else "neu" if e["version"] > v else "geladen"))
+    return dict(geholt=True, erstellt=idx["erstellt"], pakete=pakete)
+
+
+def grammatik_einspielen(roh, speichern=False):
+    """POST /api/grammatik-einspielen[?speichern=1] (rohe Bytes): signierte Paket-ZIP → installieren; sonst Vorschau bzw.
+    als eigene Karten übernehmen."""
+    _grammatik_pruefen()
+    if not roh:
+        raise Meldung("ungueltig")
+    try:
+        erg = grammatik.einspielen(_projekt(), roh, speichern, _sichere)
+    except grammatik.GrammatikFehler as e:
+        raise _gr_fehler(e) from None
+    if erg["art"] == "paket" or speichern:
+        karten_daten()                                  # Lernstand abgleichen (neue/ersetzte Karten)
+    return dict(grammatik_info(), einspielen=erg)
 
 
 def _gr_meldungen(karte, thema):
@@ -4336,6 +4444,16 @@ def grammatik_post(weg, daten):
         if weg == "/api/grammatik-einstellungen":
             speichere_grammatik_einstellungen(daten.get("werte") if isinstance(daten.get("werte"), dict) else daten)
             return grammatik_info()
+        if weg == "/api/grammatik-paket":                  # {aktion: laden|suchen|entfernen, id}
+            aktion = daten.get("aktion")
+            if aktion == "entfernen":
+                grammatik.entferne_paket(projekt, str(daten.get("id") or ""))
+                karten_daten()
+                return grammatik_info()
+            if aktion in ("laden", "suchen"):
+                st = starte_lauf("grammatik-paket", code="index" if aktion == "suchen" else str(daten.get("id") or ""))
+                return dict(grammatik_info(), lauf=st)
+            raise Meldung("ungueltig")
         if weg == "/api/grammatik-karte":
             aktion = daten.get("aktion") or "speichern"
             if aktion == "loeschen":

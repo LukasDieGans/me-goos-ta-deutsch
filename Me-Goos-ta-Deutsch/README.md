@@ -80,6 +80,7 @@ the program never checks on its own. “Update now” downloads only the release
 against its published checksum – and from version 2.5 on only if `SHA256SUMS.txt` carries a valid signature of the
 project’s key (minisign/Ed25519, key ID `6885AC6ACBF317E0`; how to check it yourself: `.github/SECURITY.md` or the
 download page → “Check it’s genuine”).
+Grammar packs (tool “Learn grammar”) are downloaded only when you click, only from the project’s website on GitHub Pages, checked by signature and checksum – with no data about you or your cards.
 Read aloud (🔊) only uses offline voices of your system. The interface is reachable only from your own computer unless
 you deliberately enable phone access.
 

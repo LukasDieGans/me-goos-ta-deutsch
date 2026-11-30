@@ -1016,7 +1016,49 @@ beginnen frisch (Meldung nennt den Satz mit „…“); fehlen sie, gilt die Fri
 {karten, zustaende, heute, faellig, problem}`. **Mitnehmen:** Sicherung der Handy-App (`SICHERUNG_ORDNER`, nur `eigene.json`
 und `pakete/<ziel>-<stufe>.json`), Komplettsicherung (Export „alles“: `grammatik/…`; Import übernimmt eigene Karten – gleiche ID
 ersetzt – und fehlende oder neuere Pakete). **Deinstallieren** löscht nur die installierten Pakete (`grammatik/pakete`),
-eigene Karten bleiben (`tools.grammatik_projekt`, von `gans_ui` gesetzt). Prüfungen E65.
+eigene Karten bleiben, dazu das gespeicherte Angebot `angebot.json` (`tools.grammatik_projekt`, von `gans_ui` gesetzt). Prüfungen E65.
+
+**Pakete (seit G05):** Datei `mgd-grammatik-<ziel>-<stufe>.zip` = `paket.json` (Paketformat oben) + `paket.json.minisig`
+(minisign/Ed25519 mit dem Projektschlüssel aus `signatur.SCHLUESSEL`, vertrauter Kommentar genau `me-goos-ta-deutsch grammatik
+<id> v<version>` – eine Signatur passt nie zu einem anderen Paket oder einer anderen Version) + `LIESMICH.txt` (de/en/es); feste
+Zeit in der ZIP, ≤ 10 Einträge, ≤ 2,25 MB. Webseite (GitHub Pages, `web_adresse.txt` + `grammatik/`): `index.json`
+`{art: "me-goosta-grammatik-index", format: 1, erstellt, pakete [{id, ziel, niveau, version, hilfen, pruefung, karten, themen,
+groesse, sha256, datei, vorschau}]}` + `index.json.minisig` (Kommentar `me-goos-ta-deutsch grammatik-index`), `pakete/*.zip`,
+`vorschau/<id>.png`. **Laden** nur auf Klick als Lauf der Warteschlange (Art `grammatik-paket`, `python3 grammatik.py --index |
+--laden <id> --projekt <ordner>`; Web-App im Prozess, synchrones XHR zur eigenen Herkunft): Index holen → Signatur (Pflicht) →
+Eintrag → ZIP holen (Größe + SHA-256 aus dem signierten Index) → Signatur von `paket.json` → `pruefe_paket` → installieren. Netz
+nur zum Host der `web_adresse` (https, Port, Pfad unter `grammatik/`, keine Weiterleitung, keine Abfrage; Tests: nur
+`MGD_GRAMMATIK_QUELLE=http://127.0.0.1:<port>/…` mit `MGD_GRAMMATIK_TESTSCHLUESSEL`). Das zuletzt geholte Angebot liegt in
+`grammatik/angebot.json` (+ `.minisig`, bei jedem Lesen neu geprüft); Pakete sind Daten – Programmcode wird nie nachgeladen.
+Adressen: `GET /api/grammatik` zusätzlich `angebot {geholt, erstellt, pakete [Eintrag + installiert, zustand nicht|geladen|neu]},
+webseite (…/download/), laden [Läufe], motive {posen|ausdruecke|extras: [[id, Name]]}, stufen {a1…: {farbe, hell}},
+eigene_themen`; `POST /api/grammatik-paket {aktion: suchen|laden|entfernen, id}` (suchen/laden → `lauf`; Lauf auch über
+`POST /api/lauf {art: "grammatik-paket", code: "index"|<id>}`); `POST /api/grammatik-einspielen[?speichern=1]` (rohe Bytes):
+signierte Paket-ZIP → installieren (`einspielen {art: "paket", …}`), sonst (ohne/falsche Signatur, einzelne JSON, eigene Karten)
+Vorschau `einspielen {art: "eigene", grund: ohne_signatur|signatur_falsch|export, karten, beispiele, ziele}`, mit `speichern=1`
+als eigene Karten übernommen (IDs fest aus der Paket-ID abgeleitet: erneutes Einspielen ersetzt; Rückgängig-Schritt
+`grammatik_karte`); `GET /api/grammatik-export` → ZIP mit `eigene.json` + `LIESMICH.txt`. Der Karten-Import erkennt
+Grammatik-Dateien und verweist auf 🧩 Grammatik. Bau: `werkstatt/bau_grammatik.py` (Quellen `werkstatt/grammatik/themen/<ziel>.json`
+und `werkstatt/grammatik/<ziel>/<stufe>.json`, `--pruefen`: Format, Lücke, Doppelte, 12 × 5, Übersetzung + Regel je Hilfssprache,
+`grammatik_bild.passt`; `--bauen`: signierte ZIPs, Vorschau, Index → `grammatik-bau/`), `bau_webapp.py` übernimmt den Bau nach
+`web-app/grammatik/` (außerhalb des App-Vorrats, `sw.js` `EIGENE_SEITEN`) und baut den Abschnitt „Grammatik-Karten“ der
+Download-Seite (Wahl „Ich lerne …“, Kachel je Stufe, drei Schritte). Prüfungen E66.
+
+**Oberfläche „Grammatik“ (seit G06):** Menüeintrag 🧩 (Ansicht `#grammatik`, in der Handy-Navigation unter „Lernen“; ohne Tool
+eine Einschalt-Kachel wie beim Lernen). Kopf: Schalter „Deutsch lernen“ / „{zs} lernen“ (mit Hilfssprache), „Mein Niveau“
+A1–C1. Pakete: fünf Kacheln in Stufenfarbe (Kartenzahl, Zustand, Prüfstand, „B2-Karten herunterladen“ bzw. Lernen/Entfernen,
+Stufe über „Mein Niveau“ = „Als Nächstes“), „Nach neuen Grammatikkarten suchen“, „Paket einspielen …“ (Datei/Ziehen), Link zur
+Webseite; keine Bilder aus dem Netz (Kacheln mit der Gans aus `/api/gans.svg`). Eigene Karten als HTML-Karten (`grKarteHTML`
+nach `grammatik_bild.masse()`: Abzeichen, Satz mit Lücke, SVG-Gans, Sprechblase; Rückseite mit hervorgehobener Lösung,
+Übersetzung, Regel; Maße in `cqw`, Farben `--gr-*` im ersten `:root`), Beispiele als Vorlage, „Eigene exportieren“. Editor
+(`#gr-fenster`): Satz mit Lösung in `[ ]` (Knopf `[ … ]`, Sonderzeichen-Leiste der Lernsprache), Hinweis, Bedeutung,
+Übersetzung (🌐: `POST /api/uebersetzen {de: Satz, ziel, satz: true, rueck}` → `uebersetzer.uebersetze_satz`, nur Satz-Dienste
+MyMemory/DeepL, `MAX_SATZ` = 160 – `MAX_VORSCHLAG` bleibt 60 für Wörter), Stufe, Thema (Liste oder neu: Etikett + Regel), Notiz,
+Umschrift (nicht-lateinische Lernsprache), Gans-Motiv (Pose als Bildauswahl, Gesicht, ≤ 4 Extras), Live-Vorschau vorn/hinten,
+Prüfliste (Klammer-Prüfung `grKlammer` sofort, `passt()` über `aktion: pruefen`). Lernen: `g`-Karten mit Frage „Was gehört in die
+Lücke?“, HTML-Karte vorn, nach dem Aufdecken Rückseite; 🔊 Lösungssatz (Lernsprache) über `kannVorlesen`, Übersetzung nur mit
+`aussprache_beide`; Lern-Übersicht mit Bereichen „Vokabeln“ und „Grammatik“, Einstellung „Neue Grammatikkarten pro Tag“.
+Texte `gr_*`/`h_gr_*` (+ `h_gr_einspielen_touch`). Prüfungen E67, Browser-Test `b1_grammatik`.
 
 **Oberfläche:** Werkzeuge → Bereich „🧰 Tools“ ganz oben: Karte je Tool (Symbol, Name, Nutzen, Größe, Zustand mit
 Fortschritt, „Installieren“ bzw. Teil-Knopf `.knopf.teil` zweizeilig: fett „+ Schneller ×2“, klein „fast gleiche
@@ -1141,6 +1183,7 @@ allen Karten – nicht rückgängig zu machen), `--kein-browser`.
 | Automatische Übersetzung: Antworten | gelten als nicht vertrauenswürdig: nur erwartete JSON-Felder; Antworten mit HTML/Skript, Formelanfang (`= + @`) oder fremden Zeichen werden **ganz** verworfen (nicht in harmlos aussehende Stücke zerlegt); Steuer- und unsichtbare Zeichen (z. B. Richtungswechsel U+202E) entfernt, NFC, nur Buchstaben/Ziffern/übliche Satzzeichen, höchstens 60 Zeichen je Vorschlag; „/“ trennt Vorschläge; Anzeige immer maskiert; gespeichert erst nach Übernahme und mit Markierung |
 | Automatische Übersetzung: Schlüssel | DeepL-Schlüssel nur in der Form `xxxxxxxx-…-xxxxxxxxxxxx(:fx)`, gespeichert in `uebersetzung.json` im Datenordner (0600; unter Windows im Benutzerprofil), nie im Projektordner oder in der Projekt-ZIP, nie an die Seite (nur „…abc:fx“), nur an DeepL im Kopf `Authorization` |
 | Nach neuer Version suchen | nur auf Klick, eine `GET`-Anfrage an `api.github.com` (eigene Host-Liste, HTTPS, Zertifikatsprüfung, keine Weiterleitung, 10 s, ≤ 200 KB, nur JSON), ohne Cookies oder Daten über Person/Karten; Konto/Repository nur aus `web_adresse.txt`; aus der Antwort nur Versionsnummer + Datum, Link immer aus `web_adresse.txt`; nichts wird gespeichert; nur am Rechner |
+| Grammatik-Pakete | Download nur auf Klick und nur vom Host der `web_adresse` (HTTPS, Zertifikatsprüfung, keine Weiterleitung, Pfad unter `grammatik/`); Index und jedes Paket **signiert** (Ed25519, Kommentar mit ID + Version), SHA-256 + Größe aus dem signierten Index; strenge Formatprüfung; Pakete sind Daten, nie Code; Dateien ohne gültige Signatur nur als eigene Karten nach Rückfrage |
 | Vorlesen (🔊) | nur Stimmen mit `localService` (offline) – kein Text verlässt dafür den Rechner bzw. das Gerät |
 | Große Anfragen | JSON ≤ 2 MB, Bilder ≤ 40 MB, Socket-Zeitlimit 120 s |
 | Datenverlust | kein Löschen: Bilder → `bilder/_entfernt/`, vorige `karten.csv` → `karten.bak.csv`, Schreiben atomar |

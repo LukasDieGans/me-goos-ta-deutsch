@@ -20,6 +20,7 @@ Always there to help you:
 - **Table** – front and back of all cards side by side, ideal for checking translations.
 - **Image enhancement** – enhance images in advance and compare before/after.
 - **Ideas** – park half-finished ideas and finish them later at your own pace.
+- **🧩 Grammar** – gap-sentence cards A1–C1: download ready-made packs or build your own (a tool, see “Learning grammar (tool)”).
 - **Tools** and **Help** – everything else, from phone access to the self-test.
 - **Uninstall** – the last tab, in case you ever want to say goodbye (we hope not!).
 
@@ -357,6 +358,7 @@ Some extras need a lot of space or send something to the internet. That’s why 
 | 🗣 Languages (back side) | more languages for the back – each one on its own (see “More languages”) | 0–17 MB per language |
 | 🎓 Learn cards | learn your cards like with Anki (FSRS scheduler) – installing simply means: switching it on; uninstalling deletes your learning progress (export it first if you want to keep it) | no download |
 | 🎙 Your own voice | pick voice, speed and pitch per language and import your own recordings, which every 🔊 plays first (see “Your own voice”) – installing here means: switching it on; uninstalling deletes your recordings | no download |
+| 🧩 Learn grammar | gap-sentence cards with the goose: “Learn German” or learn the card language, ready-made packs A1–C1 (downloaded from the website only when you click) or your own cards – installing means: turning it on; uninstalling deletes only downloaded packs, your own cards stay | no download (packs about 50 KB each) |
 
 - **The first time you open the program** it asks once which tools to download right away – nothing is preselected, and “Later” is perfectly fine.
 - **Tools → Optional tools** shows each tool with its state (not installed · waiting · downloading … % · installed) and the space it uses. “Install” downloads it through the **queue** – you keep working meanwhile.
@@ -497,6 +499,28 @@ Words are only read aloud with voices your system brings along and that work wit
 
 If the program still says “no local voice yet”, your browser only offers that voice online – the program deliberately doesn’t use it, for your privacy. Would you rather hear your own voice, or have the system voice speak more slowly? That’s what the **“Your own voice”** tool is for (section “Your own voice” under “Tools”).
 
+## Learning grammar (tool)
+
+With the **“🧩 Learn grammar”** tool you practise grammar with **gap-sentence cards**: on the front a sentence with exactly one gap, and the goose holds a hint in its speech bubble; on the back the whole sentence with the answer highlighted, the translation and a short rule. The tool starts off – one click on **“Grammar”** in the menu and **“Turn on learning grammar”** is all it takes (nothing is downloaded). Your vocabulary cards stay just as they are.
+
+**Pick a direction:** At the top there are two big switches. **“Learn German”** shows German sentences with help in the card language. **“Learn …”** (the card language) shows sentences in the card language with help in German. Next to them you set **“My level”** (A1–C1) – the level above lights up as **“Up next”**.
+
+| Area | What you’ll find there |
+| --- | --- |
+| Ready-made cards | five tiles A1–C1 in the level colors: number of cards, status (not downloaded yet · downloaded · update available) and the **“Download B2 cards”** button; “Not yet checked by native speakers” means: machine-made and carefully checked, but not yet seen by a native speaker |
+| Look for new grammar cards | asks the website once which packs there are |
+| Add pack … | pick a downloaded pack ZIP or shared cards (on a computer also by dragging) |
+| My grammar cards | your own cards (✎ edit, 🗑 delete), examples as templates, **“Export my cards”** as a ZIP to share |
+| Learn now | decks “All grammar cards”, “My grammar cards” and one per pack, with due and new cards |
+
+**Build your own card:** **“+ New grammar card”** opens the editor. Write the sentence and put the answer in square brackets: `Die Gans gibt [dem] Hund Brot.` The **[ … ]** button puts a selected word in brackets, the bar below has the special characters of the language. Add a hint (e.g. the base form), the meaning, the translation (🌐 suggests it for the whole sentence when the “Automatic translation” tool is on), level, topic with a short rule, a note and the goose picture (pose, face, up to four extras). The preview shows front and back live, and the **checklist** kindly tells you what’s still missing – exactly one gap, room on the card, characters of the font.
+
+**Learning:** With the **“Learn cards”** tool you practise these cards like your vocabulary: “What goes in the gap?” – think first, then **“Show answer”** and rate honestly. The 🔊 reads the answer sentence aloud; with **“🔊 Pronunciation in both languages”** the translation too. The learning overview shows **Vocabulary** and **Grammar** separately; in the settings you choose **“New grammar cards per day”** (default 10).
+
+**Packs from the website:** The download page has every level as a ZIP file in the “Grammar cards” section – handy when the computer has no internet. Download the file (don’t unzip it), then **“Add pack …”**. A pack with a valid signature is installed; files without a valid signature are only shown as a preview and, if you like, added as your own cards.
+
+**Privacy:** It only goes online when you click – one request to GitHub Pages, with no data about you or your cards. Every pack is signed (Me Goos-ta Deutsch key) and checked by checksum. Uninstalling deletes only the downloaded packs; your own grammar cards stay.
+
 ## Studying digitally
 
 Fancy studying on the go? Choose **“Digital flashcards”** in Generate – the result is in `ausgabe/digital/`:
@@ -567,6 +591,7 @@ Five freely available models were tested against the simpler FSRCNN on small, he
 - Automatic translation only sends after your consent and only the word to translate (for AI images, on click, the short description), encrypted to three fixed services.
 - “Check for a new version” only asks when you click the button: one request to api.github.com, with no data about you or your cards. The program never looks for updates on its own.
 - The download page and the phone app are hosted on GitHub Pages: like every web server, GitHub logs technical data such as the IP address. The project itself uses no trackers, no ads and no statistics; your cards never leave your device.
+- The program downloads grammar packs only when you click (“Look for new grammar cards”, “Download B2 cards”, “Update”): requests to GitHub Pages (the Me Goos-ta Deutsch website), with no data about you or your cards. Every pack is signed and checked by checksum; packs are pure data, never program code.
 - Read aloud (🔊) only uses voices of your system that work offline – no text goes to the internet for it.
 - The AI image model runs entirely on your computer; descriptions and images never leave it.
 - Texts that Excel would treat as a formula (starting with = + - @) are rejected – also on import. Images are checked and saved without metadata.

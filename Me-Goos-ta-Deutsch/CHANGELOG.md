@@ -26,6 +26,17 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   limit “New grammar cards per day” (10). “All active cards” stays vocabulary only. Grammar cards travel with the full
   backup and the app backup; uninstalling the tool removes only downloaded packs – your own grammar cards stay. (The
   screens follow in the next steps.)
+- Grammar packs: ready-made grammar cards per language and level as signed packs (`mgd-grammatik-<language>-<level>.zip`)
+  on the website. In the program they arrive with one click (“Download B2 cards”, “Look for new grammar cards”, “Update”) –
+  only when you click, only from the project’s own website (GitHub Pages), checked by signature and checksum; packs are data,
+  never program code. The same ZIP can be added by hand (“Add pack …”); files without a valid signature can be taken over
+  as your own cards after a preview. Your own grammar cards can be exported as a ZIP to share. The download page gets a
+  “Grammar cards” section with a tile per level and three steps to add them.
+- The “🧩 Grammar” view: pick “Learn German” or “Learn {card language}” and your level, download packs A1–C1 (the next level
+  is highlighted), build your own gap-sentence cards in a friendly editor (answer in [square brackets], special characters,
+  translation suggestion for the whole sentence, goose picture, live preview of front and back, checklist) and learn them:
+  “What goes in the gap?” – the learning overview now shows Vocabulary and Grammar side by side, with its own setting
+  “New grammar cards per day”. User guides (DE/EN/ES) have a new section “Learning grammar (tool)”.
 
 ## [2.6] – 2026-11-18
 

@@ -15,6 +15,7 @@
 *.zip
 /Release-*/
 /probe/
+/grammatik-bau/
 /ci_ergebnis.json
 /ergebnis.json
 /.claude/

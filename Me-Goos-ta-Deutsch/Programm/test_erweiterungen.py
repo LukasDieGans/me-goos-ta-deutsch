@@ -4002,7 +4002,7 @@ def test_download_seite(tmp):
     html2 = (out / "download" / "index.html").read_text(encoding="utf-8") if b2.returncode == 0 else ""
     v2 = json.loads((out / "manifest.webmanifest").read_text(encoding="utf-8"))["x_version"] if b2.returncode == 0 else ""
     pruefe("Service Worker lässt download/ durch (vor App-Wegen und Vorrat), nicht in der Vorrat-Liste, App-Version bleibt gleich",
-           "const EIGENE_SEITEN = /^download(\\/|$)/;" in sw
+           "const EIGENE_SEITEN = /^(download|grammatik)(\\/|$)/;" in sw   # seit G05 auch die Grammatik-Pakete
            and sw.index("if (EIGENE_SEITEN.test(rel)) return;") < sw.index("if (APP_WEGE.test(rel))")
            and not any(x[0].startswith("download") for x in liste) and v1 == v2 and v1.startswith(version + "-"), f"{v1} / {v2}")
     pruefe("Ohne --release-zip: Knöpfe führen zum neuesten Release, ohne Größe und Prüfsumme",
@@ -5734,7 +5734,7 @@ def test_update(p, tmp):
     pruefe("aktualisieren.py: oben nur Standardbibliothek (anwenden läuft ohne Pakete), kein api.github.com; nicht in der Web-App",
            oben <= {"__future__", "argparse", "hashlib", "json", "os", "re", "shutil", "subprocess", "sys", "time", "urllib", "zipfile", "zlib", "pathlib"}
            and "api.github.com" not in (HIER / "aktualisieren.py").read_text(encoding="utf-8")
-           and (not bau.is_file() or '"aktualisieren.py", "signatur.py"}' in bau.read_text(encoding="utf-8")), oben)
+           and (not bau.is_file() or '"aktualisieren.py"}' in bau.read_text(encoding="utf-8")), oben)   # signatur.py seit G05 in der App
     pruefe("Oberfläche: „Nach neuer Version suchen“ in Werkzeuge, Über und Fußzeile (nur am Rechner); „Jetzt aktualisieren“ nur, wenn möglich",
            seite.count("data-nv-knopf") >= 3 and 'id="update-bereich"' in seite and "data-nv-fuss" in seite
            and "${!AM_HANDY && !AM_APP ? `<br><button type=\"button\"" in seite and "u.moeglich ? `<p class=\"knopfzeile\"><button class=\"knopf haupt\"" in seite
@@ -6819,9 +6819,9 @@ def test_auftritt(tmp):
     seite = (HIER / "ui" / "index.html").read_text(encoding="utf-8")
     leit = {n: (HIER / n).read_text(encoding="utf-8") for n in ("LEITFADEN.md", "LEITFADEN_en.md", "LEITFADEN_es.md")}
     erw = (HIER / "erweiterungen.py").read_text(encoding="utf-8")
-    pruefe("Datenschutz auf der Download-Seite (de/en/es gleich gegliedert: Titel, Einleitung, 4 Punkte mit GitHub Pages/IP, "
-           "Übersetzung, Handy-Zugang); Handy-Zugang „nie in öffentlichen Netzen“ in Hinweis, Werkzeug und Leitfäden; Leitfäden nennen GitHub Pages",
-           all(x.count("<li>") == 4 and x.count("<h2>") == 1 and "GitHub Pages" in x and "IP" in x for x in teile.values())
+    pruefe("Datenschutz auf der Download-Seite (de/en/es gleich gegliedert: Titel, Einleitung, 5 Punkte mit GitHub Pages/IP, "
+           "Grammatik-Pakete (seit G05), Übersetzung, Handy-Zugang); Handy-Zugang „nie in öffentlichen Netzen“ in Hinweis, Werkzeug und Leitfäden; Leitfäden nennen GitHub Pages",
+           all(x.count("<li>") == 5 and x.count("<h2>") == 1 and "GitHub Pages" in x and "IP" in x for x in teile.values())
            and all(re.search(p, seite) for p in (r"lan_warnung: \"[^\"]*nie in öffentlichen", r"lan_warnung: \"[^\"]*never in public",
                                                  r"lan_warnung: \"[^\"]*nunca en redes wifi públicas"))
            and all(s in erw for s in ("nie in öffentlichen WLANs", "never in public Wi-Fi", "nunca en wifi públicas"))
@@ -7078,13 +7078,13 @@ def test_github_meldungen(tmp):
                        capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
     ziele = re.search(r"ziel: \[([^\]]*)\]", f)
     q = fz.read_text(encoding="utf-8")
-    pruefe("fuzz.yml: nur contents: read, wöchentlich + ci + von Hand, 6 Ziele (= fuzz_ziele.ZIELE), Atheris per fuzz.lock, "
-           "Fund als Artefakt; fuzz_ziele.py --zufall (ohne Atheris): 6 Ziele ohne Fund",
+    pruefe("fuzz.yml: nur contents: read, wöchentlich + ci + von Hand, 7 Ziele (= fuzz_ziele.ZIELE, seit G05 mit grammatik), Atheris per fuzz.lock, "
+           "Fund als Artefakt; fuzz_ziele.py --zufall (ohne Atheris): 7 Ziele ohne Fund",
            re.search(r"^permissions:\n  contents: read\n\n", f, re.M) and "write" not in f and "secrets." not in f
            and "cron:" in f and "workflow_dispatch:" in f and "branches: [ci]" in f and "pull_request" not in f
-           and ziele and [z.strip() for z in ziele.group(1).split(",")] == ["markdown", "wortliste", "signatur", "update_zip", "karten", "stimmen"]
+           and ziele and [z.strip() for z in ziele.group(1).split(",")] == ["markdown", "wortliste", "signatur", "update_zip", "karten", "stimmen", "grammatik"]
            and "-r .github/ci/fuzz.lock" in f and "import atheris" in q and "if: failure()" in f
-           and r.returncode == 0 and r.stdout.count("✓ ") == 6, (r.stdout + r.stderr)[-400:])
+           and r.returncode == 0 and r.stdout.count("✓ ") == 7, (r.stdout + r.stderr)[-400:])
     # 6) getrackte Räder
     liste = _e58_git(arbeit, "ls-files", "*.whl") if (arbeit / ".git").is_dir() else None
     raeder = sorted(z for z in (liste or "").splitlines() if z.strip())
@@ -7562,7 +7562,7 @@ def test_stimmen(p, tmp):
            "stimmeStopp();" in vor and "if (stimmeDatei(sprache, schluessel)) { spieleStimme(sprache, schluessel).catch(() => sprich(text, stimme, sprache)); return; }" in vor
            and "s.rate = w.tempo; s.pitch = w.hoehe; speechSynthesis.speak(s);" in ui and "a = new Audio(); stimmeTon = a;" in ui
            and "URL.createObjectURL(await r.blob())" in ui and 'if (k.stimme) { stimmeVorladen(k.sprache, k.stimme.zs); stimmeVorladen("de", k.stimme.de); }' in ui
-           and ui.count("kannVorlesen(") == 2 and ui.count("new SpeechSynthesisUtterance(") == 1)
+           and ui.count("kannVorlesen(") == 4 and ui.count("new SpeechSynthesisUtterance(") == 1)   # 4: + Grammatik (G06)
     pruefe("Stimmenwahl je Gerät (localStorage mgd-stimmen): Name, Tempo 0,6–1,2, Tonhöhe 0,8–1,2; ohne Tool immer Standard; "
            "lernStimme() nimmt die Wahl nur unter den lokalen Stimmen der Sprache und fällt still auf die Automatik zurück",
            "if (!stimmenDa()) return ST_STANDARD;" in wahl and "grenze(w.tempo, 0.6, 1.2)" in wahl and "grenze(w.hoehe, 0.8, 1.2)" in wahl
@@ -8458,7 +8458,8 @@ def test_grammatik(p, tmp):
     importe = {(n.names[0].name if isinstance(n, ast.Import) else n.module).split(".")[0] for n in ast.walk(ast.parse(quelle))
                if isinstance(n, (ast.Import, ast.ImportFrom))}
     pruefe("grammatik.py: nur Standardbibliothek (+ sprachen, gans_figur), keine Threads, kein Unterprozess (läuft auch in der Handy-App)",
-           importe <= {"__future__", "copy", "hashlib", "json", "os", "re", "secrets", "pathlib", "sprachen", "gans_figur"}
+           importe <= {"__future__", "copy", "hashlib", "json", "os", "re", "secrets", "pathlib", "sprachen", "gans_figur",
+                       "sys", "io", "zipfile", "urllib", "ssl", "js", "argparse", "signatur", "uebersetzer"}
            and "subprocess" not in quelle and "threading" not in quelle, importe)
 
     b = g.beispiele()
@@ -8613,6 +8614,422 @@ def test_grammatik(p, tmp):
            and ui.count("gr_mit_lernen:") == 3 and ui.count("gr_mit_lernen_ja:") == 3 and "(x.mit || [])" in ui)
 
 
+E66_PROZESS = r'''
+import hashlib, http.server, io, json, os, re, secrets, shutil, sys, threading, time, zipfile
+from pathlib import Path
+sys.path.insert(0, sys.argv[1])
+os.environ.pop("MGD_IM_PROZESS", None)
+p, web = Path(sys.argv[1]), Path(sys.argv[2])
+import signatur as sg
+seed, sid = secrets.token_bytes(32), secrets.token_bytes(8)
+TEST = [("test", sid, sg.ed25519_oeffentlich(seed))]
+(web / "grammatik" / "pakete").mkdir(parents=True)
+anfragen = []
+class H(http.server.SimpleHTTPRequestHandler):
+    def __init__(self, *a, **k):
+        super().__init__(*a, directory=str(web), **k)
+    def log_message(self, *a):
+        anfragen.append(self.path)
+srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
+threading.Thread(target=srv.serve_forever, daemon=True).start()
+Q = f"http://127.0.0.1:{srv.server_port}/grammatik/"
+os.environ["MGD_GRAMMATIK_QUELLE"] = Q
+os.environ["MGD_GRAMMATIK_TESTSCHLUESSEL"] = sg.schluessel_text(sid, TEST[0][2])
+import gans_ui as ui, gans_lernkarten as gl, grammatik as g, uebersetzer as ue
+gl.setze_sprache("de")
+E, E7 = [], []
+def ok(name, gut, detail="", liste=None):
+    (E if liste is None else liste).append([name, bool(gut), str(detail)[:700]])
+KOPF, ROH = {}, b""
+def direkt(weg, daten=None, roh=None, abfrage="", methode="POST"):
+    global KOPF, ROH
+    koerper = roh if roh is not None else json.dumps(daten or {}).encode()
+    s, KOPF, ROH = ui.verarbeite(methode, weg, abfrage, koerper if methode == "POST" else b"",
+                                 {"X-GL-Sprache": "de", "Content-Type": "application/json"})
+    try:
+        return s, json.loads(ROH)
+    except ValueError:
+        return s, {}
+def code(fn, *a, **kw):
+    try:
+        fn(*a, **kw)
+        return "ok"
+    except g.GrammatikFehler as e:
+        return e.code
+def sig(d, k):
+    return sg.signiere(seed, sid, d, k)
+def paket(niveau="a1", version=1, n=5, **extra):
+    themen = [dict(id=f"t-{niveau}-{i}", niveau=niveau, etikett=f"Thema {i}", symbol="zeit", regel={"es": f"Regla {i}", "en": f"Rule {i}"})
+              for i in range(2)]
+    karten = [dict(id=f"g-de-{niveau}-{j + 1:03d}", ziel="de", niveau=niveau, thema=themen[j % 2]["id"], satz=f"Die Gans [wohnt] im Haus {j + 1}.",
+                   uebersetzung={"es": f"El ganso vive en la casa {j + 1}.", "en": f"The goose lives in house {j + 1}."}) for j in range(n)]
+    return dict(dict(art=g.ART, format=1, id=f"de-{niveau}", ziel="de", niveau=niveau, version=version, hilfen=["es", "en"],
+                     pruefung={"es": "maschinell", "en": "maschinell"}, themen=themen, karten=karten), **extra)
+def roh_von(d):
+    return json.dumps(d, ensure_ascii=False).encode("utf-8")
+def zip_von(d, kommentar=None):
+    r = roh_von(d)
+    return g.paket_zip_bauen(r, sig(r, kommentar or g.KOMMENTAR_PAKET.format(id=d["id"], version=d["version"])))
+def zip_ohne(d, minisig=None):
+    b = io.BytesIO()
+    with zipfile.ZipFile(b, "w") as z:
+        z.writestr("paket.json", roh_von(d))
+        if minisig is not None:
+            z.writestr("paket.json.minisig", minisig)
+    return b.getvalue()
+def veroeffentlichen(pakete, sha_falsch=False):
+    eintraege = []
+    for d in pakete:
+        z = zip_von(d)
+        (web / "grammatik" / "pakete" / g.ZIP_NAME.format(id=d["id"])).write_bytes(z)
+        eintraege.append(dict(id=d["id"], ziel="de", niveau=d["niveau"], version=d["version"], hilfen=d["hilfen"], pruefung=d["pruefung"],
+                              karten=len(d["karten"]), themen=len(d["themen"]), groesse=len(z),
+                              sha256="0" * 64 if sha_falsch else hashlib.sha256(z).hexdigest(), datei=g.ZIP_NAME.format(id=d["id"]),
+                              vorschau=f"vorschau/{d['id']}.png"))
+    r = json.dumps(dict(art=g.INDEX_ART, format=1, erstellt="2026-11-30", pakete=eintraege)).encode()
+    (web / "grammatik" / "index.json").write_bytes(r)
+    (web / "grammatik" / "index.json.minisig").write_bytes(sig(r, g.KOMMENTAR_INDEX))
+    return r
+def warte_lauf(st):
+    lid = (st or {}).get("id", "")
+    for _ in range(600):
+        s, r = direkt("/api/lauf", abfrage=f"id={lid}", methode="GET")
+        if r.get("code") is not None:
+            return r
+        time.sleep(0.1)
+    return {}
+direkt("/api/zielsprache", {"zielsprache": "es"})
+ordner = p / "grammatik"
+
+# --- Signatur, Host, Prüfsumme, Format (grammatik.py) ---
+idx_roh = veroeffentlichen([paket("a1")])
+idx_sig = (web / "grammatik" / "index.json.minisig").read_bytes()
+falsch = idx_roh.replace(b"2026-11-30", b"2026-11-29")
+z_a1, z_a2 = zip_von(paket("a1")), zip_von(paket("a2"))
+vertauscht = zip_ohne(paket("a1"), zipfile.ZipFile(io.BytesIO(z_a2)).read("paket.json.minisig"))
+ok("Signatur: gültiger Index und gültiges Paket werden angenommen; verändertes Byte, fremder Schlüssel (der echte statt des "
+   "Testschlüssels), Index-Signatur am Paket und vertauschte Paket-Signatur (A2 an A1) → gr_signatur; Paket ohne Signatur nie installiert",
+   len(g.index_aus(idx_roh, idx_sig, TEST)["pakete"]) == 1 and g.paket_aus_zip(z_a1, TEST)["id"] == "de-a1"
+   and code(g.index_aus, falsch, idx_sig, TEST) == "signatur" and code(g.index_aus, idx_roh, idx_sig, sg.vertraut()) == "signatur"
+   and code(g.paket_aus_zip, zip_ohne(paket("a1"), idx_sig), TEST) == "signatur" and code(g.paket_aus_zip, vertauscht, TEST) == "signatur"
+   and code(g.paket_aus_zip, zip_ohne(paket("a1")), TEST) == "signatur",
+   [code(g.index_aus, falsch, idx_sig, TEST), code(g.paket_aus_zip, vertauscht, TEST)])
+fremd = [code(g.hole, u, 100, Q) for u in ("https://example.com/grammatik/index.json", Q.replace("127.0.0.1", "localhost") + "index.json",
+                                           Q + "../geheim.txt", Q + "index.json?x=1", Q.replace("http:", "https:") + "index.json",
+                                           f"http://127.0.0.1:{srv.server_port}/anderswo/index.json")]
+os.environ.pop("MGD_GRAMMATIK_QUELLE")
+echt = g.quelle()
+fremd_echt = code(g.hole, "https://evil.example/grammatik/index.json", 100)
+os.environ["MGD_GRAMMATIK_QUELLE"] = "http://example.com:80/grammatik/"
+nur_lokal = g.quelle() == echt
+os.environ["MGD_GRAMMATIK_QUELLE"] = Q
+ok("Netz nur zum Host der Webseite: fremder Host, anderer Name, ../, Abfrage, falsches Schema und Pfad außerhalb grammatik/ → "
+   "gr_netz_adresse; ohne Testquelle gilt nur web_adresse (https) + grammatik/; eine Testquelle muss http://127.0.0.1 sein",
+   fremd == ["netz_adresse"] * 6 and echt == g.web_adresse() + "grammatik/" and echt.startswith("https://") and fremd_echt == "netz_adresse"
+   and nur_lokal, (fremd, echt, fremd_echt))
+veroeffentlichen([paket("a1")], sha_falsch=True)
+p2 = p.parent / "projekt-sha"
+p2.mkdir()
+c_sha = code(g.paket_laden, p2, "de-a1", melde=lambda *_: None)
+kaputt = zip_von(dict(paket("a1"), art="etwas-anderes"))
+ok("SHA-256 aus dem signierten Index weicht ab → gr_pruefsumme, nichts installiert; Formatfehler trotz gültiger Signatur → "
+   "gr_paket_fremd; kaputte ZIP → gr_paket_kaputt; zu groß → gr_paket_gross",
+   c_sha == "pruefsumme" and not g.pakete(p2) and code(g.paket_aus_zip, kaputt, TEST) == "paket_fremd"
+   and code(g.paket_aus_zip, b"PK\x03\x04kaputt", TEST) == "paket_kaputt"
+   and code(g.paket_aus_zip, b"PK" + b"x" * (g.MAX_ZIP + 1), TEST) == "paket_gross", c_sha)
+shutil.rmtree(p2)
+
+# --- über verarbeite(): Suchen, Laden, Aktualisieren, Entfernen (Lauf der Warteschlange als Unterprozess) ---
+veroeffentlichen([paket("a1"), paket("a2", n=7)])
+anfragen.clear()
+s0, _ = direkt("/api/grammatik", methode="GET")
+sa, _ = direkt("/api/tool", {"id": "grammatik", "aktion": "installieren"})
+_, i0 = direkt("/api/grammatik", methode="GET")
+ok("Kein Netz ohne Klick (E41): Seite öffnen und Tool einschalten fragen die Webseite nicht; Angebot noch leer",
+   s0 == 409 and sa == 200 and anfragen == [] and i0["angebot"] == {"geholt": False, "erstellt": "", "pakete": []}, anfragen)
+ss, rs = direkt("/api/grammatik-paket", {"aktion": "suchen"})
+ls = warte_lauf(rs.get("lauf"))
+_, i1 = direkt("/api/grammatik", methode="GET")
+zst = {x["id"]: x["zustand"] for x in i1["angebot"]["pakete"]}
+ok("„Nach neuen Grammatikkarten suchen“: Lauf grammatik-paket (python3 grammatik.py --index) holt den signierten Index, das Angebot "
+   "bleibt geprüft gespeichert (A1, A2: nicht geladen)",
+   ss == 200 and rs["lauf"]["art"] == "grammatik-paket" and ls.get("code") == 0 and zst == {"de-a1": "nicht", "de-a2": "nicht"}
+   and (ordner / "angebot.json").is_file() and anfragen == ["/grammatik/index.json", "/grammatik/index.json.minisig"],
+   (ls.get("zeilen"), anfragen, zst))
+sl, rl = direkt("/api/grammatik-paket", {"aktion": "laden", "id": "de-a1"})
+ll = warte_lauf(rl.get("lauf"))
+_, i2 = direkt("/api/grammatik", methode="GET")
+ok("„A1-Karten herunterladen“: Index → ZIP → SHA-256 → Signatur → installiert (5 Karten, Version 1), Beispiele treten zurück",
+   sl == 200 and ll.get("code") == 0 and [x["id"] for x in i2["pakete"]] == ["de-a1"] and i2["pakete"][0]["version"] == 1
+   and i2["zaehler"]["beispiele"] == 0 and sum(1 for k in i2["karten"] if k["quelle"] == "de-a1") == 5
+   and {x["id"]: x["zustand"] for x in i2["angebot"]["pakete"]}["de-a1"] == "geladen"
+   and any("Fertig" in z for z in ll.get("zeilen", [])), (ll.get("zeilen"), i2.get("zaehler")))
+veroeffentlichen([paket("a1", version=2, n=6), paket("a2", n=7)])
+direkt("/api/grammatik-paket", {"aktion": "suchen"})
+warte_lauf(ui.warteschlange.letzter.status())
+_, i3 = direkt("/api/grammatik", methode="GET")
+neu_da = {x["id"]: x["zustand"] for x in i3["angebot"]["pakete"]}["de-a1"]
+_, rl2 = direkt("/api/grammatik-paket", {"aktion": "laden", "id": "de-a1"})
+warte_lauf(rl2.get("lauf"))
+_, i4 = direkt("/api/grammatik", methode="GET")
+se, re_ = direkt("/api/grammatik-paket", {"aktion": "entfernen", "id": "de-a1"})
+sx, rx = direkt("/api/grammatik-paket", {"aktion": "entfernen", "id": "../x"})
+sy, ry = direkt("/api/grammatik-paket", {"aktion": "laden", "id": "de-x9"})
+ok("Aktualisieren (Version 2 → „Aktualisierung da“ → laden → 6 Karten) und Entfernen; fremde IDs → 404/400",
+   neu_da == "neu" and i4["pakete"][0]["version"] == 2 and i4["pakete"][0]["karten"] == 6 and se == 200 and re_["pakete"] == []
+   and sx == 404 and sy == 400, (neu_da, i4.get("pakete"), sx, sy))
+
+# --- Datei einspielen, eigene exportieren ---
+s1, r1 = direkt("/api/grammatik-einspielen", roh=z_a2)
+s2, r2 = direkt("/api/grammatik-einspielen", roh=zip_ohne(paket("b1")))
+nichts = r2.get("zaehler", {}).get("eigene")
+s3, r3 = direkt("/api/grammatik-einspielen", roh=zip_ohne(paket("b1")), abfrage="speichern=1")
+s4, r4 = direkt("/api/grammatik-einspielen", roh=zip_ohne(paket("b1")), abfrage="speichern=1")
+s5, r5 = direkt("/api/grammatik-einspielen", roh=zip_ohne(paket("b1"), idx_sig))
+s6, r6 = direkt("/api/grammatik-einspielen", roh=b"kein paket")
+ok("Paket einspielen: mit gültiger Signatur → installiert (de-a2); ohne Signatur → Vorschau (5 Karten, nichts gespeichert), mit "
+   "speichern als eigene Karten (erneut: gleiche IDs ersetzt); falsche Signatur → grund signatur_falsch; Unsinn → 400",
+   s1 == 200 and r1["einspielen"]["art"] == "paket" and r1["einspielen"]["id"] == "de-a2"
+   and s2 == 200 and r2["einspielen"] == dict(r2["einspielen"], art="eigene", grund="ohne_signatur", karten=5) and nichts == 0
+   and s3 == 200 and r3["einspielen"]["uebernommen"] == 5 and r3["zaehler"]["eigene"] == 5 and r4["zaehler"]["eigene"] == 5
+   and s5 == 200 and r5["einspielen"]["grund"] == "signatur_falsch" and s6 == 400,
+   (r2.get("einspielen"), r3.get("zaehler"), r5.get("einspielen"), s6))
+sz, _ = direkt("/api/grammatik-export", methode="GET")
+export = ROH
+namen = zipfile.ZipFile(io.BytesIO(export)).namelist() if sz == 200 else []
+s7, r7 = direkt("/api/grammatik-einspielen", roh=export)
+iid = direkt("/api/import", roh=export)
+ok("Eigene exportieren: ZIP mit eigene.json + LIESMICH.txt; wieder einspielen → Vorschau „export“; der Karten-Import erkennt "
+   "das Grammatik-Paket und verweist freundlich auf 🧩 Grammatik",
+   sz == 200 and sorted(namen) == ["LIESMICH.txt", "eigene.json"] and r7["einspielen"]["grund"] == "export"
+   and r7["einspielen"]["karten"] == 5 and iid[0] == 400 and "Grammatik" in iid[1].get("fehler", ""), (namen, iid))
+sd, rd = direkt("/api/tool", {"id": "grammatik", "aktion": "deinstallieren"})
+ok("Deinstallieren entfernt Pakete und das gespeicherte Angebot, eigene Karten bleiben",
+   sd == 200 and not (ordner / "angebot.json").exists() and not (ordner / "pakete").exists() and len(g.eigene(p)["karten"]) == 5,
+   rd.get("geloescht"))
+
+# --- E67: Oberfläche über verarbeite (Editor, Vorschau, Lernen, Satz-Übersetzung) ---
+shutil.rmtree(ordner, ignore_errors=True)
+direkt("/api/tool", {"id": "grammatik", "aktion": "installieren"})
+direkt("/api/tool", {"id": "lernen", "aktion": "installieren"})
+karte = {"ziel": "de", "niveau": "b1", "thema": "", "satz": "Ich [habe] Hunger.", "hinweis": "haben",
+         "uebersetzung": {"es": "Tengo hambre."}, "motiv": {"pose": "denken", "ausdruck": "staunend", "extras": ["tasse"]}}
+thema = {"etikett": "Mein Thema", "niveau": "b1", "symbol": "form", "regel": {"es": "Haben: tener."}}
+se, re7 = direkt("/api/grammatik-karte", {"aktion": "speichern", "karte": karte, "thema": thema})
+kid = (re7.get("karte") or {}).get("id", "")
+_, gi = direkt("/api/grammatik", methode="GET")
+ok("Editor speichert eine eigene Karte mit neuem Thema (t-eigen-…): Liste, eigene_themen, Motive (Posen/Gesichter/Extras in der "
+   "Sprache der Oberfläche) und Stufenfarben für die Ansicht",
+   se == 200 and re.fullmatch(r"t-eigen-[0-9a-f]{8}", re7["karte"]["thema"]) and any(k["id"] == kid for k in gi["karten"])
+   and any(t["etikett"] == "Mein Thema" for t in gi["eigene_themen"]) and ["zeigen", "zeigt"] in gi["motive"]["posen"]
+   and gi["stufen"]["b1"]["farbe"] == "#B05A14" and gi["webseite"].endswith("download/"),
+   (se, re7.get("fehler"), (re7.get("karte") or {}).get("thema"), gi.get("motive", {}).get("posen", [])[:2], gi.get("stufen"),
+    gi.get("webseite")), E7)
+sb, _ = direkt("/api/grammatik-bild", abfrage=f"id={kid}&seite=vorn&breite=300", methode="GET")
+png = ROH
+sk, rk = direkt("/api/lernen-karte", abfrage="stapel=g-eigen", methode="GET")
+k = rk.get("karte") or {}
+gd = k.get("grammatik") or {}
+sw, rw = direkt("/api/lernen-bewerten", {"id": k.get("id"), "note": 3, "stapel": "g-eigen"})
+ok("Vorschau (PNG) und Lernsitzung mit g-Karte: Lücke vorn, Lösungssatz/Übersetzung/Regel hinten, Bewerten läuft",
+   sb == 200 and png[:8] == b"\x89PNG\r\n\x1a\n" and sk == 200 and k.get("richtung") == "g" and gd.get("loesung") == "habe"
+   and gd.get("loesungssatz") == "Ich habe Hunger." and gd.get("uebersetzung") == "Tengo hambre." and gd.get("regel") == "Haben: tener."
+   and gd["vorn"]["vor"] == "Ich " and sw == 200, (sk, k.get("richtung"), gd.get("loesung"), sw), E7)
+urls = []
+def abruf(u, daten, kopf):
+    urls.append(u)
+    return {"responseStatus": 200, "responseData": {"translatedText": "Tengo hambre."}, "matches": []}
+lang = "Die Gans " + "sehr " * 40 + "[gibt] Brot."
+r_s = ue.uebersetze_satz("Ich [habe] Hunger.", "de-es", abruf=abruf, einstellungen={"zugestimmt": True, "dienst": "auto"}, cache=False)
+ue.uebersetze_satz(lang, "de-es", abruf=abruf, einstellungen={"zugestimmt": True, "dienst": "auto"}, cache=False)
+try:
+    ue.uebersetze_satz("Hallo", "de-es", abruf=abruf, einstellungen={"zugestimmt": False}, cache=False)
+    zust = "ok"
+except ue.UebersetzungsFehler as f:
+    zust = f.args[0] if f.args else str(f)
+from urllib.parse import parse_qs, urlsplit
+q0 = parse_qs(urlsplit(urls[0]).query)["q"][0] if urls else ""
+q1 = parse_qs(urlsplit(urls[-1]).query)["q"][0] if urls else ""
+ok("Satz-Übersetzung (🌐 im Editor): nur Satz-Dienste (MyMemory, kein Wörterbuch), Lücke mitgelesen, höchstens 160 Zeichen "
+   "(MAX_VORSCHLAG bleibt 60 für Wörter), nur nach Zustimmung",
+   r_s["vorschlag"] == "Tengo hambre." and r_s["dienst"] == "mymemory" and q0 == "Ich habe Hunger." and len(q1) <= 160
+   and all("mymemory" in u for u in urls) and ue.MAX_SATZ == 160 and ue.MAX_VORSCHLAG == 60 and "zustimmung" in str(zust),
+   (q0, len(q1), zust), E7)
+direkt("/api/tool", {"id": "lernen", "aktion": "deinstallieren"})
+direkt("/api/tool", {"id": "grammatik", "aktion": "deinstallieren"})
+shutil.rmtree(ordner, ignore_errors=True)
+srv.shutdown()
+print("#e66 " + json.dumps(E))
+print("#e67 " + json.dumps(E7))
+'''
+
+
+def _e66_prozess(p, tmp):
+    """Startet E66_PROZESS einmal (E66 + E67 im selben Prozess) → (E66-Liste, E67-Liste) oder (None, Ausgabe)."""
+    if not hasattr(_e66_prozess, "erg"):
+        for name in ("grammatik.py", "grammatik_bild.py", "gans_figur.py", "beispiel-grammatik.json", "web_adresse.txt"):
+            if (HIER / name).is_file():
+                shutil.copy2(HIER / name, p / name)
+        daten = Path(tmp) / "daten-e66"
+        daten.mkdir()
+        web = Path(tmp) / "web-e66"
+        env = dict(os.environ, PYTHONIOENCODING="utf-8", MGD_DATEN=str(daten), MGD_START_ID="test")
+        env.pop("MGD_IM_PROZESS", None)
+        r = subprocess.run([sys.executable, "-c", E66_PROZESS, str(p), str(web)], cwd=p, env=env,
+                           capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=600)
+        m6, m7 = re.search(r"^#e66 (.*)$", r.stdout, re.M), re.search(r"^#e67 (.*)$", r.stdout, re.M)
+        _e66_prozess.erg = (json.loads(m6.group(1)), json.loads(m7.group(1))) if m6 and m7 else (None, (r.stdout + r.stderr)[-3000:])
+    return _e66_prozess.erg
+
+
+def _e66_quelle(o, ziel="de", niveau="a1", hilfen=("es", "en"), n_th=12, n_k=5):
+    """Beispielquelle für bau_grammatik.py: 12 Themen × 5 Karten."""
+    import grammatik as g
+    (o / "themen").mkdir(parents=True, exist_ok=True)
+    (o / ziel).mkdir(parents=True, exist_ok=True)
+    themen = [dict(id=f"t{i:02d}-probe", niveau=niveau, etikett=f"Thema {i}", symbol=g.SYMBOLE[i % 12],
+                   regel={h: f"Regel {i} ({h})" for h in hilfen}) for i in range(n_th)]
+    tiere = ["Gans", "Ente", "Katze", "Maus", "Kuh"]
+    karten = [dict(id=f"g-{ziel}-{niveau}-{i * n_k + j + 1:03d}", ziel=ziel, niveau=niveau, thema=f"t{i:02d}-probe",
+                   satz=f"Die {tiere[j]} [wohnt] im Haus {i + 1}.", hinweis="wohnen",
+                   uebersetzung={h: f"{h}: casa {i + 1} {tiere[j]}" for h in hilfen}) for i in range(n_th) for j in range(n_k)]
+    (o / "themen" / f"{ziel}.json").write_text(json.dumps(dict(ziel=ziel, themen=themen), ensure_ascii=False), encoding="utf-8")
+    (o / ziel / f"{niveau}.json").write_text(json.dumps(dict(ziel=ziel, niveau=niveau, version=1, pruefung={h: "maschinell" for h in hilfen},
+                                                             karten=karten), ensure_ascii=False), encoding="utf-8")
+    return karten
+
+
+def test_grammatik_pakete(p, tmp):
+    """E66 (G05, Auftrag 29.11.2026): Grammatik-Pakete – Signatur (gültig/falsch/vertauscht), nur eigener Host, SHA-256 aus dem
+    signierten Index, Formatfehler, Suchen/Laden/Aktualisieren/Entfernen als Lauf (Unterprozess), kein Netz ohne Klick (E41), Datei
+    einspielen mit/ohne Signatur, eigene exportieren, Deinstallieren; bau_grammatik.py (Beispielquelle), Download-Seite, Web-App."""
+    print("\n[E66] Grammatik-Pakete: Format, Signatur, Download, Download-Seite")
+    e66, e67 = _e66_prozess(p, tmp)
+    if e66 is None:
+        print(e67)
+        pruefe("E66-Prozess lief durch", False, e67[-600:])
+    else:
+        for name, gut_, detail in e66:
+            pruefe(name, gut_, detail)
+    werkstatt = HIER.parent.parent / "werkstatt"
+    if not (werkstatt / "bau_grammatik.py").is_file():
+        print("  (bau_grammatik.py/bau_webapp.py nur im Quellbaum – übersprungen)")
+        return
+    sys.path.insert(0, str(werkstatt))
+    import secrets
+    import bau_grammatik as bg
+    import bau_webapp as bw
+    import grammatik as g
+    import signatur as sg
+    q = Path(tmp) / "quelle-e66"
+    _e66_quelle(q)
+    meld = []
+    n, gut = bg.pruefen(q, melde=meld.append)
+    seed, sid = secrets.token_bytes(32), secrets.token_bytes(8)
+    test = [("test", sid, sg.ed25519_oeffentlich(seed))]
+    idx = bg.bauen(q, Path(tmp) / "bau-e66", lambda d, k: sg.signiere(seed, sid, d, k), melde=meld.append, heute="2026-11-30")
+    out = Path(tmp) / "bau-e66" / "grammatik"
+    zp = out / "pakete" / "mgd-grammatik-de-a1.zip"
+    d = g.paket_aus_zip(zp.read_bytes(), test) if zp.is_file() else {}
+    gleich = g.paket_zip_bauen(zipfile.ZipFile(zp).read("paket.json"), zipfile.ZipFile(zp).read("paket.json.minisig")) == zp.read_bytes()
+    q2 = Path(tmp) / "quelle-e66-fehler"
+    karten = _e66_quelle(q2, n_k=4)
+    karten[1]["satz"] = karten[0]["satz"]
+    del karten[2]["uebersetzung"]["en"]
+    st = json.loads((q2 / "de" / "a1.json").read_text(encoding="utf-8"))
+    st["karten"] = karten
+    (q2 / "de" / "a1.json").write_text(json.dumps(st, ensure_ascii=False), encoding="utf-8")
+    meld2 = []
+    n2, gut2 = bg.pruefen(q2, melde=meld2.append)
+    n3, _ = bg.pruefen(q2, teil=True, melde=lambda *_: None)
+    pruefe("bau_grammatik.py --pruefen mit Beispielquelle: 12 × 5 ohne Fehler; --bauen schreibt signierte ZIP (gleicher Inhalt = gleiche "
+           "Bytes), Vorschau-PNG und signierten Index; Fehlerquelle: gleicher Satz, fehlende Übersetzung (en) und 12 × 4 werden gemeldet",
+           n == 0 and list(gut) == [("de", "a1")] and len(idx["pakete"]) == 1 and d.get("hilfen") == ["es", "en"] and len(d.get("karten", [])) == 60
+           and (out / "vorschau" / "de-a1.png").read_bytes()[:4] == b"\x89PNG" and gleich
+           and len(g.index_aus((out / "index.json").read_bytes(), (out / "index.json.minisig").read_bytes(), test)["pakete"]) == 1
+           and n2 >= 3 and not gut2 and any("gleicher Satz" in m for m in meld2) and any("Übersetzung (en) fehlt" in m for m in meld2)
+           and any("12 × 5" in m for m in meld2) and n3 == n2 - 1, (n, n2, n3, meld2[:4]))
+    html, js = bw.downloadseite("3.0", None, "https://lukasdiegans.github.io/me-goos-ta-deutsch/", idx)
+    leer, _ = bw.downloadseite("3.0", None, "https://lukasdiegans.github.io/me-goos-ta-deutsch/", None)
+    ziele = re.findall(r'(?:href|src)="([^"]+)"', html)
+    fremd = [z for z in ziele if not z.startswith(("#", "../", "seite.js", "https://lukasdiegans.github.io/me-goos-ta-deutsch/",
+                                                   "https://github.com/lukasdiegans/me-goos-ta-deutsch"))]
+    dt = {l: {k: v for k, v in bw.DT[l].items() if k.startswith("gr_")} for l in ("de", "en", "es")}
+    pruefe("Download-Seite: Abschnitt „Grammatik-Karten“ in de/en/es (gleiche Schlüssel und Längen), Wahl „Ich lerne …“, Kachel je "
+           "Stufe mit Vorschau, Kartenzahl, Prüfstand und Download; drei Schritte; ohne Bau freundlicher Hinweis; nur eigene Hosts; "
+           "Datenschutz nennt die Anfrage nur auf Klick",
+           all(f'id="{l}-grammatik"' in html for l in ("de", "en", "es")) and html.count("../grammatik/pakete/mgd-grammatik-de-a1.zip") == 3
+           and html.count('data-gr-wahl="de"') == 3 and html.count("../grammatik/vorschau/de-a1.png") == 3
+           and html.count("Noch nicht von Muttersprachlern geprüft") == 1 and "gr-kachel st-a1" in html and not fremd
+           and set(dt["de"]) == set(dt["en"]) == set(dt["es"]) and len(dt["de"]["gr_schritte"]) == len(dt["es"]["gr_schritte"]) == 3
+           and DT_GLEICH(bw) and "data-gr-wahl" in js and bw.DT["de"]["gr_leer"] in leer
+           and all(any("GitHub Pages" in x and ("Grammatik" in k or "Grammar" in k or "gramática" in k) for k, x in bw.DT[l]["ds_punkte"])
+                   for l in ("de", "en", "es")), fremd[:3])
+    sw = (HIER.parent.parent / "web-app-quelle" / "sw.js").read_text(encoding="utf-8")
+    bau = (werkstatt / "bau_webapp.py").read_text(encoding="utf-8")
+    pruefe("Web-App: signatur.py ist dabei (nicht mehr in MODULE_WEG), grammatik/ liegt außerhalb des App-Vorrats (sw.js EIGENE_SEITEN), "
+           "bau_webapp übernimmt einen vorhandenen Bau (grammatik-bau/ ist git-ignoriert)",
+           "signatur.py" not in bw.MODULE_WEG and "aktualisieren.py" in bw.MODULE_WEG and "(download|grammatik)" in sw
+           and "shutil.copytree(gr_ordner, out / \"grammatik\")" in bau
+           and "/grammatik-bau/" in (HIER.parent.parent / ".gitignore").read_text(encoding="utf-8"))
+
+
+def DT_GLEICH(bw):
+    """Texte der Download-Seite: gleiche Schlüssel in de/en/es, Listen gleich lang (wie E36)."""
+    s = [bw.DT[l] for l in ("de", "en", "es")]
+    return set(s[0]) == set(s[1]) == set(s[2]) and all(
+        len(s[0][k]) == len(s[1][k]) == len(s[2][k]) for k in s[0] if isinstance(s[0][k], list))
+
+
+def test_grammatik_oberflaeche(p, tmp):
+    """E67 (G06, Auftrag 29.11.2026): Ansicht „Grammatik“ – Texte de/en/es, esc() in den Bausteinen, Klammer-Prüfung des Editors,
+    Lernen mit g-Karte, Leitfäden, Browser-Test b1_grammatik; über verarbeite() (im E66-Prozess): Editor speichern, Vorschau, Lernen,
+    Satz-Übersetzung."""
+    print("\n[E67] Oberfläche „Grammatik“ und Leitfäden")
+    e66, e67 = _e66_prozess(p, tmp)
+    if e66 is None:
+        pruefe("E67-Prozess lief durch", False, str(e67)[-600:])
+    else:
+        for name, gut_, detail in e67:
+            pruefe(name, gut_, detail)
+    ui = (HIER / "ui" / "index.html").read_text(encoding="utf-8")
+    teil = ui[ui.index("/* ===================== Grammatik (Tool „grammatik“, seit G06)"):ui.index("/* ----- Stapel anlegen/bearbeiten")]
+    schluessel = set(re.findall(r'\bt\("((?:gr|ln)_[a-z_]+)"', teil)) | {"nav_grammatik", "h_nav_grammatik", "gr_titel", "gr_unter"}
+    bloecke = [ui[ui.index(f"Object.assign(TXT.{l}, {{\n  nav_grammatik"):] for l in ("de", "en", "es")]
+    fehlt = sorted(k for k in schluessel for b, l in zip(bloecke, ("de", "en", "es"))
+                   if not re.search(rf"\b{k}:", b[:b.index("\n});")]) and not re.search(rf"\b{k}:", ui[:ui.index("const TXT")] + ui))
+    def koerper(name):
+        i = teil.index(f"function {name}(")
+        return teil[i:teil.index("\n}\n", i)]
+    roh = [x for name in ("grKarteHTML", "grKachelHTML", "grUebersichtHTML", "grLernKarteHTML", "zeichneGrEditor")
+           for x in re.findall(r"\$\{([^{}]+)\}", koerper(name))
+           if re.match(r"\s*(d|k|g|e|th|s|x|info|ang|inst)\.[a-z_]+\s*$", x) and "esc(" not in x]
+    kl = koerper("grKlammer")
+    pruefe("Ansicht „Grammatik“: Menüeintrag 🧩 (immer sichtbar), Ansicht #grammatik, Editor-Fenster; jeder benutzte Text gr_*/ln_* in "
+           "de/en/es; Datenwerte in den Bausteinen nur über esc(); Klammer-Prüfung (genau eine Lücke) im Editor; Stufenfarben als Variablen",
+           'data-ansicht="grammatik"' in ui and 'id="v-grammatik"' in ui and 'id="gr-fenster"' in ui and '"grammatik", "tabelle"' in ui
+           and not fehlt and not roh and all(w in kl for w in ('"gr_pl_leer"', '"gr_pl_keine"', '"gr_pl_mehr"', "auf !== zu", "auf > 1"))
+           and "--gr-b2: #6A4FA3" in ui and 'if (k.richtung === "g") return grLernKarteHTML(k);' in ui
+           and 'data-le="neu_grammatik_pro_tag"' in ui, (fehlt[:5], roh[:5]))
+    if shutil.which("node"):                                      # Klammer-Prüfung wirklich ausführen (wenn Node da ist)
+        js = kl + "}\n" + koerper("grTeile") + "}\nconsole.log(JSON.stringify(['', 'Die Gans', 'Die [Gans', 'Die [Gans] [x]', " \
+             "'Die [] Gans', 'Die Gans [wohnt] hier.'].map(grKlammer)));"
+        r = subprocess.run(["node", "-e", js], capture_output=True, text=True, encoding="utf-8", timeout=60)
+        pruefe("Klammer-Prüfung (Node): leer, ohne Lücke, offene Klammer, zwei Lücken, leere Lücke → Hinweis; genau eine Lücke → ok",
+               r.stdout.strip() == json.dumps(["gr_pl_leer", "gr_pl_keine", "gr_pl_mehr", "gr_pl_mehr", "gr_pl_keine", ""]).replace(" ", ""),
+               r.stdout + r.stderr)
+    leit = {l: (HIER / f"LEITFADEN{s}.md").read_text(encoding="utf-8") for l, s in (("de", ""), ("en", "_en"), ("es", "_es"))}
+    spec = (HIER / "SPEC.md").read_text(encoding="utf-8")
+    bt = HIER.parent.parent / ".github" / "ci" / "browser_test.py"
+    pruefe("Leitfäden de/en/es mit Abschnitt „Grammatik lernen (Tool)“ ([Klammern], Pakete, Datenschutz); SPEC nennt die neuen Adressen; "
+           "Browser-Test b1_grammatik (nur im Quellbaum)",
+           "## Grammatik lernen (Tool)" in leit["de"] and "## Learning grammar (tool)" in leit["en"] and "## Aprender gramática (herramienta)" in leit["es"]
+           and all("[" in x and "GitHub Pages" in x for x in leit.values())
+           and all(w in spec for w in ("/api/grammatik-paket", "/api/grammatik-einspielen", "/api/grammatik-export", "grammatik.py --index"))
+           and (not bt.is_file() or ("def b1_grammatik(" in bt.read_text(encoding="utf-8")
+                                     and "b1_grammatik)," in bt.read_text(encoding="utf-8"))))
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -8694,6 +9111,8 @@ def main():
         test_beispielbilder(Path(tmp))
         test_grammatik_bild(Path(tmp))
         test_grammatik(p, Path(tmp))
+        test_grammatik_pakete(p, Path(tmp))
+        test_grammatik_oberflaeche(p, Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

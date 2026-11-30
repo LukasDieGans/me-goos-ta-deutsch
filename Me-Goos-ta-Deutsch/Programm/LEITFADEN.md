@@ -20,6 +20,7 @@ Dazu helfen dir jederzeit:
 - **Tabelle** – Vorder- und Rückseite aller Karten nebeneinander, ideal zum Prüfen der Übersetzungen.
 - **Bildverbesserung** – Bilder schon vorab verbessern und Vorher/Nachher vergleichen.
 - **Ideen** – halbe Ideen parken und später in Ruhe fertig machen.
+- **🧩 Grammatik** – Lückensatz-Karten A1–C1: fertige Pakete laden oder eigene bauen (Tool, siehe „Grammatik lernen (Tool)“).
 - **Werkzeuge** und **Hilfe** – alles Weitere, vom Handy-Zugang bis zum Selbsttest.
 - **Deinstallieren** – der letzte Reiter, falls du dich je verabschieden möchtest (wir hoffen nicht!).
 
@@ -357,6 +358,7 @@ Manche Extras brauchen viel Platz oder schicken etwas ins Internet. Darum sind s
 | 🗣 Sprachen (Rückseite) | weitere Sprachen für die Rückseite – jede einzeln (siehe „Weitere Sprachen“) | 0–17 MB je Sprache |
 | 🎓 Karten lernen | deine Karten lernen wie mit Anki (Planer FSRS) – Installieren heißt hier: einschalten; Deinstallieren löscht den Lernstand (vorher exportieren, wenn du ihn behalten willst) | kein Download |
 | 🎙 Eigene Stimme | Stimme, Tempo und Tonhöhe je Sprache wählen und eigene Aufnahmen einlesen, die jedes 🔊 zuerst spielt (siehe „Eigene Stimme“) – Installieren heißt hier: einschalten; Deinstallieren löscht deine Aufnahmen | kein Download |
+| 🧩 Grammatik lernen | Lückensatz-Karten mit Gans: „Deutsch lernen“ oder die Kartensprache lernen, fertige Pakete A1–C1 (nur auf Klick von der Webseite) oder eigene Karten – Installieren heißt hier: einschalten; Deinstallieren löscht nur geladene Pakete, eigene Karten bleiben | kein Download (Pakete je ca. 50 KB) |
 
 - **Beim ersten Öffnen** fragt das Programm einmal, welche Tools gleich geladen werden sollen – nichts ist vorausgewählt, „Später“ ist völlig in Ordnung.
 - **Werkzeuge → Tools** zeigt jedes Tool mit Zustand (nicht installiert · wartet · lädt … % · installiert) und belegtem Platz. „Installieren“ lädt es über die **Warteschlange** – du arbeitest nebenbei weiter.
@@ -497,6 +499,28 @@ Vorgelesen wird nur mit Stimmen, die dein System selbst mitbringt und die ohne I
 
 Zeigt das Programm danach immer noch „noch keine lokale Stimme“, bietet dein Browser die Stimme nur online an – das Programm nutzt sie aus Datenschutzgründen bewusst nicht. Du möchtest lieber deine eigene Stimme hören oder die Stimme des Systems langsamer sprechen lassen? Das geht mit dem Tool **„Eigene Stimme“** (Abschnitt „Eigene Stimme“ unter „Tools“).
 
+## Grammatik lernen (Tool)
+
+Mit dem Tool **„🧩 Grammatik lernen“** übst du Grammatik mit **Lückensatz-Karten**: vorne ein Satz mit genau einer Lücke, die Gans hält in der Sprechblase einen Hinweis bereit; hinten steht der ganze Satz mit hervorgehobener Lösung, die Übersetzung und eine kurze Regel. Das Tool ist am Anfang aus – ein Klick auf **„Grammatik“** im Menü und **„Grammatik lernen einschalten“** genügt (nichts wird heruntergeladen). Deine Vokabelkarten bleiben, wie sie sind.
+
+**Richtung wählen:** Oben stehen zwei große Schalter. **„Deutsch lernen“** zeigt deutsche Sätze mit Hilfe in der Kartensprache. **„… lernen“** (die Kartensprache) zeigt Sätze in der Kartensprache mit Hilfe auf Deutsch. Daneben stellst du **„Mein Niveau“** (A1–C1) ein – die Stufe darüber leuchtet als **„Als Nächstes“**.
+
+| Bereich | Was du dort findest |
+| --- | --- |
+| Fertige Karten | fünf Kacheln A1–C1 in den Stufenfarben: Kartenzahl, Zustand (noch nicht geladen · geladen · Aktualisierung da) und der Knopf **„B2-Karten herunterladen“**; „Noch nicht von Muttersprachlern geprüft“ heißt: maschinell erstellt und sorgfältig geprüft, aber noch ohne Muttersprachler-Blick |
+| Nach neuen Grammatikkarten suchen | fragt einmal die Webseite, welche Pakete es gibt |
+| Paket einspielen … | eine heruntergeladene Paket-ZIP oder geteilte Karten wählen (am Rechner auch per Ziehen) |
+| Meine Grammatikkarten | eigene Karten (✎ ändern, 🗑 löschen), Beispiele als Vorlage, **„Eigene exportieren“** als ZIP zum Teilen |
+| Jetzt lernen | Stapel „Alle Grammatikkarten“, „Meine Grammatikkarten“ und je Paket, mit fälligen und neuen Karten |
+
+**Eigene Karte bauen:** **„+ Neue Grammatikkarte“** öffnet den Editor. Schreib den Satz und setz die Lösung in eckige Klammern: `Die Gans gibt [dem] Hund Brot.` Der Knopf **[ … ]** setzt ein markiertes Wort in Klammern, die Leiste darunter hat die Sonderzeichen der Sprache. Dazu kommen ein Hinweis (z. B. die Grundform), die Bedeutung, die Übersetzung (🌐 schlägt sie für den ganzen Satz vor, wenn das Tool „Automatische Übersetzung“ an ist), Stufe, Thema mit kurzer Regel, eine Notiz und das Gans-Motiv (Pose, Gesicht, bis zu vier Extras). Die Vorschau zeigt Vorder- und Rückseite live, die **Prüfliste** sagt dir freundlich, was noch fehlt – genau eine Lücke, Platz auf der Karte, Zeichen der Schrift.
+
+**Lernen:** Mit dem Tool **„Karten lernen“** übst du die Karten wie deine Vokabeln: „Was gehört in die Lücke?“ – erst nachdenken, dann **„Antwort zeigen“** und ehrlich bewerten. Das 🔊 liest den Lösungssatz vor; mit **„🔊 Aussprache in beiden Sprachen“** auch die Übersetzung. In der Lern-Übersicht stehen **Vokabeln** und **Grammatik** getrennt; unter Einstellungen legst du **„Neue Grammatikkarten pro Tag“** fest (Standard 10).
+
+**Pakete von der Webseite:** Auf der Download-Seite gibt es im Abschnitt „Grammatik-Karten“ jede Stufe als ZIP-Datei – praktisch, wenn der Rechner kein Internet hat. Datei laden (nicht entpacken), dann **„Paket einspielen …“**. Ein Paket mit gültiger Signatur wird installiert; Dateien ohne gültige Signatur zeigt das Programm nur als Vorschau und übernimmt sie auf Wunsch als eigene Karten.
+
+**Datenschutz:** Ins Internet geht es nur, wenn du klickst – eine Anfrage an GitHub Pages, ohne Daten über dich oder deine Karten. Jedes Paket ist signiert (Schlüssel von Me Goos-ta Deutsch) und per Prüfsumme geprüft. Deinstallieren löscht nur die geladenen Pakete; deine eigenen Grammatikkarten bleiben.
+
 ## Digital lernen
 
 Lust, auch unterwegs zu lernen? Wähle in Erzeugen **„Digitale Lernkarten“** – das Ergebnis liegt in `ausgabe/digital/`:
@@ -567,6 +591,7 @@ Getestet wurden fünf frei verfügbare Modelle gegen das einfachere FSRCNN, an k
 - Die automatische Übersetzung sendet nur nach deiner Zustimmung und nur das zu übersetzende Wort (beim KI-Bild auf Klick die kurze Beschreibung), verschlüsselt an drei fest eingetragene Dienste.
 - „Nach neuer Version suchen“ fragt nur, wenn du auf den Knopf klickst: eine Anfrage an api.github.com, ohne Daten über dich oder deine Karten. Von selbst sucht das Programm nie nach Updates.
 - Download-Seite und Handy-App liegen auf GitHub Pages: Wie jeder Webserver protokolliert GitHub dabei technische Daten wie die IP-Adresse. Das Projekt selbst nutzt keine Tracker, keine Werbung und keine Statistik; deine Karten verlassen nie dein Gerät.
+- Grammatik-Pakete lädt das Programm nur, wenn du klickst („Nach neuen Grammatikkarten suchen“, „B2-Karten herunterladen“, „Aktualisieren“): Anfragen an GitHub Pages (die Webseite von Me Goos-ta Deutsch), ohne Daten über dich oder deine Karten. Jedes Paket ist signiert und wird per Prüfsumme kontrolliert; Pakete sind reine Daten, nie Programmcode.
 - Vorlesen (🔊) nutzt nur Stimmen deines Systems, die offline arbeiten – kein Text geht dafür ins Internet.
 - Das KI-Bildmodell rechnet vollständig auf deinem Rechner; Beschreibungen und Bilder verlassen ihn nicht.
 - Texte, die in Excel als Formel gelten würden (Anfang = + - @), werden abgelehnt – auch beim Import. Bilder werden geprüft und ohne Metadaten gespeichert.

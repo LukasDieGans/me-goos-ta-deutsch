@@ -4,7 +4,8 @@
 Ziele (je eines pro Aufruf): markdown (gans_ui.markdown_html: Hilfe/Leitfäden), wortliste (erweiterungen.wortliste_lesen:
 eingefügte oder gewählte Wortlisten), signatur (signatur.pruefe: .minisig der Releases), update_zip
 (aktualisieren.pruefe_zip: heruntergeladenes Release-ZIP), karten (gans_lernkarten.lies_karten: karten.csv), stimmen
-(stimmen.pruefe + stimmen.aus_zip: eingelesene Audiodateien und ZIPs, seit 2.6).
+(stimmen.pruefe + stimmen.aus_zip: eingelesene Audiodateien und ZIPs, seit 2.6), grammatik (grammatik.einspielen ohne
+Speichern + grammatik.pruefe_index: Paket-ZIPs, Paket-/eigene JSON und der Index der Webseite, seit G05 Auftrag 29.11.2026).
 Jedes Ziel darf nur seinen eigenen, verständlichen Fehler werfen (WortlisteFehler, SignaturFehler, UpdateFehler, StimmenFehler) –
 jede andere Ausnahme ist ein Fund.
 
@@ -23,7 +24,7 @@ import wave
 import zipfile
 from pathlib import Path
 
-ZIELE = ("markdown", "wortliste", "signatur", "update_zip", "karten", "stimmen")
+ZIELE = ("markdown", "wortliste", "signatur", "update_zip", "karten", "stimmen", "grammatik")
 
 
 def lade(programm):
@@ -36,6 +37,7 @@ def lade(programm):
     import gans_lernkarten as gl
     import gans_ui
     import signatur
+    import grammatik
     import stimmen
 
     def markdown(b):
@@ -66,6 +68,20 @@ def lade(programm):
         except stimmen.StimmenFehler:
             pass
         stimmen.aus_zip(b)
+
+    projekt = tmp / "projekt"
+    projekt.mkdir()
+
+    def gram(b):                                         # Datei aus „Paket einspielen …“ (nur Vorschau) und Index der Webseite
+        try:
+            grammatik.einspielen(projekt, b)
+        except grammatik.GrammatikFehler:
+            pass
+        try:
+            d = __import__("json").loads(b.decode("utf-8"))
+        except (UnicodeDecodeError, ValueError):
+            return
+        grammatik.pruefe_index(d)
 
     ton = io.BytesIO()
     with wave.open(ton, "wb") as w:
@@ -98,6 +114,7 @@ def lade(programm):
         "karten": (karten, (), [beispiel, b"bild;de;es;notiz\nhaus.jpg;Haus;casa;\n"]),
         "stimmen": (stimme, (stimmen.StimmenFehler,), [b"\x00" + ton.getvalue(), ton_zip.getvalue(), b"\x01ID3\x04" + b"\x00" * 64,
                                                        b"\x02OggS" + b"\x00" * 64, b"\x04\x00\x00\x00\x20ftypM4A " + b"\x00" * 32]),
+        "grammatik": (gram, (grammatik.GrammatikFehler,), [b'{"art":"me-goosta-grammatik","format":1,"id":"de-a1","ziel":"de","niveau":"a1","version":1,"hilfen":["es"],"themen":[{"id":"t-a1","niveau":"a1","etikett":"T"}],"karten":[{"id":"g-de-a1-001","ziel":"de","niveau":"a1","thema":"t-a1","satz":"Die Gans [wohnt] hier.","uebersetzung":{"es":"x"}}]}', b'{"art":"me-goosta-grammatik-index","format":1,"pakete":[{"id":"de-a1","ziel":"de","niveau":"a1","version":1,"hilfen":["es"],"karten":1,"themen":1,"groesse":10,"sha256":"0000000000000000000000000000000000000000000000000000000000000000","datei":"mgd-grammatik-de-a1.zip"}]}', b"PK\x03\x04" + b"\x00" * 40]),
     }
 
 
@@ -144,7 +161,7 @@ def zufall(ziele, programm, anzahl, saat=0):
 
 def atheris_lauf(ziel, programm, zeit):
     import atheris                                       # nur in der CI (fuzz.lock), Linux x64
-    with atheris.instrument_imports(include=["gans_ui", "erweiterungen", "signatur", "aktualisieren", "gans_lernkarten", "stimmen"]):
+    with atheris.instrument_imports(include=["gans_ui", "erweiterungen", "signatur", "aktualisieren", "gans_lernkarten", "stimmen", "grammatik"]):
         tabelle = lade(programm)
     f, erlaubt, starts = tabelle[ziel]
     korpus = Path(tempfile.mkdtemp(prefix=f"mgd-korpus-{ziel}-"))
