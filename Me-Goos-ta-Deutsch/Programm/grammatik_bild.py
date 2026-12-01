@@ -35,7 +35,7 @@ from reportlab.pdfgen import canvas as rl_canvas
 
 L = gl.L
 HIER = Path(__file__).resolve().parent
-STANDARD = "1"                       # Version des Kartenstandards (Zwischenspeicher-Schlüssel; erhöhen bei neuer Zeichnung)
+STANDARD = "2"                       # Version des Kartenstandards (Zwischenspeicher-Schlüssel; erhöhen bei neuer Zeichnung)
 NIVEAUS = ("a1", "a2", "b1", "b2", "c1")
 # Stufenfarben: farbe = Abzeichen/Band (weiße Schrift, Kontrast ≥ 4,5), hell = Fläche vorn, boden = Boden vorn
 STUFEN = {
@@ -667,6 +667,7 @@ def zeichne_vorderseite(c, x, y, w, h, karte, thema, hilfe, cfg=None):
     gx = ix + iw - iw * vg["x"] - 0.44 * gh if rtl else ix + iw * vg["x"] + 0.44 * gh
     gy = _y(iy, ih, vg["unten"])
     pose, ausdruck, extras = _motiv(karte)
+    extras = tuple(e for e in extras if e != "schild")  # hochgehaltenes Schild ragte in die Satzfläche (G10)
     gf.zeichne(c, gx, gy, gh, pose, ausdruck, extras, gespiegelt=rtl, wasser=True)
     if lay["hinweis"] or lay["glosse"]:
         vb = v["blase"]

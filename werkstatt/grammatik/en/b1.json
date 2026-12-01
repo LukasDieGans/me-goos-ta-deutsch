@@ -1,0 +1,1207 @@
+{
+ "ziel": "en",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-en-b1-001",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-perfect-or-past",
+   "satz": "I [saw] that movie last week.",
+   "hinweis": "see · last week",
+   "glosse": {
+    "de": "sah"
+   },
+   "uebersetzung": {
+    "de": "Ich habe den Film letzte Woche gesehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-002",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-perfect-or-past",
+   "satz": "I've [lived] here since 2019.",
+   "hinweis": "live · since",
+   "glosse": {
+    "de": "(wohne)"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne seit 2019 hier."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-003",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-perfect-or-past",
+   "satz": "The goose [has] never seen snow.",
+   "hinweis": "have · never",
+   "glosse": {
+    "de": "(hat)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat noch nie Schnee gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-004",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-perfect-or-past",
+   "satz": "We [moved] to Denver two years ago.",
+   "hinweis": "move · ago",
+   "glosse": {
+    "de": "zogen"
+   },
+   "uebersetzung": {
+    "de": "Wir sind vor zwei Jahren nach Denver gezogen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-005",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-perfect-or-past",
+   "satz": "Have you finished your report [yet]?",
+   "hinweis": "already (question)",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Bist du schon mit deinem Bericht fertig?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-006",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-past-continuous",
+   "satz": "I [was] cooking when the phone rang.",
+   "hinweis": "be (I)",
+   "glosse": {
+    "de": "(war gerade)"
+   },
+   "uebersetzung": {
+    "de": "Ich kochte gerade, als das Telefon klingelte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-007",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-past-continuous",
+   "satz": "What were you [doing] at ten last night?",
+   "hinweis": "do",
+   "glosse": {
+    "de": "(gerade gemacht)"
+   },
+   "uebersetzung": {
+    "de": "Was hast du gestern um zehn Uhr abends gemacht?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-008",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-past-continuous",
+   "satz": "The goose was sleeping when the alarm [went] off.",
+   "hinweis": "go",
+   "glosse": {
+    "de": "(klingelte)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief, als der Wecker klingelte."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-009",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-past-continuous",
+   "satz": "It [was] raining, so we stayed inside.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "(regnete gerade)"
+   },
+   "uebersetzung": {
+    "de": "Es regnete, also blieben wir drinnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-010",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-past-continuous",
+   "satz": "While we were [walking] in the park, we met Olga.",
+   "hinweis": "walk",
+   "glosse": {
+    "de": "spazieren"
+   },
+   "uebersetzung": {
+    "de": "Als wir im Park spazieren gingen, trafen wir Olga."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-011",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-passive",
+   "satz": "English [is] spoken all over the world.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Englisch wird auf der ganzen Welt gesprochen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-012",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-passive",
+   "satz": "The bridge was [built] in 1937.",
+   "hinweis": "build",
+   "glosse": {
+    "de": "gebaut"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wurde 1937 gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-013",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-passive",
+   "satz": "Our pizza [was] delivered by a goose.",
+   "hinweis": "be (past)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Unsere Pizza wurde von einer Gans geliefert."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-014",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-passive",
+   "satz": "These cars are [made] in Mexico.",
+   "hinweis": "make",
+   "glosse": {
+    "de": "hergestellt"
+   },
+   "uebersetzung": {
+    "de": "Diese Autos werden in Mexiko hergestellt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-015",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-passive",
+   "satz": "The winners [were] chosen by the public.",
+   "hinweis": "be (past, plural)",
+   "glosse": {
+    "de": "wurden"
+   },
+   "uebersetzung": {
+    "de": "Die Gewinner wurden vom Publikum gewählt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-016",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-relative-clauses",
+   "satz": "The woman [who] lives next door is a pilot.",
+   "hinweis": "person",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Frau, die nebenan wohnt, ist Pilotin."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-017",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-relative-clauses",
+   "satz": "This is the book [which] changed my life.",
+   "hinweis": "thing",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Buch, das mein Leben verändert hat."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-018",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-relative-clauses",
+   "satz": "That's the café [where] we first met.",
+   "hinweis": "place",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Café, in dem wir uns kennengelernt haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-019",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-relative-clauses",
+   "satz": "The goose [that] stole my sandwich is back!",
+   "hinweis": "animal",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die mein Sandwich geklaut hat, ist zurück!"
+   },
+   "auch": [
+    "which",
+    "who"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-020",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-relative-clauses",
+   "satz": "I have a friend [whose] dad is a chef.",
+   "hinweis": "possession",
+   "glosse": {
+    "de": "dessen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Freund, dessen Vater Koch ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-021",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-second-conditional",
+   "satz": "If I [had] more time, I would learn the guitar.",
+   "hinweis": "have",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich mehr Zeit hätte, würde ich Gitarre lernen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-022",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-second-conditional",
+   "satz": "If I were you, I [would] call her.",
+   "hinweis": "advice",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle würde ich sie anrufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-023",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-second-conditional",
+   "satz": "If the goose [could] fly faster, she would win the race.",
+   "hinweis": "can",
+   "glosse": {
+    "de": "könnte"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans schneller fliegen könnte, würde sie das Rennen gewinnen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-024",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-second-conditional",
+   "satz": "What would you do if you [won] the lottery?",
+   "hinweis": "win",
+   "glosse": {
+    "de": "(gewinnen würdest)"
+   },
+   "uebersetzung": {
+    "de": "Was würdest du machen, wenn du im Lotto gewinnen würdest?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-025",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-second-conditional",
+   "satz": "If I [were] rich, I'd buy a farm.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich reich wäre, würde ich einen Bauernhof kaufen."
+   },
+   "auch": [
+    "was"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-026",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-gerund-infinitive",
+   "satz": "I enjoy [cooking] for my friends.",
+   "hinweis": "cook · enjoy",
+   "glosse": {
+    "de": "kochen"
+   },
+   "uebersetzung": {
+    "de": "Ich koche gern für meine Freunde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-027",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-gerund-infinitive",
+   "satz": "We decided [to] stay home.",
+   "hinweis": "decide …",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben beschlossen, zu Hause zu bleiben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-028",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-gerund-infinitive",
+   "satz": "Would you mind [opening] the window?",
+   "hinweis": "open · mind",
+   "glosse": {
+    "de": "öffnen"
+   },
+   "uebersetzung": {
+    "de": "Würdest du bitte das Fenster öffnen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-029",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-gerund-infinitive",
+   "satz": "The goose hopes to [become] a movie star.",
+   "hinweis": "become",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hofft, ein Filmstar zu werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-030",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-gerund-infinitive",
+   "satz": "Mateo finally finished [painting] the kitchen.",
+   "hinweis": "paint · finish",
+   "glosse": {
+    "de": "streichen"
+   },
+   "uebersetzung": {
+    "de": "Mateo ist endlich mit dem Streichen der Küche fertig."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-031",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-used-to",
+   "satz": "I used [to] play the piano.",
+   "hinweis": "used …",
+   "glosse": {
+    "de": "(früher)"
+   },
+   "uebersetzung": {
+    "de": "Früher habe ich Klavier gespielt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-032",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-used-to",
+   "satz": "We [used] to go camping every summer.",
+   "hinweis": "use",
+   "glosse": {
+    "de": "(früher)"
+   },
+   "uebersetzung": {
+    "de": "Früher sind wir jeden Sommer zelten gegangen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-033",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-used-to",
+   "satz": "The goose used to [live] on a farm.",
+   "hinweis": "live",
+   "glosse": {
+    "de": "leben"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat früher auf einem Bauernhof gelebt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-034",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-used-to",
+   "satz": "Did you [use] to have long hair?",
+   "hinweis": "use (question)",
+   "glosse": {
+    "de": "(früher)"
+   },
+   "uebersetzung": {
+    "de": "Hattest du früher lange Haare?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-035",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-used-to",
+   "satz": "There used to [be] a movie theater here.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "(geben)"
+   },
+   "uebersetzung": {
+    "de": "Hier gab es früher ein Kino."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-036",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-reported-speech",
+   "satz": "Ana said she [was] tired.",
+   "hinweis": "\"I'm tired.\"",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Ana sagte, sie sei müde."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-037",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-reported-speech",
+   "satz": "Kenji told me he [would] call later.",
+   "hinweis": "\"I'll call later.\"",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Kenji sagte mir, er würde später anrufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-038",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-reported-speech",
+   "satz": "The goose said she [could] swim faster than a duck.",
+   "hinweis": "\"I can swim faster.\"",
+   "glosse": {
+    "de": "könne"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte, sie könne schneller schwimmen als eine Ente."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-039",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-reported-speech",
+   "satz": "They told us they [had] seen the show.",
+   "hinweis": "\"We saw the show.\"",
+   "glosse": {
+    "de": "hätten"
+   },
+   "uebersetzung": {
+    "de": "Sie sagten uns, sie hätten die Show gesehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-040",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-reported-speech",
+   "satz": "She asked me [if] I liked tacos.",
+   "hinweis": "\"Do you like tacos?\"",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Sie fragte mich, ob ich Tacos mag."
+   },
+   "auch": [
+    "whether"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-041",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-should",
+   "satz": "You [should] take a break.",
+   "hinweis": "advice",
+   "glosse": {
+    "de": "solltest"
+   },
+   "uebersetzung": {
+    "de": "Du solltest eine Pause machen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-042",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-should",
+   "satz": "You shouldn't [eat] so late at night.",
+   "hinweis": "eat",
+   "glosse": {
+    "de": "essen"
+   },
+   "uebersetzung": {
+    "de": "Du solltest abends nicht so spät essen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-043",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-should",
+   "satz": "The goose ought [to] apologize to the duck.",
+   "hinweis": "ought …",
+   "glosse": {
+    "de": "(sollte)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sollte sich bei der Ente entschuldigen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-044",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-should",
+   "satz": "We'd [better] leave now, or we'll miss the train.",
+   "hinweis": "had …",
+   "glosse": {
+    "de": "(besser)"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen besser jetzt, sonst verpassen wir den Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-045",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-should",
+   "satz": "What [should] I wear to the interview?",
+   "hinweis": "advice (question)",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Was soll ich zum Vorstellungsgespräch anziehen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-046",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-question-tags",
+   "satz": "It's cold today, [isn't] it?",
+   "hinweis": "be · tag",
+   "glosse": {
+    "de": "(oder?)"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es kalt, oder?"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-047",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-question-tags",
+   "satz": "You like coffee, [don't] you?",
+   "hinweis": "do · tag",
+   "glosse": {
+    "de": "(oder?)"
+   },
+   "uebersetzung": {
+    "de": "Du magst Kaffee, oder?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-048",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-question-tags",
+   "satz": "The goose can't sing, [can] she?",
+   "hinweis": "can · tag",
+   "glosse": {
+    "de": "(oder?)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann doch nicht singen, oder?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-049",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-question-tags",
+   "satz": "They went to the beach, [didn't] they?",
+   "hinweis": "do (past) · tag",
+   "glosse": {
+    "de": "(oder?)"
+   },
+   "uebersetzung": {
+    "de": "Sie sind an den Strand gefahren, oder?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-050",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-question-tags",
+   "satz": "You haven't met Priya, [have] you?",
+   "hinweis": "have · tag",
+   "glosse": {
+    "de": "(oder?)"
+   },
+   "uebersetzung": {
+    "de": "Du kennst Priya noch nicht, oder?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-051",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-phrasal-verbs",
+   "satz": "I get [up] at six every day.",
+   "hinweis": "get …",
+   "glosse": {
+    "de": "(aufstehen)"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe jeden Tag um sechs auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-052",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-phrasal-verbs",
+   "satz": "Can you turn [on] the light?",
+   "hinweis": "turn …",
+   "glosse": {
+    "de": "(anmachen)"
+   },
+   "uebersetzung": {
+    "de": "Kannst du das Licht anmachen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-053",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-phrasal-verbs",
+   "satz": "The goose is looking [for] her sunglasses.",
+   "hinweis": "look …",
+   "glosse": {
+    "de": "(suchen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht ihre Sonnenbrille."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-054",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-phrasal-verbs",
+   "satz": "Don't give [up]! You can do it.",
+   "hinweis": "give …",
+   "glosse": {
+    "de": "(aufgeben)"
+   },
+   "uebersetzung": {
+    "de": "Gib nicht auf! Du schaffst das."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-055",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-phrasal-verbs",
+   "satz": "Please fill [out] this form.",
+   "hinweis": "fill …",
+   "glosse": {
+    "de": "(ausfüllen)"
+   },
+   "uebersetzung": {
+    "de": "Bitte füllen Sie dieses Formular aus."
+   },
+   "auch": [
+    "in"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-056",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-future-forms",
+   "satz": "The train [leaves] at 8:15 tomorrow.",
+   "hinweis": "leave · timetable",
+   "glosse": {
+    "de": "fährt ab"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt morgen um 8:15 Uhr ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-057",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-future-forms",
+   "satz": "I'm [meeting] my boss at three.",
+   "hinweis": "meet · appointment",
+   "glosse": {
+    "de": "treffe"
+   },
+   "uebersetzung": {
+    "de": "Ich treffe meine Chefin um drei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-058",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-future-forms",
+   "satz": "I'm going [to] study medicine next year.",
+   "hinweis": "plan",
+   "glosse": {
+    "de": "(werde)"
+   },
+   "uebersetzung": {
+    "de": "Nächstes Jahr werde ich Medizin studieren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b1-059",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-future-forms",
+   "satz": "Wait, I [will] help you with that box.",
+   "hinweis": "spontaneous",
+   "glosse": {
+    "de": "(helfe)"
+   },
+   "uebersetzung": {
+    "de": "Warte, ich helfe dir mit dem Karton."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b1-060",
+   "ziel": "en",
+   "niveau": "b1",
+   "thema": "en-b1-future-forms",
+   "satz": "The goose's concert [starts] at nine.",
+   "hinweis": "start · program",
+   "glosse": {
+    "de": "beginnt"
+   },
+   "uebersetzung": {
+    "de": "Das Konzert der Gans beginnt um neun."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  }
+ ]
+}

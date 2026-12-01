@@ -9282,6 +9282,27 @@ def test_grammatik_inhalte(tmp):
     pruefe("E69 Deutsch A1–C1 vollständig (300 Karten) mit Hilfe es + en",
            sorted(de) == sorted(g.NIVEAUS) and sum(len(d["karten"]) for d in de.values()) == 300
            and all({"es", "en"} <= set(d["pruefung"]) for d in de.values()), sorted(de))
+    # G10/G11: Spanisch und Englisch lernen (Hilfe de) – vollständig, ¿ ¡ im Satz, Mexiko ohne vosotros, US-Schreibung
+    fremd, falsch = {}, []
+    vos = re.compile(r"\b(vosotros|vosotras|os|sois|habéis|tenéis|podéis|queréis|estáis|vais|coche|móvil|ordenador|zumo)\b",
+                     re.IGNORECASE)
+    brit = re.compile(r"\b(colour|favourite|centre|theatre|neighbour|travelled|cancelled|organise|realise|apologise|flat|"
+                      r"football|cinema|holiday|lorry|mobile)\b", re.IGNORECASE)
+    for z, niv, pf in stufen:
+        if z not in ("es", "en"):
+            continue
+        d = json.loads(pf.read_text(encoding="utf-8"))
+        fremd.setdefault(z, []).append((niv, len(d["karten"]), set(d["pruefung"])))
+        for k in d["karten"]:
+            s = k["satz"]
+            if z == "es" and (("?" in s) != ("¿" in s) or ("!" in s) != ("¡" in s) or vos.search(s)):
+                falsch.append(k["id"])
+            if z == "en" and brit.search(s):
+                falsch.append(k["id"])
+    pruefe("E69 Spanisch und Englisch lernen A1–C1 (je 300, Hilfe de), ¿ ¡, Mexiko ohne vosotros, US-Schreibung",
+           all(sorted(n for n, _, _ in fremd.get(z, [])) == sorted(g.NIVEAUS) and sum(a for _, a, _ in fremd[z]) == 300
+               and all(h == {"de"} for _, _, h in fremd[z]) for z in ("es", "en")) and not falsch,
+           (sorted(fremd), falsch[:5]))
 
 
 def main():

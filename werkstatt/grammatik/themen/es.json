@@ -1,0 +1,545 @@
+{
+ "ziel": "es",
+ "themen": [
+  {
+   "id": "es-a1-ser-estar",
+   "niveau": "a1",
+   "etikett": "ser y estar",
+   "symbol": "form",
+   "regel": {
+    "de": "ser: wer, was, woher (soy de Bonn) · estar: Ort und Zustand (estoy en casa, está cansada)."
+   }
+  },
+  {
+   "id": "es-a1-presente",
+   "niveau": "a1",
+   "etikett": "Presente",
+   "symbol": "form",
+   "regel": {
+    "de": "-ar: hablo, hablas, habla, hablamos, hablan · -er/-ir: como, vivimos. Unregelmäßig: tengo, puedo, quiero."
+   }
+  },
+  {
+   "id": "es-a1-articulos",
+   "niveau": "a1",
+   "etikett": "Artículos y género",
+   "symbol": "form",
+   "regel": {
+    "de": "el, un = maskulin · la, una = feminin · Plural los, las, unos, unas. -o meist maskulin, -a meist feminin."
+   }
+  },
+  {
+   "id": "es-a1-concordancia",
+   "niveau": "a1",
+   "etikett": "Plural y concordancia",
+   "symbol": "form",
+   "regel": {
+    "de": "Adjektiv passt sich an: carro rojo, casa roja, carros rojos. Plural: Vokal + s, Konsonant + es (lápiz → lápices)."
+   }
+  },
+  {
+   "id": "es-a1-gustar",
+   "niveau": "a1",
+   "etikett": "gustar",
+   "symbol": "form",
+   "regel": {
+    "de": "gusta + eine Sache oder Infinitiv, gustan + mehrere: me gusta el café, me gustan los tacos. Person: me, te, le, nos, les."
+   }
+  },
+  {
+   "id": "es-a1-hay-esta",
+   "niveau": "a1",
+   "etikett": "hay y está",
+   "symbol": "ort",
+   "regel": {
+    "de": "hay = es gibt (hay un banco, hay dos parques) · está/están = wo etwas Bestimmtes ist (el banco está aquí)."
+   }
+  },
+  {
+   "id": "es-a1-posesivos",
+   "niveau": "a1",
+   "etikett": "Posesivos",
+   "symbol": "form",
+   "regel": {
+    "de": "mi, tu, su + Singular · mis, tus, sus + Plural · nuestro/nuestra passt sich an. su = sein, ihr, Ihr."
+   }
+  },
+  {
+   "id": "es-a1-preguntas",
+   "niveau": "a1",
+   "etikett": "Preguntas",
+   "symbol": "frage",
+   "regel": {
+    "de": "Fragewörter mit Akzent: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Vorne ¿, hinten ?"
+   }
+  },
+  {
+   "id": "es-a1-reflexivos",
+   "niveau": "a1",
+   "etikett": "Verbos reflexivos",
+   "symbol": "form",
+   "regel": {
+    "de": "Pronomen vor dem Verb: me levanto, te levantas, se levanta, nos levantamos, se levantan."
+   }
+  },
+  {
+   "id": "es-a1-preposiciones",
+   "niveau": "a1",
+   "etikett": "a, en, de",
+   "symbol": "ort",
+   "regel": {
+    "de": "a = Richtung (voy a Cancún) · en = Ort, Verkehrsmittel (en casa, en metro) · de = Herkunft, Besitz."
+   }
+  },
+  {
+   "id": "es-a1-ir-a",
+   "niveau": "a1",
+   "etikett": "ir a + infinitivo",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Nahe Zukunft: ir (voy, vas, va, vamos, van) + a + Infinitiv: voy a comer, vamos a bailar."
+   }
+  },
+  {
+   "id": "es-a1-hora",
+   "niveau": "a1",
+   "etikett": "La hora",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Es la una, aber son las dos, las tres … · y cuarto, y media · a las ocho = um acht. Mexiko: diez para las ocho."
+   }
+  },
+  {
+   "id": "es-a2-preterito",
+   "niveau": "a2",
+   "etikett": "Pretérito",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Abgeschlossen: -ar: hablé, hablaste, habló, hablamos, hablaron · -er/-ir: comí, comiste, comió, comieron."
+   }
+  },
+  {
+   "id": "es-a2-imperfecto",
+   "niveau": "a2",
+   "etikett": "Imperfecto",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Beschreibung und Gewohnheit früher: -ar → -aba (hablaba), -er/-ir → -ía (comía). Unregelmäßig: era, iba, veía."
+   }
+  },
+  {
+   "id": "es-a2-contraste",
+   "niveau": "a2",
+   "etikett": "Pretérito o imperfecto",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Imperfecto = Hintergrund, Gewohnheit (llovía) · Pretérito = neue, abgeschlossene Handlung (sonó el teléfono)."
+   }
+  },
+  {
+   "id": "es-a2-gerundio",
+   "niveau": "a2",
+   "etikett": "estar + gerundio",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Gerade jetzt: estar + Gerundium: -ar → -ando (hablando), -er/-ir → -iendo (comiendo)."
+   }
+  },
+  {
+   "id": "es-a2-objeto",
+   "niveau": "a2",
+   "etikett": "Pronombres de objeto",
+   "symbol": "fall",
+   "regel": {
+    "de": "Direkt: lo, la, los, las · indirekt: le, les. Sie stehen vor dem konjugierten Verb: lo veo, le escribo."
+   }
+  },
+  {
+   "id": "es-a2-comparativos",
+   "niveau": "a2",
+   "etikett": "Comparativos",
+   "symbol": "vergleich",
+   "regel": {
+    "de": "más/menos + Adjektiv + que · tan … como = genauso … wie. Unregelmäßig: mejor, peor, mayor, menor."
+   }
+  },
+  {
+   "id": "es-a2-por-para",
+   "niveau": "a2",
+   "etikett": "por y para",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "para = Ziel, Zweck, Empfänger · por = Grund, Weg, Tausch, Tageszeit (por la mañana)."
+   }
+  },
+  {
+   "id": "es-a2-imperativo",
+   "niveau": "a2",
+   "etikett": "Imperativo",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "tú: wie 3. Person Präsens (habla, come) · usted/ustedes: hable, coman. Unregelmäßig: ven, pon, haz, di."
+   }
+  },
+  {
+   "id": "es-a2-futuro",
+   "niveau": "a2",
+   "etikett": "Futuro",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Infinitiv + -é, -ás, -á, -emos, -án (hablaré). Unregelmäßig: tendré, haré, podré, saldré, vendré, diré."
+   }
+  },
+  {
+   "id": "es-a2-muy-mucho",
+   "niveau": "a2",
+   "etikett": "muy y mucho",
+   "symbol": "form",
+   "regel": {
+    "de": "muy + Adjektiv/Adverb (muy rico) · mucho/-a/-os/-as + Nomen (mucha gente) · Verb + mucho (come mucho)."
+   }
+  },
+  {
+   "id": "es-a2-perfecto",
+   "niveau": "a2",
+   "etikett": "Pretérito perfecto",
+   "symbol": "zeit",
+   "regel": {
+    "de": "he, has, ha, hemos, han + Partizip (-ado/-ido). In Mexiko seltener: meist Pretérito (¿ya comiste?)."
+   }
+  },
+  {
+   "id": "es-a2-indefinidos",
+   "niveau": "a2",
+   "etikett": "algo, nada, nunca",
+   "symbol": "form",
+   "regel": {
+    "de": "algo, alguien = etwas, jemand · nada, nadie, nunca = nichts, niemand, nie. Stehen sie hinter dem Verb, kommt no davor."
+   }
+  },
+  {
+   "id": "es-b1-subjuntivo",
+   "niveau": "b1",
+   "etikett": "Subjuntivo presente",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Nach querer que, esperar que, es importante que: -ar → -e (hable), -er/-ir → -a (coma, viva)."
+   }
+  },
+  {
+   "id": "es-b1-ojala",
+   "niveau": "b1",
+   "etikett": "ojalá, para que",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "ojalá (que), para que, antes de que, sin que + Subjuntivo: ojalá que tengas suerte."
+   }
+  },
+  {
+   "id": "es-b1-imperativo-negativo",
+   "niveau": "b1",
+   "etikett": "Imperativo negativo",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "Verneint = no + Subjuntivo: no hables, no comas, no vayas. Pronomen stehen davor: no lo toques."
+   }
+  },
+  {
+   "id": "es-b1-pluscuamperfecto",
+   "niveau": "b1",
+   "etikett": "Pluscuamperfecto",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Vorvergangenheit: había, habías, había, habíamos, habían + Partizip: ya había comido."
+   }
+  },
+  {
+   "id": "es-b1-condicional",
+   "niveau": "b1",
+   "etikett": "Condicional",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Höflich, Wunsch, Rat: Infinitiv + -ía (hablaría). Unregelmäßig: tendría, haría, podría, querría, diría."
+   }
+  },
+  {
+   "id": "es-b1-relativos",
+   "niveau": "b1",
+   "etikett": "Oraciones de relativo",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "que für Personen und Sachen · quien(es) nach Präposition (con quien) · donde für Orte."
+   }
+  },
+  {
+   "id": "es-b1-se-lo",
+   "niveau": "b1",
+   "etikett": "se lo",
+   "symbol": "fall",
+   "regel": {
+    "de": "Zwei Pronomen: indirekt vor direkt (me lo, te la). le/les + lo/la → se lo: se lo doy (= le doy el libro)."
+   }
+  },
+  {
+   "id": "es-b1-estilo-indirecto",
+   "niveau": "b1",
+   "etikett": "Estilo indirecto",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Mit dice que bleibt die Zeit: «Estoy cansada» → dice que está cansada. mi/tu passen sich an, Fragen mit si."
+   }
+  },
+  {
+   "id": "es-b1-conectores",
+   "niveau": "b1",
+   "etikett": "Conectores",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "porque (Grund) · aunque (obwohl) · así que (also) · sin embargo (trotzdem) · además (außerdem)."
+   }
+  },
+  {
+   "id": "es-b1-cambio",
+   "niveau": "b1",
+   "etikett": "ponerse, volverse",
+   "symbol": "form",
+   "regel": {
+    "de": "ponerse = kurzer Zustand (se puso rojo) · volverse = Wesen ändert sich · hacerse = durch Mühe (se hizo médica)."
+   }
+  },
+  {
+   "id": "es-b1-perifrasis",
+   "niveau": "b1",
+   "etikett": "acabar de, volver a",
+   "symbol": "zeit",
+   "regel": {
+    "de": "acabar de + Inf. = gerade eben (acabo de llegar) · volver a + Inf. = wieder (volví a leerlo) · dejar de = aufhören."
+   }
+  },
+  {
+   "id": "es-b1-se-impersonal",
+   "niveau": "b1",
+   "etikett": "se impersonal",
+   "symbol": "passiv",
+   "regel": {
+    "de": "se + 3. Person = man: se habla español · se venden casas (Plural bei Plural-Nomen)."
+   }
+  },
+  {
+   "id": "es-b2-subj-imperfecto",
+   "niveau": "b2",
+   "etikett": "Subjuntivo imperfecto",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Vergangenheit des Subjuntivo: 3. Person Plural Pretérito -ron → -ra: hablaron → hablara, tuvieron → tuviera."
+   }
+  },
+  {
+   "id": "es-b2-condicionales",
+   "niveau": "b2",
+   "etikett": "Oraciones condicionales",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Real: si + Präsens → Präsens/Futur. Irreal: si + Subj. imperfecto → Condicional: si tuviera tiempo, iría."
+   }
+  },
+  {
+   "id": "es-b2-cuando-aunque",
+   "niveau": "b2",
+   "etikett": "cuando y aunque",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Zukunft nach cuando, en cuanto, hasta que → Subjuntivo. aunque + Subj. = selbst wenn · + Indikativ = obwohl."
+   }
+  },
+  {
+   "id": "es-b2-indirecto-pasado",
+   "niveau": "b2",
+   "etikett": "Estilo indirecto (pasado)",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Mit dijo que rückt die Zeit zurück: Presente → Imperfecto, Pretérito → Pluscuamperfecto, Futuro → Condicional."
+   }
+  },
+  {
+   "id": "es-b2-pasiva",
+   "niveau": "b2",
+   "etikett": "Pasiva y pasiva refleja",
+   "symbol": "passiv",
+   "regel": {
+    "de": "ser + Partizip (passt sich an): fue construida por … · ohne Täter meist mit se: se construyó en 1950."
+   }
+  },
+  {
+   "id": "es-b2-relativo-preposicion",
+   "niveau": "b2",
+   "etikett": "Relativo con preposición",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Präposition + Artikel + que/cual: la casa en la que vivo, el tema del que hablamos, la razón por la cual."
+   }
+  },
+  {
+   "id": "es-b2-probabilidad",
+   "niveau": "b2",
+   "etikett": "Futuro de probabilidad",
+   "symbol": "frage",
+   "regel": {
+    "de": "Vermutung über jetzt mit Futuro (estará en casa) · über früher mit Condicional (serían las diez)."
+   }
+  },
+  {
+   "id": "es-b2-ser-estar-sentido",
+   "niveau": "b2",
+   "etikett": "ser y estar: sentido",
+   "symbol": "form",
+   "regel": {
+    "de": "Manche Adjektive ändern die Bedeutung: ser listo (klug) / estar listo (fertig), ser rico (reich) / estar rico (lecker)."
+   }
+  },
+  {
+   "id": "es-b2-opinion-duda",
+   "niveau": "b2",
+   "etikett": "Opinión y duda",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "creo que, pienso que + Indikativ · no creo que, dudo que, es posible que + Subjuntivo."
+   }
+  },
+  {
+   "id": "es-b2-subj-perfecto",
+   "niveau": "b2",
+   "etikett": "Perfecto de subjuntivo",
+   "symbol": "zeit",
+   "regel": {
+    "de": "haya, hayas, haya, hayamos, hayan + Partizip: me alegra que hayas venido."
+   }
+  },
+  {
+   "id": "es-b2-como-si",
+   "niveau": "b2",
+   "etikett": "como si",
+   "symbol": "vergleich",
+   "regel": {
+    "de": "como si + Subjuntivo imperfecto = als ob: habla como si fuera la jefa · Vorvergangenheit: como si hubiera visto …"
+   }
+  },
+  {
+   "id": "es-b2-se-accidental",
+   "niveau": "b2",
+   "etikett": "se me olvidó",
+   "symbol": "fall",
+   "regel": {
+    "de": "Ungewolltes mit se + Pronomen: se me olvidó (ich habe vergessen), se le cayó, se nos acabó."
+   }
+  },
+  {
+   "id": "es-c1-plusc-subjuntivo",
+   "niveau": "c1",
+   "etikett": "Pluscuamperfecto de subjuntivo",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "hubiera (hubiese) + Partizip = unerfüllt in der Vergangenheit: si hubiera sabido, habría venido."
+   }
+  },
+  {
+   "id": "es-c1-condicional-mixto",
+   "niveau": "c1",
+   "etikett": "Condicionales mixtas",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Vergangene Bedingung, heutige Folge: si hubiera estudiado, ahora sería médica · auch umgekehrt."
+   }
+  },
+  {
+   "id": "es-c1-concordancia-tiempos",
+   "niveau": "c1",
+   "etikett": "Concordancia de tiempos",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Hauptsatz Gegenwart/Futur → Subj. presente (pide que vengas) · Vergangenheit/Condicional → Subj. imperfecto (pidió que vinieras)."
+   }
+  },
+  {
+   "id": "es-c1-nominalizacion",
+   "niveau": "c1",
+   "etikett": "Nominalización",
+   "symbol": "form",
+   "regel": {
+    "de": "Im formellen Stil wird aus dem Verb ein Nomen: aumentar → el aumento, decidir → la decisión, llegar → la llegada."
+   }
+  },
+  {
+   "id": "es-c1-perifrasis-c1",
+   "niveau": "c1",
+   "etikett": "Perífrasis verbales",
+   "symbol": "zeit",
+   "regel": {
+    "de": "llevar + Gerundium = seit (llevo un año aquí) · seguir + Ger. = weiterhin · ponerse a = anfangen · tener + Partizip = fertig haben."
+   }
+  },
+  {
+   "id": "es-c1-lo-adjetivo",
+   "niveau": "c1",
+   "etikett": "lo + adjetivo",
+   "symbol": "form",
+   "regel": {
+    "de": "lo + Adjektiv = das …e (lo bueno, lo mejor) · lo que = was · lo + Adj. + que = wie (no sabes lo difícil que es)."
+   }
+  },
+  {
+   "id": "es-c1-marcadores",
+   "niveau": "c1",
+   "etikett": "Marcadores del discurso",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "es decir (das heißt) · por lo tanto (folglich) · no obstante (dennoch) · en cambio (dagegen) · de hecho (tatsächlich)."
+   }
+  },
+  {
+   "id": "es-c1-registro",
+   "niveau": "c1",
+   "etikett": "Registro: usted, ustedes",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "usted = formell (Verb 3. Singular) · ustedes = ihr und Sie (Plural, 3. Person) – in Mexiko kein vosotros."
+   }
+  },
+  {
+   "id": "es-c1-relativo-subjuntivo",
+   "niveau": "c1",
+   "etikett": "Relativo con subjuntivo",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Unbekannt oder nicht vorhanden → Subjuntivo (busco a alguien que hable alemán) · bekannt → Indikativ (tengo un amigo que habla)."
+   }
+  },
+  {
+   "id": "es-c1-concesivas",
+   "niveau": "c1",
+   "etikett": "Oraciones concesivas",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "por más que, por mucho que, aun cuando, a pesar de que + Subj. (Annahme) oder Indikativ (Tatsache)."
+   }
+  },
+  {
+   "id": "es-c1-condicion-sin-si",
+   "niveau": "c1",
+   "etikett": "Condiciones sin si",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "a menos que, con tal de que, siempre y cuando, en caso de que + Subjuntivo · de + Infinitiv = wenn: de haberlo sabido …"
+   }
+  },
+  {
+   "id": "es-c1-futuro-perfecto",
+   "niveau": "c1",
+   "etikett": "Futuro perfecto",
+   "symbol": "zeit",
+   "regel": {
+    "de": "habrá + Partizip = wird … haben, hat wohl (habrá salido) · habría + Partizip = hätte (yo no lo habría hecho)."
+   }
+  }
+ ]
+}

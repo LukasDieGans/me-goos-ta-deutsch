@@ -1,0 +1,1230 @@
+{
+ "ziel": "en",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-en-c1-001",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If I had taken that job, I [would] be living in Boston now.",
+   "hinweis": "result now",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich die Stelle angenommen, würde ich jetzt in Boston leben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-002",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If she [weren't] so shy, she would have spoken up.",
+   "hinweis": "be + not · now",
+   "glosse": {
+    "de": "wäre nicht"
+   },
+   "uebersetzung": {
+    "de": "Wäre sie nicht so schüchtern, hätte sie sich zu Wort gemeldet."
+   },
+   "auch": [
+    "wasn't",
+    "were not",
+    "was not"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-003",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If the goose had slept better, she wouldn't [be] so grumpy now.",
+   "hinweis": "be · now",
+   "glosse": {
+    "de": "sein"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans besser geschlafen, wäre sie jetzt nicht so grummelig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-004",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If I [spoke] French, I would have understood the joke.",
+   "hinweis": "speak · now",
+   "glosse": {
+    "de": "spräche"
+   },
+   "uebersetzung": {
+    "de": "Spräche ich Französisch, hätte ich den Witz verstanden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-005",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "We'd be there by now if we hadn't [taken] the wrong exit.",
+   "hinweis": "take",
+   "glosse": {
+    "de": "genommen"
+   },
+   "uebersetzung": {
+    "de": "Wir wären längst da, wenn wir nicht die falsche Ausfahrt genommen hätten."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-006",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "[Had] I known, I would have called.",
+   "hinweis": "if … · past perfect",
+   "glosse": {
+    "de": "(hätte)"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es gewusst, hätte ich angerufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-007",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "[Should] you need anything, just ask.",
+   "hinweis": "if … · polite",
+   "glosse": {
+    "de": "(sollten Sie)"
+   },
+   "uebersetzung": {
+    "de": "Sollten Sie etwas brauchen, fragen Sie einfach."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-008",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "Under no circumstances [should] you give the goose chili.",
+   "hinweis": "modal · rule",
+   "glosse": {
+    "de": "(sollten Sie)"
+   },
+   "uebersetzung": {
+    "de": "Geben Sie der Gans unter keinen Umständen Chili."
+   },
+   "auch": [
+    "must"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-009",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "Little [did] she know what was about to happen.",
+   "hinweis": "do (past)",
+   "glosse": {
+    "de": "(ahnte)"
+   },
+   "uebersetzung": {
+    "de": "Sie ahnte nicht, was gleich passieren würde."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-010",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "No sooner had we sat down [than] the phone rang.",
+   "hinweis": "comparison word",
+   "glosse": {
+    "de": "(als)"
+   },
+   "uebersetzung": {
+    "de": "Kaum hatten wir uns gesetzt, klingelte das Telefon."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-011",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "It was the goose [who] ate the cake.",
+   "hinweis": "person · emphasis",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war es, die den Kuchen gegessen hat."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-012",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "[What] I need is a long vacation.",
+   "hinweis": "thing · emphasis",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was ich brauche, ist ein langer Urlaub."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-013",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "It's not the money [that] matters, it's the time.",
+   "hinweis": "thing · emphasis",
+   "glosse": {
+    "de": "(was)"
+   },
+   "uebersetzung": {
+    "de": "Nicht das Geld zählt, sondern die Zeit."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-014",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "[All] I want is a cup of coffee.",
+   "hinweis": "the only thing",
+   "glosse": {
+    "de": "(alles)"
+   },
+   "uebersetzung": {
+    "de": "Ich will nur eine Tasse Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-015",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "The reason [why] I left was the noise.",
+   "hinweis": "reason",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Der Grund, warum ich gegangen bin, war der Lärm."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-016",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-advanced-passive",
+   "satz": "The goose is said [to] be the best dancer in town.",
+   "hinweis": "is said …",
+   "glosse": {
+    "de": "(soll)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans soll die beste Tänzerin der Stadt sein."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-017",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-advanced-passive",
+   "satz": "It [is] believed that the castle is haunted.",
+   "hinweis": "be · belief",
+   "glosse": {
+    "de": "(man glaubt)"
+   },
+   "uebersetzung": {
+    "de": "Man glaubt, dass es im Schloss spukt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-018",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-advanced-passive",
+   "satz": "The suspect is thought to [have] left the country.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "(haben)"
+   },
+   "uebersetzung": {
+    "de": "Der Verdächtige soll das Land verlassen haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-019",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-advanced-passive",
+   "satz": "The new bridge has [been] delayed again.",
+   "hinweis": "be (perfect)",
+   "glosse": {
+    "de": "(worden)"
+   },
+   "uebersetzung": {
+    "de": "Die neue Brücke hat sich erneut verzögert."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-020",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-advanced-passive",
+   "satz": "Nobody likes [being] told what to do.",
+   "hinweis": "be (-ing)",
+   "glosse": {
+    "de": "(zu werden)"
+   },
+   "uebersetzung": {
+    "de": "Niemand lässt sich gern sagen, was er tun soll."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-021",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-subjunctive",
+   "satz": "The doctor recommended that she [rest] for a week.",
+   "hinweis": "rest · recommend",
+   "glosse": {
+    "de": "(sich ausruht)"
+   },
+   "uebersetzung": {
+    "de": "Die Ärztin empfahl ihr, sich eine Woche lang auszuruhen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-022",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-subjunctive",
+   "satz": "It is essential that every guest [be] on time.",
+   "hinweis": "be · essential",
+   "glosse": {
+    "de": "(ist)"
+   },
+   "uebersetzung": {
+    "de": "Es ist unerlässlich, dass alle Gäste pünktlich sind."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-023",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-subjunctive",
+   "satz": "The goose insists that everyone [call] her \"Madam\".",
+   "hinweis": "call · insist",
+   "glosse": {
+    "de": "(nennen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans besteht darauf, dass alle sie „Madam“ nennen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-024",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-subjunctive",
+   "satz": "I suggest that he [apply] for the scholarship.",
+   "hinweis": "apply · suggest",
+   "glosse": {
+    "de": "(bewirbt)"
+   },
+   "uebersetzung": {
+    "de": "Ich schlage vor, dass er sich um das Stipendium bewirbt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-025",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-subjunctive",
+   "satz": "If I [were] in your shoes, I'd say yes.",
+   "hinweis": "be · unreal",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich an deiner Stelle, würde ich Ja sagen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-026",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-ellipsis",
+   "satz": "Is it going to rain? – I hope [not].",
+   "hinweis": "negative · substitute",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Wird es regnen? – Ich hoffe nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-027",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-ellipsis",
+   "satz": "Do you think the goose will come? – I think [so].",
+   "hinweis": "positive · substitute",
+   "glosse": {
+    "de": "(schon)"
+   },
+   "uebersetzung": {
+    "de": "Glaubst du, die Gans kommt? – Ich glaube schon."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-028",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-ellipsis",
+   "satz": "I don't like the blue shirt, but I like the red [one].",
+   "hinweis": "noun · substitute",
+   "glosse": {
+    "de": "(eins)"
+   },
+   "uebersetzung": {
+    "de": "Das blaue Hemd gefällt mir nicht, aber das rote schon."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-029",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-ellipsis",
+   "satz": "She said she'd call, and she [did].",
+   "hinweis": "do (past)",
+   "glosse": {
+    "de": "(hat sie)"
+   },
+   "uebersetzung": {
+    "de": "Sie sagte, sie würde anrufen, und das hat sie auch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-030",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-ellipsis",
+   "satz": "Mateo can dance salsa, but I [can't].",
+   "hinweis": "can + not",
+   "glosse": {
+    "de": "(ich nicht)"
+   },
+   "uebersetzung": {
+    "de": "Mateo kann Salsa tanzen, aber ich nicht."
+   },
+   "auch": [
+    "cannot"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-031",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-emphasis",
+   "satz": "I [do] like your new haircut!",
+   "hinweis": "do · emphasis",
+   "glosse": {
+    "de": "(wirklich)"
+   },
+   "uebersetzung": {
+    "de": "Deine neue Frisur gefällt mir wirklich!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-032",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-emphasis",
+   "satz": "She [did] call you, I promise.",
+   "hinweis": "do (past) · emphasis",
+   "glosse": {
+    "de": "(hat wirklich)"
+   },
+   "uebersetzung": {
+    "de": "Sie hat dich wirklich angerufen, versprochen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-033",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-emphasis",
+   "satz": "That was [such] a funny goose.",
+   "hinweis": "intensifier + noun",
+   "glosse": {
+    "de": "so eine"
+   },
+   "uebersetzung": {
+    "de": "Das war so eine lustige Gans."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-034",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-emphasis",
+   "satz": "This is the [very] café where we first met.",
+   "hinweis": "exactly this",
+   "glosse": {
+    "de": "genau"
+   },
+   "uebersetzung": {
+    "de": "Das ist genau das Café, in dem wir uns kennengelernt haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-035",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-emphasis",
+   "satz": "The goose was [so] proud that she wore her crown all week.",
+   "hinweis": "intensifier + adjective",
+   "glosse": {
+    "de": "so"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war so stolz, dass sie die ganze Woche ihre Krone trug."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-036",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-nominalisation",
+   "satz": "The [decision] to close the factory surprised everyone.",
+   "hinweis": "decide",
+   "glosse": {
+    "de": "Entscheidung"
+   },
+   "uebersetzung": {
+    "de": "Die Entscheidung, die Fabrik zu schließen, überraschte alle."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-037",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-nominalisation",
+   "satz": "The [failure] of the project cost millions.",
+   "hinweis": "fail",
+   "glosse": {
+    "de": "Scheitern"
+   },
+   "uebersetzung": {
+    "de": "Das Scheitern des Projekts kostete Millionen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-038",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-nominalisation",
+   "satz": "Her [ability] to stay calm is impressive.",
+   "hinweis": "able",
+   "glosse": {
+    "de": "Fähigkeit"
+   },
+   "uebersetzung": {
+    "de": "Ihre Fähigkeit, ruhig zu bleiben, ist beeindruckend."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-039",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-nominalisation",
+   "satz": "The [disappearance] of the goose caused a stir.",
+   "hinweis": "disappear",
+   "glosse": {
+    "de": "Verschwinden"
+   },
+   "uebersetzung": {
+    "de": "Das Verschwinden der Gans sorgte für Aufsehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-040",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-nominalisation",
+   "satz": "There has been a sharp [rise] in prices.",
+   "hinweis": "go up",
+   "glosse": {
+    "de": "Anstieg"
+   },
+   "uebersetzung": {
+    "de": "Die Preise sind stark gestiegen."
+   },
+   "auch": [
+    "increase"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-041",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "It [seems] that the plan is working.",
+   "hinweis": "appearance",
+   "glosse": {
+    "de": "scheint"
+   },
+   "uebersetzung": {
+    "de": "Es scheint, dass der Plan funktioniert."
+   },
+   "auch": [
+    "appears"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-042",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "Young people [tend] to read less news.",
+   "hinweis": "general pattern",
+   "glosse": {
+    "de": "(neigen dazu)"
+   },
+   "uebersetzung": {
+    "de": "Junge Leute lesen tendenziell weniger Nachrichten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-043",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "The data [may] suggest a link.",
+   "hinweis": "possibility",
+   "glosse": {
+    "de": "könnten"
+   },
+   "uebersetzung": {
+    "de": "Die Daten könnten auf einen Zusammenhang hindeuten."
+   },
+   "auch": [
+    "might",
+    "could"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-044",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "This is [arguably] the best goose painting ever.",
+   "hinweis": "one could argue",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Das ist wohl das beste Gänsegemälde aller Zeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-045",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "To some [extent], I agree with you.",
+   "hinweis": "partly",
+   "glosse": {
+    "de": "(gewissermaßen)"
+   },
+   "uebersetzung": {
+    "de": "Bis zu einem gewissen Grad stimme ich dir zu."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-046",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-would-rather",
+   "satz": "I'd rather [stay] home tonight.",
+   "hinweis": "stay",
+   "glosse": {
+    "de": "bleiben"
+   },
+   "uebersetzung": {
+    "de": "Ich bleibe heute Abend lieber zu Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-047",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-would-rather",
+   "satz": "I'd rather you [didn't] tell anyone.",
+   "hinweis": "do + not (past)",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Mir wäre lieber, du würdest es niemandem erzählen."
+   },
+   "auch": [
+    "did not"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-048",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-would-rather",
+   "satz": "You'd [better] hurry, or you'll be late.",
+   "hinweis": "had …",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Du beeilst dich besser, sonst kommst du zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-049",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-would-rather",
+   "satz": "The goose would rather [swim] than fly.",
+   "hinweis": "swim",
+   "glosse": {
+    "de": "schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt lieber, als dass sie fliegt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-050",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-would-rather",
+   "satz": "We'd better [not] wake the goose.",
+   "hinweis": "negative",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Wir wecken die Gans besser nicht."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-051",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-complex-prepositions",
+   "satz": "I'm writing on [behalf] of my company.",
+   "hinweis": "representing",
+   "glosse": {
+    "de": "(im Namen)"
+   },
+   "uebersetzung": {
+    "de": "Ich schreibe im Namen meiner Firma."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-052",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-complex-prepositions",
+   "satz": "The flight was canceled as a [result] of the storm.",
+   "hinweis": "cause",
+   "glosse": {
+    "de": "(infolge)"
+   },
+   "uebersetzung": {
+    "de": "Der Flug wurde infolge des Sturms gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-053",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-complex-prepositions",
+   "satz": "Most residents voted in [favor] of the new park.",
+   "hinweis": "support",
+   "glosse": {
+    "de": "(für)"
+   },
+   "uebersetzung": {
+    "de": "Die meisten Anwohner stimmten für den neuen Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-054",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-complex-prepositions",
+   "satz": "In [terms] of price, this goose costume is a bargain.",
+   "hinweis": "regarding",
+   "glosse": {
+    "de": "(was … angeht)"
+   },
+   "uebersetzung": {
+    "de": "Was den Preis angeht, ist dieses Gänsekostüm ein Schnäppchen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-055",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-complex-prepositions",
+   "satz": "With [regard] to your question, we will reply soon.",
+   "hinweis": "concerning",
+   "glosse": {
+    "de": "(bezüglich)"
+   },
+   "uebersetzung": {
+    "de": "Bezüglich Ihrer Frage antworten wir bald."
+   },
+   "auch": [
+    "respect"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-056",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "The plan was risky; [nevertheless], it worked.",
+   "hinweis": "contrast",
+   "glosse": {
+    "de": "dennoch"
+   },
+   "uebersetzung": {
+    "de": "Der Plan war riskant; dennoch hat er funktioniert."
+   },
+   "auch": [
+    "nonetheless"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-057",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "Prices went up; [consequently], sales dropped.",
+   "hinweis": "result",
+   "glosse": {
+    "de": "folglich"
+   },
+   "uebersetzung": {
+    "de": "Die Preise stiegen; folglich sank der Absatz."
+   },
+   "auch": [
+    "as a result",
+    "therefore"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-058",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "The apartment is small. [Furthermore], it's very noisy.",
+   "hinweis": "addition",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Die Wohnung ist klein. Außerdem ist sie sehr laut."
+   },
+   "auch": [
+    "Moreover",
+    "In addition"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-059",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "The goose isn't shy. In [fact], she loves interviews.",
+   "hinweis": "emphasis",
+   "glosse": {
+    "de": "(tatsächlich)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist nicht schüchtern. Tatsächlich liebt sie Interviews."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-060",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "City life is exciting. On the other [hand], it's expensive.",
+   "hinweis": "contrast",
+   "glosse": {
+    "de": "(andererseits)"
+   },
+   "uebersetzung": {
+    "de": "Das Stadtleben ist aufregend. Andererseits ist es teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

@@ -47,6 +47,10 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   Spanish and English – from present tense, articles and the accusative up to the Konjunktiv I in news reports, modal
   particles and extended participle phrases. Every card was written for this project, about every third one is a little
   goose scene. Translations are machine-checked for now (“checked by native speakers” follows).
+- Ready-made grammar cards for German speakers learning Spanish (as spoken in Mexico) and English (US), A1–C1: 300 cards
+  each with help in German – from ser/estar, gustar and por/para up to the pluperfect subjunctive and discourse markers,
+  and from to be and there is/are up to inversion, cleft sentences and hedging. Mexican usage (ustedes, carro, celular,
+  camión) and US spelling throughout; a goose scene on about every fourth card.
 
 ## [2.6] – 2026-11-18
 

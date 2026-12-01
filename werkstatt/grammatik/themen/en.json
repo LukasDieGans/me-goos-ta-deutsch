@@ -1,0 +1,545 @@
+{
+ "ziel": "en",
+ "themen": [
+  {
+   "id": "en-a1-to-be",
+   "niveau": "a1",
+   "etikett": "to be",
+   "symbol": "form",
+   "regel": {
+    "de": "I am, you are, he/she/it is, we/they are. Kurz: I'm, you're, she's. Verneint: isn't, aren't."
+   }
+  },
+  {
+   "id": "en-a1-present-simple",
+   "niveau": "a1",
+   "etikett": "Present simple",
+   "symbol": "form",
+   "regel": {
+    "de": "Gewohnheiten: I work, he/she/it works (+s!). Frage und Verneinung mit do/does: Does she work? I don't work."
+   }
+  },
+  {
+   "id": "en-a1-articles",
+   "niveau": "a1",
+   "etikett": "a, an, the",
+   "symbol": "form",
+   "regel": {
+    "de": "a vor Konsonantenlaut (a car) · an vor Vokallaut (an apple, an hour) · the = bestimmt (the car)."
+   }
+  },
+  {
+   "id": "en-a1-plurals",
+   "niveau": "a1",
+   "etikett": "Plurals",
+   "symbol": "zahl",
+   "regel": {
+    "de": "Meist + s (cars) · nach s, sh, ch, x + es (boxes) · -y → -ies (cities). Unregelmäßig: children, men, women, feet, geese!"
+   }
+  },
+  {
+   "id": "en-a1-there-is",
+   "niveau": "a1",
+   "etikett": "there is, there are",
+   "symbol": "ort",
+   "regel": {
+    "de": "there is + Singular (there is a bank) · there are + Plural (there are two parks). Frage: Is there …?"
+   }
+  },
+  {
+   "id": "en-a1-can",
+   "niveau": "a1",
+   "etikett": "can",
+   "symbol": "form",
+   "regel": {
+    "de": "can + Grundform, für alle Personen gleich: she can swim. Verneint: can't (cannot). Frage: Can you …?"
+   }
+  },
+  {
+   "id": "en-a1-have",
+   "niveau": "a1",
+   "etikett": "have, has",
+   "symbol": "form",
+   "regel": {
+    "de": "I, you, we, they have · he, she, it has. Frage und Verneinung: Do you have …? She doesn't have …"
+   }
+  },
+  {
+   "id": "en-a1-possessives",
+   "niveau": "a1",
+   "etikett": "Possessives",
+   "symbol": "form",
+   "regel": {
+    "de": "my, your, his, her, its, our, their · Besitz mit 's: Ana's car, the goose's hat."
+   }
+  },
+  {
+   "id": "en-a1-questions",
+   "niveau": "a1",
+   "etikett": "Questions",
+   "symbol": "frage",
+   "regel": {
+    "de": "Fragewort + do/does/be + Subjekt: Where do you live? What is your name? How old are you?"
+   }
+  },
+  {
+   "id": "en-a1-imperatives",
+   "niveau": "a1",
+   "etikett": "Imperatives",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "Grundform ohne Subjekt: Open the door! Verneint: Don't + Grundform: Don't touch! Höflich mit please."
+   }
+  },
+  {
+   "id": "en-a1-in-on-at",
+   "niveau": "a1",
+   "etikett": "in, on, at",
+   "symbol": "ort",
+   "regel": {
+    "de": "Zeit: at 7, on Monday, in July · Ort: in the box, on the table, at home, at work."
+   }
+  },
+  {
+   "id": "en-a1-this-that",
+   "niveau": "a1",
+   "etikett": "this, that, these, those",
+   "symbol": "ort",
+   "regel": {
+    "de": "this/these = nah (Singular/Plural) · that/those = weiter weg: this book, these shoes, that car, those birds."
+   }
+  },
+  {
+   "id": "en-a2-past-simple",
+   "niveau": "a2",
+   "etikett": "Past simple",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Abgeschlossen: Verb + ed (worked). Unregelmäßig: went, saw, had, ate. Frage und Verneinung mit did + Grundform."
+   }
+  },
+  {
+   "id": "en-a2-present-continuous",
+   "niveau": "a2",
+   "etikett": "Present continuous",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Gerade jetzt: am/is/are + -ing: I'm working. Auch feste Pläne: We're meeting at six."
+   }
+  },
+  {
+   "id": "en-a2-going-to",
+   "niveau": "a2",
+   "etikett": "going to",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Pläne und sichere Vorhersagen: am/is/are going to + Grundform: I'm going to call her. Look, it's going to rain!"
+   }
+  },
+  {
+   "id": "en-a2-comparatives",
+   "niveau": "a2",
+   "etikett": "Comparatives, superlatives",
+   "symbol": "vergleich",
+   "regel": {
+    "de": "Kurz: -er/-est (fast, faster, the fastest) · lang: more/most (more expensive). Unregelmäßig: better, best."
+   }
+  },
+  {
+   "id": "en-a2-much-many",
+   "niveau": "a2",
+   "etikett": "much, many, a lot of",
+   "symbol": "zahl",
+   "regel": {
+    "de": "many + zählbar (many friends) · much + nicht zählbar (much water), meist in Fragen und Verneinung · a lot of für beides."
+   }
+  },
+  {
+   "id": "en-a2-present-perfect",
+   "niveau": "a2",
+   "etikett": "Present perfect",
+   "symbol": "zeit",
+   "regel": {
+    "de": "have/has + Partizip (worked, seen): Erfahrung oder Ergebnis bis jetzt: I've never been to Japan. She has lost her keys."
+   }
+  },
+  {
+   "id": "en-a2-frequency",
+   "niveau": "a2",
+   "etikett": "Adverbs of frequency",
+   "symbol": "zeit",
+   "regel": {
+    "de": "always, usually, often, sometimes, never: vor dem Vollverb (I often cook) · nach be (she is always late)."
+   }
+  },
+  {
+   "id": "en-a2-will",
+   "niveau": "a2",
+   "etikett": "will",
+   "symbol": "zeit",
+   "regel": {
+    "de": "will + Grundform: Vorhersage, spontane Entscheidung, Versprechen: I'll help you. It will be sunny. Verneint: won't."
+   }
+  },
+  {
+   "id": "en-a2-must-have-to",
+   "niveau": "a2",
+   "etikett": "must, have to",
+   "symbol": "form",
+   "regel": {
+    "de": "must/have to = müssen · don't have to = nicht müssen · mustn't = nicht dürfen! He has to work."
+   }
+  },
+  {
+   "id": "en-a2-object-pronouns",
+   "niveau": "a2",
+   "etikett": "Object pronouns",
+   "symbol": "fall",
+   "regel": {
+    "de": "me, you, him, her, it, us, them – nach Verb und Präposition: Call me! I know her. This is for them."
+   }
+  },
+  {
+   "id": "en-a2-some-any",
+   "niveau": "a2",
+   "etikett": "some, any",
+   "symbol": "zahl",
+   "regel": {
+    "de": "some in positiven Sätzen und Angeboten (Would you like some tea?) · any in Fragen und Verneinung (not any = kein)."
+   }
+  },
+  {
+   "id": "en-a2-conditional-0-1",
+   "niveau": "a2",
+   "etikett": "Conditionals 0 and 1",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "0: if + Präsens, Präsens (Fakten): If you heat ice, it melts · 1: if + Präsens, will: If it rains, I'll stay home."
+   }
+  },
+  {
+   "id": "en-b1-perfect-or-past",
+   "niveau": "b1",
+   "etikett": "Present perfect or past simple",
+   "symbol": "zeit",
+   "regel": {
+    "de": "Mit Zeitpunkt (yesterday, in 2020, ago) → past simple · bis jetzt, ohne Zeitpunkt (ever, yet, since) → present perfect."
+   }
+  },
+  {
+   "id": "en-b1-past-continuous",
+   "niveau": "b1",
+   "etikett": "Past continuous",
+   "symbol": "zeit",
+   "regel": {
+    "de": "was/were + -ing = lief gerade (Hintergrund): I was cooking when the phone rang (neue Handlung: past simple)."
+   }
+  },
+  {
+   "id": "en-b1-passive",
+   "niveau": "b1",
+   "etikett": "Passive",
+   "symbol": "passiv",
+   "regel": {
+    "de": "be + Partizip: Präsens is made · Vergangenheit was built. Wer es tut, steht mit by: written by a young author."
+   }
+  },
+  {
+   "id": "en-b1-relative-clauses",
+   "niveau": "b1",
+   "etikett": "Relative clauses",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "who für Personen · which für Dinge · that für beides · where für Orte · whose = dessen, deren."
+   }
+  },
+  {
+   "id": "en-b1-second-conditional",
+   "niveau": "b1",
+   "etikett": "Second conditional",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Unwahrscheinlich oder irreal: if + past simple, would + Grundform: If I had time, I would travel. If I were you …"
+   }
+  },
+  {
+   "id": "en-b1-gerund-infinitive",
+   "niveau": "b1",
+   "etikett": "Gerund or infinitive",
+   "symbol": "form",
+   "regel": {
+    "de": "enjoy, finish, mind, avoid + -ing · want, decide, hope, plan + to: I enjoy cooking. I want to cook."
+   }
+  },
+  {
+   "id": "en-b1-used-to",
+   "niveau": "b1",
+   "etikett": "used to",
+   "symbol": "zeit",
+   "regel": {
+    "de": "used to + Grundform = früher regelmäßig, heute nicht mehr: I used to live in Ohio. Frage: Did you use to …?"
+   }
+  },
+  {
+   "id": "en-b1-reported-speech",
+   "niveau": "b1",
+   "etikett": "Reported speech",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Nach said/told rückt die Zeit zurück: \"I'm tired.\" → She said she was tired. will → would, can → could."
+   }
+  },
+  {
+   "id": "en-b1-should",
+   "niveau": "b1",
+   "etikett": "should, ought to",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "Ratschlag: should / ought to + Grundform: You should rest. Stärker: had better: You'd better hurry."
+   }
+  },
+  {
+   "id": "en-b1-question-tags",
+   "niveau": "b1",
+   "etikett": "Question tags",
+   "symbol": "frage",
+   "regel": {
+    "de": "Bejahter Satz → verneinte Rückfrage (It's cold, isn't it?) · verneinter Satz → bejahte (You don't smoke, do you?)."
+   }
+  },
+  {
+   "id": "en-b1-phrasal-verbs",
+   "niveau": "b1",
+   "etikett": "Phrasal verbs",
+   "symbol": "form",
+   "regel": {
+    "de": "Verb + Partikel = neue Bedeutung: get up (aufstehen), look for (suchen), give up (aufgeben), turn on (einschalten)."
+   }
+  },
+  {
+   "id": "en-b1-future-forms",
+   "niveau": "b1",
+   "etikett": "Future forms",
+   "symbol": "zeit",
+   "regel": {
+    "de": "will (spontan, Vorhersage) · going to (Plan) · present continuous (fester Termin) · present simple (Fahrplan)."
+   }
+  },
+  {
+   "id": "en-b2-third-conditional",
+   "niveau": "b2",
+   "etikett": "Third conditional",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Vergangen und irreal: if + had + Partizip, would have + Partizip: If I had known, I would have helped."
+   }
+  },
+  {
+   "id": "en-b2-past-perfect",
+   "niveau": "b2",
+   "etikett": "Past perfect",
+   "symbol": "zeit",
+   "regel": {
+    "de": "had + Partizip = Vorvergangenheit: When we arrived, the movie had already started."
+   }
+  },
+  {
+   "id": "en-b2-modal-passive",
+   "niveau": "b2",
+   "etikett": "Passive with modals",
+   "symbol": "passiv",
+   "regel": {
+    "de": "Modalverb + be + Partizip: must be signed, can be found, should be checked, will be sent."
+   }
+  },
+  {
+   "id": "en-b2-wish",
+   "niveau": "b2",
+   "etikett": "wish, if only",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Jetzt bedauern: wish + past (I wish I had a car) · Vergangenheit: wish + past perfect · Ärger: wish + would."
+   }
+  },
+  {
+   "id": "en-b2-deduction",
+   "niveau": "b2",
+   "etikett": "Modals of deduction",
+   "symbol": "frage",
+   "regel": {
+    "de": "must = sicher ja · can't = sicher nicht · might/may/could = vielleicht. Vergangenheit: must have been."
+   }
+  },
+  {
+   "id": "en-b2-causative",
+   "niveau": "b2",
+   "etikett": "Causative have, get",
+   "symbol": "form",
+   "regel": {
+    "de": "have/get + Objekt + Partizip = etwas machen lassen: I had my hair cut. We're getting the car fixed."
+   }
+  },
+  {
+   "id": "en-b2-participle-clauses",
+   "niveau": "b2",
+   "etikett": "Participle clauses",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "-ing = aktiv, gleichzeitig (Walking home, I saw …) · Partizip II = passiv (Built in 1900, …) · Having + Partizip = vorher."
+   }
+  },
+  {
+   "id": "en-b2-reported-questions",
+   "niveau": "b2",
+   "etikett": "Reported questions",
+   "symbol": "frage",
+   "regel": {
+    "de": "Indirekte Frage = Wortstellung wie im Aussagesatz, kein do: She asked where I lived. Ja/Nein-Frage → if, whether."
+   }
+  },
+  {
+   "id": "en-b2-non-defining",
+   "niveau": "b2",
+   "etikett": "Defining, non-defining",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Nötige Information: ohne Kommas, that erlaubt · Zusatzinformation: mit Kommas, nur who/which (nie that)."
+   }
+  },
+  {
+   "id": "en-b2-linking-words",
+   "niveau": "b2",
+   "etikett": "Linking words",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "although/even though + Satz · despite/in spite of + Nomen oder -ing · however (neuer Satz) · whereas (Gegensatz)."
+   }
+  },
+  {
+   "id": "en-b2-future-perfect",
+   "niveau": "b2",
+   "etikett": "Future perfect, continuous",
+   "symbol": "zeit",
+   "regel": {
+    "de": "will have + Partizip = bis dahin erledigt · will be + -ing = zu einem Zeitpunkt in der Zukunft gerade dabei."
+   }
+  },
+  {
+   "id": "en-b2-inversion-basics",
+   "niveau": "b2",
+   "etikett": "Inversion",
+   "symbol": "stellung",
+   "regel": {
+    "de": "Nach never, rarely, not only am Satzanfang steht das Hilfsverb vor dem Subjekt: Never have I seen … · So do I, Neither can I."
+   }
+  },
+  {
+   "id": "en-c1-mixed-conditionals",
+   "niveau": "c1",
+   "etikett": "Mixed conditionals",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Vergangene Ursache, heutige Folge: If I had studied, I would be a doctor now · auch heutige Eigenschaft, vergangene Folge."
+   }
+  },
+  {
+   "id": "en-c1-inversion",
+   "niveau": "c1",
+   "etikett": "Inversion",
+   "symbol": "stellung",
+   "regel": {
+    "de": "Formell: Had I known (= if I had known) · Should you need (= if you need) · Under no circumstances · Little did I know."
+   }
+  },
+  {
+   "id": "en-c1-cleft",
+   "niveau": "c1",
+   "etikett": "Cleft sentences",
+   "symbol": "stellung",
+   "regel": {
+    "de": "Betonung: It was Mei who called (Mei war es) · What I need is … (Was ich brauche, ist …) · All I want is …"
+   }
+  },
+  {
+   "id": "en-c1-advanced-passive",
+   "niveau": "c1",
+   "etikett": "Advanced passive",
+   "symbol": "passiv",
+   "regel": {
+    "de": "It is said that … / He is said to be … · Passiv mit Perfekt (has been done) und mit -ing (being told)."
+   }
+  },
+  {
+   "id": "en-c1-subjunctive",
+   "niveau": "c1",
+   "etikett": "Subjunctive",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "Nach suggest, insist, recommend, it's essential that: Grundform für alle Personen: I suggest that he leave early."
+   }
+  },
+  {
+   "id": "en-c1-ellipsis",
+   "niveau": "c1",
+   "etikett": "Ellipsis, substitution",
+   "symbol": "form",
+   "regel": {
+    "de": "Wiederholung vermeiden: so/not (I think so) · one(s) (the red one) · Hilfsverb allein (She can, but I can't)."
+   }
+  },
+  {
+   "id": "en-c1-emphasis",
+   "niveau": "c1",
+   "etikett": "Emphasis",
+   "symbol": "form",
+   "regel": {
+    "de": "Betonendes do/does/did (I do like it!) · such + Nomen, so + Adjektiv · the very = genau dieser."
+   }
+  },
+  {
+   "id": "en-c1-nominalisation",
+   "niveau": "c1",
+   "etikett": "Nominalization",
+   "symbol": "form",
+   "regel": {
+    "de": "Formeller Stil: Verb oder Adjektiv → Nomen: decide → decision, fail → failure, able → ability."
+   }
+  },
+  {
+   "id": "en-c1-hedging",
+   "niveau": "c1",
+   "etikett": "Hedging",
+   "symbol": "hoeflichkeit",
+   "regel": {
+    "de": "Vorsichtig formulieren: It seems/appears that … · tend to · may, might · arguably · to some extent."
+   }
+  },
+  {
+   "id": "en-c1-would-rather",
+   "niveau": "c1",
+   "etikett": "would rather, had better",
+   "symbol": "wunsch",
+   "regel": {
+    "de": "would rather + Grundform = lieber (I'd rather stay) · + Person + past (I'd rather you didn't) · had better = besser."
+   }
+  },
+  {
+   "id": "en-c1-complex-prepositions",
+   "niveau": "c1",
+   "etikett": "Complex prepositions",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "Feste Wendungen: in terms of, on behalf of, with regard to, as a result of, in favor of (US-Schreibung)."
+   }
+  },
+  {
+   "id": "en-c1-discourse-markers",
+   "niveau": "c1",
+   "etikett": "Discourse markers",
+   "symbol": "verbindung",
+   "regel": {
+    "de": "furthermore (außerdem) · nevertheless (dennoch) · consequently (folglich) · on the other hand (andererseits) · in fact."
+   }
+  }
+ ]
+}

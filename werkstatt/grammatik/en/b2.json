@@ -1,0 +1,1226 @@
+{
+ "ziel": "en",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-en-b2-001",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-third-conditional",
+   "satz": "If I [had] known, I would have helped you.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "(hätte gewusst)"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich es gewusst hätte, hätte ich dir geholfen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-002",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-third-conditional",
+   "satz": "If we had left earlier, we wouldn't have [missed] the flight.",
+   "hinweis": "miss",
+   "glosse": {
+    "de": "verpasst"
+   },
+   "uebersetzung": {
+    "de": "Wären wir früher losgefahren, hätten wir den Flug nicht verpasst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-003",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-third-conditional",
+   "satz": "The goose would have won if she hadn't [stopped] for a snack.",
+   "hinweis": "stop",
+   "glosse": {
+    "de": "angehalten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hätte gewonnen, wenn sie nicht für einen Snack angehalten hätte."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-004",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-third-conditional",
+   "satz": "Would you have come if I [had] invited you?",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "(hätte)"
+   },
+   "uebersetzung": {
+    "de": "Wärst du gekommen, wenn ich dich eingeladen hätte?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-005",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-third-conditional",
+   "satz": "If it hadn't rained, the picnic [would] have been perfect.",
+   "hinweis": "modal",
+   "glosse": {
+    "de": "(wäre)"
+   },
+   "uebersetzung": {
+    "de": "Ohne den Regen wäre das Picknick perfekt gewesen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-006",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-past-perfect",
+   "satz": "When we arrived, the movie [had] already started.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Als wir ankamen, hatte der Film schon angefangen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-007",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-past-perfect",
+   "satz": "She was nervous because she had never [flown] before.",
+   "hinweis": "fly",
+   "glosse": {
+    "de": "geflogen"
+   },
+   "uebersetzung": {
+    "de": "Sie war nervös, weil sie noch nie geflogen war."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-008",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-past-perfect",
+   "satz": "By the time the goose woke up, everyone [had] left.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "(waren)"
+   },
+   "uebersetzung": {
+    "de": "Als die Gans aufwachte, waren schon alle weg."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-009",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-past-perfect",
+   "satz": "I recognized him because I had [met] him before.",
+   "hinweis": "meet",
+   "glosse": {
+    "de": "getroffen"
+   },
+   "uebersetzung": {
+    "de": "Ich erkannte ihn, weil ich ihn schon einmal getroffen hatte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-010",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-past-perfect",
+   "satz": "After they [had] eaten, they went for a walk.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "hatten"
+   },
+   "uebersetzung": {
+    "de": "Nachdem sie gegessen hatten, gingen sie spazieren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-011",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-modal-passive",
+   "satz": "The form must [be] signed by Friday.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "(werden)"
+   },
+   "uebersetzung": {
+    "de": "Das Formular muss bis Freitag unterschrieben werden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-012",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-modal-passive",
+   "satz": "Tickets can be [bought] online.",
+   "hinweis": "buy",
+   "glosse": {
+    "de": "gekauft"
+   },
+   "uebersetzung": {
+    "de": "Tickets kann man online kaufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-013",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-modal-passive",
+   "satz": "This goose should not [be] fed after 6 p.m.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "(werden)"
+   },
+   "uebersetzung": {
+    "de": "Diese Gans darf nach 18 Uhr nicht gefüttert werden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-014",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-modal-passive",
+   "satz": "The results will be [announced] tomorrow.",
+   "hinweis": "announce",
+   "glosse": {
+    "de": "bekannt gegeben"
+   },
+   "uebersetzung": {
+    "de": "Die Ergebnisse werden morgen bekannt gegeben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-015",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-modal-passive",
+   "satz": "The problem could have [been] avoided.",
+   "hinweis": "be (perfect)",
+   "glosse": {
+    "de": "(werden können)"
+   },
+   "uebersetzung": {
+    "de": "Das Problem hätte vermieden werden können."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-016",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-wish",
+   "satz": "I wish I [had] a bigger apartment.",
+   "hinweis": "have · now",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Ich wünschte, ich hätte eine größere Wohnung."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-017",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-wish",
+   "satz": "If only I [hadn't] said that!",
+   "hinweis": "have + not · past",
+   "glosse": {
+    "de": "(hätte nicht)"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich das bloß nicht gesagt!"
+   },
+   "auch": [
+    "had not"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-018",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-wish",
+   "satz": "The goose wishes she [were] a little taller.",
+   "hinweis": "be · now",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wünschte, sie wäre ein bisschen größer."
+   },
+   "auch": [
+    "was"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-019",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-wish",
+   "satz": "I wish you [would] stop talking during movies.",
+   "hinweis": "annoyance",
+   "glosse": {
+    "de": "würdest"
+   },
+   "uebersetzung": {
+    "de": "Ich wünschte, du würdest im Kino nicht ständig reden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-020",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-wish",
+   "satz": "We wish we had [visited] Grandma more often.",
+   "hinweis": "visit · past",
+   "glosse": {
+    "de": "besucht"
+   },
+   "uebersetzung": {
+    "de": "Wir wünschten, wir hätten Oma öfter besucht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-021",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-deduction",
+   "satz": "The lights are off; they [must] be asleep.",
+   "hinweis": "sure (yes)",
+   "glosse": {
+    "de": "(bestimmt)"
+   },
+   "uebersetzung": {
+    "de": "Das Licht ist aus; sie schlafen bestimmt."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-022",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-deduction",
+   "satz": "That [can't] be Ravi – he's in Tokyo.",
+   "hinweis": "sure (no)",
+   "glosse": {
+    "de": "kann nicht"
+   },
+   "uebersetzung": {
+    "de": "Das kann nicht Ravi sein – er ist in Tokio."
+   },
+   "auch": [
+    "cannot"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-023",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-deduction",
+   "satz": "Take an umbrella; it [might] rain later.",
+   "hinweis": "maybe",
+   "glosse": {
+    "de": "könnte"
+   },
+   "uebersetzung": {
+    "de": "Nimm einen Schirm mit, es könnte später regnen."
+   },
+   "auch": [
+    "may",
+    "could"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-024",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-deduction",
+   "satz": "The goose looks happy; she must have [found] the cookies.",
+   "hinweis": "find",
+   "glosse": {
+    "de": "gefunden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sieht glücklich aus; sie hat bestimmt die Kekse gefunden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-025",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-deduction",
+   "satz": "He didn't answer; he might have [been] busy.",
+   "hinweis": "be",
+   "glosse": {
+    "de": "gewesen"
+   },
+   "uebersetzung": {
+    "de": "Er ging nicht ran; vielleicht war er beschäftigt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-026",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-causative",
+   "satz": "I [had] my hair cut yesterday.",
+   "hinweis": "have (past)",
+   "glosse": {
+    "de": "(ließ)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe mir gestern die Haare schneiden lassen."
+   },
+   "auch": [
+    "got"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-027",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-causative",
+   "satz": "We need to get the roof [repaired].",
+   "hinweis": "repair",
+   "glosse": {
+    "de": "(reparieren lassen)"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen das Dach reparieren lassen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-028",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-causative",
+   "satz": "The goose had her portrait [painted].",
+   "hinweis": "paint",
+   "glosse": {
+    "de": "(malen lassen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ihr Porträt malen lassen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-029",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-causative",
+   "satz": "Where do you [get] your suits made?",
+   "hinweis": "get … made",
+   "glosse": {
+    "de": "(lässt)"
+   },
+   "uebersetzung": {
+    "de": "Wo lässt du deine Anzüge machen?"
+   },
+   "auch": [
+    "have"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-030",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-causative",
+   "satz": "She's having her car [washed].",
+   "hinweis": "wash",
+   "glosse": {
+    "de": "(waschen lassen)"
+   },
+   "uebersetzung": {
+    "de": "Sie lässt gerade ihr Auto waschen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-031",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-participle-clauses",
+   "satz": "[Walking] home, I saw a shooting star.",
+   "hinweis": "walk",
+   "glosse": {
+    "de": "(als ich ging)"
+   },
+   "uebersetzung": {
+    "de": "Als ich nach Hause ging, sah ich eine Sternschnuppe."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-032",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-participle-clauses",
+   "satz": "[Built] in 1890, the house needs a lot of work.",
+   "hinweis": "build",
+   "glosse": {
+    "de": "gebaut"
+   },
+   "uebersetzung": {
+    "de": "Das Haus wurde 1890 gebaut und braucht viel Arbeit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-033",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-participle-clauses",
+   "satz": "Having [finished] her nap, the goose went for a swim.",
+   "hinweis": "finish",
+   "glosse": {
+    "de": "(nach dem)"
+   },
+   "uebersetzung": {
+    "de": "Nach ihrem Mittagsschlaf ging die Gans schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-034",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-participle-clauses",
+   "satz": "The man [sitting] next to me snored the whole flight.",
+   "hinweis": "sit",
+   "glosse": {
+    "de": "(der saß)"
+   },
+   "uebersetzung": {
+    "de": "Der Mann, der neben mir saß, schnarchte den ganzen Flug."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-035",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-participle-clauses",
+   "satz": "[Feeling] tired, Amira went to bed early.",
+   "hinweis": "feel",
+   "glosse": {
+    "de": "(weil sie sich fühlte)"
+   },
+   "uebersetzung": {
+    "de": "Weil sie müde war, ging Amira früh ins Bett."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-036",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-reported-questions",
+   "satz": "She asked me where I [lived].",
+   "hinweis": "\"Where do you live?\"",
+   "glosse": {
+    "de": "wohne"
+   },
+   "uebersetzung": {
+    "de": "Sie fragte mich, wo ich wohne."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-037",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-reported-questions",
+   "satz": "He wanted to know [if] I was free on Friday.",
+   "hinweis": "\"Are you free on Friday?\"",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er wollte wissen, ob ich am Freitag Zeit habe."
+   },
+   "auch": [
+    "whether"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-038",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-reported-questions",
+   "satz": "The reporter asked the goose why she [had] stolen the bread.",
+   "hinweis": "\"Why did you steal it?\"",
+   "glosse": {
+    "de": "(habe)"
+   },
+   "uebersetzung": {
+    "de": "Der Reporter fragte die Gans, warum sie das Brot gestohlen habe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-039",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-reported-questions",
+   "satz": "Could you tell me where the station [is]?",
+   "hinweis": "\"Where is the station?\"",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Können Sie mir sagen, wo der Bahnhof ist?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-040",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-reported-questions",
+   "satz": "They asked us how long we [had] waited.",
+   "hinweis": "\"How long have you waited?\"",
+   "glosse": {
+    "de": "(gewartet hätten)"
+   },
+   "uebersetzung": {
+    "de": "Sie fragten uns, wie lange wir gewartet hätten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-041",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-non-defining",
+   "satz": "My sister, [who] lives in Seattle, is a nurse.",
+   "hinweis": "person · extra info",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Meine Schwester, die in Seattle wohnt, ist Krankenpflegerin."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-042",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-non-defining",
+   "satz": "The movie [that] we saw last night was great.",
+   "hinweis": "thing · needed",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Der Film, den wir gestern Abend gesehen haben, war super."
+   },
+   "auch": [
+    "which"
+   ],
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-043",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-non-defining",
+   "satz": "Our goose, [which] loves jazz, has her own playlist.",
+   "hinweis": "animal · extra info",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Unsere Gans, die Jazz liebt, hat ihre eigene Playlist."
+   },
+   "auch": [
+    "who"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-044",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-non-defining",
+   "satz": "Chicago, [where] I was born, is very windy.",
+   "hinweis": "place · extra info",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Chicago, wo ich geboren bin, ist sehr windig."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-045",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-non-defining",
+   "satz": "The people [who] work here are very friendly.",
+   "hinweis": "person · needed",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Leute, die hier arbeiten, sind sehr freundlich."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-046",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-linking-words",
+   "satz": "[Although] it was late, we kept working.",
+   "hinweis": "contrast + clause",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl es spät war, arbeiteten wir weiter."
+   },
+   "auch": [
+    "Even though",
+    "Though"
+   ],
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-047",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-linking-words",
+   "satz": "[Despite] the rain, the goose went jogging.",
+   "hinweis": "contrast + noun",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz des Regens ging die Gans joggen."
+   },
+   "auch": [
+    "In spite of"
+   ],
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-048",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-linking-words",
+   "satz": "The hotel was nice. [However], it was too expensive.",
+   "hinweis": "contrast · new sentence",
+   "glosse": {
+    "de": "allerdings"
+   },
+   "uebersetzung": {
+    "de": "Das Hotel war schön. Allerdings war es zu teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-049",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-linking-words",
+   "satz": "I love winter, [whereas] my brother prefers summer.",
+   "hinweis": "comparison",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Ich liebe den Winter, während mein Bruder den Sommer lieber mag."
+   },
+   "auch": [
+    "while"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-050",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-linking-words",
+   "satz": "She got the job [because of] her experience.",
+   "hinweis": "reason + noun",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Sie hat die Stelle wegen ihrer Erfahrung bekommen."
+   },
+   "auch": [
+    "thanks to"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-051",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-future-perfect",
+   "satz": "By 2030, I [will] have paid off my loan.",
+   "hinweis": "will …",
+   "glosse": {
+    "de": "(werde)"
+   },
+   "uebersetzung": {
+    "de": "Bis 2030 werde ich meinen Kredit abbezahlt haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-052",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-future-perfect",
+   "satz": "This time tomorrow, I'll be [lying] on the beach.",
+   "hinweis": "lie",
+   "glosse": {
+    "de": "liegen"
+   },
+   "uebersetzung": {
+    "de": "Morgen um diese Zeit liege ich am Strand."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-053",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-future-perfect",
+   "satz": "By the time you arrive, the goose will have [eaten] all the snacks.",
+   "hinweis": "eat",
+   "glosse": {
+    "de": "gegessen"
+   },
+   "uebersetzung": {
+    "de": "Bis du ankommst, hat die Gans alle Snacks aufgegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-054",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-future-perfect",
+   "satz": "Don't call at eight; we'll be [having] dinner.",
+   "hinweis": "have",
+   "glosse": {
+    "de": "(essen gerade)"
+   },
+   "uebersetzung": {
+    "de": "Ruf nicht um acht an, da essen wir gerade zu Abend."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-055",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-future-perfect",
+   "satz": "Will you have [finished] the report by Monday?",
+   "hinweis": "finish",
+   "glosse": {
+    "de": "fertig"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Bericht bis Montag fertig?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-056",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-inversion-basics",
+   "satz": "Never [have] I seen such a beautiful sunset.",
+   "hinweis": "have · never",
+   "glosse": {
+    "de": "(habe)"
+   },
+   "uebersetzung": {
+    "de": "Noch nie habe ich so einen schönen Sonnenuntergang gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-057",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-inversion-basics",
+   "satz": "I love tacos. – So [do] I!",
+   "hinweis": "do · so",
+   "glosse": {
+    "de": "(ich auch)"
+   },
+   "uebersetzung": {
+    "de": "Ich liebe Tacos. – Ich auch!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-058",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-inversion-basics",
+   "satz": "I can't swim. – Neither [can] the goose, apparently.",
+   "hinweis": "can · neither",
+   "glosse": {
+    "de": "(auch nicht)"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nicht schwimmen. – Die Gans anscheinend auch nicht."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-b2-059",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-inversion-basics",
+   "satz": "Not only [did] she win, she also broke the record.",
+   "hinweis": "do (past) · not only",
+   "glosse": {
+    "de": "(hat)"
+   },
+   "uebersetzung": {
+    "de": "Sie hat nicht nur gewonnen, sondern auch den Rekord gebrochen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-b2-060",
+   "ziel": "en",
+   "niveau": "b2",
+   "thema": "en-b2-inversion-basics",
+   "satz": "Rarely [do] we eat out these days.",
+   "hinweis": "do · rarely",
+   "glosse": {
+    "de": "(gehen)"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen heutzutage nur selten essen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

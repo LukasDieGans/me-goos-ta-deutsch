@@ -1,0 +1,1181 @@
+{
+ "ziel": "es",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-es-a1-001",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ser-estar",
+   "satz": "Yo [soy] de Alemania.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "sein (Herkunft)"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-002",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ser-estar",
+   "satz": "La gansa [está] en el parque.",
+   "hinweis": "estar",
+   "glosse": {
+    "de": "sein (Ort)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist im Park."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-003",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ser-estar",
+   "satz": "Mis papás [son] maestros.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "sein (Beruf)"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern sind Lehrer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-004",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ser-estar",
+   "satz": "Hoy Kenji [está] muy cansado.",
+   "hinweis": "estar",
+   "glosse": {
+    "de": "sein (Zustand)"
+   },
+   "uebersetzung": {
+    "de": "Kenji ist heute sehr müde."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-005",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ser-estar",
+   "satz": "¿Dónde [están] las llaves del carro?",
+   "hinweis": "estar",
+   "glosse": {
+    "de": "sein (Ort, Plural)"
+   },
+   "uebersetzung": {
+    "de": "Wo sind die Autoschlüssel?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-006",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-presente",
+   "satz": "Yo [hablo] un poco de español.",
+   "hinweis": "hablar",
+   "glosse": {
+    "de": "sprechen"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche ein bisschen Spanisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-007",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-presente",
+   "satz": "¿Ustedes [viven] en Guadalajara?",
+   "hinweis": "vivir",
+   "glosse": {
+    "de": "wohnen"
+   },
+   "uebersetzung": {
+    "de": "Wohnt ihr in Guadalajara?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-008",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-presente",
+   "satz": "La gansa [come] tacos los martes.",
+   "hinweis": "comer",
+   "glosse": {
+    "de": "essen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst dienstags Tacos."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-009",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-presente",
+   "satz": "Yo [tengo] dos hermanas.",
+   "hinweis": "tener (yo)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Schwestern."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-010",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-presente",
+   "satz": "La gansa no [puede] dormir sin su almohada.",
+   "hinweis": "poder (o → ue)",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann ohne ihr Kissen nicht schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-011",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-articulos",
+   "satz": "[La] mesa de la cocina es de madera.",
+   "hinweis": "artículo definido · mesa",
+   "glosse": {
+    "de": "die (bestimmt, feminin)"
+   },
+   "uebersetzung": {
+    "de": "Der Küchentisch ist aus Holz."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-012",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-articulos",
+   "satz": "Tengo [un] perro y dos gatos.",
+   "hinweis": "artículo indefinido · perro",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Hund und zwei Katzen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-013",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-articulos",
+   "satz": "[El] problema es el tráfico.",
+   "hinweis": "artículo definido · problema",
+   "glosse": {
+    "de": "der (-ma: maskulin)"
+   },
+   "uebersetzung": {
+    "de": "Das Problem ist der Verkehr."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-014",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-articulos",
+   "satz": "La gansa compra [unas] plumas para la escuela.",
+   "hinweis": "artículo indefinido · plumas",
+   "glosse": {
+    "de": "ein paar"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kauft ein paar Kulis für die Schule."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-015",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-articulos",
+   "satz": "[El] agua del lago está fría.",
+   "hinweis": "artículo definido · agua",
+   "glosse": {
+    "de": "das (el vor betontem a-)"
+   },
+   "uebersetzung": {
+    "de": "Das Wasser des Sees ist kalt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-016",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-concordancia",
+   "satz": "Las flores del jardín son [amarillas].",
+   "hinweis": "amarillo",
+   "glosse": {
+    "de": "gelb"
+   },
+   "uebersetzung": {
+    "de": "Die Blumen im Garten sind gelb."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-017",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-concordancia",
+   "satz": "Necesito dos [lápices] nuevos.",
+   "hinweis": "lápiz",
+   "glosse": {
+    "de": "Bleistifte"
+   },
+   "uebersetzung": {
+    "de": "Ich brauche zwei neue Bleistifte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-018",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-concordancia",
+   "satz": "La gansa tiene unas plumas muy [elegantes].",
+   "hinweis": "elegante",
+   "glosse": {
+    "de": "elegant"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat sehr elegante Federn."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-019",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-concordancia",
+   "satz": "Mis vecinos son muy [simpáticos].",
+   "hinweis": "simpático",
+   "glosse": {
+    "de": "nett"
+   },
+   "uebersetzung": {
+    "de": "Meine Nachbarn sind sehr nett."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-020",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-concordancia",
+   "satz": "Los [camiones] de la ciudad son verdes.",
+   "hinweis": "camión",
+   "glosse": {
+    "de": "Busse (Mexiko)"
+   },
+   "uebersetzung": {
+    "de": "Die Stadtbusse sind grün."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-021",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-gustar",
+   "satz": "Me [gusta] mucho el café de olla.",
+   "hinweis": "gustar",
+   "glosse": {
+    "de": "gefallen"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Café de olla sehr."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-022",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-gustar",
+   "satz": "A la gansa le [gustan] los charcos.",
+   "hinweis": "gustar",
+   "glosse": {
+    "de": "gefallen (Plural)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans mag Pfützen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-023",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-gustar",
+   "satz": "¿A ti [te] gusta bailar?",
+   "hinweis": "pronombre · a ti",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Tanzt du gern?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-024",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-gustar",
+   "satz": "A mis abuelos [les] gusta el cine mexicano.",
+   "hinweis": "pronombre · a mis abuelos",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Meine Großeltern mögen das mexikanische Kino."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-025",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-gustar",
+   "satz": "A nosotros no nos [gustan] las películas de terror.",
+   "hinweis": "gustar",
+   "glosse": {
+    "de": "gefallen (Plural)"
+   },
+   "uebersetzung": {
+    "de": "Wir mögen keine Horrorfilme."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-026",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hay-esta",
+   "satz": "En mi calle [hay] una panadería.",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "es gibt"
+   },
+   "uebersetzung": {
+    "de": "In meiner Straße gibt es eine Bäckerei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-027",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hay-esta",
+   "satz": "La farmacia [está] al lado del banco.",
+   "hinweis": "estar",
+   "glosse": {
+    "de": "ist (Ort)"
+   },
+   "uebersetzung": {
+    "de": "Die Apotheke ist neben der Bank."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-028",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hay-esta",
+   "satz": "¿[Hay] gansos en este lago?",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "gibt es"
+   },
+   "uebersetzung": {
+    "de": "Gibt es Gänse auf diesem See?"
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-029",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hay-esta",
+   "satz": "Los baños [están] al fondo, a la derecha.",
+   "hinweis": "estar",
+   "glosse": {
+    "de": "sind (Ort)"
+   },
+   "uebersetzung": {
+    "de": "Die Toiletten sind hinten rechts."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-030",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hay-esta",
+   "satz": "En el refri no [hay] nada para la gansa.",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "es gibt"
+   },
+   "uebersetzung": {
+    "de": "Im Kühlschrank ist nichts für die Gans."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-031",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-posesivos",
+   "satz": "[Mi] hermano vive en Puebla.",
+   "hinweis": "yo",
+   "glosse": {
+    "de": "mein"
+   },
+   "uebersetzung": {
+    "de": "Mein Bruder wohnt in Puebla."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-032",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-posesivos",
+   "satz": "¿Dónde están [tus] lentes?",
+   "hinweis": "tú · lentes",
+   "glosse": {
+    "de": "deine"
+   },
+   "uebersetzung": {
+    "de": "Wo ist deine Brille?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-033",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-posesivos",
+   "satz": "La gansa busca [su] bufanda favorita.",
+   "hinweis": "ella",
+   "glosse": {
+    "de": "ihren"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht ihren Lieblingsschal."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-034",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-posesivos",
+   "satz": "[Nuestra] casa tiene un jardín pequeño.",
+   "hinweis": "nosotros · casa",
+   "glosse": {
+    "de": "unser"
+   },
+   "uebersetzung": {
+    "de": "Unser Haus hat einen kleinen Garten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-035",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-posesivos",
+   "satz": "Señora Ruiz, ¿son [sus] maletas?",
+   "hinweis": "usted · maletas",
+   "glosse": {
+    "de": "Ihre"
+   },
+   "uebersetzung": {
+    "de": "Frau Ruiz, sind das Ihre Koffer?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-036",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preguntas",
+   "satz": "¿[Cómo] te llamas?",
+   "hinweis": "¿…? · nombre",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt du?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-037",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preguntas",
+   "satz": "¿[Dónde] duerme la gansa?",
+   "hinweis": "¿…? · lugar",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo schläft die Gans?"
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-038",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preguntas",
+   "satz": "¿[Cuántos] años tienes?",
+   "hinweis": "¿…? · número",
+   "glosse": {
+    "de": "wie viele"
+   },
+   "uebersetzung": {
+    "de": "Wie alt bist du?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-039",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preguntas",
+   "satz": "¿[Por qué] estudias alemán?",
+   "hinweis": "¿…? · razón",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lernst du Deutsch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-040",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preguntas",
+   "satz": "¿[Quién] es el chico de la gorra?",
+   "hinweis": "¿…? · persona",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist der Junge mit der Mütze?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-041",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-reflexivos",
+   "satz": "Yo [me] levanto a las siete.",
+   "hinweis": "pronombre · yo",
+   "glosse": {
+    "de": "mich"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sieben auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-042",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-reflexivos",
+   "satz": "La gansa [se] baña en el lago.",
+   "hinweis": "pronombre · ella",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans badet im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-043",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-reflexivos",
+   "satz": "¿A qué hora [te] acuestas?",
+   "hinweis": "pronombre · tú",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Wann gehst du ins Bett?"
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-044",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-reflexivos",
+   "satz": "Nosotros nos [llamamos] Lucía y Kwame.",
+   "hinweis": "llamarse",
+   "glosse": {
+    "de": "heißen"
+   },
+   "uebersetzung": {
+    "de": "Wir heißen Lucía und Kwame."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-045",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-reflexivos",
+   "satz": "La gansa se [pone] el sombrero para la foto.",
+   "hinweis": "ponerse",
+   "glosse": {
+    "de": "sich aufsetzen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans setzt für das Foto den Sombrero auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-046",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preposiciones",
+   "satz": "Voy [a] la playa el domingo.",
+   "hinweis": "¿adónde?",
+   "glosse": {
+    "de": "nach, zu, an"
+   },
+   "uebersetzung": {
+    "de": "Am Sonntag fahre ich an den Strand."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-047",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preposiciones",
+   "satz": "La gansa vive [en] un lago muy grande.",
+   "hinweis": "¿dónde?",
+   "glosse": {
+    "de": "in, auf"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lebt auf einem sehr großen See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-048",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preposiciones",
+   "satz": "Somos [de] Oaxaca.",
+   "hinweis": "¿de dónde?",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Wir kommen aus Oaxaca."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-049",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preposiciones",
+   "satz": "Kenji va a la oficina [en] metro.",
+   "hinweis": "transporte",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Kenji fährt mit der U-Bahn ins Büro."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-050",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-preposiciones",
+   "satz": "El celular [de] Olga es nuevo.",
+   "hinweis": "¿de quién?",
+   "glosse": {
+    "de": "von (Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Olgas Handy ist neu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-051",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ir-a",
+   "satz": "Mañana [voy] a visitar a mi abuela.",
+   "hinweis": "ir (yo)",
+   "glosse": {
+    "de": "gehe (Zukunft)"
+   },
+   "uebersetzung": {
+    "de": "Morgen besuche ich meine Oma."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-052",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ir-a",
+   "satz": "La gansa va [a] volar al sur en invierno.",
+   "hinweis": "ir … infinitivo",
+   "glosse": {
+    "de": "Verbindungswort"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird im Winter in den Süden fliegen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-053",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ir-a",
+   "satz": "¿Qué [vas] a hacer el fin de semana?",
+   "hinweis": "ir (tú)",
+   "glosse": {
+    "de": "wirst (du)"
+   },
+   "uebersetzung": {
+    "de": "Was machst du am Wochenende?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-054",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ir-a",
+   "satz": "Nosotros [vamos] a ver una película.",
+   "hinweis": "ir (nosotros)",
+   "glosse": {
+    "de": "werden (wir)"
+   },
+   "uebersetzung": {
+    "de": "Wir schauen uns einen Film an."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-055",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-ir-a",
+   "satz": "Mis primos van a [llegar] tarde.",
+   "hinweis": "llegar",
+   "glosse": {
+    "de": "ankommen"
+   },
+   "uebersetzung": {
+    "de": "Meine Cousins kommen spät an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-056",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hora",
+   "satz": "[Es] la una y diez.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Es ist zehn nach eins."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-057",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hora",
+   "satz": "[Son] las tres en punto.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "ist (Plural)"
+   },
+   "uebersetzung": {
+    "de": "Es ist genau drei Uhr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-058",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hora",
+   "satz": "La clase empieza [a] las nueve.",
+   "hinweis": "¿a qué hora?",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Der Unterricht beginnt um neun."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a1-059",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hora",
+   "satz": "La gansa se despierta a las seis y [cuarto].",
+   "hinweis": "15 minutos",
+   "glosse": {
+    "de": "Viertel"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wacht um Viertel nach sechs auf."
+   },
+   "auch": [
+    "quince"
+   ],
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a1-060",
+   "ziel": "es",
+   "niveau": "a1",
+   "thema": "es-a1-hora",
+   "satz": "Faltan cinco [para] las diez.",
+   "hinweis": "antes de la hora (México)",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Es ist fünf vor zehn."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

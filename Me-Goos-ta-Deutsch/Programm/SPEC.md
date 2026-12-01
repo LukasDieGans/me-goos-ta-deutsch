@@ -120,7 +120,7 @@ Produktname steht nur im Rand der Druckbögen und im Prüfbogen.
 ### 2a. Grammatikkarten (Kartenstandard, seit Auftrag 29.11.2026)
 
 Eine **Grammatikkarte** ist eine eigene Kartenart (nicht in `karten.csv`): ein Satz der **Lernsprache** mit genau einer Lücke
-`[…]` (= Lösung). Beide Seiten zeichnet das Programm (`grammatik_bild.py`, Standard `STANDARD = "1"`) – nie ein Foto. Format,
+`[…]` (= Lösung). Beide Seiten zeichnet das Programm (`grammatik_bild.py`, Standard `STANDARD = "2"`, seit G10 ohne Schild vorn) – nie ein Foto. Format,
 Rand, Eckenradius und Beschnitt wie die Vokabelkarte (88 × 63 mm, 3,5 mm Rand). Maße sind Anteile der Innenfläche
 (`masse()`, y von oben; daraus baut die Oberfläche die HTML-Karte).
 
@@ -129,7 +129,8 @@ Rand, Eckenradius und Beschnitt wie die Vokabelkarte (88 × 63 mm, 3,5 mm Rand).
   Themen-Piktogramm), oben rechts klein „DE › ES“ (Lern- › Hilfssprache). Darunter die **weiße Satzfläche** (mit Schatten in
   Stufenfarbe): Satz fett, mittig, bis 3 Zeilen; die **Lücke** hat immer 3,1 em Breite (hellorange `#FFE8C8`, Rand `#F6A94B`)
   und verrät die Länge der Lösung nicht. Unten links die **Gans** (`gans_figur`, Pose aus `motiv`, Standard „zeigen“, Ausdruck
-  und Extras aus `motiv`), rechts daneben die **Sprechblase** (weiß, Kontur Nachtblau, Spitze zum Schnabel): Zeile 1 Hinweis
+  und Extras aus `motiv`; ein Schild entfällt auf der gezeichneten Vorderseite, weil es in die Satzfläche ragen würde – die
+  HTML-Karte zeigt es), rechts daneben die **Sprechblase** (weiß, Kontur Nachtblau, Spitze zum Schnabel): Zeile 1 Hinweis
   (Lernsprache, fett), Zeile 2 Bedeutung (`glosse`, Hilfssprache).
 - **Rückseite:** Fläche wie die Vokabel-Rückseite (`#BFDDF2`), oben ein schmales **Stufenband** mit Piktogramm und „B1 · Thema“;
   groß der vollständige Satz (Lösung fett + orange unterstrichen), darunter klein die `umschrift` (lateinisch, falls vorhanden),
