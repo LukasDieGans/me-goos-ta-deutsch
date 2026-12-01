@@ -66,6 +66,10 @@
   --ente-s: #E07B00;
   --ente-w1: #2E9CCA;
   --ente-w2: #2F6FDE;
+  /* Grammatikkarten (seit G06): Stufenfarben wie grammatik_bild.STUFEN, Karte bleibt „Papier“ in jedem Schema */
+  --gr-a1: #2E7D50; --gr-a1-hell: #E4F3EA; --gr-a2: #215EA0; --gr-a2-hell: #E3EDF9; --gr-b1: #B05A14; --gr-b1-hell: #FBEEE2;
+  --gr-b2: #6A4FA3; --gr-b2-hell: #EEEAF7; --gr-c1: #A3304E; --gr-c1-hell: #F8E6EB;
+  --gr-papier: #FFFFFF; --gr-text: #1B2D4F; --gr-rueck: #BFDDF2; --gr-luecke: #FFE8C8; --gr-luecke-rand: #E08E2B;
   --farbschema: light;
   --radius-gross: 14px;
   --radius: 8px;
@@ -674,6 +678,7 @@ table.kompakt { width: 100%; border-collapse: collapse; table-layout: fixed; fon
 .schritt-kopf { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; margin: 0 0 12px; font-size: 19px; }
 .schritt-kopf small { font-size: 13px; font-weight: 400; color: var(--nacht-3); }
 .ziel-raster { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; }
+.kartenart { margin-top: 14px; } .kartenart-titel { font-size: 14px; margin: 0 0 8px; }
 .ziel-karte { position: relative; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 10px; align-items: start; padding: 12px;
   border: 2px solid var(--linie); border-radius: var(--radius-gross); background: var(--feder); cursor: pointer; }
 .ziel-karte:hover { border-color: var(--nacht-3); }
@@ -1056,6 +1061,95 @@ button.sprach-chip[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--schnabel);
 .app-datei { display: flex; flex-direction: column; gap: 12px; }
 .app-datei img { max-width: 100%; max-height: 50vh; border-radius: 10px; align-self: center; }
 label.knopf input[type="file"] { display: none; }
+/* ----- Grammatik (seit G06): HTML-Karte nach grammatik_bild.masse() (88 × 63 mm, Maße in cqw = % der Kartenbreite) ----- */
+.gr-karte { --st: var(--gr-a1); --st-hell: var(--gr-a1-hell); container-type: inline-size; position: relative; width: 100%; aspect-ratio: 88 / 63;
+  display: flex; flex-direction: column; gap: 2.2cqw; padding: 3cqw 3.5cqw; border-radius: 3.6cqw; background: var(--gr-papier); color: var(--gr-text);
+  border: .6cqw solid var(--st); box-shadow: 0 2px 10px rgba(var(--schatten), .10); text-align: left; overflow: hidden; }
+.gr-karte::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 11cqw; background: var(--st-hell); z-index: 0;
+  border-radius: 60% 40% 0 0 / 2.4cqw 2.4cqw 0 0; }
+.gr-karte > * { position: relative; z-index: 1; }
+.gr-karte.hinten { background: var(--gr-rueck); }
+.gr-karte.hinten::after { display: none; }
+.gr-st-a1 { --st: var(--gr-a1); --st-hell: var(--gr-a1-hell); } .gr-st-a2 { --st: var(--gr-a2); --st-hell: var(--gr-a2-hell); }
+.gr-st-b1 { --st: var(--gr-b1); --st-hell: var(--gr-b1-hell); } .gr-st-b2 { --st: var(--gr-b2); --st-hell: var(--gr-b2-hell); }
+.gr-st-c1 { --st: var(--gr-c1); --st-hell: var(--gr-c1-hell); }
+.gr-abz { display: flex; align-items: center; gap: 1.6cqw; font-size: 3.6cqw; min-width: 0; }
+.gr-stufe { background: var(--st); color: var(--gr-papier); font-weight: 700; border-radius: 999px; padding: .2em .7em; line-height: 1.3; flex: none; }
+.gr-etikett { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; color: var(--st); }
+.gr-paar { margin-left: auto; font-size: .85em; opacity: .75; flex: none; }
+.gr-satz { margin: 0; font-size: 6.2cqw; font-weight: 700; line-height: 1.3; background: var(--gr-papier); border-radius: 2.4cqw; padding: 1.4cqw 2.4cqw;
+  overflow-wrap: anywhere; }
+.gr-karte.hinten .gr-satz { font-weight: 400; font-size: 5.6cqw; }
+.gr-luecke { display: inline-block; width: 3.1em; height: 1.08em; vertical-align: -.27em; margin: 0 .12em; border-radius: .24em; background: var(--gr-luecke);
+  border: .07em solid var(--gr-luecke-rand); }
+mark.gr-loesung { background: var(--gr-luecke); color: var(--gr-text); font-weight: 700; border-radius: .2em; padding: 0 .15em; box-shadow: inset 0 -.12em 0 var(--gr-luecke-rand); }
+.gr-gans { display: flex; align-items: flex-end; gap: 2cqw; margin-top: auto; min-height: 0; }
+.gr-gans img { width: 24cqw; height: auto; flex: none; margin-bottom: -1cqw; }
+.gr-blase { position: relative; flex: 1; align-self: center; background: var(--gr-papier); border: .5cqw solid var(--st); border-radius: 3.5cqw;
+  padding: 1.6cqw 2.6cqw; display: flex; flex-direction: column; gap: .4cqw; min-width: 0; }
+.gr-blase::before { content: ""; position: absolute; left: -2.6cqw; bottom: 2.6cqw; border: 1.4cqw solid transparent; border-right-color: var(--st); }
+.gr-blase b { font-size: 4.6cqw; overflow-wrap: anywhere; }
+.gr-blase span { font-size: 3.8cqw; opacity: .85; overflow-wrap: anywhere; }
+.gr-umschrift { margin: 0; font-size: 3.6cqw; opacity: .8; }
+.gr-auch { margin: 0; font-size: 3.4cqw; }
+.gr-ueb { margin: 0; font-size: 4.6cqw; font-style: italic; overflow-wrap: anywhere; }
+.gr-regel { display: flex; align-items: flex-start; gap: 2cqw; margin-top: auto; font-size: 3.8cqw; line-height: 1.25; background: var(--gr-papier);
+  border-left: 1.2cqw solid var(--st); border-radius: 2cqw; padding: 1.6cqw 2.2cqw; }
+.gr-regel img { width: 11cqw; height: auto; flex: none; }
+.gr-notiz { margin: 0; font-size: 3.4cqw; }
+.gr-karte.klein { box-shadow: none; }
+/* Ansicht */
+.gr-kopf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.gr-richtung { display: flex; gap: 10px; flex-wrap: wrap; }
+.gr-richtung-knopf { font: inherit; display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 12px 18px; min-width: 190px; cursor: pointer;
+  background: var(--flaeche-leise); color: var(--nacht); border: 2px solid var(--linie); border-radius: var(--radius-gross); text-align: left; }
+.gr-richtung-knopf b { font-size: 17px; }
+.gr-richtung-knopf[aria-pressed="true"] { border-color: var(--schnabel); background: var(--warn-flaeche); box-shadow: 0 0 0 3px rgba(var(--schatten), .06); }
+.gr-niveau { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.gr-chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.gr-chips .chip[aria-pressed="true"] { background: var(--st); color: var(--gr-papier); border-color: var(--st); }
+.gr-pakete { margin-bottom: 16px; }
+.gr-pakete.ziehen { outline: 3px dashed var(--schnabel); outline-offset: -6px; }
+.gr-kacheln { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.gr-kachel { display: flex; flex-direction: column; gap: 6px; padding: 12px; border: 1px solid var(--linie); border-top: 6px solid var(--st); border-radius: var(--radius-gross);
+  background: var(--feder); min-width: 0; }
+.gr-kachel.naechste { box-shadow: 0 0 0 3px var(--st); }
+.gr-kachel p { margin: 0; }
+.gr-kachel-kopf { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.gr-kachel-kopf .gr-stufe { font-size: 14px; }
+.gr-kachel-bild { background: var(--st-hell); border-radius: var(--radius); display: grid; place-items: center; padding: 6px 0; }
+.gr-kachel-bild img { width: 64px; height: 64px; }
+.gr-kachel-zahl { font-weight: 700; }
+.gr-kachel .knopfzeile { margin-top: auto; }
+.gr-pruef { color: var(--warn); }
+.gr-liste { list-style: none; padding: 0; margin: 12px 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+.gr-eintrag { display: flex; flex-direction: column; gap: 6px; }
+.gr-editor { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 18px; }
+.gr-editor-felder { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 12px; align-content: start; }
+.gr-editor .breit { grid-column: 1 / -1; }
+.gr-editor-seite { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.gr-vorschau { display: grid; gap: 10px; }
+.gr-vorschau p { margin: 0 0 4px; }
+.gr-zeichen { display: flex; flex-wrap: wrap; gap: 4px; }
+.gr-mit-knopf { display: flex; gap: 6px; }
+.gr-mit-knopf input { flex: 1; min-width: 0; }
+.gr-posen { display: flex; flex-wrap: wrap; gap: 6px; }
+.gr-pose { width: 58px; height: 58px; padding: 4px; border: 2px solid var(--linie); border-radius: var(--radius); background: var(--flaeche-leise); cursor: pointer; }
+.gr-pose img { width: 100%; height: 100%; object-fit: contain; }
+.gr-pose[aria-pressed="true"] { border-color: var(--schnabel); background: var(--warn-flaeche); }
+.gr-motiv-zeile { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-start; margin-top: 8px; }
+.gr-extras { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 13px; flex: 1 1 260px; }
+.gr-extra { display: inline-flex; align-items: center; gap: 4px; }
+.gr-extra input { width: auto; min-width: 0; min-height: 0; height: auto; padding: 0; margin: 0; flex: none; }
+.gr-pruefliste { margin: 0; padding-left: 18px; font-size: 13px; }
+.gr-pruefliste .gut { color: var(--gut); } .gr-pruefliste .fehler { color: var(--fehler-text); } .gr-pruefliste .hinweis { color: var(--warn); }
+.gr-lern .gr-karte { max-width: 520px; }
+.gr-lern .lern-vorn, .gr-lern .lern-hinten { width: 100%; align-items: center; display: flex; flex-direction: column; gap: 10px; }
+@media (max-width: 1100px) { .gr-kacheln { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 860px) { .gr-editor { grid-template-columns: 1fr; } }
+@media (max-width: 620px) { .gr-kacheln { grid-template-columns: repeat(2, minmax(0, 1fr)); } .gr-editor-felder { grid-template-columns: 1fr; }
+  .gr-richtung-knopf { min-width: 0; flex: 1 1 100%; } }
+@media screen and (hover: none) and (pointer: coarse) { .gr-richtung-knopf, .gr-pose { min-height: 44px; } .gr-zeichen .chip { min-width: 44px; min-height: 44px; } }
 </style>
 <style id="farben-vars"></style>
 <style>
@@ -1107,6 +1201,7 @@ label.knopf input[type="file"] { display: none; }
   <nav class="navi" data-t-attr="aria-label:bereiche">
     <a href="#karten" data-ansicht="karten" data-t-attr="title:h_nav_karten"><span class="symbol" aria-hidden="true">▦</span><span data-t="nav_karten"></span></a>
     <a href="#lernen" data-ansicht="lernen" data-t-attr="title:h_nav_lernen"><span class="symbol" aria-hidden="true">🎓</span><span data-t="nav_lernen"></span><span class="zahl" id="zahl-lernen" hidden></span></a>
+    <a href="#grammatik" data-ansicht="grammatik" data-t-attr="title:h_nav_grammatik"><span class="symbol" aria-hidden="true">🧩</span><span data-t="nav_grammatik"></span><span class="zahl" id="zahl-grammatik" hidden></span></a>
     <a href="#tabelle" data-ansicht="tabelle" data-t-attr="title:h_nav_tabelle"><span class="symbol" aria-hidden="true">☰</span><span data-t="nav_tabelle"></span><span class="zahl" id="zahl-tabelle" hidden></span></a>
     <a href="#verbesserung" data-ansicht="verbesserung" data-t-attr="title:h_nav_verbesserung"><span class="symbol" aria-hidden="true">✦</span><span data-t="nav_verbesserung"></span></a>
     <div class="abschnitt" data-t="nav_neu"></div>
@@ -1145,6 +1240,14 @@ label.knopf input[type="file"] { display: none; }
         <div class="text"><h1 data-t="ln_titel"></h1><p class="unter" data-t="ln_unter"></p></div>
       </div>
       <div id="lern-inhalt"></div>
+    </section>
+
+    <!-- ===================== GRAMMATIK (Tool „grammatik“, seit G06) ===================== -->
+    <section class="ansicht" id="v-grammatik" hidden>
+      <div class="titelzeile">
+        <div class="text"><h1 data-t="gr_titel"></h1><p class="unter" data-t="gr_unter"></p></div>
+      </div>
+      <div id="gr-inhalt"></div>
     </section>
 
     <!-- ===================== TABELLE ===================== -->
@@ -1261,6 +1364,7 @@ label.knopf input[type="file"] { display: none; }
           <section class="flaeche">
             <h2 class="schritt-kopf"><span class="schritt-nr">1</span><span data-t="ez_s1"></span></h2>
             <div class="ziel-raster" id="ziel-raster" role="radiogroup" data-t-attr="aria-label:ez_s1"></div>
+            <div class="kartenart" id="kartenart" hidden></div>
           </section>
           <section class="flaeche abstand">
             <h2 class="schritt-kopf"><span class="schritt-nr">2</span><span data-t="ez_s2"></span> <small data-t="ez_s2_unter"></small></h2>
@@ -1416,6 +1520,12 @@ label.knopf input[type="file"] { display: none; }
   <div class="fenster schmal" role="dialog" aria-modal="true" aria-labelledby="deinst-titel">
     <div class="fenster-kopf"><h2 id="deinst-titel" data-t="de_titel"></h2><button class="knopf klein leise" data-zu data-t="schliessen"></button></div>
     <div id="deinst-inhalt"></div>
+  </div>
+</div>
+<div class="overlay" id="gr-fenster" hidden data-dialogfenster>
+  <div class="fenster breit" role="dialog" aria-modal="true" aria-labelledby="gr-dlg-titel">
+    <div class="fenster-kopf"><h2 id="gr-dlg-titel"></h2><button class="knopf klein leise" data-zu data-t="schliessen"></button></div>
+    <div id="gr-dlg-inhalt"></div>
   </div>
 </div>
 <div class="overlay" id="lern-fenster" hidden data-dialogfenster>

@@ -114,7 +114,8 @@ de: {
   vl_art_entwurf_weg: "Neues Bild verworfen", vl_art_gans_bild: "Gänse-Bild geändert", vl_art_ki_bild: "KI-Bild übernommen", vl_art_gans: "Gans ergänzt",
   vl_art_werkzeug: "Werkzeug", vl_art_idee: "Idee geändert", vl_art_idee_weg: "Idee entfernt", vl_art_idee_karte: "Idee als Karte aufgenommen",
   vl_art_wortliste: "Wortliste", vl_art_import: "Import", vl_art_aenderung: "Änderung",
-  vl_art_stimmen_import: "Aufnahmen einlesen", vl_art_stimme_weg: "Aufnahme löschen", vl_art_stimmen_aufraeumen: "Aufnahmen aufräumen",
+  vl_art_stimmen_import: "Aufnahmen einlesen", vl_art_stimme_weg: "Aufnahme löschen", vl_art_stimmen_aufraeumen: "Aufnahmen aufräumen", vl_art_grammatik_karte: "Grammatikkarte",
+  gr_mit_lernen: "Zum Lernen der Grammatikkarten im Programm braucht die Gans auch das Tool „Karten lernen“.", gr_mit_lernen_ja: "Mit einschalten",
   gans_ergaenzen_knopf: "Gans ergänzen", h_gans_ergaenzen: "Setzt „Gans“ an den Anfang jeder Karte, deren deutscher Text noch keine Gans hat – lässt sich rückgängig machen",
   u_letzter: "Letzter Lauf", u_keiner: "noch keiner", u_erweitern: "Neue Funktionen ergänzen",
   u_erweitern_text: "Neue Schalter werden in gans_lernkarten.py in baue_parser() eingetragen und erscheinen in Schritt 3 automatisch. Eine neue Auswahl bei --nur wird automatisch zu einem Startknopf, neue Werkzeuge entstehen in gans_ui.py mit @werkzeug(…).",
@@ -301,7 +302,8 @@ en: {
   vl_art_entwurf_weg: "New image discarded", vl_art_gans_bild: "Goose image changed", vl_art_ki_bild: "AI image taken over", vl_art_gans: "Goose added",
   vl_art_werkzeug: "Tool", vl_art_idee: "Idea changed", vl_art_idee_weg: "Idea removed", vl_art_idee_karte: "Idea turned into a card",
   vl_art_wortliste: "Word list", vl_art_import: "Import", vl_art_aenderung: "Change",
-  vl_art_stimmen_import: "Import recordings", vl_art_stimme_weg: "Delete recording", vl_art_stimmen_aufraeumen: "Tidy up recordings",
+  vl_art_stimmen_import: "Import recordings", vl_art_stimme_weg: "Delete recording", vl_art_stimmen_aufraeumen: "Tidy up recordings", vl_art_grammatik_karte: "Grammar card",
+  gr_mit_lernen: "To learn grammar cards in the program, the goose also needs the “Learn cards” tool.", gr_mit_lernen_ja: "Turn it on too",
   gans_ergaenzen_knopf: "Add the goose", h_gans_ergaenzen: "Puts “Gans” at the start of every card whose German text has no goose yet – can be undone",
   u_letzter: "Last run", u_keiner: "none yet", u_erweitern: "Adding new features",
   u_erweitern_text: "New switches are added in gans_lernkarten.py in baue_parser() and appear in step 3 automatically. A new choice for --nur automatically becomes a start button; new tools are created in gans_ui.py with @werkzeug(…).",
@@ -488,7 +490,8 @@ es: {
   vl_art_entwurf_weg: "Imagen nueva descartada", vl_art_gans_bild: "Imagen del ganso cambiada", vl_art_ki_bild: "Imagen de IA adoptada", vl_art_gans: "Ganso añadido",
   vl_art_werkzeug: "Herramienta", vl_art_idee: "Idea cambiada", vl_art_idee_weg: "Idea quitada", vl_art_idee_karte: "Idea convertida en carta",
   vl_art_wortliste: "Lista de palabras", vl_art_import: "Importación", vl_art_aenderung: "Cambio",
-  vl_art_stimmen_import: "Importar grabaciones", vl_art_stimme_weg: "Eliminar grabación", vl_art_stimmen_aufraeumen: "Limpiar grabaciones",
+  vl_art_stimmen_import: "Importar grabaciones", vl_art_stimme_weg: "Eliminar grabación", vl_art_stimmen_aufraeumen: "Limpiar grabaciones", vl_art_grammatik_karte: "Carta de gramática",
+  gr_mit_lernen: "Para aprender las cartas de gramática en el programa, el ganso también necesita la herramienta «Aprender cartas».", gr_mit_lernen_ja: "Activarla también",
   gans_ergaenzen_knopf: "Añadir el ganso", h_gans_ergaenzen: "Pone «Gans» al principio de cada carta cuyo texto alemán aún no tiene ganso; se puede deshacer",
   u_letzter: "Última ejecución", u_keiner: "ninguna", u_erweitern: "Agregar funciones",
   u_erweitern_text: "Los interruptores nuevos se agregan en gans_lernkarten.py en baue_parser() y aparecen solos en el paso 3. Una opción nueva en --nur se convierte en un botón; las herramientas nuevas se crean en gans_ui.py con @werkzeug(…).",
@@ -2250,6 +2253,172 @@ Object.assign(TXT.es, {
   ki_nur_rechner: "Las imágenes IA necesitan una computadora potente (modelo de 3,5 GB); en el celular usa el acceso desde el celular de la computadora. ¡Todo lo demás funciona aquí de maravilla!",
   verbindung_app: "El ganso de la app se quedó dormido un momento: recarga la página y listo, tus cartas están a salvo.",
 });
+/* ----- Grammatik (seit G06) ----- */
+Object.assign(TXT.de, {
+  nav_grammatik: "Grammatik", h_nav_grammatik: "🧩 Grammatik lernen: fertige Kartenpakete A1–C1 laden oder eigene Lückensatz-Karten bauen",
+  gr_titel: "Grammatik lernen", gr_unter: "Lückensätze mit Gans: Pakete A1–C1 laden, eigene Karten bauen, im Programm lernen.",
+  gr_aus_titel: "Grammatik lernen ist noch aus", gr_aus_text: "Mit dem Tool „Grammatik lernen“ übst du Grammatik mit fertigen Lückensatz-Karten A1–C1 oder mit eigenen Karten. Ein Klick, und die Gans legt los – ganz ohne Download.",
+  gr_aktivieren: "Grammatik lernen einschalten", gr_deutsch: "Deutsch",
+  gr_r_de: "Deutsch lernen", gr_r_zs: s => `${s} lernen`, gr_hilfe_x: s => `Hilfe: ${s}`, gr_richtung: "Was lernst du?",
+  h_gr_richtung: "Deutsch lernen: Sätze auf Deutsch, Hilfe in der Kartensprache. {zs} lernen: Sätze in der Kartensprache, Hilfe auf Deutsch.",
+  gr_niveau: "Mein Niveau", h_gr_niveau: "Dein jetziges Niveau – die Stufe darüber ist „Als Nächstes“ hervorgehoben.",
+  gr_pakete_titel: s => `Fertige Karten: ${s}`, gr_pakete_text: "Je Stufe ein Paket mit 60 Karten (12 Themen × 5). Laden nur, wenn du klickst – geprüft per Signatur.",
+  gr_als_naechstes: "Als Nächstes", gr_karten_n: n => `${n} ${n === 1 ? "Karte" : "Karten"}`, gr_st_nicht: "noch nicht geladen", gr_st_da: "bereit zum Laden",
+  gr_st_geladen: v => `geladen · Version ${v}`, gr_st_neu: "Aktualisierung da", gr_maschinell: "Noch nicht von Muttersprachlern geprüft",
+  gr_ohne_hilfe: s => `Noch ohne Hilfe auf ${s}`, gr_laden_knopf: s => `${s}-Karten herunterladen`, gr_aktualisieren: "Aktualisieren", gr_laedt: "lädt …",
+  h_gr_laden: "Lädt das Paket von der Webseite von Me Goos-ta Deutsch (GitHub Pages) und prüft die Signatur", h_gr_entfernen: "Paket entfernen (eigene Karten bleiben)",
+  gr_laedt_los: "Die Gans holt die Karten – gleich geht’s los.", gr_paket_entfernt: s => `Paket ${s} entfernt.`,
+  gr_suchen: "Nach neuen Grammatikkarten suchen", h_gr_suchen: "Fragt einmal die Webseite, welche Pakete es gibt (nur auf Klick)",
+  gr_einspielen: "Paket einspielen …", h_gr_einspielen: "Paket-ZIP von der Webseite oder geteilte Karten wählen – oder die Datei einfach hierher ziehen",
+  h_gr_einspielen_touch: "Paket-ZIP von der Webseite oder geteilte Karten wählen",
+  gr_webseite: "Zur Webseite", h_gr_webseite: "Download-Seite mit allen Grammatik-Paketen (öffnet den Browser)",
+  gr_netz_hinweis: "Ins Internet geht es nur, wenn du klickst – eine Anfrage an GitHub Pages, ohne Daten über dich oder deine Karten.",
+  gr_angebot_stand: d => `Angebot vom ${d}`,
+  gr_eingespielt_paket: (id, n) => `Paket ${id} ist da: ${n} Karten – gans stark!`, gr_eingespielt_eigene: n => `${n} Karten als eigene übernommen.`,
+  gr_frage_ohne_signatur: n => `Diese Datei hat keine gültige Signatur. Die ${n} Karten lassen sich als eigene Karten übernehmen.`,
+  gr_frage_export: n => `Geteilte Grammatikkarten: ${n} Karten als eigene übernehmen?`, gr_einspielen_ja: n => `${n} Karten übernehmen`,
+  gr_eigene_titel: "Meine Grammatikkarten", gr_neu: "Neue Grammatikkarte", h_gr_neu: "Eigene Lückensatz-Karte bauen: Lösung in [eckige Klammern]",
+  gr_export: "Eigene exportieren", h_gr_export: "Eigene Grammatikkarten als ZIP zum Teilen speichern",
+  gr_eigene_leer: "Noch keine eigenen Karten – bau die erste mit „+ Neue Grammatikkarte“.", gr_beispiel: "Beispiel", gr_kopie: "Als Vorlage",
+  h_gr_kopie: "Beispiel als Vorlage für eine eigene Karte nehmen", h_gr_bearbeiten: "Karte bearbeiten", h_gr_loeschen: "Karte löschen",
+  gr_lernen_titel: "Jetzt lernen", gr_lernen_knopf: "Lernen", gr_stapel_alle: "Alle Grammatikkarten", gr_stapel_eigen: "Meine Grammatikkarten",
+  gr_lernen_fehlt: "Zum Lernen im Programm braucht die Gans noch das Tool „Karten lernen“.", gr_lernen_aktivieren: "Karten lernen einschalten",
+  gr_lernen_leer: "Noch keine Karten in dieser Richtung – lade ein Paket oder bau eine eigene Karte.",
+  gr_dlg_neu: "Neue Grammatikkarte", gr_dlg_bearbeiten: "Grammatikkarte bearbeiten",
+  gr_f_satz: s => `Satz auf ${s} – Lösung in [eckige Klammern]`, gr_satz_ph: "Die Gans gibt [dem] Hund Brot.",
+  h_gr_satz: "Genau eine Lücke: das Wort, das gelernt wird, in eckige Klammern setzen", gr_klammer: "[ … ]",
+  h_gr_klammer: "Markiertes Wort in [ ] setzen – das wird die Lücke",
+  gr_f_hinweis: s => `Hinweis auf ${s} (z. B. Grundform)`, h_gr_hinweis: "Steht in der Sprechblase der Gans, z. B. „geben“ oder „der Hund (Dativ)“",
+  gr_f_glosse: s => `Bedeutung auf ${s}`, gr_f_uebersetzung: s => `Übersetzung auf ${s}`, gr_f_regel: s => `Regel auf ${s} (kurz)`,
+  gr_f_notiz: s => `Notiz auf ${s}`, gr_f_umschrift: "Umschrift (lateinisch)", gr_f_stufe: "Stufe", gr_f_thema: "Thema",
+  gr_thema_neu: "Neues Thema …", gr_f_etikett: s => `Thema auf ${s}`, gr_f_motiv: "Gans-Motiv", gr_f_ausdruck: "Gesicht", gr_f_extras: "Extras",
+  gr_extras_max: "Höchstens vier Extras – sonst sieht man die Gans vor lauter Hüten nicht.",
+  h_gr_vorschlag: "Übersetzungsvorschlag für den ganzen Satz (Tool „Übersetzung“, nur der Satz wird gesendet)",
+  gr_vorschlag_da: s => `Vorschlag von ${s} – bitte kurz prüfen.`, gr_vorschlag_leer: "Diesmal kein Vorschlag – schreib die Übersetzung einfach selbst.",
+  gr_vorn: "Vorderseite", gr_hinten: "Rückseite", gr_pruefliste: "Prüfliste", gr_pl_ok: "Genau eine Lücke – gans prima.",
+  gr_pl_leer: "Schreib einen Satz – die Lösung kommt in [eckige Klammern].", gr_pl_keine: "Noch keine Lücke: setz die Lösung in [eckige Klammern].",
+  gr_pl_mehr: "Bitte genau eine Lücke – jede Karte übt eine Sache.", gr_speichern: "Karte speichern", gr_gespeichert: "Grammatikkarte gespeichert.",
+  gr_loeschen: "Löschen", gr_geloescht: "Grammatikkarte gelöscht.", gr_luecke: "Lücke", gr_auch: "Auch richtig:",
+  gr_frage: "Was gehört in die Lücke?", h_gr_vorlesen: s => `Satz vorlesen (${s})`,
+  gr_neu_tag: "Neue Grammatikkarten pro Tag", gr_bereich_vokabeln: "Vokabeln", gr_bereich_grammatik: "Grammatik",
+  gr_ez_art: "Welche Karten?", gr_ez_vokabeln: "Vokabelkarten", gr_ez_vokabeln_text: "Bild vorn, Wort hinten",
+  h_gr_ez_vokabeln: "Deine Karten aus der Kartenliste: Bild vorn, Wort in der Kartensprache hinten",
+  gr_ez_grammatik: "Grammatikkarten", gr_ez_grammatik_text: "Lückensätze mit Gans – Pakete und eigene",
+  h_gr_ez_grammatik: "Grammatikkarten drucken oder exportieren: Lückensatz vorn, Lösung, Übersetzung und Regel hinten (Tool „Grammatik lernen“)",
+  gr_ez_auswahl: "Grammatikkarten", h_gr_ez_auswahl: "Welche Grammatikkarten: alle, eine Stufe (aus Paket und eigenen Karten), nur eigene oder die Beispiele",
+  gr_ez_alle: "Alle", gr_ez_eigene: "Nur eigene", gr_ez_beispiele: "Beispiele", gr_ez_hilfe: "Hilfssprache",
+  h_gr_ez_hilfe: "In welcher Sprache Übersetzung und Regel auf der Rückseite stehen", gr_ez_tipp: "Dateinamen beginnen mit „…_Grammatik_“ – deine Vokabelkarten bleiben unberührt.",
+});
+Object.assign(TXT.en, {
+  nav_grammatik: "Grammar", h_nav_grammatik: "🧩 Learn grammar: download ready-made card packs A1–C1 or build your own gap-sentence cards",
+  gr_titel: "Learn grammar", gr_unter: "Gap sentences with the goose: get packs A1–C1, build your own cards, learn in the program.",
+  gr_aus_titel: "Learning grammar is still off", gr_aus_text: "With the “Learn grammar” tool you practise grammar with ready-made gap-sentence cards A1–C1 or with your own cards. One click and the goose gets going – no download needed.",
+  gr_aktivieren: "Turn on learning grammar", gr_deutsch: "German",
+  gr_r_de: "Learn German", gr_r_zs: s => `Learn ${s}`, gr_hilfe_x: s => `Help: ${s}`, gr_richtung: "What are you learning?",
+  h_gr_richtung: "Learn German: sentences in German, help in the card language. Learn {zs}: sentences in the card language, help in German.",
+  gr_niveau: "My level", h_gr_niveau: "Your current level – the level above is highlighted as “Up next”.",
+  gr_pakete_titel: s => `Ready-made cards: ${s}`, gr_pakete_text: "One pack of 60 cards per level (12 topics × 5). Downloaded only when you click – checked by signature.",
+  gr_als_naechstes: "Up next", gr_karten_n: n => `${n} ${n === 1 ? "card" : "cards"}`, gr_st_nicht: "not downloaded yet", gr_st_da: "ready to download",
+  gr_st_geladen: v => `downloaded · version ${v}`, gr_st_neu: "update available", gr_maschinell: "Not yet checked by native speakers",
+  gr_ohne_hilfe: s => `No help in ${s} yet`, gr_laden_knopf: s => `Download ${s} cards`, gr_aktualisieren: "Update", gr_laedt: "downloading …",
+  h_gr_laden: "Downloads the pack from the Me Goos-ta Deutsch website (GitHub Pages) and checks the signature", h_gr_entfernen: "Remove pack (your own cards stay)",
+  gr_laedt_los: "The goose is fetching the cards – off we go in a moment.", gr_paket_entfernt: s => `Pack ${s} removed.`,
+  gr_suchen: "Look for new grammar cards", h_gr_suchen: "Asks the website once which packs there are (only when you click)",
+  gr_einspielen: "Add pack …", h_gr_einspielen: "Pick a pack ZIP from the website or shared cards – or just drag the file here",
+  h_gr_einspielen_touch: "Pick a pack ZIP from the website or shared cards",
+  gr_webseite: "To the website", h_gr_webseite: "Download page with all grammar packs (opens the browser)",
+  gr_netz_hinweis: "It only goes online when you click – one request to GitHub Pages, with no data about you or your cards.",
+  gr_angebot_stand: d => `List from ${d}`,
+  gr_eingespielt_paket: (id, n) => `Pack ${id} is here: ${n} cards – goose-tastic!`, gr_eingespielt_eigene: n => `${n} cards added as your own.`,
+  gr_frage_ohne_signatur: n => `This file has no valid signature. Its ${n} cards can be added as your own cards.`,
+  gr_frage_export: n => `Shared grammar cards: add ${n} cards as your own?`, gr_einspielen_ja: n => `Add ${n} cards`,
+  gr_eigene_titel: "My grammar cards", gr_neu: "New grammar card", h_gr_neu: "Build your own gap-sentence card: answer in [square brackets]",
+  gr_export: "Export my cards", h_gr_export: "Save your own grammar cards as a ZIP to share",
+  gr_eigene_leer: "No cards of your own yet – build the first with “+ New grammar card”.", gr_beispiel: "Example", gr_kopie: "Use as template",
+  h_gr_kopie: "Use the example as a template for a card of your own", h_gr_bearbeiten: "Edit card", h_gr_loeschen: "Delete card",
+  gr_lernen_titel: "Learn now", gr_lernen_knopf: "Learn", gr_stapel_alle: "All grammar cards", gr_stapel_eigen: "My grammar cards",
+  gr_lernen_fehlt: "To learn in the program, the goose also needs the “Learn cards” tool.", gr_lernen_aktivieren: "Turn on learning cards",
+  gr_lernen_leer: "No cards in this direction yet – download a pack or build a card of your own.",
+  gr_dlg_neu: "New grammar card", gr_dlg_bearbeiten: "Edit grammar card",
+  gr_f_satz: s => `Sentence in ${s} – answer in [square brackets]`, gr_satz_ph: "Die Gans gibt [dem] Hund Brot.",
+  h_gr_satz: "Exactly one gap: put the word being learned in square brackets", gr_klammer: "[ … ]",
+  h_gr_klammer: "Put the selected word in [ ] – that becomes the gap",
+  gr_f_hinweis: s => `Hint in ${s} (e.g. base form)`, h_gr_hinweis: "Shown in the goose’s speech bubble, e.g. “geben” or “der Hund (dative)”",
+  gr_f_glosse: s => `Meaning in ${s}`, gr_f_uebersetzung: s => `Translation in ${s}`, gr_f_regel: s => `Rule in ${s} (short)`,
+  gr_f_notiz: s => `Note in ${s}`, gr_f_umschrift: "Transliteration (Latin)", gr_f_stufe: "Level", gr_f_thema: "Topic",
+  gr_thema_neu: "New topic …", gr_f_etikett: s => `Topic in ${s}`, gr_f_motiv: "Goose picture", gr_f_ausdruck: "Face", gr_f_extras: "Extras",
+  gr_extras_max: "Four extras at most – otherwise you can’t see the goose for all the hats.",
+  h_gr_vorschlag: "Translation suggestion for the whole sentence (“Translation” tool, only the sentence is sent)",
+  gr_vorschlag_da: s => `Suggestion from ${s} – please give it a quick check.`, gr_vorschlag_leer: "No suggestion this time – just write the translation yourself.",
+  gr_vorn: "Front", gr_hinten: "Back", gr_pruefliste: "Checklist", gr_pl_ok: "Exactly one gap – goose-tastic.",
+  gr_pl_leer: "Write a sentence – the answer goes in [square brackets].", gr_pl_keine: "No gap yet: put the answer in [square brackets].",
+  gr_pl_mehr: "Please exactly one gap – each card practises one thing.", gr_speichern: "Save card", gr_gespeichert: "Grammar card saved.",
+  gr_loeschen: "Delete", gr_geloescht: "Grammar card deleted.", gr_luecke: "gap", gr_auch: "Also correct:",
+  gr_frage: "What goes in the gap?", h_gr_vorlesen: s => `Read the sentence aloud (${s})`,
+  gr_neu_tag: "New grammar cards per day", gr_bereich_vokabeln: "Vocabulary", gr_bereich_grammatik: "Grammar",
+  gr_ez_art: "Which cards?", gr_ez_vokabeln: "Vocabulary cards", gr_ez_vokabeln_text: "Picture on the front, word on the back",
+  h_gr_ez_vokabeln: "Your cards from the card list: picture on the front, word in the card language on the back",
+  gr_ez_grammatik: "Grammar cards", gr_ez_grammatik_text: "Gap sentences with the goose – packs and your own",
+  h_gr_ez_grammatik: "Print or export grammar cards: gap sentence on the front, answer, translation and rule on the back (tool “Learn grammar”)",
+  gr_ez_auswahl: "Grammar cards", h_gr_ez_auswahl: "Which grammar cards: all, one level (from packs and your own cards), only your own or the examples",
+  gr_ez_alle: "All", gr_ez_eigene: "Only my own", gr_ez_beispiele: "Examples", gr_ez_hilfe: "Helper language",
+  h_gr_ez_hilfe: "Which language the translation and rule on the back are in", gr_ez_tipp: "File names start with “…_Grammatik_” – your vocabulary cards stay untouched.",
+});
+Object.assign(TXT.es, {
+  nav_grammatik: "Gramática", h_nav_grammatik: "🧩 Aprender gramática: descarga paquetes de cartas A1–C1 o crea tus propias cartas con huecos",
+  gr_titel: "Aprender gramática", gr_unter: "Frases con huecos y ganso: descarga paquetes A1–C1, crea tus cartas, aprende en el programa.",
+  gr_aus_titel: "Aprender gramática aún está apagado", gr_aus_text: "Con la herramienta «Aprender gramática» practicas gramática con cartas listas de frases con huecos A1–C1 o con tus propias cartas. Un clic y el ganso arranca, sin descargas.",
+  gr_aktivieren: "Activar aprender gramática", gr_deutsch: "alemán",
+  gr_r_de: "Aprender alemán", gr_r_zs: s => `Aprender ${s}`, gr_hilfe_x: s => `Ayuda: ${s}`, gr_richtung: "¿Qué aprendes?",
+  h_gr_richtung: "Aprender alemán: frases en alemán, ayuda en el idioma de las cartas. Aprender {zs}: frases en el idioma de las cartas, ayuda en alemán.",
+  gr_niveau: "Mi nivel", h_gr_niveau: "Tu nivel actual: el nivel de arriba se resalta como «Lo siguiente».",
+  gr_pakete_titel: s => `Cartas listas: ${s}`, gr_pakete_text: "Un paquete de 60 cartas por nivel (12 temas × 5). Se descarga solo cuando haces clic, revisado por firma.",
+  gr_als_naechstes: "Lo siguiente", gr_karten_n: n => `${n} ${n === 1 ? "carta" : "cartas"}`, gr_st_nicht: "aún sin descargar", gr_st_da: "listo para descargar",
+  gr_st_geladen: v => `descargado · versión ${v}`, gr_st_neu: "hay actualización", gr_maschinell: "Aún sin revisar por hablantes nativos",
+  gr_ohne_hilfe: s => `Aún sin ayuda en ${s}`, gr_laden_knopf: s => `Descargar cartas ${s}`, gr_aktualisieren: "Actualizar", gr_laedt: "descargando …",
+  h_gr_laden: "Descarga el paquete del sitio web de Me Goos-ta Deutsch (GitHub Pages) y revisa la firma", h_gr_entfernen: "Quitar paquete (tus cartas se quedan)",
+  gr_laedt_los: "El ganso trae las cartas; en un momento empezamos.", gr_paket_entfernt: s => `Paquete ${s} quitado.`,
+  gr_suchen: "Buscar cartas de gramática nuevas", h_gr_suchen: "Pregunta una vez al sitio web qué paquetes hay (solo al hacer clic)",
+  gr_einspielen: "Añadir paquete …", h_gr_einspielen: "Elige un ZIP de paquete del sitio web o cartas compartidas, o simplemente arrastra el archivo aquí",
+  h_gr_einspielen_touch: "Elige un ZIP de paquete del sitio web o cartas compartidas",
+  gr_webseite: "Ir al sitio web", h_gr_webseite: "Página de descarga con todos los paquetes de gramática (abre el navegador)",
+  gr_netz_hinweis: "Solo se conecta a internet cuando haces clic: una consulta a GitHub Pages, sin datos sobre ti ni tus cartas.",
+  gr_angebot_stand: d => `Lista del ${d}`,
+  gr_eingespielt_paket: (id, n) => `El paquete ${id} ya está: ${n} cartas, ¡qué ganso!`, gr_eingespielt_eigene: n => `${n} cartas añadidas como propias.`,
+  gr_frage_ohne_signatur: n => `Este archivo no tiene una firma válida. Sus ${n} cartas se pueden añadir como cartas propias.`,
+  gr_frage_export: n => `Cartas de gramática compartidas: ¿añadir ${n} cartas como propias?`, gr_einspielen_ja: n => `Añadir ${n} cartas`,
+  gr_eigene_titel: "Mis cartas de gramática", gr_neu: "Nueva carta de gramática", h_gr_neu: "Crea tu carta con hueco: la solución va entre [corchetes]",
+  gr_export: "Exportar las mías", h_gr_export: "Guarda tus cartas de gramática como ZIP para compartir",
+  gr_eigene_leer: "Todavía no hay cartas propias: crea la primera con «+ Nueva carta de gramática».", gr_beispiel: "Ejemplo", gr_kopie: "Usar como plantilla",
+  h_gr_kopie: "Usar el ejemplo como plantilla para una carta propia", h_gr_bearbeiten: "Editar carta", h_gr_loeschen: "Eliminar carta",
+  gr_lernen_titel: "Aprender ahora", gr_lernen_knopf: "Aprender", gr_stapel_alle: "Todas las cartas de gramática", gr_stapel_eigen: "Mis cartas de gramática",
+  gr_lernen_fehlt: "Para aprender en el programa, el ganso necesita también la herramienta «Aprender cartas».", gr_lernen_aktivieren: "Activar aprender cartas",
+  gr_lernen_leer: "Aún no hay cartas en esta dirección: descarga un paquete o crea una carta propia.",
+  gr_dlg_neu: "Nueva carta de gramática", gr_dlg_bearbeiten: "Editar carta de gramática",
+  gr_f_satz: s => `Frase en ${s}; la solución entre [corchetes]`, gr_satz_ph: "Die Gans gibt [dem] Hund Brot.",
+  h_gr_satz: "Exactamente un hueco: pon entre corchetes la palabra que se aprende", gr_klammer: "[ … ]",
+  h_gr_klammer: "Pone la palabra marcada entre [ ]; ese será el hueco",
+  gr_f_hinweis: s => `Pista en ${s} (p. ej. forma base)`, h_gr_hinweis: "Aparece en el globo del ganso, p. ej. «geben» o «der Hund (dativo)»",
+  gr_f_glosse: s => `Significado en ${s}`, gr_f_uebersetzung: s => `Traducción en ${s}`, gr_f_regel: s => `Regla en ${s} (corta)`,
+  gr_f_notiz: s => `Nota en ${s}`, gr_f_umschrift: "Transliteración (latina)", gr_f_stufe: "Nivel", gr_f_thema: "Tema",
+  gr_thema_neu: "Tema nuevo …", gr_f_etikett: s => `Tema en ${s}`, gr_f_motiv: "Dibujo del ganso", gr_f_ausdruck: "Cara", gr_f_extras: "Extras",
+  gr_extras_max: "Cuatro extras como máximo; si no, entre tantos sombreros no se ve al ganso.",
+  h_gr_vorschlag: "Sugerencia de traducción para la frase completa (herramienta «Traducción»; solo se envía la frase)",
+  gr_vorschlag_da: s => `Sugerencia de ${s}; revísala un momento.`, gr_vorschlag_leer: "Esta vez no hay sugerencia; escribe tú la traducción.",
+  gr_vorn: "Anverso", gr_hinten: "Reverso", gr_pruefliste: "Lista de revisión", gr_pl_ok: "Exactamente un hueco: ¡de ganso!",
+  gr_pl_leer: "Escribe una frase; la solución va entre [corchetes].", gr_pl_keine: "Aún no hay hueco: pon la solución entre [corchetes].",
+  gr_pl_mehr: "Por favor, exactamente un hueco: cada carta practica una sola cosa.", gr_speichern: "Guardar carta", gr_gespeichert: "Carta de gramática guardada.",
+  gr_loeschen: "Eliminar", gr_geloescht: "Carta de gramática eliminada.", gr_luecke: "hueco", gr_auch: "También es correcto:",
+  gr_frage: "¿Qué va en el hueco?", h_gr_vorlesen: s => `Leer la frase en voz alta (${s})`,
+  gr_neu_tag: "Cartas de gramática nuevas por día", gr_bereich_vokabeln: "Vocabulario", gr_bereich_grammatik: "Gramática",
+  gr_ez_art: "¿Qué cartas?", gr_ez_vokabeln: "Cartas de vocabulario", gr_ez_vokabeln_text: "Imagen al frente, palabra atrás",
+  h_gr_ez_vokabeln: "Tus cartas de la lista: imagen al frente, palabra en el idioma de las cartas atrás",
+  gr_ez_grammatik: "Cartas de gramática", gr_ez_grammatik_text: "Frases con hueco y ganso: paquetes y propias",
+  h_gr_ez_grammatik: "Imprimir o exportar cartas de gramática: frase con hueco al frente; solución, traducción y regla atrás (herramienta «Aprender gramática»)",
+  gr_ez_auswahl: "Cartas de gramática", h_gr_ez_auswahl: "Qué cartas de gramática: todas, un nivel (de paquetes y propias), solo las tuyas o los ejemplos",
+  gr_ez_alle: "Todas", gr_ez_eigene: "Solo las mías", gr_ez_beispiele: "Ejemplos", gr_ez_hilfe: "Idioma de ayuda",
+  h_gr_ez_hilfe: "En qué idioma van la traducción y la regla del reverso", gr_ez_tipp: "Los nombres de archivo empiezan con «…_Grammatik_»; tus cartas de vocabulario no cambian.",
+});
 /* ----- Kartensprache (Tool „Sprachen“): {zs} in Texten = Name der Zielsprache in der Sprache der Oberfläche ----- */
 const ZS_STANDARD = { code: "es", kurz: "ES", namen: { de: "Spanisch", en: "Spanish", es: "español" }, richtung: "ltr",
   sonderzeichen: [], installiert: ["es"], sprachen: [] };
@@ -2447,7 +2616,7 @@ $(".sprachwahl").addEventListener("click", async e => {
 });
 
 /* ===================== Navigation ===================== */
-const ANSICHTEN = ["karten", "lernen", "tabelle", "verbesserung", "bild", "beschriften", "ideen", "erzeugen", "pruefen", "werkzeuge", "hilfe", "deinstallieren"];
+const ANSICHTEN = ["karten", "lernen", "grammatik", "tabelle", "verbesserung", "bild", "beschriften", "ideen", "erzeugen", "pruefen", "werkzeuge", "hilfe", "deinstallieren"];
 function ansicht() { const h = location.hash.slice(1); return ANSICHTEN.includes(h) ? h : "karten"; }
 function zeige() {
   const name = ansicht();
@@ -2455,6 +2624,7 @@ function zeige() {
   $$(".navi a").forEach(a => a.dataset.ansicht === name ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
   if (name === "karten") zeichneKarten();
   if (name === "lernen") zeichneLernen();
+  if (name === "grammatik") zeichneGrammatik();
   if (name === "tabelle") ladeTabelle();
   if (name === "verbesserung") { zeichneOptionen(); ladeVerbesserung(); }
   if (name === "bild") zeichneEntwuerfe();
@@ -3290,6 +3460,45 @@ function gruppenHTML(reiter, filter = () => true) {
       : `<section class="flaeche gruppe abstand"><h2>${esc(g.titel)}${unter}</h2>${inhalt}</section>`;
   }).join("");
 }
+/* Grammatikkarten drucken/exportieren (seit G07): Kartenart in Schritt 1, Auswahl + Richtung + Hilfssprache in Schritt 3 */
+S.grDruck = { an: false, teil: "alle", richtung: "de", hilfe: "" };
+try { Object.assign(S.grDruck, JSON.parse(localStorage.getItem("mgd-gr-druck") || "{}")); } catch (e) { /* Standard */ }
+function grDruckMerken() { try { localStorage.setItem("mgd-gr-druck", JSON.stringify(S.grDruck)); } catch (e) { /* egal */ } }
+function grDruckAn() { return !!(S.grDruck.an && S.ziel !== "vorlagen" && grDa()); }
+function grDruckWahl() {                                     // → { grammatik: "de-b1", hilfe: "es" } für /api/lauf und /api/befehl
+  const g = S.grDruck, ziel = g.richtung === "zs" ? ZS.code : "de";
+  const hilfe = ziel === "de" ? (g.hilfe && (ZS.installiert || ["es"]).includes(g.hilfe) ? g.hilfe : ZS.code) : "de";
+  return { grammatik: `${ziel}-${g.teil || "alle"}`, hilfe };
+}
+function kartenartHTML() {
+  if (S.ziel === "vorlagen") return "";
+  const k = (wert, sym, titel, text, hover) => `<label class="ziel-karte" title="${esc(t(hover))}">
+      <input type="radio" name="kartenart" value="${wert}"${(wert === "g") === grDruckAn() ? " checked" : ""}>
+      <span class="ziel-symbol" aria-hidden="true">${sym}</span>
+      <span class="ziel-text"><b>${esc(t(titel))}</b><span class="klein">${esc(t(text))}</span></span></label>`;
+  return `<h3 class="kartenart-titel">${esc(t("gr_ez_art"))}</h3><div class="ziel-raster" role="radiogroup" aria-label="${esc(t("gr_ez_art"))}">`
+    + k("v", "🖼️", "gr_ez_vokabeln", "gr_ez_vokabeln_text", "h_gr_ez_vokabeln") + k("g", "🧩", "gr_ez_grammatik", "gr_ez_grammatik_text", "h_gr_ez_grammatik") + "</div>";
+}
+function grDruckHTML() {
+  if (!grDruckAn()) return "";
+  const g = S.grDruck, opt = (w, l, a) => `<option value="${esc(w)}"${w === a ? " selected" : ""}>${esc(l)}</option>`;
+  const teile = [["alle", t("gr_ez_alle")], ...["a1", "a2", "b1", "b2", "c1"].map(n => [n, n.toUpperCase()]), ["eigene", t("gr_ez_eigene")], ["beispiel", t("gr_ez_beispiele")]];
+  const inst = ZS.installiert || ["es"], w = grDruckWahl();
+  return `<label class="f"><span>${esc(t("gr_richtung"))}</span><select id="gr-druck-richtung" title="${esc(t("h_gr_richtung"))}">
+      ${opt("de", t("gr_r_de"), g.richtung)}${opt("zs", t("gr_r_zs", zsName()), g.richtung)}</select></label>
+    <label class="f"><span>${esc(t("gr_ez_auswahl"))}</span><select id="gr-druck-teil" title="${esc(t("h_gr_ez_auswahl"))}">
+      ${teile.map(([wert, l]) => opt(wert, l, g.teil)).join("")}</select></label>
+    ${g.richtung !== "zs" && inst.length > 1 ? `<label class="f"><span>${esc(t("gr_ez_hilfe"))}</span><select id="gr-druck-hilfe" title="${esc(t("h_gr_ez_hilfe"))}">
+      ${inst.map(c => opt(c, zsName(c), w.hilfe)).join("")}</select></label>` : ""}
+    <p class="klein" style="margin:0 0 10px">${esc(t("gr_ez_tipp"))}</p>`;
+}
+$("#kartenart").addEventListener("change", e => {
+  if (e.target.name !== "kartenart") return;
+  const an = e.target.value === "g";
+  const setze = () => { S.grDruck.an = an; grDruckMerken(); zeichneOptionen(); zeigeBefehl(); };
+  if (an && !grDa()) { e.target.checked = false; return brauchtTool("grammatik", () => { ladeGrammatik(); setze(); }); }
+  setze();
+});
 function zeichneOptionen() {
   const nur = feldNach("nur"), karten = feldNach("karten");
   const ziele = nur ? nur.auswahl.filter(a => !NUR_ANDERSWO.includes(a.wert)) : [];
@@ -3302,7 +3511,8 @@ function zeichneOptionen() {
   $("#startknoepfe").innerHTML = gewaehlt ? `<button class="knopf haupt gross" data-start="${esc(gewaehlt.wert)}" title="${esc(t("ziel_titel_" + gewaehlt.wert))}">▶ ${esc(t("ez_los", gewaehlt.label))}</button>` : "";
   $("#auswahlzeile").innerHTML = (karten ? `<label class="f"><span>${esc(karten.label)}</span>
     <input id="kartenauswahl" value="${esc(S.auswahl)}" placeholder="${esc(t("auswahl_ph"))}" title="${esc(t("auswahl_tipp"))}"></label>` : "")
-    + druckSpracheHTML() + (karten ? `<p class="klein" style="margin:0 0 10px">${esc(satz(karten.hilfe))}</p>` : "");
+    + (grDruckAn() ? grDruckHTML() : druckSpracheHTML() + (karten ? `<p class="klein" style="margin:0 0 10px">${esc(satz(karten.hilfe))}</p>` : ""));
+  $("#kartenart").innerHTML = kartenartHTML(); $("#kartenart").hidden = !$("#kartenart").innerHTML;
   zeigeKiHinweis();
   $("#gruppen").innerHTML = gruppenHTML("erzeugen", gruppePasst) || `<p class="klein">${esc(t("ez_nichts_einstellen"))}</p>`;
   $("#gruppen-weitere").innerHTML = gruppenHTML("erzeugen", g => !gruppePasst(g));
@@ -3330,7 +3540,8 @@ const speichereOptionen = entprellt(async () => {
 }, 400);
 async function zeigeBefehl(fehlerVorab) {
   try {
-    const r = await api(url("/api/befehl", { nur: S.ziel || "alles", karten: S.auswahl, sprache: zsMehrere() && S.druckSprache !== "alle" ? S.druckSprache : "" }));
+    const r = await api(url("/api/befehl", Object.assign({ nur: S.ziel || "alles", karten: S.auswahl, sprache: zsMehrere() && S.druckSprache !== "alle" ? S.druckSprache : "" },
+      grDruckAn() ? grDruckWahl() : {})));
     $("#befehl").textContent = r.befehl;
     const fehler = fehlerVorab || r.fehler;
     $("#befehl-fehler").hidden = !fehler; $("#befehl-fehler").textContent = fehler ? t("bitte_pruefen") + fehler : "";
@@ -3349,7 +3560,11 @@ $("#gruppen").addEventListener("input", optionGeaendert);
 $("#gruppen-weitere").addEventListener("input", optionGeaendert);
 $("#gruppen-verbesserung").addEventListener("input", optionGeaendert);
 $("#auswahlzeile").addEventListener("input", entprellt(e => { if (e.target.id === "kartenauswahl") { S.auswahl = e.target.value.trim(); zeigeBefehl(); } }, 300));
-$("#auswahlzeile").addEventListener("change", e => { if (e.target.id === "druck-sprache") { S.druckSprache = e.target.value; zeigeBefehl(); } });
+$("#auswahlzeile").addEventListener("change", e => {
+  if (e.target.id === "druck-sprache") { S.druckSprache = e.target.value; zeigeBefehl(); }
+  const gr = { "gr-druck-richtung": "richtung", "gr-druck-teil": "teil", "gr-druck-hilfe": "hilfe" }[e.target.id];
+  if (gr) { S.grDruck[gr] = e.target.value; grDruckMerken(); if (gr === "richtung") zeichneOptionen(); zeigeBefehl(); }
+});
 /* Sprache der Rückseite beim Erzeugen (Tool „Sprachen“): Standard = Zielsprache, „alle“ = ein Auftrag je Sprache */
 S.druckSprache = "";
 function druckSpracheHTML() {
@@ -3385,13 +3600,15 @@ $("#startknoepfe").addEventListener("click", async e => {
   delete b.dataset.staJa;
   const los = async (ohne_tool = false) => {
     const sprache = nur !== "vorlagen" && zsMehrere() ? S.druckSprache || undefined : undefined;
+    const gr = grDruckAn() && nur !== "vorlagen" ? grDruckWahl() : {};
     try {
-      const st = await api("/api/lauf", { methode: "POST", daten: { art: "generator", nur, karten, ohne_tool, sprache } });
+      const st = await api("/api/lauf", { methode: "POST", daten: Object.assign({ art: "generator", nur, karten, ohne_tool, sprache: gr.grammatik ? undefined : sprache }, gr) });
       if (st.auftraege > 1) toast(t("ez_druck_eingereiht", st.auftraege));
       starteBeobachtung(st);
     }
     catch (err) {
       if (!ohne_tool && toolFehlt(err) && err.daten.tool === "sprachen") return toolInstallieren("sprachen", { teil: err.daten.teil, weiter: () => los() });
+      if (toolFehlt(err) && err.daten.tool === "grammatik") return brauchtTool("grammatik", () => los(ohne_tool));
       if (!ohne_tool && toolFehlt(err)) return brauchtTool(err.daten.tool, () => los(), { alternativ: () => los(true), alternativText: t("verb_ohne_tool") });
       fehlerToast(err);
     }
@@ -3541,6 +3758,9 @@ async function laufAbgeschlossen(L) {                     // einmal je Auftrag: 
     S.v++; ladeKarten().then(() => { if (ansicht() === "karten") zeichneKarten(); zeigeKiHinweis(); }).catch(() => {});
     if (ansicht() === "pruefen") ladeErgebnisse();
     if (ansicht() === "verbesserung") ladeVerbesserung();
+  } else if (L.art === "grammatik-paket") {                 // Grammatik-Paket bzw. Angebot geladen (seit G05/G06)
+    L.code === 0 ? toast(t("lauf_fertig", L.titel, zahl(L.dauer))) : toast(t("lauf_fehler", L.titel), { fehler: true });
+    await ladeGrammatik(); if (ansicht() === "grammatik") zeichneGrammatik(); lernSpaeter();
   } else if (L.art === "ki-bild") {
     kiLaufFertig(L);
   } else if (L.art === "test") {
@@ -3846,6 +4066,9 @@ async function toolInstallieren(id, { teil = null, knopf = null, weiter = null }
     await toolsAuffrischen(); ladeStatus();
     if (id === "lernen" && !r.lauf) lernAktiviert();
     if (id === "stimmen" && !r.lauf) stimmenAktiviert();
+    if (id === "grammatik" && !r.lauf) grAktiviert();
+    const fehlt = (x.mit || []).filter(m => toolInfo(m) && !toolInfo(m).installiert);   // z. B. Grammatik → Karten lernen
+    if (!r.lauf && fehlt.length) toast(t("gr_mit_lernen"), { aktion: { label: t("gr_mit_lernen_ja"), fn: () => { for (const m of fehlt) toolInstallieren(m); } } });
     return true;
   } catch (err) { fehlerToast(err); return false; }
   finally { if (knopf) knopf.disabled = false; }
@@ -3856,6 +4079,7 @@ async function toolDeinstallieren(id, teil = null) {
   await toolsAuffrischen(); ladeStatus(); ladeWerkzeuge().catch(() => {});
   if (id === "uebersetzung") ladeUe().then(zeichneUeEinstellungen);
   if (id === "stimmen" && !stimmenDa()) { STIMMEN = null; stimmenMeldung = ""; stimmenStoppUndLeeren(); ladeKartenSpaeter(); }
+  if (id === "grammatik" && !grDa()) { GR = null; grZahl(); if (ansicht() === "grammatik") zeichneGrammatik(); lernSpaeter(); }
   if (id === "lernen" && !lernDa()) { LERN = null; LS = null; S.lernFilter = ""; S.lernAuswahl = null; lernZahl(); ladeKartenSpaeter(); if (ansicht() === "lernen") zeichneLernen(); }
 }
 async function toolFertig(L) {                             // Download eines Tools beendet (einmal je Auftrag)
@@ -6274,6 +6498,7 @@ function lernEinstHTML() {
   return `<form class="lern-einst" data-ln-form="einst">
     <label class="f"><span>${esc(t("ln_neu_tag"))}</span><input type="number" min="0" max="9999" data-le="neu_pro_tag" value="${e.neu_pro_tag}"></label>
     <label class="f"><span>${esc(t("ln_wdh_tag"))}</span><input type="number" min="0" max="99999" data-le="wdh_pro_tag" value="${e.wdh_pro_tag}"></label>
+    ${grDa() ? `<label class="f"><span>${esc(t("gr_neu_tag"))}</span><input type="number" min="0" max="9999" data-le="neu_grammatik_pro_tag" value="${e.neu_grammatik_pro_tag ?? 10}"></label>` : ""}
     <label class="f"><span>${esc(t("ln_richtung"))}</span>${wahl("richtung", ["vorwaerts", "rueckwaerts", "beide"].map(r => [r, t("ln_r_" + r)]), e.richtung)}</label>
     ${zsMehrere() ? `<label class="f"><span>${esc(t("ln_sprache"))}</span>${wahl("sprache", [["", t("ln_sprache_auto")], ...ZS.installiert.map(c => [c, zsName(c)])], e.sprache || "")}</label>` : ""}
     <label class="f"><span>${esc(t("ln_wechsel"))}</span>${wahl("tageswechsel", Array.from({ length: 24 }, (_, h) => [h, String(h).padStart(2, "0") + ":00"]), e.tageswechsel)}</label>
@@ -6282,6 +6507,14 @@ function lernEinstHTML() {
     <div class="breit lern-aussprache"><label class="schalter" title="${esc(t("h_ln_aussprache_beide"))}"><input type="checkbox" data-le="aussprache_beide"${e.aussprache_beide ? " checked" : ""}><span class="spur"></span><span>${esc(t("ln_aussprache_beide"))}</span></label>
       <div data-ln-stimmen>${lernStimmenHTML()}</div></div>
     <div class="knopfzeile breit"><button class="knopf haupt" type="submit">${esc(t("ln_speichern"))}</button></div></form>`;
+}
+function lernGrammatikHTML() {                                // Bereich „Grammatik“ der Lern-Übersicht (seit G06)
+  const st = (LERN && LERN.grammatik_stapel) || [];
+  if (!grDa() || !st.length) return "";
+  return `<section class="flaeche lern-block"><h2>🧩 ${esc(t("gr_bereich_grammatik"))}</h2><ul class="lern-stapel-liste">${st.map(s => `<li class="lern-stapel"><div class="name"><b>${esc(grStapelName(s))}</b>
+    <span class="klein">${esc(t("gr_karten_n", s.karten))}</span></div><span class="pille${s.faellig ? " laeuft" : ""}">${esc(t("ln_stapel_zahlen", s.faellig, s.neu))}</span>
+    <div class="knopfzeile"><button class="knopf klein${s.faellig + s.neu ? " haupt" : ""}" type="button" data-ln="lernen" data-stapel="${esc(s.id)}">${esc(t("ln_lernen_knopf"))}</button></div></li>`).join("")}</ul>
+    <p class="knopfzeile"><a class="knopf klein" href="#grammatik">🧩 ${esc(t("nav_grammatik"))}</a></p></section>`;
 }
 function lernUebersichtHTML() {
   const a = lernAlle() || { faellig: 0, neu: 0 }, st = LERN.statistik, heute = a.faellig + a.neu;
@@ -6302,9 +6535,10 @@ function lernUebersichtHTML() {
     <h3 class="klein" style="margin:0 0 6px">${esc(t("ln_zustaende"))}</h3>${lernZustaendeHTML(st.zustaende || {})}<p>${esc(quote)}</p>
     ${st.problem ? `<p class="knopfzeile"><span>${esc(t("ln_problem", st.problem))}</span><button class="knopf klein" type="button" data-ln="problemkarten">${esc(t("ln_problem_knopf"))}</button></p>` : ""}`;
   return `${kachel}<div class="lern-raster">
-    <section class="flaeche"><h2>${esc(t("ln_stapel_titel"))}</h2><ul class="lern-stapel-liste">${stapel}</ul>
+    <section class="flaeche"><h2>${grDa() ? esc(t("gr_bereich_vokabeln")) + " · " : ""}${esc(t("ln_stapel_titel"))}</h2><ul class="lern-stapel-liste">${stapel}</ul>
       <button class="knopf" type="button" data-ln="stapel-neu" title="${esc(t("h_ln_stapel_neu"))}">＋ ${esc(t("ln_stapel_neu"))}</button></section>
     <section class="flaeche lern-stat"><h2>${esc(t("ln_stat_titel"))}</h2>${statistik}</section></div>
+    ${lernGrammatikHTML()}
     <section class="flaeche lern-block"><h2>${esc(t("ln_einst_titel"))}</h2>${lernEinstHTML()}</section>
     <section class="flaeche lern-block"><h2>${esc(t("ln_daten_titel"))}</h2><div class="knopfzeile">
       <a class="knopf" href="/api/lernen-export" download title="${esc(t("h_ln_export"))}">⇩ ${esc(t("ln_export"))}</a>
@@ -6361,6 +6595,7 @@ async function lernStart(stapel) {
   } catch (e) { if (toolFehlt(e)) return brauchtTool("lernen", () => lernStart(stapel)); fehlerToast(e); }
 }
 function lernKarteHTML(k) {
+  if (k.richtung === "g") return grLernKarteHTML(k);         // Grammatikkarte (seit G06)
   const kk = S.karten.find(x => x.bild === k.bild) || { bild: k.bild, fit: "contain" };
   const bild = `<img class="lern-bild" alt="${esc(k.de || k.bild)}" data-seite="vorn" data-bild="${esc(k.bild)}" src="${vorschauUrl(kk, "vorn")}">`;
   const sz = k.stimme || {};                                 // Schlüssel der eigenen Aufnahmen (Tool „stimmen“)
@@ -6447,6 +6682,10 @@ $("#lern-inhalt").addEventListener("click", async e => {
   if (a === "vorlesen" && LS && LS.n.karte && lernBeide()) {
     const k = LS.n.karte; vorlesen(k.wort, lernStimme(k.sprache), { sprache: k.sprache, schluessel: (k.stimme || {}).zs }); return;
   }
+  if ((a === "gr-vorlesen" || a === "gr-vorlesen-hilfe") && LS && LS.n.karte && LS.n.karte.grammatik) {
+    const g = LS.n.karte.grammatik, sz = LS.n.karte.stimme || {}, lern = a === "gr-vorlesen";
+    vorlesen(lern ? g.loesungssatz : g.uebersetzung, lernStimme(lern ? g.ziel : g.hilfe), { sprache: lern ? g.ziel : g.hilfe, schluessel: lern ? sz.lern : sz.hilfe }); return;
+  }
   if (a === "vorlesen-de" && LS && LS.n.karte && LS.gezeigt) { vorlesen(LS.n.karte.de, lernStimme("de"), { sprache: "de", schluessel: (LS.n.karte.stimme || {}).de }); return; }
   if (a === "stimmen-tool") { e.preventDefault(); S.stimmenZiel = true; location.hash = "werkzeuge"; return; }
   if (a === "stimmen-hilfe") { e.preventDefault(); S.doc = "leitfaden"; S.hilfeZiel = t("ln_stimmen_hilfe"); location.hash = "hilfe"; return; }
@@ -6520,6 +6759,374 @@ $("#lern-inhalt").addEventListener("pointerdown", e => {
   };
   document.addEventListener("pointerup", los); document.addEventListener("pointercancel", los);
 });
+
+/* ===================== Grammatik (Tool „grammatik“, seit G06): Richtung, Pakete, eigene Karten, Editor, Lernen =====================
+   Daten von /api/grammatik (GR). Karten als HTML nach grammatik_bild.masse(): Abzeichen, Satz mit Lücke, Gans (/api/gans.svg),
+   Sprechblase; Rückseite mit Lösung, Übersetzung und Regel. Alle Texte über esc(), Sprachattribute über zsAttr(). */
+let GR = null, GR_DLG = null, GR_DATEI = null;
+const GR_NIVEAUS = ["a1", "a2", "b1", "b2", "c1"];
+const GR_ZEICHEN = { de: "ä ö ü ß Ä Ö Ü", es: "á é í ó ú ñ ü ¿ ¡", fr: "à â ç é è ê ë î ï ô ù û ü œ « »", it: "à è é ì ò ù",
+  pl: "ą ć ę ł ń ó ś ź ż", tr: "ç ğ ı İ ö ş ü", sv: "å ä ö", no: "æ ø å", nds: "ä ö ü ß", pt: "á â ã à ç é ê í ó ô õ ú" };
+function grDa() { const x = toolInfo("grammatik"); return !!(x && x.installiert); }
+async function ladeGrammatik() {
+  if (!grDa()) { GR = null; grZahl(); return null; }
+  try { GR = await api("/api/grammatik"); }
+  catch (e) { GR = null; if (!toolFehlt(e)) fehlerToast(e); }
+  grZahl(); return GR;
+}
+function grZahl() {
+  const el = $("#zahl-grammatik"); if (!el) return;
+  const s = GR && (GR.stapel || []).find(x => x.id === "grammatik"), n = s ? s.faellig + s.neu : 0;
+  el.hidden = !n; el.textContent = n;
+}
+function grTeile(satz) {                                     // "Die Gans [wohnt] hier." → ["Die Gans ", "wohnt", " hier."] oder null
+  const m = /^([^[\]]*)\[([^[\]]+)\]([^[\]]*)$/.exec(String(satz || ""));
+  return m && m[2].trim() ? [m[1], m[2].trim(), m[3]] : null;
+}
+function grKlammer(satz) {                                   // Klammer-Prüfung des Editors: genau eine Lücke in eckigen Klammern
+  const s = String(satz || ""), auf = (s.match(/\[/g) || []).length, zu = (s.match(/]/g) || []).length;
+  if (!s.trim()) return "gr_pl_leer";
+  if (!auf && !zu) return "gr_pl_keine";
+  if (auf !== zu || auf > 1) return "gr_pl_mehr";
+  return grTeile(s) ? "" : "gr_pl_keine";
+}
+const grName = code => code === "de" ? t("gr_deutsch") : zsName(code);
+const grThema = (k, themen) => (themen || (GR && GR.themen) || {})[k.thema] || { etikett: "", symbol: "form", regel: {} };
+function grDaten(k, hilfe, thema) {                          // Karte (Paket/eigen/Editor) → Daten der HTML-Karte
+  const th = thema || grThema(k), [vor, loesung, nach] = grTeile(k.satz) || [String(k.satz || ""), "", ""];
+  const je = f => (k[f] || {})[hilfe] || "";
+  return { ziel: k.ziel, hilfe, niveau: k.niveau || "a1", etikett: th.etikett || "", vor, loesung, nach, hinweis: k.hinweis || "",
+    glosse: je("glosse"), motiv: k.motiv || {}, uebersetzung: je("uebersetzung"), regel: (th.regel || {})[hilfe] || "",
+    notiz: je("notiz"), umschrift: k.umschrift || "", auch: k.auch || [] };
+}
+function grAusLern(g) {                                      // Lernkarte (lernen.py + grammatik.lern_daten) → Daten der HTML-Karte
+  return { ziel: g.ziel, hilfe: g.hilfe, niveau: g.niveau, etikett: (g.thema || {}).etikett || "", vor: g.vorn.vor, loesung: g.loesung,
+    nach: g.vorn.nach, hinweis: g.vorn.hinweis, glosse: g.vorn.glosse, motiv: g.vorn.motiv || {}, uebersetzung: g.uebersetzung,
+    regel: g.regel, notiz: g.notiz, umschrift: g.umschrift, auch: g.auch || [] };
+}
+function grGansUrl(m, gespiegelt = false) {
+  const q = { pose: (m && m.pose) || "zeigen", ausdruck: (m && m.ausdruck) || "froh" };
+  if (m && m.extras && m.extras.length) q.extras = m.extras.join(",");
+  if (gespiegelt) q.gespiegelt = "1";
+  return url("/api/gans.svg", q);
+}
+function grKarteHTML(d, seite = "vorn", { klein = false } = {}) {
+  const st = GR_NIVEAUS.includes(d.niveau) ? d.niveau : "a1";
+  const abz = `<div class="gr-abz"><span class="gr-stufe">${esc(st.toUpperCase())}</span><span class="gr-etikett" ${zsAttr(d.ziel)}>${esc(d.etikett)}</span>
+    <span class="gr-paar">${esc(String(d.ziel).toUpperCase())} › ${esc(String(d.hilfe).toUpperCase())}</span></div>`;
+  if (seite === "hinten") {
+    return `<div class="gr-karte gr-st-${st} hinten${klein ? " klein" : ""}">${abz}
+      <p class="gr-satz" ${zsAttr(d.ziel)}>${esc(d.vor)}<mark class="gr-loesung">${esc(d.loesung)}</mark>${esc(d.nach)}</p>
+      ${d.umschrift ? `<p class="gr-umschrift" lang="und-Latn">${esc(d.umschrift)}</p>` : ""}
+      ${d.auch.length ? `<p class="gr-auch klein">${esc(t("gr_auch"))} <span ${zsAttr(d.ziel)}>${esc(d.auch.join(" · "))}</span></p>` : ""}
+      <p class="gr-ueb" ${zsAttr(d.hilfe)}>${esc(d.uebersetzung)}</p>
+      ${d.regel ? `<div class="gr-regel" ${zsAttr(d.hilfe)}><img src="${esc(grGansUrl({ pose: "denken", ausdruck: "nachdenklich" }))}" alt="" loading="lazy">${esc(d.regel)}</div>` : ""}
+      ${d.notiz ? `<p class="gr-notiz klein" ${zsAttr(d.hilfe)}>${esc(d.notiz)}</p>` : ""}</div>`;
+  }
+  const blase = d.hinweis || d.glosse ? `<div class="gr-blase">${d.hinweis ? `<b ${zsAttr(d.ziel)}>${esc(d.hinweis)}</b>` : ""}${d.glosse ? `<span ${zsAttr(d.hilfe)}>${esc(d.glosse)}</span>` : ""}</div>` : "";
+  return `<div class="gr-karte gr-st-${st}${klein ? " klein" : ""}">${abz}
+    <p class="gr-satz" ${zsAttr(d.ziel)}>${esc(d.vor)}<span class="gr-luecke" aria-label="${esc(t("gr_luecke"))}"></span>${esc(d.nach)}</p>
+    <div class="gr-gans"><img src="${esc(grGansUrl(d.motiv))}" alt="" loading="lazy">${blase}</div></div>`;
+}
+async function zeichneGrammatik() {
+  const el = $("#gr-inhalt"); if (!el) return;
+  if (!toolInfo("grammatik") && !TOOLS) await ladeTools().catch(() => {});
+  if (!grDa()) { el.innerHTML = grAusHTML(); return; }
+  if (!GR) el.innerHTML = enteHTML();
+  await ladeGrammatik();
+  if (ansicht() !== "grammatik") return;
+  el.innerHTML = GR ? grUebersichtHTML() : grAusHTML();
+}
+function grAusHTML() {
+  return `<section class="flaeche tool-hinweis"><h2 style="margin:0">🧩 ${esc(t("gr_aus_titel"))}</h2><p>${esc(t("gr_aus_text"))}</p>
+    <div class="knopfzeile"><button class="knopf haupt" type="button" data-gr="aktivieren">${esc(t("gr_aktivieren"))}</button></div></section>`;
+}
+function grNaechste() { const i = GR_NIVEAUS.indexOf(String(GR.einstellungen.niveau || "A1").toLowerCase()); return GR_NIVEAUS[Math.min(4, i + 1)]; }
+function grKachelHTML(n) {
+  const id = `${GR.ziel}-${n}`, inst = GR.pakete.find(p => p.id === id), ang = (GR.angebot.pakete || []).find(p => p.id === id);
+  const laeuft = (GR.laden || []).find(l => l.nur === id), info = inst || ang, naechste = n === grNaechste();
+  const status = inst ? (ang && ang.version > inst.version ? t("gr_st_neu") : t("gr_st_geladen", inst.version)) : ang ? t("gr_st_da") : t("gr_st_nicht");
+  const pruef = info && info.pruefung && info.pruefung[GR.hilfe] !== "muttersprachlich" ? `<p class="klein gr-pruef">${esc(t("gr_maschinell"))}</p>` : "";
+  const hilfeFehlt = info && !info.hilfen.includes(GR.hilfe) ? `<p class="klein gr-pruef">${esc(t("gr_ohne_hilfe", grName(GR.hilfe)))}</p>` : "";
+  let knopf;
+  if (laeuft) knopf = `<button class="knopf" type="button" disabled>⏳ ${esc(t("gr_laedt"))}</button>`;
+  else if (inst && !(ang && ang.version > inst.version)) knopf = `<button class="knopf${naechste ? " haupt" : ""}" type="button" data-gr="lernen" data-stapel="g-${esc(id)}">${esc(t("gr_lernen_knopf"))}</button>
+    <button class="knopf klein leise" type="button" data-gr="entfernen" data-id="${esc(id)}" title="${esc(t("h_gr_entfernen"))}" aria-label="${esc(t("h_gr_entfernen"))}">🗑</button>`;
+  else knopf = `<button class="knopf${naechste || inst ? " haupt" : ""}" type="button" data-gr="laden" data-id="${esc(id)}" title="${esc(t("h_gr_laden"))}">⇩ ${esc(inst ? t("gr_aktualisieren") : t("gr_laden_knopf", n.toUpperCase()))}</button>`;
+  return `<article class="gr-kachel gr-st-${n}${naechste ? " naechste" : ""}${inst ? " da" : ""}"><div class="gr-kachel-kopf"><span class="gr-stufe">${esc(n.toUpperCase())}</span>
+    ${naechste ? `<span class="pille">${esc(t("gr_als_naechstes"))}</span>` : ""}</div>
+    <div class="gr-kachel-bild" aria-hidden="true"><img src="${esc(grGansUrl({ pose: ["stehen", "laufen", "zeigen", "denken", "winken"][GR_NIVEAUS.indexOf(n)], extras: n === "c1" ? ["doktorhut"] : n === "b2" ? ["brille"] : [] }))}" alt="" loading="lazy"></div>
+    <p class="gr-kachel-zahl">${info ? esc(t("gr_karten_n", info.karten)) : "&nbsp;"}</p><p class="klein">${esc(status)}</p>${pruef}${hilfeFehlt}
+    <div class="knopfzeile">${knopf}</div></article>`;
+}
+function grStapelName(s) {
+  if (s.id === "grammatik") return t("gr_stapel_alle");
+  if (s.id === "g-eigen") return t("gr_stapel_eigen");
+  const [z, n] = String(s.quelle || s.id.slice(2)).split("-"); return `${grName(z)} ${String(n || "").toUpperCase()}`;
+}
+function grLernenHTML() {
+  if (!GR.lernen) return `<p>${esc(t("gr_lernen_fehlt"))}</p><div class="knopfzeile"><button class="knopf haupt" type="button" data-gr="lernen-aktivieren">${esc(t("gr_lernen_aktivieren"))}</button></div>`;
+  const st = GR.stapel || [];
+  if (!st.length) return `<p class="klein">${esc(t("gr_lernen_leer"))}</p>`;
+  return `<ul class="lern-stapel-liste">${st.map(s => `<li class="lern-stapel"><div class="name"><b>${esc(grStapelName(s))}</b><span class="klein">${esc(t("gr_karten_n", s.karten))}</span></div>
+    <span class="pille${s.faellig ? " laeuft" : ""}">${esc(t("ln_stapel_zahlen", s.faellig, s.neu))}</span>
+    <div class="knopfzeile"><button class="knopf klein${s.faellig + s.neu ? " haupt" : ""}" type="button" data-gr="lernen" data-stapel="${esc(s.id)}">${esc(t("gr_lernen_knopf"))}</button></div></li>`).join("")}</ul>`;
+}
+function grUebersichtHTML() {
+  const g = GR, e = g.einstellungen, zs = g.zielsprache;
+  const richtung = [["de", t("gr_r_de"), grName(zs)], ["zs", t("gr_r_zs", grName(zs)), grName("de")]].map(([w, titel, hilfe]) =>
+    `<button type="button" class="gr-richtung-knopf" data-gr="richtung" data-wert="${w}" aria-pressed="${e.richtung === w}" title="${esc(t("h_gr_richtung"))}">
+      <b>${esc(titel)}</b><span class="klein">${esc(t("gr_hilfe_x", hilfe))}</span></button>`).join("");
+  const niveau = GR_NIVEAUS.map(n => `<button type="button" class="chip gr-st-${n}" data-gr="niveau" data-wert="${n.toUpperCase()}" aria-pressed="${e.niveau === n.toUpperCase()}">${n.toUpperCase()}</button>`).join("");
+  const sichtbar = g.karten.filter(k => !k.versteckt && (k.quelle === "eigen" || k.quelle === "beispiel"));
+  const liste = sichtbar.map(k => {
+    const d = grDaten(k, k.vollstaendig ? g.hilfe : Object.keys(k.uebersetzung || {})[0] || g.hilfe);
+    return `<li class="gr-eintrag">${grKarteHTML(d, "vorn", { klein: true })}<div class="knopfzeile">
+      ${k.quelle === "eigen" ? `<button class="knopf klein" type="button" data-gr="bearbeiten" data-id="${esc(k.id)}" title="${esc(t("h_gr_bearbeiten"))}" aria-label="${esc(t("h_gr_bearbeiten"))}">✎</button>
+      <button class="knopf klein leise gefahr" type="button" data-gr="loeschen" data-id="${esc(k.id)}" title="${esc(t("h_gr_loeschen"))}" aria-label="${esc(t("h_gr_loeschen"))}">🗑</button>`
+        : `<span class="pille">${esc(t("gr_beispiel"))}</span><button class="knopf klein" type="button" data-gr="kopie" data-id="${esc(k.id)}" title="${esc(t("h_gr_kopie"))}">⧉ ${esc(t("gr_kopie"))}</button>`}
+      ${k.vollstaendig ? "" : `<span class="pille laeuft" title="${esc(t("gr_ohne_hilfe", grName(g.hilfe)))}">${esc(String(g.hilfe).toUpperCase())} ?</span>`}</div></li>`;
+  }).join("");
+  const web = g.webseite ? `<a class="knopf leise" href="${esc(g.webseite + "#" + S.sprache + "-grammatik")}" target="_blank" rel="noopener" title="${esc(t("h_gr_webseite"))}">🌐 ${esc(t("gr_webseite"))}</a>` : "";
+  return `<section class="flaeche gr-kopf"><div class="gr-richtung" role="group" aria-label="${esc(t("gr_richtung"))}">${richtung}</div>
+      <div class="gr-niveau"><span>${esc(t("gr_niveau"))}</span><div class="gr-chips" role="group" aria-label="${esc(t("gr_niveau"))}" title="${esc(t("h_gr_niveau"))}">${niveau}</div></div></section>
+    <section class="flaeche gr-pakete" data-gr-ablage><h2>${esc(t("gr_pakete_titel", grName(g.ziel)))}</h2><p class="klein">${esc(t("gr_pakete_text"))}</p>
+      <div class="gr-kacheln">${GR_NIVEAUS.map(grKachelHTML).join("")}</div>
+      <div class="knopfzeile abstand"><button class="knopf" type="button" data-gr="suchen" title="${esc(t("h_gr_suchen"))}">↻ ${esc(t("gr_suchen"))}</button>
+        <button class="knopf" type="button" data-gr="einspielen" title="${esc(t("h_gr_einspielen"))}">⇧ ${esc(t("gr_einspielen"))}</button>${web}
+        <input type="file" accept=".zip,.json,application/zip,application/json" hidden data-gr-datei></div>
+      <p class="klein">🔒 ${esc(t("gr_netz_hinweis"))}${g.angebot.geholt ? " · " + esc(t("gr_angebot_stand", g.angebot.erstellt)) : ""}</p></section>
+    <div class="lern-raster"><section class="flaeche"><h2>${esc(t("gr_eigene_titel"))}</h2>
+      <div class="knopfzeile"><button class="knopf haupt" type="button" data-gr="neu" title="${esc(t("h_gr_neu"))}">＋ ${esc(t("gr_neu"))}</button>
+        ${g.zaehler.alle_eigenen ? `<a class="knopf" href="/api/grammatik-export" download title="${esc(t("h_gr_export"))}">⇩ ${esc(t("gr_export"))}</a>` : ""}</div>
+      ${liste ? `<ul class="gr-liste">${liste}</ul>` : `<p class="klein">${esc(t("gr_eigene_leer"))}</p>`}</section>
+    <section class="flaeche"><h2>${esc(t("gr_lernen_titel"))}</h2>${grLernenHTML()}</section></div>`;
+}
+async function grEinstellung(werte) {
+  try { GR = await api("/api/grammatik-einstellungen", { methode: "POST", daten: { werte } }); grZahl(); zeichneGrammatik(); }
+  catch (err) { fehlerToast(err); }
+}
+async function grLaden(aktion, id = "") {
+  try {
+    const r = await api("/api/grammatik-paket", { methode: "POST", daten: { aktion, id } });
+    GR = r; if (r.lauf) { if (!r.lauf.wartet) toast(t("gr_laedt_los")); starteBeobachtung(r.lauf); }
+    zeichneGrammatik();
+  } catch (err) { if (toolFehlt(err)) return brauchtTool("grammatik", () => grLaden(aktion, id)); fehlerToast(err); }
+}
+async function grEinspielen(datei, speichern = false) {
+  if (!datei) return;
+  try {
+    const r = await api(url("/api/grammatik-einspielen", speichern ? { speichern: "1" } : {}), { methode: "POST", roh: datei });
+    GR = r; const x = r.einspielen;
+    if (x.art === "paket") toast(t("gr_eingespielt_paket", x.id.toUpperCase(), x.karten));
+    else if (speichern) toast(t("gr_eingespielt_eigene", x.uebernommen || 0));
+    else { GR_DATEI = datei; grEinspielenFrage(x); }
+    grZahl(); zeichneGrammatik(); lernSpaeter();
+  } catch (err) { fehlerToast(err); }
+}
+function grEinspielenFrage(x) {
+  const beispiele = (x.beispiele || []).map(b => `<li>${esc(b)}</li>`).join("");
+  $("#gr-dlg-titel").textContent = t("gr_einspielen");
+  $("#gr-dlg-inhalt").innerHTML = `<p>${esc(t(x.grund === "export" ? "gr_frage_export" : "gr_frage_ohne_signatur", x.karten))}</p><ul class="klein">${beispiele}</ul>
+    <div class="knopfzeile"><button class="knopf haupt" type="button" data-gr="einspielen-ja">${esc(t("gr_einspielen_ja", x.karten))}</button><button class="knopf" type="button" data-zu>${esc(t("abbrechen"))}</button></div>`;
+  $("#gr-fenster").hidden = false;
+}
+/* ----- Editor ----- */
+function grThemenListe() {                                   // Themen der Lernsprache: aus Karten dieser Richtung + eigene
+  const alle = { ...(GR.themen || {}) };
+  for (const th of GR.eigene_themen || []) alle[th.id] = th;
+  return Object.values(alle).filter(th => th.etikett);
+}
+function grEditor(id = null, vorlage = null) {
+  const k = id ? GR.karten.find(x => x.id === id) : vorlage;
+  const th = k ? grThema(k, { ...(GR.themen || {}), ...Object.fromEntries((GR.eigene_themen || []).map(x => [x.id, x])) }) : null;
+  const themen = grThemenListe();
+  GR_DLG = { id: id || "", orig: k || null, ziel: GR.ziel, hilfe: GR.hilfe, niveau: (k && k.niveau) || String(GR.einstellungen.niveau || "A1").toLowerCase(),
+    satz: (k && k.satz) || "", hinweis: (k && k.hinweis) || "", glosse: k ? (k.glosse || {})[GR.hilfe] || "" : "",
+    uebersetzung: k ? (k.uebersetzung || {})[GR.hilfe] || "" : "", notiz: k ? (k.notiz || {})[GR.hilfe] || "" : "", umschrift: (k && k.umschrift) || "",
+    thema: k && id && th && th.etikett ? k.thema : (themen[0] && !vorlage ? themen[0].id : "__neu"),
+    etikett: vorlage && th ? th.etikett : "", regel: vorlage && th ? (th.regel || {})[GR.hilfe] || "" : "",
+    motiv: { pose: "zeigen", ausdruck: "froh", extras: [], ...((k && k.motiv) || {}) }, meldungen: [], fehler: "" };
+  if (GR_DLG.thema !== "__neu") { const t0 = themen.find(x => x.id === GR_DLG.thema); if (t0 && /^t-eigen-/.test(t0.id)) { GR_DLG.etikett = t0.etikett; GR_DLG.regel = (t0.regel || {})[GR.hilfe] || ""; } }
+  $("#gr-dlg-titel").textContent = t(id ? "gr_dlg_bearbeiten" : "gr_dlg_neu");
+  zeichneGrEditor(); $("#gr-fenster").hidden = false;
+  setTimeout(() => { const i = $("[data-gf='satz']"); if (i) i.focus(); }, 0);
+}
+function grEditorThema() {                                   // gewähltes bzw. neues Thema (für Vorschau und Speichern)
+  const d = GR_DLG;
+  if (d.thema === "__neu") return { id: "", niveau: d.niveau, etikett: d.etikett, symbol: "form", regel: d.regel ? { [d.hilfe]: d.regel } : {} };
+  const th = grThemenListe().find(x => x.id === d.thema) || { id: d.thema, etikett: "", regel: {} };
+  if (/^t-eigen-/.test(th.id)) return { ...th, etikett: d.etikett || th.etikett, regel: { ...(th.regel || {}), [d.hilfe]: d.regel } };
+  return th;
+}
+function grEditorKarte() {
+  const d = GR_DLG, o = d.orig && d.id ? d.orig : {};
+  const je = (f, w) => { const x = { ...(o[f] || {}) }; if (w) x[d.hilfe] = w; else delete x[d.hilfe]; return x; };
+  const k = { ziel: d.ziel, niveau: d.niveau, thema: d.thema === "__neu" ? "" : d.thema, satz: d.satz.trim(), hinweis: d.hinweis.trim(),
+    glosse: je("glosse", d.glosse.trim()), uebersetzung: je("uebersetzung", d.uebersetzung.trim()), notiz: je("notiz", d.notiz.trim()), motiv: d.motiv };
+  if (d.id) k.id = d.id;
+  if (d.umschrift.trim()) k.umschrift = d.umschrift.trim();
+  if (o.auch) k.auch = o.auch;
+  return k;
+}
+function grEditorVorschau() {
+  const k = grEditorKarte(), th = grEditorThema(), d = grDaten(k, GR_DLG.hilfe, th), fehlt = grKlammer(GR_DLG.satz);
+  const pl = [fehlt ? `<li class="fehler">${esc(t(fehlt))}</li>` : `<li class="gut">${esc(t("gr_pl_ok"))}</li>`]
+    .concat(GR_DLG.fehler ? [`<li class="fehler">${esc(GR_DLG.fehler)}</li>`] : [])
+    .concat((GR_DLG.meldungen || []).map(m => `<li class="${m.stufe === "fehler" ? "fehler" : "hinweis"}">${esc(m.text)}</li>`)).join("");
+  const v = $("[data-gr-vorschau]"); if (v) v.innerHTML = `<div><p class="klein">${esc(t("gr_vorn"))}</p>${grKarteHTML(d, "vorn")}</div><div><p class="klein">${esc(t("gr_hinten"))}</p>${grKarteHTML(d, "hinten")}</div>`;
+  const p = $("[data-gr-pruefliste]"); if (p) p.innerHTML = pl;
+}
+const grPruefenSpaeter = entprellt(async () => {
+  if (!GR_DLG || grKlammer(GR_DLG.satz)) { if (GR_DLG) { GR_DLG.meldungen = []; GR_DLG.fehler = ""; grEditorVorschau(); } return; }
+  const daten = { aktion: "pruefen", karte: grEditorKarte() };
+  if (GR_DLG.thema === "__neu" || /^t-eigen-/.test(GR_DLG.thema)) daten.thema = grEditorThema();
+  try { const r = await api("/api/grammatik-karte", { methode: "POST", daten }); if (!GR_DLG) return; GR_DLG.meldungen = r.meldungen || []; GR_DLG.fehler = ""; }
+  catch (err) { if (!GR_DLG) return; GR_DLG.meldungen = []; GR_DLG.fehler = err.message; }
+  grEditorVorschau();
+}, 450);
+function zeichneGrEditor() {
+  const d = GR_DLG, m = GR.motive || { posen: [], ausdruecke: [], extras: [] }, zl = grName(d.ziel), hl = grName(d.hilfe);
+  const feld = (f, label, lang, { ph = "", max = 200, hilfe = "" } = {}) => `<label class="f"><span>${esc(label)}</span>
+    <input data-gf="${f}" ${zsAttr(lang)} maxlength="${max}" value="${esc(d[f])}" placeholder="${esc(ph)}"${hilfe ? ` title="${esc(hilfe)}"` : ""}></label>`;
+  const themen = grThemenListe().map(th => `<option value="${esc(th.id)}"${th.id === d.thema ? " selected" : ""}>${esc(th.etikett)}${th.niveau ? " · " + esc(String(th.niveau).toUpperCase()) : ""}</option>`).join("");
+  const eigenesThema = d.thema === "__neu" || /^t-eigen-/.test(d.thema);
+  const zeichen = (GR_ZEICHEN[d.ziel] || "").split(" ").filter(Boolean).map(z => `<button type="button" class="chip" data-gr-zeichen="${esc(z)}">${esc(z)}</button>`).join("");
+  const posen = m.posen.map(([id, n]) => `<button type="button" class="gr-pose" data-gr="pose" data-wert="${esc(id)}" aria-pressed="${d.motiv.pose === id}" title="${esc(n)}"><img src="${esc(grGansUrl({ pose: id, ausdruck: d.motiv.ausdruck }))}" alt="${esc(n)}" loading="lazy" draggable="false"></button>`).join("");
+  $("#gr-dlg-inhalt").innerHTML = `<form class="gr-editor" data-gr-form><div class="gr-editor-felder">
+    <label class="f breit"><span>${esc(t("gr_f_satz", zl))}</span><input data-gf="satz" ${zsAttr(d.ziel)} maxlength="200" value="${esc(d.satz)}" placeholder="${esc(t("gr_satz_ph"))}" title="${esc(t("h_gr_satz"))}"></label>
+    <div class="breit gr-zeichen"><button type="button" class="chip" data-gr="klammer" title="${esc(t("h_gr_klammer"))}">[ … ]</button>${zeichen}</div>
+    ${feld("hinweis", t("gr_f_hinweis", zl), d.ziel, { max: 60, hilfe: t("h_gr_hinweis") })}
+    ${feld("glosse", t("gr_f_glosse", hl), d.hilfe, { max: 80 })}
+    <label class="f breit"><span>${esc(t("gr_f_uebersetzung", hl))}</span><span class="gr-mit-knopf"><input data-gf="uebersetzung" ${zsAttr(d.hilfe)} maxlength="240" value="${esc(d.uebersetzung)}">
+      <button type="button" class="knopf klein" data-gr="vorschlag" title="${esc(t("h_gr_vorschlag"))}" aria-label="${esc(t("h_gr_vorschlag"))}">🌐</button></span></label>
+    <label class="f"><span>${esc(t("gr_f_stufe"))}</span><select data-gf="niveau">${GR_NIVEAUS.map(n => `<option value="${n}"${n === d.niveau ? " selected" : ""}>${n.toUpperCase()}</option>`).join("")}</select></label>
+    <label class="f"><span>${esc(t("gr_f_thema"))}</span><select data-gf="thema">${themen}<option value="__neu"${d.thema === "__neu" ? " selected" : ""}>${esc(t("gr_thema_neu"))}</option></select></label>
+    ${eigenesThema ? feld("etikett", t("gr_f_etikett", zl), d.ziel, { max: 40 }) + `<label class="f breit"><span>${esc(t("gr_f_regel", hl))}</span><textarea data-gf="regel" ${zsAttr(d.hilfe)} maxlength="140" rows="2">${esc(d.regel)}</textarea></label>` : ""}
+    ${feld("notiz", t("gr_f_notiz", hl), d.hilfe, { max: 160 })}
+    ${d.ziel !== "de" && !["es", "en", "fr", "it", "pl", "tr", "sv", "no", "nds"].includes(d.ziel) ? feld("umschrift", t("gr_f_umschrift"), "und-Latn", { max: 240 }) : ""}
+    <div class="f breit"><span>${esc(t("gr_f_motiv"))}</span><div class="gr-posen" role="group" aria-label="${esc(t("gr_f_motiv"))}">${posen}</div>
+      <div class="gr-motiv-zeile"><label class="f"><span>${esc(t("gr_f_ausdruck"))}</span><select data-gf="ausdruck">${m.ausdruecke.map(([id, n]) => `<option value="${esc(id)}"${d.motiv.ausdruck === id ? " selected" : ""}>${esc(n)}</option>`).join("")}</select></label>
+      <div class="gr-extras" role="group" aria-label="${esc(t("gr_f_extras"))}">${m.extras.map(([id, n]) => `<label class="gr-extra"><input type="checkbox" data-gr-extra="${esc(id)}"${d.motiv.extras.includes(id) ? " checked" : ""}> ${esc(n)}</label>`).join("")}</div></div></div>
+    </div><div class="gr-editor-seite"><div class="gr-vorschau" data-gr-vorschau></div><h3 class="klein">${esc(t("gr_pruefliste"))}</h3><ul class="gr-pruefliste" data-gr-pruefliste aria-live="polite"></ul></div>
+    <div class="knopfzeile breit"><button class="knopf haupt" type="submit">${esc(t("gr_speichern"))}</button><button class="knopf" type="button" data-zu>${esc(t("abbrechen"))}</button>
+      ${d.id ? `<button class="knopf leise gefahr" type="button" data-gr="loeschen" data-id="${esc(d.id)}">🗑 ${esc(t("gr_loeschen"))}</button>` : ""}</div></form>`;
+  grEditorVorschau(); grPruefenSpaeter();
+}
+async function grSpeichern() {
+  const d = GR_DLG; if (!d) return;
+  const fehlt = grKlammer(d.satz); if (fehlt) { toast(t(fehlt), { fehler: true }); return; }
+  const daten = { aktion: "speichern", karte: grEditorKarte() };
+  if (d.thema === "__neu" || /^t-eigen-/.test(d.thema)) daten.thema = grEditorThema();
+  try {
+    GR = await api("/api/grammatik-karte", { methode: "POST", daten });
+    toast(t("gr_gespeichert")); GR_DLG = null; $("#gr-fenster").hidden = true; grZahl(); zeichneGrammatik(); lernSpaeter();
+  } catch (err) { if (GR_DLG) { GR_DLG.fehler = err.message; grEditorVorschau(); } fehlerToast(err); }
+}
+async function grLoeschen(id) {
+  try { GR = await api("/api/grammatik-karte", { methode: "POST", daten: { aktion: "loeschen", id } }); toast(t("gr_geloescht"), { aktion: { label: t("rueckgaengig"), fn: () => verlaufSchritt(true) } }); }
+  catch (err) { fehlerToast(err); }
+  if (GR_DLG && GR_DLG.id === id) { GR_DLG = null; $("#gr-fenster").hidden = true; }
+  grZahl(); zeichneGrammatik(); lernSpaeter();
+}
+async function grVorschlag(knopf) {
+  const d = GR_DLG; if (!d || !d.satz.trim()) return toast(t("gr_pl_leer"), { fehler: true });
+  const los = async () => {
+    knopf.disabled = true;
+    try {
+      const zs = d.ziel === "de" ? d.hilfe : d.ziel;
+      const r = await api("/api/uebersetzen", { methode: "POST", daten: { de: d.satz, ziel: zs, satz: true, rueck: d.ziel !== "de" } });
+      if (r.vorschlag) { d.uebersetzung = r.vorschlag; const i = $("[data-gf='uebersetzung']"); if (i) i.value = r.vorschlag; grEditorVorschau(); grPruefenSpaeter(); toast(t("gr_vorschlag_da", r.dienst_name || "")); }
+      else toast(t("gr_vorschlag_leer"));
+    } catch (err) { if (toolFehlt(err)) return brauchtTool("uebersetzung", () => grVorschlag(knopf)); fehlerToast(err); }
+    finally { knopf.disabled = false; }
+  };
+  return brauchtTool("uebersetzung", los);
+}
+let grLetztesFeld = null;
+$("#gr-fenster").addEventListener("focusin", e => { if (e.target.matches("[data-gf]") && e.target.tagName !== "SELECT") grLetztesFeld = e.target; });
+$("#gr-fenster").addEventListener("input", e => {
+  const f = e.target.dataset.gf; if (!f || !GR_DLG) return;
+  if (f === "ausdruck") GR_DLG.motiv.ausdruck = e.target.value; else GR_DLG[f] = e.target.value;
+  grEditorVorschau(); grPruefenSpaeter();
+});
+$("#gr-fenster").addEventListener("change", e => {
+  if (!GR_DLG) return;
+  if (e.target.dataset.gf === "thema") { GR_DLG.thema = e.target.value; const th = grThemenListe().find(x => x.id === GR_DLG.thema);
+    GR_DLG.etikett = th && /^t-eigen-/.test(th.id) ? th.etikett : ""; GR_DLG.regel = th && /^t-eigen-/.test(th.id) ? (th.regel || {})[GR_DLG.hilfe] || "" : ""; zeichneGrEditor(); return; }
+  if (e.target.dataset.gf === "ausdruck") { GR_DLG.motiv.ausdruck = e.target.value; zeichneGrEditor(); return; }
+  if (e.target.dataset.grExtra) {
+    const x = e.target.dataset.grExtra, ex = GR_DLG.motiv.extras.filter(y => y !== x);
+    if (e.target.checked) { if (ex.length >= 4) { e.target.checked = false; return toast(t("gr_extras_max")); } ex.push(x); }
+    GR_DLG.motiv.extras = ex; grEditorVorschau(); grPruefenSpaeter();
+  }
+});
+$("#gr-fenster").addEventListener("submit", e => { if (e.target.matches("[data-gr-form]")) { e.preventDefault(); grSpeichern(); } });
+$("#gr-fenster").addEventListener("click", e => {
+  const z = e.target.closest("[data-gr-zeichen]");
+  if (z && GR_DLG) {
+    const i = grLetztesFeld && document.contains(grLetztesFeld) ? grLetztesFeld : $("[data-gf='satz']"); if (!i) return;
+    const a = i.selectionStart ?? i.value.length, b = i.selectionEnd ?? a;
+    i.value = i.value.slice(0, a) + z.dataset.grZeichen + i.value.slice(b); i.focus(); i.setSelectionRange(a + z.dataset.grZeichen.length, a + z.dataset.grZeichen.length);
+    i.dispatchEvent(new Event("input", { bubbles: true })); return;
+  }
+  const b = e.target.closest("[data-gr]"); if (!b) return;
+  const a = b.dataset.gr;
+  if (a === "klammer" && GR_DLG) {                           // markiertes Wort in [ ] setzen (bzw. leere Lücke an der Schreibmarke)
+    const i = $("[data-gf='satz']"); if (!i) return;
+    const s = i.selectionStart ?? i.value.length, en = i.selectionEnd ?? s, roh = i.value.replace(/[[\]]/g, "");
+    const ab = i.value.slice(0, s).replace(/[[\]]/g, "").length, bis = i.value.slice(0, en).replace(/[[\]]/g, "").length;
+    i.value = roh.slice(0, ab) + "[" + roh.slice(ab, bis) + "]" + roh.slice(bis); i.focus(); i.setSelectionRange(ab + 1, bis + 1);
+    i.dispatchEvent(new Event("input", { bubbles: true })); return;
+  }
+  if (a === "pose" && GR_DLG) { GR_DLG.motiv.pose = b.dataset.wert; $$(".gr-pose", $("#gr-fenster")).forEach(x => x.setAttribute("aria-pressed", String(x === b))); grEditorVorschau(); grPruefenSpaeter(); return; }
+  if (a === "vorschlag") return grVorschlag(b);
+  if (a === "loeschen") return grLoeschen(b.dataset.id);
+  if (a === "einspielen-ja") { const f = GR_DATEI; GR_DATEI = null; $("#gr-fenster").hidden = true; return grEinspielen(f, true); }
+});
+$("#gr-inhalt").addEventListener("click", async e => {
+  const b = e.target.closest("[data-gr]"); if (!b) return;
+  const a = b.dataset.gr;
+  if (a === "aktivieren") return brauchtTool("grammatik", grAktiviert);
+  if (a === "lernen-aktivieren") return brauchtTool("lernen", () => { lernAktiviert(); zeichneGrammatik(); });
+  if (a === "richtung") return grEinstellung({ richtung: b.dataset.wert });
+  if (a === "niveau") return grEinstellung({ niveau: b.dataset.wert });
+  if (a === "laden") return grLaden("laden", b.dataset.id);
+  if (a === "suchen") return grLaden("suchen");
+  if (a === "entfernen") {
+    try { GR = await api("/api/grammatik-paket", { methode: "POST", daten: { aktion: "entfernen", id: b.dataset.id } }); toast(t("gr_paket_entfernt", b.dataset.id.toUpperCase())); }
+    catch (err) { fehlerToast(err); }
+    grZahl(); zeichneGrammatik(); lernSpaeter(); return;
+  }
+  if (a === "einspielen") return $("[data-gr-datei]").click();
+  if (a === "neu") return grEditor();
+  if (a === "bearbeiten") return grEditor(b.dataset.id);
+  if (a === "kopie") { const k = GR.karten.find(x => x.id === b.dataset.id); if (k) grEditor(null, { ...k, id: "" }); return; }
+  if (a === "loeschen") return grLoeschen(b.dataset.id);
+  if (a === "lernen") { if (!lernDa()) return brauchtTool("lernen", () => lernStart(b.dataset.stapel)); return lernStart(b.dataset.stapel); }
+});
+$("#gr-inhalt").addEventListener("change", e => {
+  if (!e.target.matches("[data-gr-datei]")) return;
+  const f = e.target.files[0]; e.target.value = ""; grEinspielen(f);
+});
+$("#gr-inhalt").addEventListener("dragover", e => { const z = e.target.closest("[data-gr-ablage]"); if (z && e.dataTransfer && [...e.dataTransfer.types].includes("Files")) { e.preventDefault(); z.classList.add("ziehen"); } });
+$("#gr-inhalt").addEventListener("dragleave", e => { const z = e.target.closest("[data-gr-ablage]"); if (z && !z.contains(e.relatedTarget)) z.classList.remove("ziehen"); });
+$("#gr-inhalt").addEventListener("drop", e => {
+  const z = e.target.closest("[data-gr-ablage]"); if (!z) return;
+  e.preventDefault(); e.stopPropagation(); z.classList.remove("ziehen");
+  const f = e.dataTransfer && e.dataTransfer.files[0]; if (f) grEinspielen(f);
+});
+async function grAktiviert() { if (!grDa()) await ladeTools().catch(() => {}); await ladeGrammatik(); if (ansicht() === "grammatik") zeichneGrammatik(); if (lernDa()) lernSpaeter(); }
+/* ----- Lernen: g-Karte (Vorderseite = Lücke, Rückseite = Lösungssatz, Übersetzung, Regel) ----- */
+function grLernKarteHTML(k) {
+  const g = k.grammatik; if (!g) return `<div class="lern-karte" data-ln-karte><p>${esc(k.de || k.bild)}</p></div>`;
+  const d = grAusLern(g), sz = k.stimme || {};
+  const tonL = LS.gezeigt && kannVorlesen(g.ziel, sz.lern) ? `<button type="button" class="knopf klein" data-ln="gr-vorlesen" title="${esc(t("h_gr_vorlesen", grName(g.ziel)))}" aria-label="${esc(t("h_gr_vorlesen", grName(g.ziel)))}">🔊 ${esc(String(g.ziel).toUpperCase())}</button>` : "";
+  const tonH = LS.gezeigt && lernBeide() && kannVorlesen(g.hilfe, sz.hilfe) ? `<button type="button" class="knopf klein" data-ln="gr-vorlesen-hilfe" title="${esc(t("h_gr_vorlesen", grName(g.hilfe)))}" aria-label="${esc(t("h_gr_vorlesen", grName(g.hilfe)))}">🔊 ${esc(String(g.hilfe).toUpperCase())}</button>` : "";
+  const hinten = LS.gezeigt ? `${grKarteHTML(d, "hinten")}${tonL || tonH ? `<div class="knopfzeile">${tonL}${tonH}</div>` : ""}` : "";
+  return `<div class="lern-karte gr-lern${LS.gezeigt ? " gezeigt" : ""}" data-ln-karte${LS.gezeigt ? "" : ` role="button" tabindex="0" aria-label="${esc(t("ln_zeigen"))}"`}>
+    <div class="lern-vorn"><p class="lern-frage">${esc(t("gr_frage"))}</p>${grKarteHTML(d, "vorn")}</div><div class="lern-hinten" aria-live="polite">${hinten}</div></div>`;
+}
 
 /* ----- Stapel anlegen/bearbeiten (Filter + Häkchen-Auswahl) ----- */
 async function lernStapelSpeichern(stapel) {
@@ -6651,7 +7258,7 @@ $("#tabelle").addEventListener("input", e => {
    AM_APP: Diese Seite läuft als installierbare Web-App – Python (Pyodide) rechnet im Web-Worker, app.js leitet /api/… dorthin
    (bau_webapp.py). Die untere Navigation (Karten · Neu · Lernen · Drucken · Mehr) erscheint in der App bzw. am Touch-Gerät
    bis 860 px; „Mehr“ öffnet ein Blatt mit den übrigen Bereichen und den App-Aktionen (Installieren, Sicherung). */
-const APP_GRUPPEN = { karten: ["karten"], neu: ["bild", "beschriften", "ideen"], lernen: ["lernen"], drucken: ["erzeugen", "pruefen"] };
+const APP_GRUPPEN = { karten: ["karten"], neu: ["bild", "beschriften", "ideen"], lernen: ["lernen", "grammatik"], drucken: ["erzeugen", "pruefen"] };
 const MEHR_ZIELE = [["tabelle", "☰", "nav_tabelle", "zahl-tabelle"], ["verbesserung", "✦", "nav_verbesserung"], ["beschriften", "2", "nav_beschriften", "zahl-offen"],
   ["ideen", "✎", "nav_ideen", "zahl-ideen"], ["pruefen", "4", "nav_pruefen"], ["werkzeuge", "⚙", "nav_werkzeuge"], ["hilfe", "?", "nav_hilfe"],
   ["deinstallieren", "⏏", "nav_deinstallieren"]];
