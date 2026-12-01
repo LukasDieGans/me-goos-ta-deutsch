@@ -197,6 +197,8 @@ def main(argv=None):
     ap.add_argument("--teil", action="store_true", help="unvollständige Stufen nur als Hinweis")
     a = ap.parse_args(argv)
     if a.bauen:
+        if str(HIER) not in sys.path:                          # eingebettetes Python (._pth): eigener Ordner fehlt
+            sys.path.insert(0, str(HIER))
         import signiere_release as sr
 
         def signierer(daten, kommentar):

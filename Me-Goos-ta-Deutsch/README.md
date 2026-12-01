@@ -27,15 +27,15 @@ program counts.
 **Already have it?** From version 2.4 on, **Tools → “Keep the program up to date”** finds a new version and installs it
 in the same folder – no second folder, your cards stay.
 
-## New in 2.6
+## New in 3.0
 
-**Your own voice** – the new tool “🎙 Your own voice” (nothing to download, off until you activate it): choose voice,
-speed and pitch per language, record every word right in the program (🎙 in the card editor or the recording round
-through all words) or import recordings made elsewhere; every 🔊 plays your recording first, and your recordings travel
-along in the study page and the Anki package · **pronunciation in both languages** while learning (switch, off by
-default), so you can also learn the card language with German as your starting point · new guide “Voice with other
-programs” in the Help tab (free programs only). Version 2.5.1 was a security update (Pillow 13). Updating keeps your
-cards, ideas, settings and learning progress.
+**Grammar cards** – the new tool “🧩 Learn grammar” (off until you activate it): gap sentences with the goose, levels
+A1–C1 in two directions (“Learn German” with your card language as help, or another language with German as help).
+Ready-made, signed packs arrive with one click – only when you click and only from the project website: German A1–C1 with
+help in Spanish and English, Spanish (as spoken in Mexico) and English (US) A1–C1 with help in German, 300 cards each. Build
+your own grammar cards in a friendly editor; learning, printing, Anki, the study page and the phone app all know them ·
+**a new goose**: icon, card back and the example pictures are freshly drawn. Updating keeps your cards, ideas, settings and
+learning progress.
 
 Earlier versions: see `CHANGELOG.md`.
 
@@ -46,6 +46,8 @@ Earlier versions: see `CHANGELOG.md`.
 - **Back side in 15 languages** – Spanish plus English, Low German, French, Italian, Russian, Japanese, Chinese,
   Korean, Hindi, Arabic, Turkish, Swedish, Norwegian and Polish (each one a small optional download)
 - **Learn your cards** right in the program with spaced repetition (FSRS-6, like Anki) – your progress is kept
+- **Grammar cards** (tool “🧩 Learn grammar”, since 3.0): gap sentences with the goose, A1–C1 in two directions, signed
+  ready-made packs with one click or your own cards – learn, print and export them like your vocabulary cards
 - Collect half-finished ideas, check for words you already have, import and export cards and ideas
 - AI image enhancement (Real-ESRGAN, pure NumPy – no GPU needed) and realistic AI goose images, offline
 - **Optional tools**: image enhancement, translation, AI images, languages and learning are only downloaded or

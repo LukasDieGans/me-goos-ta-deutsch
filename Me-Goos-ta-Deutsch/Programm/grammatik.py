@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Grammatikkarten: Format, Prüfung, Speicher, Pakete                   Version 2.6 (18.11.2026)
+ME GOOS-TA DEUTSCH – Grammatikkarten: Format, Prüfung, Speicher, Pakete                   Version 3.0 (01.12.2026)
 =============================================================================================
 Grammatikkarten sind eine eigene Kartenart (Tool „grammatik“, SPEC „Grammatikkarten“) mit eigenem Speicher – nie in
 karten.csv. Nur Standardbibliothek; läuft auch in der Web-App (ohne Nebenläufigkeit, ohne Unterprozesse).

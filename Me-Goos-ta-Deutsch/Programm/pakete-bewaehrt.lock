@@ -1,17 +1,17 @@
 # Me Goos-ta Deutsch - feste Paketfassungen mit SHA-256: Ersatz-Satz "bewaehrt" (nur Windows, wenn Smart App Control sperrt)
 # pip install --require-hashes --only-binary=:all: -r pakete-bewaehrt.lock
-# Gebaut von bau_lock.py (Arbeitsordner) aus: reportlab>=4.0,<5, pillow>=13,<14, numpy>=2.1,<2.3, pypdfium2>=4.30,<5 | PyPI-Stand 2026-11-18
+# Gebaut von bau_lock.py (Arbeitsordner) aus: reportlab>=4.0,<5, pillow>=13,<14, numpy>=2.1,<2.3, pypdfium2>=4.30,<5 | PyPI-Stand 2026-12-01
 # Python 3.13 (CPython) | Windows x64
 # Nicht von Hand aendern - neu bauen: python bau_lock.py [--neueste]
 
-# charset-normalizer 3.5.2: 3 Raeder
-#   charset_normalizer-3.5.2-cp313-cp313-win_amd64.whl
-#   charset_normalizer-3.5.2-cp37-abi3-win_amd64.whl
-#   charset_normalizer-3.5.2-py3-none-any.whl
-charset-normalizer==3.5.2 \
-    --hash=sha256:78456a747de8dc58360ffa581f30a002baf5aa28cb262536545e91f113ed7639 \
-    --hash=sha256:9f56f72050826f63dcee7a7f55b0a77168cb3bfc553fd405e7f8f9ece75a4036 \
-    --hash=sha256:b6b751274acb69d77b3323d6b7dbaa3c7fdfc1eb829b7eb61d262f32e1af9685
+# charset-normalizer 3.5.3: 3 Raeder
+#   charset_normalizer-3.5.3-cp313-cp313-win_amd64.whl
+#   charset_normalizer-3.5.3-cp37-abi3-win_amd64.whl
+#   charset_normalizer-3.5.3-py3-none-any.whl
+charset-normalizer==3.5.3 \
+    --hash=sha256:cb18428af7399e0a6f7e3b45f110d57a1a47cf07fd4b3ce50e2366d99a38959a \
+    --hash=sha256:a5a7e0326566759f9a7bc44f4b9a179cc40a297e09e759b0bc7c848c06347527 \
+    --hash=sha256:96e268b0cbda016ac519513294fcd17032264085b600abaac58b93049477e132
 
 # numpy 2.2.6: 1 Raeder
 #   numpy-2.2.6-cp313-cp313-win_amd64.whl

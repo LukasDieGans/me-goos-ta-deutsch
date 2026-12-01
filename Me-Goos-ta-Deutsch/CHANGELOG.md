@@ -6,6 +6,8 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 
 ## [Unreleased]
 
+## [3.0] – 2026-12-01
+
 ### Changed
 - A new, friendlier goose: the program icon and the goose on the card back are redrawn as one clean cartoon figure
   (round head, big eyes with expressive eyebrows, S-shaped neck, webbed feet, crisp navy outline). The icon still wears
@@ -24,8 +26,7 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   German” with your card language as help, or “Learn {card language}” with German as help) and a level A1–C1. Learning
   works with the same FSRS planner in its own decks (“Grammar”, “My grammar cards”, one per pack) with a separate daily
   limit “New grammar cards per day” (10). “All active cards” stays vocabulary only. Grammar cards travel with the full
-  backup and the app backup; uninstalling the tool removes only downloaded packs – your own grammar cards stay. (The
-  screens follow in the next steps.)
+  backup and the app backup; uninstalling the tool removes only downloaded packs – your own grammar cards stay.
 - Grammar packs: ready-made grammar cards per language and level as signed packs (`mgd-grammatik-<language>-<level>.zip`)
   on the website. In the program they arrive with one click (“Download B2 cards”, “Look for new grammar cards”, “Update”) –
   only when you click, only from the project’s own website (GitHub Pages), checked by signature and checksum; packs are data,
@@ -192,7 +193,8 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 ### Changed
 - Updating keeps your own cards: the example cards ship as `beispiel-karten.csv` and `beispiel-bilder/`.
 
-[Unreleased]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.6...HEAD
+[Unreleased]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v3.0...HEAD
+[3.0]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.6...v3.0
 [2.6]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.5.1...v2.6
 [2.5.1]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.5...v2.5.1
 [2.5]: https://github.com/lukasdiegans/me-goos-ta-deutsch/releases/tag/v2.5

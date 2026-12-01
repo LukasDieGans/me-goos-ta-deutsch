@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Grammatikkarten zeichnen                       Version 2.6 (18.11.2026)
+ME GOOS-TA DEUTSCH – Grammatikkarten zeichnen                       Version 3.0 (01.12.2026)
 =============================================================================================
 Der Kartenstandard der Grammatikkarte (SPEC „Grammatikkarten“) als Zeichenmodul: eine Quelle für Druck, Exporte,
 Webseiten-Vorschau (PNG) und die HTML-Karte der Oberfläche (`masse()`). Gezeichnet wird nur mit ReportLab-Befehlen –

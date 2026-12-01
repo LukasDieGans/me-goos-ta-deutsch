@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Selbsttest der Erweiterungen                   Version 2.6 (18.11.2026)
+ME GOOS-TA DEUTSCH – Selbsttest der Erweiterungen                   Version 3.0 (01.12.2026)
 Prüft Import/Export, Ideen, Programmstart-Wahl, die Schutzregeln des Deinstallierens und die Hilfe – wie der Selbsttest in
 einer Kopie des Projekts mit den Beispielkarten und einem eigenen Datenordner (nichts Eigenes wird berührt, nichts
 wird wirklich deinstalliert, kein Browser wird geöffnet). Ergänzt test_gans_lernkarten.py (der bleibt unverändert).
@@ -3345,7 +3345,7 @@ def test_web_app(p, tmp):
     liste = json.loads(re.search(r"^const DATEIEN = (\[.*?\]);", sw, re.M).group(1))
     gelistet = {x[0]: x for x in liste}
     da = sorted(q.relative_to(out).as_posix() for q in out.rglob("*") if q.is_file())
-    offline = [n for n in da if n not in ("sw.js", ".nojekyll") and not n.endswith(".npz") and not n.startswith("download/")]
+    offline = [n for n in da if n not in ("sw.js", ".nojekyll") and not n.endswith(".npz") and not n.startswith(("download/", "grammatik/"))]   # Grammatik-Bau (G12): nie offline
     stimmt = all(gelistet.get(n) == [n, (out / n).stat().st_size, hashlib.sha256((out / n).read_bytes()).hexdigest()[:16]] for n in offline)
     pruefe("Service Worker kennt jede Datei der App (Größe + SHA-256), große Modelle nur auf Wunsch (nicht offline)",
            stimmt and sorted(gelistet) == offline and "modelle/modelle.json" in gelistet
@@ -3965,7 +3965,7 @@ def test_download_seite(tmp):
         return
     anfaenge = sorted((html.index(f'<div class="sprache" id="{l}" lang="{l}"'), l) for l in ("de", "en", "es"))
     teil = {l: html[s:(anfaenge[i + 1][0] if i + 1 < len(anfaenge) else html.index("</body>"))] for i, (s, l) in enumerate(anfaenge)}
-    zahlen = {l: [len(re.findall(m, x)) for m in ("<h2", "<h3", "<h4", "<li", "<details", '<svg class="skizze pc"', "<article",
+    zahlen = {l: [len(re.findall(m, x)) for m in ("<h2", "<h3", "<h4", "<li", "<details", '<svg class="skizze pc"', '<article(?! class="gr-kachel)',
                                                   'class="gross"', "data-os-teil=", "data-nur-js hidden", "data-nur-handy hidden")]
               for l, x in teil.items()}
     pruefe("Drei Sprachen mit gleichen Abschnitten: je System drei Schritte mit Skizze + Hilfe, 6× „Was drin ist“, 5 Fragen",
