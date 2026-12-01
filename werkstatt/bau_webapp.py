@@ -1547,7 +1547,7 @@ def grammatik_abschnitt(t, l, gr_index):
         for p in sorted((p for p in pakete if p["ziel"] == z), key=lambda p: GR_STUFEN.index(p["niveau"])):
             hilfen = ", ".join(_sprachname(h, l) for h in p["hilfen"])
             geprueft = all(v == "muttersprachlich" for v in p["pruefung"].values())
-            bild = (f'<img src="../grammatik/{e(p["vorschau"])}" alt="" loading="lazy" width="240" height="152">'
+            bild = (f'<img src="../grammatik/{e(p["vorschau"])}" alt="" width="240" height="152">'
                     if p.get("vorschau") else "")
             kacheln.append(f'<article class="gr-kachel st-{p["niveau"]}"><span class="gr-stufe">{p["niveau"].upper()}</span>{bild}'
                            f'<p class="gr-zahl">{e(t["gr_karten"].format(n=p["karten"]))} · {e(t["gr_hilfe"].format(hilfen=hilfen))}</p>'
