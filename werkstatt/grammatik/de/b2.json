@@ -1,0 +1,1323 @@
+{
+ "ziel": "de",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "es": "maschinell",
+  "en": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-de-b2-001",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Der Antrag muss bis Freitag ausgefüllt [werden].",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "(tiene que) llenarse",
+    "en": "(must) be"
+   },
+   "uebersetzung": {
+    "es": "La solicitud tiene que llenarse antes del viernes.",
+    "en": "The application must be filled out by Friday."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-002",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Das Museum [ist] montags geschlossen.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "estar (cerrado)",
+    "en": "to be (closed)"
+   },
+   "uebersetzung": {
+    "es": "El museo está cerrado los lunes.",
+    "en": "The museum is closed on Mondays."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-003",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Dieses Problem kann leicht gelöst [werden].",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "(puede) resolverse",
+    "en": "(can) be"
+   },
+   "uebersetzung": {
+    "es": "Este problema se puede resolver fácilmente.",
+    "en": "This problem can easily be solved."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-004",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Alle Tickets für die Show der Gans sind schon [verkauft].",
+   "hinweis": "verkaufen",
+   "glosse": {
+    "es": "vender",
+    "en": "to sell"
+   },
+   "uebersetzung": {
+    "es": "Todos los boletos para el show de la gansa ya están vendidos.",
+    "en": "All the tickets for the goose's show are already sold."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-005",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Im Teich darf nicht [gebadet] werden – außer von Gänsen.",
+   "hinweis": "baden",
+   "glosse": {
+    "es": "bañarse, nadar",
+    "en": "to swim, to bathe"
+   },
+   "uebersetzung": {
+    "es": "En el estanque no se permite nadar, salvo a los gansos.",
+    "en": "No swimming in the pond – except for geese."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-006",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Das Fenster lässt [sich] nicht öffnen.",
+   "hinweis": "sich lassen",
+   "glosse": {
+    "es": "no se puede (abrir)",
+    "en": "can't be (opened)"
+   },
+   "uebersetzung": {
+    "es": "La ventana no se puede abrir.",
+    "en": "The window won't open."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-007",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Diese Aufgabe ist leicht [lösbar].",
+   "hinweis": "lösen + -bar",
+   "glosse": {
+    "es": "fácil de resolver",
+    "en": "easy to solve"
+   },
+   "uebersetzung": {
+    "es": "Esta tarea es fácil de resolver.",
+    "en": "This task is easy to solve."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-008",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Die Rechnung ist bis Montag zu [bezahlen].",
+   "hinweis": "bezahlen",
+   "glosse": {
+    "es": "pagar",
+    "en": "to pay"
+   },
+   "uebersetzung": {
+    "es": "La cuenta se tiene que pagar antes del lunes.",
+    "en": "The bill must be paid by Monday."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-009",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Das Gedicht der Gans ist kaum [übersetzbar].",
+   "hinweis": "übersetzen + -bar",
+   "glosse": {
+    "es": "(casi in)traducible",
+    "en": "(barely) translatable"
+   },
+   "uebersetzung": {
+    "es": "El poema de la gansa es casi intraducible.",
+    "en": "The goose's poem is barely translatable."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-010",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Hier [lässt] es sich gut leben.",
+   "hinweis": "lassen",
+   "glosse": {
+    "es": "(aquí) se vive (bien)",
+    "en": "(life) is (good)"
+   },
+   "uebersetzung": {
+    "es": "Aquí se vive bien.",
+    "en": "Life is good here."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-011",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Sie sagt, sie [sei] krank.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(dice que) está",
+    "en": "(says she) is"
+   },
+   "uebersetzung": {
+    "es": "Dice que está enferma.",
+    "en": "She says she's sick."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-012",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Der Trainer erklärte, er [habe] nichts gewusst.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "(que no) sabía",
+    "en": "(that he) had"
+   },
+   "uebersetzung": {
+    "es": "El entrenador declaró que no sabía nada.",
+    "en": "The coach stated that he hadn't known anything."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-013",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Die Gans behauptet, sie [könne] fliegen wie ein Adler.",
+   "hinweis": "können",
+   "glosse": {
+    "es": "(que) puede",
+    "en": "(that she) can"
+   },
+   "uebersetzung": {
+    "es": "La gansa asegura que puede volar como un águila.",
+    "en": "The goose claims she can fly like an eagle."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-014",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Laut Zeugen [habe] der Fahrer nicht gebremst.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "(el conductor no) frenó",
+    "en": "(the driver) didn't"
+   },
+   "uebersetzung": {
+    "es": "Según los testigos, el conductor no frenó.",
+    "en": "According to witnesses, the driver didn't brake."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-015",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Er fragte, ob wir morgen Zeit [hätten].",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "(si) teníamos",
+    "en": "(whether we) had"
+   },
+   "uebersetzung": {
+    "es": "Preguntó si teníamos tiempo mañana.",
+    "en": "He asked whether we had time tomorrow."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-016",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Das [weinende] Kind sucht seine Mutter.",
+   "hinweis": "weinen",
+   "glosse": {
+    "es": "llorar",
+    "en": "to cry"
+   },
+   "uebersetzung": {
+    "es": "El niño que llora busca a su mamá.",
+    "en": "The crying child is looking for their mom."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-017",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Die Gans isst gern [gekochte] Kartoffeln.",
+   "hinweis": "kochen",
+   "glosse": {
+    "es": "cocer",
+    "en": "to boil"
+   },
+   "uebersetzung": {
+    "es": "A la gansa le gustan las papas cocidas.",
+    "en": "The goose likes boiled potatoes."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-018",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Die [schlafende] Gans schnarcht leise.",
+   "hinweis": "schlafen",
+   "glosse": {
+    "es": "dormir",
+    "en": "to sleep"
+   },
+   "uebersetzung": {
+    "es": "La gansa dormida ronca bajito.",
+    "en": "The sleeping goose snores softly."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-019",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Das [gestohlene] Fahrrad wurde gefunden.",
+   "hinweis": "stehlen",
+   "glosse": {
+    "es": "robar",
+    "en": "to steal"
+   },
+   "uebersetzung": {
+    "es": "Encontraron la bici robada.",
+    "en": "The stolen bike was found."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-020",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Bei [steigenden] Preisen sparen viele Leute.",
+   "hinweis": "steigen",
+   "glosse": {
+    "es": "subir",
+    "en": "to rise"
+   },
+   "uebersetzung": {
+    "es": "Con los precios en aumento, mucha gente ahorra.",
+    "en": "With rising prices, many people save money."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-021",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Nach der [Ankunft] gingen wir essen.",
+   "hinweis": "ankommen",
+   "glosse": {
+    "es": "la llegada",
+    "en": "arrival"
+   },
+   "uebersetzung": {
+    "es": "Después de llegar fuimos a comer.",
+    "en": "After our arrival we went out to eat."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-022",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Die [Entscheidung] fiel der Gans schwer.",
+   "hinweis": "entscheiden",
+   "glosse": {
+    "es": "la decisión",
+    "en": "decision"
+   },
+   "uebersetzung": {
+    "es": "La decisión le costó mucho trabajo a la gansa.",
+    "en": "The decision was hard for the goose."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-023",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Beim [Kochen] hört die Gans Musik.",
+   "hinweis": "kochen",
+   "glosse": {
+    "es": "al cocinar",
+    "en": "while cooking"
+   },
+   "uebersetzung": {
+    "es": "Mientras cocina, la gansa escucha música.",
+    "en": "The goose listens to music while cooking."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-024",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Vor der [Abfahrt] prüfen wir die Reifen.",
+   "hinweis": "abfahren",
+   "glosse": {
+    "es": "la salida",
+    "en": "departure"
+   },
+   "uebersetzung": {
+    "es": "Antes de salir revisamos las llantas.",
+    "en": "Before departure we check the tires."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-025",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Die [Lösung] des Problems war einfach.",
+   "hinweis": "lösen",
+   "glosse": {
+    "es": "la solución",
+    "en": "solution"
+   },
+   "uebersetzung": {
+    "es": "La solución del problema era sencilla.",
+    "en": "The solution to the problem was simple."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-026",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-zweiteilige-konnektoren",
+   "satz": "Die Gans trinkt weder Kaffee [noch] Tee.",
+   "hinweis": "weder …",
+   "glosse": {
+    "es": "ni",
+    "en": "nor"
+   },
+   "uebersetzung": {
+    "es": "La gansa no toma ni café ni té.",
+    "en": "The goose drinks neither coffee nor tea."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-027",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-zweiteilige-konnektoren",
+   "satz": "Die Gans spricht sowohl Deutsch [als] auch Spanisch.",
+   "hinweis": "sowohl …",
+   "glosse": {
+    "es": "(tanto …) como",
+    "en": "(both …) and"
+   },
+   "uebersetzung": {
+    "es": "La gansa habla tanto alemán como español.",
+    "en": "The goose speaks both German and Spanish."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-028",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-zweiteilige-konnektoren",
+   "satz": "[Entweder] wir gehen jetzt, oder wir bleiben hier.",
+   "hinweis": "… oder",
+   "glosse": {
+    "es": "o",
+    "en": "either"
+   },
+   "uebersetzung": {
+    "es": "O nos vamos ahora, o nos quedamos aquí.",
+    "en": "Either we leave now or we stay here."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-029",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-zweiteilige-konnektoren",
+   "satz": "Das Hotel war zwar teuer, [aber] sehr schön.",
+   "hinweis": "zwar …",
+   "glosse": {
+    "es": "pero",
+    "en": "but"
+   },
+   "uebersetzung": {
+    "es": "El hotel sí era caro, pero muy bonito.",
+    "en": "The hotel was expensive, but very nice."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-030",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-zweiteilige-konnektoren",
+   "satz": "Sie ist nicht nur klug, [sondern] auch witzig.",
+   "hinweis": "nicht nur …",
+   "glosse": {
+    "es": "sino",
+    "en": "but (also)"
+   },
+   "uebersetzung": {
+    "es": "No solo es inteligente, sino también divertida.",
+    "en": "She's not only smart but also funny."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-031",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-praep-genitiv",
+   "satz": "[Trotz] des Regens gingen wir wandern.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "es": "a pesar de",
+    "en": "despite"
+   },
+   "uebersetzung": {
+    "es": "A pesar de la lluvia, fuimos de excursión.",
+    "en": "Despite the rain, we went hiking."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-032",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-praep-genitiv",
+   "satz": "[Während] des Konzerts schlief die Gans ein.",
+   "hinweis": "Zeit",
+   "glosse": {
+    "es": "durante",
+    "en": "during"
+   },
+   "uebersetzung": {
+    "es": "Durante el concierto, la gansa se quedó dormida.",
+    "en": "The goose fell asleep during the concert."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-033",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-praep-genitiv",
+   "satz": "Bitte antworten Sie innerhalb [einer] Woche.",
+   "hinweis": "eine Woche",
+   "glosse": {
+    "es": "(en el plazo de) una semana",
+    "en": "(within) a week"
+   },
+   "uebersetzung": {
+    "es": "Por favor, responda en el plazo de una semana.",
+    "en": "Please reply within a week."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-034",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-praep-genitiv",
+   "satz": "Das Spiel fiel [aufgrund] des Sturms aus.",
+   "hinweis": "Grund",
+   "glosse": {
+    "es": "debido a",
+    "en": "due to"
+   },
+   "uebersetzung": {
+    "es": "El partido se canceló debido a la tormenta.",
+    "en": "The game was canceled due to the storm."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-035",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-praep-genitiv",
+   "satz": "[Statt] eines Autos kaufte Priya ein Lastenrad.",
+   "hinweis": "Alternative",
+   "glosse": {
+    "es": "en lugar de",
+    "en": "instead of"
+   },
+   "uebersetzung": {
+    "es": "En lugar de un carro, Priya se compró una bici de carga.",
+    "en": "Instead of a car, Priya bought a cargo bike."
+   },
+   "auch": [
+    "Anstatt"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-036",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Das ist die Freundin, mit [der] ich reise.",
+   "hinweis": "die Freundin",
+   "glosse": {
+    "es": "(con) la que",
+    "en": "(with) whom"
+   },
+   "uebersetzung": {
+    "es": "Esta es la amiga con la que viajo.",
+    "en": "This is the friend I'm traveling with."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-037",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Alles, [was] du sagst, stimmt.",
+   "hinweis": "alles",
+   "glosse": {
+    "es": "lo que",
+    "en": "that"
+   },
+   "uebersetzung": {
+    "es": "Todo lo que dices es cierto.",
+    "en": "Everything you say is true."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-038",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Die Stadt, [wo] ich geboren bin, liegt am Meer.",
+   "hinweis": "Ort",
+   "glosse": {
+    "es": "donde",
+    "en": "where"
+   },
+   "uebersetzung": {
+    "es": "La ciudad donde nací está junto al mar.",
+    "en": "The city where I was born is by the sea."
+   },
+   "auch": [
+    "in der"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-039",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Der Teich, an [dem] die Gans wohnt, ist winzig.",
+   "hinweis": "der Teich",
+   "glosse": {
+    "es": "(junto al) que",
+    "en": "(by) which"
+   },
+   "uebersetzung": {
+    "es": "El estanque junto al que vive la gansa es diminuto.",
+    "en": "The pond the goose lives by is tiny."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-040",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Er hat gewonnen, [was] niemand erwartet hatte.",
+   "hinweis": "ganzer Satz",
+   "glosse": {
+    "es": "lo cual",
+    "en": "which"
+   },
+   "uebersetzung": {
+    "es": "Ganó, lo cual nadie esperaba.",
+    "en": "He won, which nobody had expected."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-041",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Das Licht brennt, die Gans [muss] zu Hause sein.",
+   "hinweis": "sicher",
+   "glosse": {
+    "es": "debe de (estar)",
+    "en": "must (be)"
+   },
+   "uebersetzung": {
+    "es": "La luz está prendida; la gansa debe de estar en casa.",
+    "en": "The light's on; the goose must be home."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-042",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Die Gans [soll] früher Opernsängerin gewesen sein.",
+   "hinweis": "man sagt",
+   "glosse": {
+    "es": "dicen que (fue)",
+    "en": "is said (to have been)"
+   },
+   "uebersetzung": {
+    "es": "Dicen que la gansa fue cantante de ópera.",
+    "en": "The goose is said to have been an opera singer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-043",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Er [will] den Fehler nicht bemerkt haben.",
+   "hinweis": "er behauptet",
+   "glosse": {
+    "es": "asegura (no haber notado)",
+    "en": "claims"
+   },
+   "uebersetzung": {
+    "es": "Asegura que no notó el error.",
+    "en": "He claims not to have noticed the mistake."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-044",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Das [dürfte] etwa zwei Stunden dauern.",
+   "hinweis": "wahrscheinlich",
+   "glosse": {
+    "es": "probablemente",
+    "en": "should, probably"
+   },
+   "uebersetzung": {
+    "es": "Eso probablemente dure unas dos horas.",
+    "en": "That should take about two hours."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-045",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Das [kann] nicht stimmen!",
+   "hinweis": "unmöglich",
+   "glosse": {
+    "es": "no puede (ser)",
+    "en": "can't (be)"
+   },
+   "uebersetzung": {
+    "es": "¡Eso no puede ser cierto!",
+    "en": "That can't be right!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-046",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-futur-2",
+   "satz": "Bis Juni [werde] ich die Prüfung bestanden haben.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "habré",
+    "en": "will (have)"
+   },
+   "uebersetzung": {
+    "es": "Para junio habré aprobado el examen.",
+    "en": "By June I will have passed the exam."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-047",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-futur-2",
+   "satz": "Sie wird den Zug verpasst [haben].",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "habrá (perdido)",
+    "en": "will have"
+   },
+   "uebersetzung": {
+    "es": "Habrá perdido el tren.",
+    "en": "She must have missed the train."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-048",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-futur-2",
+   "satz": "Bis morgen wird die Gans alles aufgegessen [haben].",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "(se) habrá (comido)",
+    "en": "will have"
+   },
+   "uebersetzung": {
+    "es": "Para mañana, la gansa se habrá comido todo.",
+    "en": "By tomorrow the goose will have eaten everything."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-049",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-futur-2",
+   "satz": "Die Gans wird wohl eingeschlafen [sein].",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(se) habrá (dormido)",
+    "en": "will have"
+   },
+   "uebersetzung": {
+    "es": "La gansa se habrá quedado dormida.",
+    "en": "The goose must have fallen asleep."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-050",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-futur-2",
+   "satz": "In zehn Jahren werden wir das Haus [abbezahlt] haben.",
+   "hinweis": "abbezahlen",
+   "glosse": {
+    "es": "terminar de pagar",
+    "en": "to pay off"
+   },
+   "uebersetzung": {
+    "es": "En diez años habremos terminado de pagar la casa.",
+    "en": "In ten years we'll have paid off the house."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-051",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Wenn ich das gewusst [hätte], wäre ich gekommen.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "hubiera",
+    "en": "had"
+   },
+   "uebersetzung": {
+    "es": "Si lo hubiera sabido, habría venido.",
+    "en": "If I had known, I would have come."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-052",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Fast [wäre] die Gans ins Wasser gefallen.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(por poco) se cae",
+    "en": "(almost) would have"
+   },
+   "uebersetzung": {
+    "es": "Por poco la gansa se cae al agua.",
+    "en": "The goose almost fell into the water."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-053",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Du hättest früher [anrufen] sollen.",
+   "hinweis": "anrufen",
+   "glosse": {
+    "es": "llamar",
+    "en": "to call"
+   },
+   "uebersetzung": {
+    "es": "Debiste haber llamado antes.",
+    "en": "You should have called earlier."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-054",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Ohne deine Hilfe [hätten] wir es nie geschafft.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "habríamos",
+    "en": "would have"
+   },
+   "uebersetzung": {
+    "es": "Sin tu ayuda nunca lo habríamos logrado.",
+    "en": "Without your help we would never have made it."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-055",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Ich wünschte, ich [wäre] mitgefahren!",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "hubiera",
+    "en": "had"
+   },
+   "uebersetzung": {
+    "es": "¡Ojalá hubiera ido!",
+    "en": "I wish I had gone along!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-056",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nomen-verb",
+   "satz": "Darf ich eine Frage [stellen]?",
+   "hinweis": "eine Frage …",
+   "glosse": {
+    "es": "hacer (una pregunta)",
+    "en": "to ask (a question)"
+   },
+   "uebersetzung": {
+    "es": "¿Puedo hacer una pregunta?",
+    "en": "May I ask a question?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-057",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nomen-verb",
+   "satz": "Wir müssen bald eine Entscheidung [treffen].",
+   "hinweis": "eine Entscheidung …",
+   "glosse": {
+    "es": "tomar (una decisión)",
+    "en": "to make (a decision)"
+   },
+   "uebersetzung": {
+    "es": "Tenemos que tomar una decisión pronto.",
+    "en": "We need to make a decision soon."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-058",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nomen-verb",
+   "satz": "Bitte nehmen Sie [Rücksicht] auf die Gänse.",
+   "hinweis": "… nehmen",
+   "glosse": {
+    "es": "consideración",
+    "en": "consideration"
+   },
+   "uebersetzung": {
+    "es": "Por favor, tenga consideración con los gansos.",
+    "en": "Please be considerate of the geese."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-059",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nomen-verb",
+   "satz": "Das kommt nicht in [Frage]!",
+   "hinweis": "in … kommen",
+   "glosse": {
+    "es": "ni hablar",
+    "en": "out of the question"
+   },
+   "uebersetzung": {
+    "es": "¡Eso ni hablar!",
+    "en": "That's out of the question!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-060",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nomen-verb",
+   "satz": "Der Plan wurde endlich in die Tat [umgesetzt].",
+   "hinweis": "umsetzen",
+   "glosse": {
+    "es": "llevar a cabo",
+    "en": "to put into action"
+   },
+   "uebersetzung": {
+    "es": "Por fin se llevó a cabo el plan.",
+    "en": "The plan was finally put into action."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

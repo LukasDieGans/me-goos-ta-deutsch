@@ -1,0 +1,1340 @@
+{
+ "ziel": "de",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "es": "maschinell",
+  "en": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-de-c1-001",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Der seit Jahren [leerstehende] Laden wird ein Café.",
+   "hinweis": "leer stehen",
+   "glosse": {
+    "es": "estar vacío",
+    "en": "to stand empty"
+   },
+   "uebersetzung": {
+    "es": "La tienda, vacía desde hace años, será un café.",
+    "en": "The shop that has stood empty for years is becoming a café."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-002",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Die von der Gans [gebackenen] Kekse waren sofort weg.",
+   "hinweis": "backen",
+   "glosse": {
+    "es": "hornear",
+    "en": "to bake"
+   },
+   "uebersetzung": {
+    "es": "Las galletas que horneó la gansa se acabaron en un instante.",
+    "en": "The cookies baked by the goose were gone in no time."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-003",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Das im Jahr 1900 [erbaute] Haus steht unter Denkmalschutz.",
+   "hinweis": "erbauen",
+   "glosse": {
+    "es": "construir",
+    "en": "to build"
+   },
+   "uebersetzung": {
+    "es": "La casa, construida en 1900, es patrimonio protegido.",
+    "en": "The house, built in 1900, is a protected landmark."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-004",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Die ständig [steigenden] Mieten belasten viele Familien.",
+   "hinweis": "steigen",
+   "glosse": {
+    "es": "subir",
+    "en": "to rise"
+   },
+   "uebersetzung": {
+    "es": "Las rentas, que no dejan de subir, agobian a muchas familias.",
+    "en": "Constantly rising rents are a burden on many families."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-005",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Der nur schwer zu [erreichende] Gipfel lockt viele Bergsteiger.",
+   "hinweis": "erreichen",
+   "glosse": {
+    "es": "alcanzar",
+    "en": "to reach"
+   },
+   "uebersetzung": {
+    "es": "La cima, difícil de alcanzar, atrae a muchos alpinistas.",
+    "en": "The hard-to-reach summit attracts many climbers."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-006",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Nach [Abschluss] des Studiums zog sie nach Lima.",
+   "hinweis": "abschließen",
+   "glosse": {
+    "es": "terminar",
+    "en": "to finish"
+   },
+   "uebersetzung": {
+    "es": "Después de terminar la carrera se mudó a Lima.",
+    "en": "After finishing her degree she moved to Lima."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-007",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Nachdem das Projekt [abgeschlossen] war, feierten alle.",
+   "hinweis": "abschließen",
+   "glosse": {
+    "es": "terminar",
+    "en": "to complete"
+   },
+   "uebersetzung": {
+    "es": "Una vez terminado el proyecto, todos celebraron.",
+    "en": "Once the project was completed, everyone celebrated."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-008",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Bei [Nichteinhaltung] der Regeln droht eine Strafe.",
+   "hinweis": "Regeln nicht einhalten",
+   "glosse": {
+    "es": "incumplimiento",
+    "en": "non-compliance"
+   },
+   "uebersetzung": {
+    "es": "Si no se respetan las reglas, hay una multa.",
+    "en": "Failure to comply with the rules may result in a fine."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-009",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Zur [Vermeidung] von Staus fahren wir früh los.",
+   "hinweis": "vermeiden",
+   "glosse": {
+    "es": "(para) evitar",
+    "en": "to avoid"
+   },
+   "uebersetzung": {
+    "es": "Para evitar el tráfico, salimos temprano.",
+    "en": "To avoid traffic jams we leave early."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-010",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Wegen der [Verspätung] der Gans begann das Fest später.",
+   "hinweis": "sich verspäten",
+   "glosse": {
+    "es": "el retraso",
+    "en": "delay"
+   },
+   "uebersetzung": {
+    "es": "Por el retraso de la gansa, la fiesta empezó más tarde.",
+    "en": "Because the goose was late, the party started later."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-011",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konjunktiv-1-bericht",
+   "satz": "Die Sprecherin sagte, man [prüfe] den Vorfall.",
+   "hinweis": "prüfen",
+   "glosse": {
+    "es": "revisar",
+    "en": "to examine"
+   },
+   "uebersetzung": {
+    "es": "La vocera dijo que se está revisando el incidente.",
+    "en": "The spokeswoman said the incident was being examined."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-012",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konjunktiv-1-bericht",
+   "satz": "Der Forscher betonte, die Ergebnisse [seien] vorläufig.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "ser",
+    "en": "to be"
+   },
+   "uebersetzung": {
+    "es": "El investigador subrayó que los resultados son preliminares.",
+    "en": "The researcher stressed that the results were preliminary."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-013",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konjunktiv-1-bericht",
+   "satz": "Die Gans ließ mitteilen, sie [gebe] keine Interviews.",
+   "hinweis": "geben",
+   "glosse": {
+    "es": "dar",
+    "en": "to give"
+   },
+   "uebersetzung": {
+    "es": "La gansa mandó decir que no da entrevistas.",
+    "en": "The goose let it be known that she doesn't give interviews."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-014",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konjunktiv-1-bericht",
+   "satz": "Laut Polizei [sei] niemand verletzt worden.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(nadie) resultó (herido)",
+    "en": "(no one) was"
+   },
+   "uebersetzung": {
+    "es": "Según la policía, nadie resultó herido.",
+    "en": "According to the police, no one was injured."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-015",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konjunktiv-1-bericht",
+   "satz": "Die Firma erklärte, sie [werde] die Preise nicht erhöhen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "(no) va a",
+    "en": "would (not)"
+   },
+   "uebersetzung": {
+    "es": "La empresa declaró que no va a subir los precios.",
+    "en": "The company stated that it would not raise prices."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-016",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Komm [doch] mit!",
+   "hinweis": "freundlich überreden",
+   "glosse": {
+    "es": "¡ándale!",
+    "en": "why don't you"
+   },
+   "uebersetzung": {
+    "es": "¡Vente con nosotros, ándale!",
+    "en": "Why don't you come along!"
+   },
+   "auch": [
+    "mal"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-017",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Was ist [denn] hier los?",
+   "hinweis": "Frage · überrascht",
+   "glosse": {
+    "es": "¿(pues) qué…?",
+    "en": "what on earth"
+   },
+   "uebersetzung": {
+    "es": "¿Pues qué está pasando aquí?",
+    "en": "What on earth is going on here?"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-018",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Das weißt du [ja] schon.",
+   "hinweis": "bekannt",
+   "glosse": {
+    "es": "ya (lo sabes)",
+    "en": "of course"
+   },
+   "uebersetzung": {
+    "es": "Eso ya lo sabes.",
+    "en": "You already know that, of course."
+   },
+   "auch": [
+    "doch"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-019",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Kannst du mir [mal] helfen?",
+   "hinweis": "Bitte · locker",
+   "glosse": {
+    "es": "(tantito)",
+    "en": "for a sec"
+   },
+   "uebersetzung": {
+    "es": "¿Me echas la mano tantito?",
+    "en": "Could you give me a hand for a sec?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-020",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Die Gans ist [eben] so – man muss sie lieben.",
+   "hinweis": "nicht zu ändern",
+   "glosse": {
+    "es": "(así es) y ya",
+    "en": "just (that way)"
+   },
+   "uebersetzung": {
+    "es": "La gansa es así, y hay que quererla.",
+    "en": "That's just how the goose is – you have to love her."
+   },
+   "auch": [
+    "halt"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-021",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konzessivsaetze",
+   "satz": "[Auch] wenn er teuer ist, kauft die Gans den Hut.",
+   "hinweis": "… wenn",
+   "glosse": {
+    "es": "aunque, incluso si",
+    "en": "even if"
+   },
+   "uebersetzung": {
+    "es": "Aunque sea caro, la gansa se va a comprar el sombrero.",
+    "en": "Even if it's expensive, the goose is buying the hat."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-022",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konzessivsaetze",
+   "satz": "So sehr sie sich [auch] bemühte, es klappte nicht.",
+   "hinweis": "so …",
+   "glosse": {
+    "es": "por más que",
+    "en": "however much"
+   },
+   "uebersetzung": {
+    "es": "Por más que se esforzó, no funcionó.",
+    "en": "However hard she tried, it didn't work."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-023",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konzessivsaetze",
+   "satz": "[Obgleich] die Gans müde war, flog sie weiter.",
+   "hinweis": "gehoben für obwohl",
+   "glosse": {
+    "es": "aunque",
+    "en": "although"
+   },
+   "uebersetzung": {
+    "es": "Aunque estaba cansada, la gansa siguió volando.",
+    "en": "Although the goose was tired, she kept flying."
+   },
+   "auch": [
+    "Obwohl"
+   ],
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-024",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konzessivsaetze",
+   "satz": "Wie schwer die Aufgabe auch [sein] mag, wir schaffen das.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "ser",
+    "en": "to be"
+   },
+   "uebersetzung": {
+    "es": "Por difícil que sea la tarea, lo vamos a lograr.",
+    "en": "However hard the task may be, we'll manage it."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-025",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konzessivsaetze",
+   "satz": "Ungeachtet [der] Kritik hielt er an seinem Plan fest.",
+   "hinweis": "die Kritik",
+   "glosse": {
+    "es": "(a pesar de) las críticas",
+    "en": "(regardless of) the criticism"
+   },
+   "uebersetzung": {
+    "es": "A pesar de las críticas, mantuvo su plan.",
+    "en": "Regardless of the criticism, he stuck to his plan."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-026",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konditional",
+   "satz": "[Hast] du morgen Zeit, komm doch vorbei.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "tener",
+    "en": "to have"
+   },
+   "uebersetzung": {
+    "es": "Si mañana tienes tiempo, date una vuelta.",
+    "en": "If you have time tomorrow, come on over."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-027",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konditional",
+   "satz": "[Sollte] es regnen, bleiben wir drinnen.",
+   "hinweis": "sollen",
+   "glosse": {
+    "es": "(si) llegara a",
+    "en": "should (it)"
+   },
+   "uebersetzung": {
+    "es": "Si llegara a llover, nos quedamos adentro.",
+    "en": "Should it rain, we'll stay inside."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-028",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konditional",
+   "satz": "[Falls] du die Gans siehst, grüß sie von mir.",
+   "hinweis": "Bedingung",
+   "glosse": {
+    "es": "si, en caso de que",
+    "en": "if, in case"
+   },
+   "uebersetzung": {
+    "es": "Si ves a la gansa, salúdala de mi parte.",
+    "en": "If you see the goose, say hi from me."
+   },
+   "auch": [
+    "Wenn"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-029",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konditional",
+   "satz": "Hätte ich mehr Zeit, [würde] ich Japanisch lernen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "-ría (condicional)",
+    "en": "would"
+   },
+   "uebersetzung": {
+    "es": "Si tuviera más tiempo, aprendería japonés.",
+    "en": "If I had more time, I'd learn Japanese."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-030",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-konditional",
+   "satz": "Im Falle [eines] Brandes bitte die Treppe benutzen.",
+   "hinweis": "ein Brand",
+   "glosse": {
+    "es": "(en caso) de incendio",
+    "en": "(in case) of fire"
+   },
+   "uebersetzung": {
+    "es": "En caso de incendio, use las escaleras.",
+    "en": "In case of fire, please use the stairs."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-031",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-funktionsverbgefuege",
+   "satz": "Das neue Gesetz tritt im Mai in [Kraft].",
+   "hinweis": "in … treten",
+   "glosse": {
+    "es": "(entrar en) vigor",
+    "en": "(take) effect"
+   },
+   "uebersetzung": {
+    "es": "La nueva ley entra en vigor en mayo.",
+    "en": "The new law takes effect in May."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-032",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-funktionsverbgefuege",
+   "satz": "Die Stadt stellt den Raum kostenlos zur [Verfügung].",
+   "hinweis": "zur … stellen",
+   "glosse": {
+    "es": "(poner a) disposición",
+    "en": "(make) available"
+   },
+   "uebersetzung": {
+    "es": "La ciudad pone el salón a disposición sin costo.",
+    "en": "The city makes the room available free of charge."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-033",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-funktionsverbgefuege",
+   "satz": "Der Vorschlag der Gans fand großen [Anklang].",
+   "hinweis": "… finden",
+   "glosse": {
+    "es": "buena acogida",
+    "en": "approval"
+   },
+   "uebersetzung": {
+    "es": "La propuesta de la gansa tuvo muy buena acogida.",
+    "en": "The goose's proposal was very well received."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-034",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-funktionsverbgefuege",
+   "satz": "Wir müssen das Thema zur [Sprache] bringen.",
+   "hinweis": "zur … bringen",
+   "glosse": {
+    "es": "sacar (el tema)",
+    "en": "bring up"
+   },
+   "uebersetzung": {
+    "es": "Tenemos que sacar el tema.",
+    "en": "We have to bring up the subject."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-035",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-funktionsverbgefuege",
+   "satz": "Das Projekt steht kurz vor dem [Abschluss].",
+   "hinweis": "vor dem … stehen",
+   "glosse": {
+    "es": "(a punto de) concluir",
+    "en": "(close to) completion"
+   },
+   "uebersetzung": {
+    "es": "El proyecto está a punto de concluir.",
+    "en": "The project is close to completion."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-036",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-es-konstruktionen",
+   "satz": "[Es] freut mich, dass du da bist.",
+   "hinweis": "Platzhalter",
+   "glosse": {
+    "es": "(me alegra)",
+    "en": "it"
+   },
+   "uebersetzung": {
+    "es": "Me alegra que estés aquí.",
+    "en": "I'm glad you're here."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-037",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-es-konstruktionen",
+   "satz": "Gestern hat [es] die ganze Nacht geschneit.",
+   "hinweis": "Wetter",
+   "glosse": {
+    "es": "(sujeto vacío)",
+    "en": "it"
+   },
+   "uebersetzung": {
+    "es": "Ayer nevó toda la noche.",
+    "en": "It snowed all night yesterday."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-038",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-es-konstruktionen",
+   "satz": "[Es] waren einmal drei kleine Gänse.",
+   "hinweis": "Märchen · Position 1",
+   "glosse": {
+    "es": "había una vez",
+    "en": "once upon a time there were"
+   },
+   "uebersetzung": {
+    "es": "Había una vez tres gansitas.",
+    "en": "Once upon a time there were three little geese."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-039",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-es-konstruktionen",
+   "satz": "Gestern wurde bis spät in die Nacht [getanzt].",
+   "hinweis": "tanzen (ohne es!)",
+   "glosse": {
+    "es": "bailar",
+    "en": "to dance"
+   },
+   "uebersetzung": {
+    "es": "Ayer se bailó hasta muy noche.",
+    "en": "Yesterday there was dancing until late at night."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-040",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-es-konstruktionen",
+   "satz": "Bei der Prüfung kommt [es] auf die Details an.",
+   "hinweis": "ankommen auf",
+   "glosse": {
+    "es": "(lo que) importa",
+    "en": "it (depends on)"
+   },
+   "uebersetzung": {
+    "es": "En el examen, lo que importa son los detalles.",
+    "en": "In the exam, it's the details that matter."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-041",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-je-desto",
+   "satz": "Je mehr ich übe, [desto] besser spreche ich.",
+   "hinweis": "je …",
+   "glosse": {
+    "es": "(entre más…) más",
+    "en": "the (more…) the"
+   },
+   "uebersetzung": {
+    "es": "Entre más practico, mejor hablo.",
+    "en": "The more I practice, the better I speak."
+   },
+   "auch": [
+    "umso"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-042",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-je-desto",
+   "satz": "Je später der Abend, [desto] schöner die Gäste.",
+   "hinweis": "je …",
+   "glosse": {
+    "es": "(entre más…) más",
+    "en": "the (later…) the"
+   },
+   "uebersetzung": {
+    "es": "Entre más tarde, más bonitos los invitados.",
+    "en": "The later the evening, the lovelier the guests."
+   },
+   "auch": [
+    "umso"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-043",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-je-desto",
+   "satz": "Je länger die Gans schläft, desto [besser] ist ihre Laune.",
+   "hinweis": "gut",
+   "glosse": {
+    "es": "mejor",
+    "en": "better"
+   },
+   "uebersetzung": {
+    "es": "Entre más duerme la gansa, mejor humor tiene.",
+    "en": "The longer the goose sleeps, the better her mood."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-044",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-je-desto",
+   "satz": "[Je] früher wir losfahren, umso weniger Stau gibt es.",
+   "hinweis": "… umso",
+   "glosse": {
+    "es": "entre más",
+    "en": "the (earlier)"
+   },
+   "uebersetzung": {
+    "es": "Entre más temprano salgamos, menos tráfico habrá.",
+    "en": "The earlier we leave, the less traffic there will be."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-045",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-je-desto",
+   "satz": "Je öfter die Gans das Lied hört, desto mehr [gefällt] es ihr.",
+   "hinweis": "gefallen",
+   "glosse": {
+    "es": "gustar",
+    "en": "to like"
+   },
+   "uebersetzung": {
+    "es": "Entre más escucha la gansa la canción, más le gusta.",
+    "en": "The more the goose hears the song, the more she likes it."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-046",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Die Antwort war ziemlich [unhöflich].",
+   "hinweis": "höflich (Gegenteil)",
+   "glosse": {
+    "es": "descortés",
+    "en": "rude"
+   },
+   "uebersetzung": {
+    "es": "La respuesta fue bastante descortés.",
+    "en": "The answer was rather rude."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-047",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Die [Freundlichkeit] der Gans hat mich beeindruckt.",
+   "hinweis": "freundlich",
+   "glosse": {
+    "es": "la amabilidad",
+    "en": "kindness"
+   },
+   "uebersetzung": {
+    "es": "La amabilidad de la gansa me impresionó.",
+    "en": "The goose's kindness impressed me."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-048",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Da gab es wohl ein [Missverständnis].",
+   "hinweis": "verstehen (falsch)",
+   "glosse": {
+    "es": "un malentendido",
+    "en": "a misunderstanding"
+   },
+   "uebersetzung": {
+    "es": "Parece que hubo un malentendido.",
+    "en": "There seems to have been a misunderstanding."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-049",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Die Gans sammelt [Gänsefedern] in einer Kiste.",
+   "hinweis": "Gans + Feder",
+   "glosse": {
+    "es": "plumas de ganso",
+    "en": "goose feathers"
+   },
+   "uebersetzung": {
+    "es": "La gansa junta plumas de ganso en una caja.",
+    "en": "The goose collects goose feathers in a box."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-050",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Der Plan ist leider [undurchführbar].",
+   "hinweis": "durchführen",
+   "glosse": {
+    "es": "irrealizable",
+    "en": "unworkable"
+   },
+   "uebersetzung": {
+    "es": "Desafortunadamente, el plan es irrealizable.",
+    "en": "Unfortunately, the plan is unworkable."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-051",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-sein-zu-lassen",
+   "satz": "Der Fleck auf dem Schal der Gans [lässt] sich nicht entfernen.",
+   "hinweis": "lassen",
+   "glosse": {
+    "es": "(no) se puede",
+    "en": "can('t) be"
+   },
+   "uebersetzung": {
+    "es": "La mancha en la bufanda de la gansa no se quita.",
+    "en": "The stain on the goose's scarf won't come out."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-052",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-sein-zu-lassen",
+   "satz": "Die Anträge sind bis Ende März [einzureichen].",
+   "hinweis": "einreichen",
+   "glosse": {
+    "es": "presentar",
+    "en": "to submit"
+   },
+   "uebersetzung": {
+    "es": "Las solicitudes deben presentarse antes de fin de marzo.",
+    "en": "Applications must be submitted by the end of March."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-053",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-sein-zu-lassen",
+   "satz": "Mit etwas Geduld ist das [zu] schaffen.",
+   "hinweis": "Infinitiv",
+   "glosse": {
+    "es": "(se puede) lograr",
+    "en": "(can) be done"
+   },
+   "uebersetzung": {
+    "es": "Con un poco de paciencia, se puede lograr.",
+    "en": "With a little patience, it can be done."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-054",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-sein-zu-lassen",
+   "satz": "Der Gans [ist] einfach nicht zu widerstehen.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(es imposible) resistirse",
+    "en": "(simply) can't be resisted"
+   },
+   "uebersetzung": {
+    "es": "Es imposible resistirse a la gansa.",
+    "en": "The goose is simply irresistible."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-055",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-sein-zu-lassen",
+   "satz": "Über Geschmack lässt sich nicht [streiten].",
+   "hinweis": "streiten",
+   "glosse": {
+    "es": "discutir",
+    "en": "to argue"
+   },
+   "uebersetzung": {
+    "es": "Sobre gustos no hay nada escrito.",
+    "en": "There's no accounting for taste."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-056",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-als-ob",
+   "satz": "Die Gans tut so, als ob sie nichts gehört [hätte].",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "(como si) hubiera",
+    "en": "(as if he) had"
+   },
+   "uebersetzung": {
+    "es": "La gansa hace como si no hubiera oído nada.",
+    "en": "The goose acts as if she hadn't heard anything."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-057",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-als-ob",
+   "satz": "Die Gans schaut, als [wäre] sie die Königin.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "(como si) fuera",
+    "en": "(as if she) were"
+   },
+   "uebersetzung": {
+    "es": "La gansa mira como si fuera la reina.",
+    "en": "The goose looks as if she were the queen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-058",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-als-ob",
+   "satz": "Es sieht aus, [als] ob es gleich regnet.",
+   "hinweis": "Vergleich",
+   "glosse": {
+    "es": "como si",
+    "en": "as if"
+   },
+   "uebersetzung": {
+    "es": "Parece que va a llover en cualquier momento.",
+    "en": "It looks as if it's going to rain any minute."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-059",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-als-ob",
+   "satz": "Du redest, als wenn du alles [wüsstest].",
+   "hinweis": "wissen",
+   "glosse": {
+    "es": "supieras",
+    "en": "knew"
+   },
+   "uebersetzung": {
+    "es": "Hablas como si lo supieras todo.",
+    "en": "You talk as if you knew everything."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-060",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-als-ob",
+   "satz": "Die Gans lachte, als hätte sie den Witz [verstanden].",
+   "hinweis": "verstehen",
+   "glosse": {
+    "es": "entender",
+    "en": "to understand"
+   },
+   "uebersetzung": {
+    "es": "La gansa se rio como si hubiera entendido el chiste.",
+    "en": "The goose laughed as if she had understood the joke."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

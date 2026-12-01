@@ -9216,6 +9216,74 @@ def test_grammatik_druck(p, tmp):
            app_info)
 
 
+def test_grammatik_inhalte(tmp):
+    """E69 (G08/G09, Auftrag 29.11.2026): fertige Grammatik-Inhalte in werkstatt/grammatik – bau_grammatik.pruefen ohne Fehler
+    (Format, 12 Themen × 5 Karten je Stufe, Doppelte, Übersetzung + Regel je Hilfssprache, passt() inkl. Zeichen der Schriften),
+    Themenpläne vollständig, IDs über alle Quellen eindeutig, jede Lücke ergibt den Lösungssatz, Prüfstand gültig, etwa jede
+    dritte deutsche Karte eine Gans-Szene, Typografie (¿ ¡), Deutsch A1–C1 mit Hilfe es + en; ohne werkstatt/ übersprungen."""
+    print("\n[E69] Grammatik-Inhalte (werkstatt/grammatik)")
+    werkstatt = HIER.parent.parent / "werkstatt"
+    q = werkstatt / "grammatik"
+    if not (werkstatt / "bau_grammatik.py").is_file() or not q.is_dir():
+        print("  (werkstatt/grammatik nur im Quellbaum – übersprungen)")
+        return
+    sys.path.insert(0, str(werkstatt))
+    import bau_grammatik as bg
+    import grammatik as g
+    meld = []
+    n, gut = bg.pruefen(q, melde=meld.append)
+    stufen = bg.quellen(q)
+    pruefe("E69 bau_grammatik.pruefen: alle Stufen fehlerfrei und vollständig (12 × 5)", n == 0 and len(gut) == len(stufen) > 0,
+           [m for m in meld if m.startswith("✕")][:5])
+    fehl = []
+    for tdatei in sorted((q / "themen").glob("*.json")):
+        th = json.loads(tdatei.read_text(encoding="utf-8"))
+        ids = [t["id"] for t in th["themen"]]
+        hilfen = set()
+        for z, niv, pf in stufen:
+            if z == th["ziel"]:
+                hilfen |= set(json.loads(pf.read_text(encoding="utf-8"))["pruefung"])
+        je = {}
+        for t in th["themen"]:
+            je.setdefault(t["niveau"], []).append(t)
+            if not t["id"].startswith(f"{th['ziel']}-{t['niveau']}-") or any(len(r) > 140 for r in t["regel"].values()):
+                fehl.append(t["id"])
+        for niv, ts in je.items():
+            if len(ts) != bg.THEMEN_JE_STUFE or any(not hilfen <= set(t["regel"]) for t in ts):
+                fehl.append(f"{th['ziel']}/{niv}")
+        if len(set(ids)) != len(ids):
+            fehl.append(tdatei.name + " doppelt")
+    pruefe("E69 Themenpläne: 12 Themen je Stufe, IDs eindeutig, Regel je Hilfssprache ≤ 140 Zeichen", not fehl, fehl[:5])
+    alle, gans, typo, luecke, stand = [], {}, [], [], []
+    for z, niv, pf in stufen:
+        d = json.loads(pf.read_text(encoding="utf-8"))
+        if any(v not in ("maschinell", "muttersprachlich") for v in d["pruefung"].values()) or not isinstance(d.get("version"), int):
+            stand.append(f"{z}/{niv}")
+        for k in d["karten"]:
+            alle.append(k["id"])
+            teile = g.satz_teile(k["satz"])
+            if not teile or "".join(teile) != k["satz"].replace("[", "").replace("]", "") \
+                    or any(a == teile[1] for a in k.get("auch", [])):
+                luecke.append(k["id"])
+            if z == "de":
+                gans.setdefault(niv, []).append("Gans" in k["satz"] or "Gäns" in k["satz"])
+            for h, s in list(k["uebersetzung"].items()) + list(k.get("glosse", {}).items()):
+                if h == "es" and (("?" in s) != ("¿" in s) or ("!" in s) != ("¡" in s)):
+                    typo.append(k["id"])
+                if "Warnung" in s or "Warning" in s:
+                    typo.append(k["id"])
+    pruefe("E69 Karten-IDs über alle Quellen eindeutig, jede Lücke ergibt den Lösungssatz, auch ≠ Lösung",
+           len(set(alle)) == len(alle) and not luecke, luecke[:5])
+    pruefe("E69 Prüfstand je Hilfssprache gültig, Version gesetzt", not stand, stand)
+    wenig = [s for s, v in gans.items() if sum(v) < 0.28 * len(v)]
+    pruefe("E69 etwa jede dritte deutsche Karte eine Gans-Szene, Spanisch mit ¿ ¡, nie „Warnung“", not wenig and not typo,
+           (wenig, typo[:5]))
+    de = {niv: json.loads(pf.read_text(encoding="utf-8")) for z, niv, pf in stufen if z == "de"}
+    pruefe("E69 Deutsch A1–C1 vollständig (300 Karten) mit Hilfe es + en",
+           sorted(de) == sorted(g.NIVEAUS) and sum(len(d["karten"]) for d in de.values()) == 300
+           and all({"es", "en"} <= set(d["pruefung"]) for d in de.values()), sorted(de))
+
+
 def main():
     global ECHTES_KI_BILD, ECHT_DA
     t0 = time.time()
@@ -9300,6 +9368,7 @@ def main():
         test_grammatik_pakete(p, Path(tmp))
         test_grammatik_oberflaeche(p, Path(tmp))
         test_grammatik_druck(p, Path(tmp))
+        test_grammatik_inhalte(Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

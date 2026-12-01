@@ -43,6 +43,10 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   type “Me Goos-ta Deutsch – Grammatik” (one sub-deck per pack), a study page that runs offline, a screen PDF and tables for other
   apps. File names start with `…_Grammatik_…`, so your vocabulary files stay untouched. Command line: `--grammatik de-b1`
   (`--hilfe en`). In the phone app, grammar works too – packs come from the same website as the app itself.
+- Ready-made German grammar cards A1–C1: 300 cards (60 topics, 12 per level, 5 cards each from easy to hard) with help in
+  Spanish and English – from present tense, articles and the accusative up to the Konjunktiv I in news reports, modal
+  particles and extended participle phrases. Every card was written for this project, about every third one is a little
+  goose scene. Translations are machine-checked for now (“checked by native speakers” follows).
 
 ## [2.6] – 2026-11-18
 

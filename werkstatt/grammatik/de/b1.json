@@ -1,0 +1,1311 @@
+{
+ "ziel": "de",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "es": "maschinell",
+  "en": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-de-b1-001",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Als Kind [wohnte] Sven in Oslo.",
+   "hinweis": "wohnen",
+   "glosse": {
+    "es": "vivir",
+    "en": "to live"
+   },
+   "uebersetzung": {
+    "es": "De niño, Sven vivía en Oslo.",
+    "en": "As a child, Sven lived in Oslo."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-002",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Die Gans [ging] langsam nach Hause.",
+   "hinweis": "gehen",
+   "glosse": {
+    "es": "ir, caminar",
+    "en": "to go, to walk"
+   },
+   "uebersetzung": {
+    "es": "La gansa caminó despacio a casa.",
+    "en": "The goose walked home slowly."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-003",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Plötzlich [klingelte] das Telefon.",
+   "hinweis": "klingeln",
+   "glosse": {
+    "es": "sonar",
+    "en": "to ring"
+   },
+   "uebersetzung": {
+    "es": "De repente sonó el teléfono.",
+    "en": "Suddenly the phone rang."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-004",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Wir [fanden] den Schlüssel unter dem Sofa.",
+   "hinweis": "finden",
+   "glosse": {
+    "es": "encontrar",
+    "en": "to find"
+   },
+   "uebersetzung": {
+    "es": "Encontramos la llave debajo del sillón.",
+    "en": "We found the key under the couch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-005",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-praeteritum",
+   "satz": "Die Königin [sprach] lange mit der Gans.",
+   "hinweis": "sprechen",
+   "glosse": {
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "uebersetzung": {
+    "es": "La reina habló mucho tiempo con la gansa.",
+    "en": "The queen talked with the goose for a long time."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-006",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-plusquamperfekt",
+   "satz": "Als ich ankam, [war] der Zug schon abgefahren.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "había (salido)",
+    "en": "had (left)"
+   },
+   "uebersetzung": {
+    "es": "Cuando llegué, el tren ya había salido.",
+    "en": "When I arrived, the train had already left."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-007",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-plusquamperfekt",
+   "satz": "Die Gans [hatte] vorher nichts gegessen.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "había",
+    "en": "had"
+   },
+   "uebersetzung": {
+    "es": "La gansa no había comido nada antes.",
+    "en": "The goose hadn't eaten anything before."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-008",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-plusquamperfekt",
+   "satz": "Nachdem wir gegessen [hatten], tanzten wir.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "habíamos",
+    "en": "had"
+   },
+   "uebersetzung": {
+    "es": "Después de haber comido, bailamos.",
+    "en": "After we had eaten, we danced."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-009",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-plusquamperfekt",
+   "satz": "Die Gans hatte den Film schon [gesehen].",
+   "hinweis": "sehen",
+   "glosse": {
+    "es": "ver",
+    "en": "to see"
+   },
+   "uebersetzung": {
+    "es": "La gansa ya había visto la película.",
+    "en": "The goose had already seen the movie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-010",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-plusquamperfekt",
+   "satz": "Kwame war vorher noch nie [geflogen].",
+   "hinweis": "fliegen",
+   "glosse": {
+    "es": "volar",
+    "en": "to fly"
+   },
+   "uebersetzung": {
+    "es": "Kwame nunca antes había volado.",
+    "en": "Kwame had never flown before."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-011",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "Das Haus [wird] gerade renoviert.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (pasiva)",
+    "en": "to be (passive)"
+   },
+   "uebersetzung": {
+    "es": "Están renovando la casa.",
+    "en": "The house is being renovated."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-012",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "In der Schweiz werden vier Sprachen [gesprochen].",
+   "hinweis": "sprechen",
+   "glosse": {
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "uebersetzung": {
+    "es": "En Suiza se hablan cuatro idiomas.",
+    "en": "Four languages are spoken in Switzerland."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-013",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "Die Briefe [werden] morgen verschickt.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (pasiva)",
+    "en": "to be (passive)"
+   },
+   "uebersetzung": {
+    "es": "Las cartas se mandan mañana.",
+    "en": "The letters are being sent tomorrow."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-014",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "Die Gans wurde von einem Fotografen [entdeckt].",
+   "hinweis": "entdecken",
+   "glosse": {
+    "es": "descubrir",
+    "en": "to discover"
+   },
+   "uebersetzung": {
+    "es": "La gansa fue descubierta por un fotógrafo.",
+    "en": "The goose was discovered by a photographer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-015",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-passiv",
+   "satz": "Das Fenster [wurde] gestern repariert.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (pasiva)",
+    "en": "to be (passive)"
+   },
+   "uebersetzung": {
+    "es": "Ayer repararon la ventana.",
+    "en": "The window was repaired yesterday."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-016",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv-2",
+   "satz": "Die Gans [hätte] gern einen Tee.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "quisiera",
+    "en": "I'd like"
+   },
+   "uebersetzung": {
+    "es": "La gansa quisiera un té.",
+    "en": "The goose would like a tea."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-017",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv-2",
+   "satz": "Wenn ich Zeit hätte, [würde] ich dich besuchen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "-ría (condicional)",
+    "en": "would"
+   },
+   "uebersetzung": {
+    "es": "Si tuviera tiempo, te visitaría.",
+    "en": "If I had time, I would visit you."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-018",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv-2",
+   "satz": "[Könnten] Sie mir bitte helfen?",
+   "hinweis": "können",
+   "glosse": {
+    "es": "podría",
+    "en": "could"
+   },
+   "uebersetzung": {
+    "es": "¿Me podría ayudar, por favor?",
+    "en": "Could you help me, please?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-019",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv-2",
+   "satz": "Wenn die Gans ein Mensch [wäre], würde sie Köchin werden.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "fuera",
+    "en": "were"
+   },
+   "uebersetzung": {
+    "es": "Si la gansa fuera humana, sería cocinera.",
+    "en": "If the goose were human, she'd become a chef."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-020",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-konjunktiv-2",
+   "satz": "An deiner Stelle [würde] ich früher schlafen gehen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "yo que tú … -ría",
+    "en": "would"
+   },
+   "uebersetzung": {
+    "es": "Yo que tú, me iría a dormir más temprano.",
+    "en": "If I were you, I'd go to bed earlier."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-021",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Das ist der Mann, [der] neben mir wohnt.",
+   "hinweis": "der Mann (Nominativ)",
+   "glosse": {
+    "es": "que",
+    "en": "who"
+   },
+   "uebersetzung": {
+    "es": "Ese es el señor que vive junto a mí.",
+    "en": "That's the man who lives next to me."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-022",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Der Kuchen, [den] du gebacken hast, ist super.",
+   "hinweis": "der Kuchen (Akkusativ)",
+   "glosse": {
+    "es": "que",
+    "en": "that"
+   },
+   "uebersetzung": {
+    "es": "El pastel que horneaste está buenísimo.",
+    "en": "The cake you baked is great."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-023",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Das Kind, [dem] ich helfe, heißt Malik.",
+   "hinweis": "das Kind (Dativ)",
+   "glosse": {
+    "es": "al que",
+    "en": "(whom)"
+   },
+   "uebersetzung": {
+    "es": "El niño al que ayudo se llama Malik.",
+    "en": "The child I'm helping is called Malik."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-024",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Wo ist das Buch, [das] auf dem Tisch lag?",
+   "hinweis": "das Buch (Nominativ)",
+   "glosse": {
+    "es": "que",
+    "en": "that"
+   },
+   "uebersetzung": {
+    "es": "¿Dónde está el libro que estaba en la mesa?",
+    "en": "Where's the book that was on the table?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-025",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-relativsatz",
+   "satz": "Die Leute, [denen] die Gans winkt, lachen.",
+   "hinweis": "die Leute (Dativ)",
+   "glosse": {
+    "es": "a quienes",
+    "en": "(whom)"
+   },
+   "uebersetzung": {
+    "es": "La gente a la que saluda la gansa se ríe.",
+    "en": "The people the goose is waving at are laughing."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-026",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-infinitiv-zu",
+   "satz": "Die Gans hat keine Lust, heute [zu] kochen.",
+   "hinweis": "Infinitiv",
+   "glosse": {
+    "es": "(ganas) de",
+    "en": "to"
+   },
+   "uebersetzung": {
+    "es": "La gansa no tiene ganas de cocinar hoy.",
+    "en": "The goose doesn't feel like cooking today."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-027",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-infinitiv-zu",
+   "satz": "Die Gans versucht, Deutsch zu [lernen].",
+   "hinweis": "lernen",
+   "glosse": {
+    "es": "aprender",
+    "en": "to learn"
+   },
+   "uebersetzung": {
+    "es": "La gansa intenta aprender alemán.",
+    "en": "The goose is trying to learn German."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-028",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-infinitiv-zu",
+   "satz": "Vergiss nicht, die Blumen zu [gießen].",
+   "hinweis": "gießen",
+   "glosse": {
+    "es": "regar",
+    "en": "to water"
+   },
+   "uebersetzung": {
+    "es": "No olvides regar las flores.",
+    "en": "Don't forget to water the flowers."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-029",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-infinitiv-zu",
+   "satz": "Es ist schwer, früh [aufzustehen].",
+   "hinweis": "aufstehen",
+   "glosse": {
+    "es": "levantarse",
+    "en": "to get up"
+   },
+   "uebersetzung": {
+    "es": "Es difícil levantarse temprano.",
+    "en": "It's hard to get up early."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-030",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-infinitiv-zu",
+   "satz": "Die Gans hat beschlossen, nach Peru [zu] reisen.",
+   "hinweis": "Infinitiv",
+   "glosse": {
+    "es": "(decidir) + infinitivo",
+    "en": "to"
+   },
+   "uebersetzung": {
+    "es": "La gansa decidió viajar a Perú.",
+    "en": "The goose has decided to travel to Peru."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-031",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-um-zu-damit",
+   "satz": "Ich lerne Deutsch, [um] in Wien zu arbeiten.",
+   "hinweis": "Ziel",
+   "glosse": {
+    "es": "para",
+    "en": "(in order) to"
+   },
+   "uebersetzung": {
+    "es": "Aprendo alemán para trabajar en Viena.",
+    "en": "I'm learning German to work in Vienna."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-032",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-um-zu-damit",
+   "satz": "Ich erkläre es langsam, [damit] du es verstehst.",
+   "hinweis": "Ziel · anderes Subjekt",
+   "glosse": {
+    "es": "para que",
+    "en": "so that"
+   },
+   "uebersetzung": {
+    "es": "Lo explico despacio para que lo entiendas.",
+    "en": "I'm explaining it slowly so that you understand it."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-033",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-um-zu-damit",
+   "satz": "Die Gans trainiert, um schneller zu [fliegen].",
+   "hinweis": "fliegen",
+   "glosse": {
+    "es": "volar",
+    "en": "to fly"
+   },
+   "uebersetzung": {
+    "es": "La gansa entrena para volar más rápido.",
+    "en": "The goose trains to fly faster."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-034",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-um-zu-damit",
+   "satz": "Wir sprechen leise, damit das Baby [schläft].",
+   "hinweis": "schlafen",
+   "glosse": {
+    "es": "dormir",
+    "en": "to sleep"
+   },
+   "uebersetzung": {
+    "es": "Hablamos bajito para que el bebé duerma.",
+    "en": "We talk quietly so that the baby can sleep."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-035",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-um-zu-damit",
+   "satz": "Lucía spart Geld, um ein Auto zu [kaufen].",
+   "hinweis": "kaufen",
+   "glosse": {
+    "es": "comprar",
+    "en": "to buy"
+   },
+   "uebersetzung": {
+    "es": "Lucía ahorra para comprarse un carro.",
+    "en": "Lucía is saving money to buy a car."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-036",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-genitiv",
+   "satz": "Das ist das Auto [meines] Vaters.",
+   "hinweis": "mein Vater",
+   "glosse": {
+    "es": "de mi papá",
+    "en": "my dad's"
+   },
+   "uebersetzung": {
+    "es": "Ese es el carro de mi papá.",
+    "en": "That's my dad's car."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-037",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-genitiv",
+   "satz": "Die Farbe [der] Tür gefällt mir.",
+   "hinweis": "die Tür",
+   "glosse": {
+    "es": "de la puerta",
+    "en": "of the door"
+   },
+   "uebersetzung": {
+    "es": "Me gusta el color de la puerta.",
+    "en": "I like the color of the door."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-038",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-genitiv",
+   "satz": "Das Nest [der] Gans ist am See.",
+   "hinweis": "die Gans",
+   "glosse": {
+    "es": "de la gansa",
+    "en": "the goose's"
+   },
+   "uebersetzung": {
+    "es": "El nido de la gansa está junto al lago.",
+    "en": "The goose's nest is by the lake."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-039",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-genitiv",
+   "satz": "Wegen [des] Regens bleiben wir drinnen.",
+   "hinweis": "der Regen",
+   "glosse": {
+    "es": "por (la lluvia)",
+    "en": "because of"
+   },
+   "uebersetzung": {
+    "es": "Por la lluvia nos quedamos adentro.",
+    "en": "Because of the rain we're staying inside."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-040",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-genitiv",
+   "satz": "Am Ende des [Films] weinten alle.",
+   "hinweis": "der Film",
+   "glosse": {
+    "es": "de la película",
+    "en": "of the movie"
+   },
+   "uebersetzung": {
+    "es": "Al final de la película todos lloraron.",
+    "en": "At the end of the movie everyone cried."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-041",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-n-deklination",
+   "satz": "Ich kenne den [Jungen] dort.",
+   "hinweis": "der Junge",
+   "glosse": {
+    "es": "el muchacho",
+    "en": "the boy"
+   },
+   "uebersetzung": {
+    "es": "Conozco al muchacho de allá.",
+    "en": "I know the boy over there."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-042",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-n-deklination",
+   "satz": "Die Gans hilft dem [Studenten].",
+   "hinweis": "der Student",
+   "glosse": {
+    "es": "el estudiante",
+    "en": "the student"
+   },
+   "uebersetzung": {
+    "es": "La gansa ayuda al estudiante.",
+    "en": "The goose helps the student."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-043",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-n-deklination",
+   "satz": "Hast du mit deinem [Kollegen] gesprochen?",
+   "hinweis": "der Kollege",
+   "glosse": {
+    "es": "el compañero de trabajo",
+    "en": "coworker"
+   },
+   "uebersetzung": {
+    "es": "¿Hablaste con tu compañero de trabajo?",
+    "en": "Did you talk to your coworker?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-044",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-n-deklination",
+   "satz": "Der Zoo sucht einen neuen [Elefanten].",
+   "hinweis": "der Elefant",
+   "glosse": {
+    "es": "el elefante",
+    "en": "the elephant"
+   },
+   "uebersetzung": {
+    "es": "El zoológico busca un nuevo elefante.",
+    "en": "The zoo is looking for a new elephant."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-045",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-n-deklination",
+   "satz": "Das Fahrrad des [Nachbarn] ist weg.",
+   "hinweis": "der Nachbar",
+   "glosse": {
+    "es": "el vecino",
+    "en": "the neighbor"
+   },
+   "uebersetzung": {
+    "es": "La bici del vecino ya no está.",
+    "en": "The neighbor's bike is gone."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-046",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-obwohl-trotzdem",
+   "satz": "[Obwohl] es kalt ist, schwimmt die Gans.",
+   "hinweis": "Gegensatz · Nebensatz",
+   "glosse": {
+    "es": "aunque",
+    "en": "although"
+   },
+   "uebersetzung": {
+    "es": "Aunque hace frío, la gansa nada.",
+    "en": "Although it's cold, the goose goes swimming."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-047",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-obwohl-trotzdem",
+   "satz": "Es ist kalt, [trotzdem] schwimmt die Gans.",
+   "hinweis": "Gegensatz · Hauptsatz",
+   "glosse": {
+    "es": "aun así",
+    "en": "still"
+   },
+   "uebersetzung": {
+    "es": "Hace frío; aun así, la gansa nada.",
+    "en": "It's cold; still, the goose goes swimming."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-048",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-obwohl-trotzdem",
+   "satz": "Mateo geht zur Arbeit, obwohl er krank [ist].",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "estar",
+    "en": "to be"
+   },
+   "uebersetzung": {
+    "es": "Mateo va a trabajar aunque está enfermo.",
+    "en": "Mateo goes to work even though he's sick."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-049",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-obwohl-trotzdem",
+   "satz": "Ich habe wenig geschlafen. Trotzdem [bin] ich fit.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "estar",
+    "en": "to be"
+   },
+   "uebersetzung": {
+    "es": "Dormí poco. Aun así, me siento bien.",
+    "en": "I didn't sleep much. Still, I feel fine."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-050",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-obwohl-trotzdem",
+   "satz": "Obwohl wir uns beeilt [hatten], kamen wir zu spät.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "habíamos",
+    "en": "had"
+   },
+   "uebersetzung": {
+    "es": "Aunque nos habíamos apurado, llegamos tarde.",
+    "en": "Although we had hurried, we were late."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-051",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-adjektivendungen",
+   "satz": "Das ist ein [schönes] Lied.",
+   "hinweis": "schön",
+   "glosse": {
+    "es": "bonita",
+    "en": "beautiful"
+   },
+   "uebersetzung": {
+    "es": "Es una canción bonita.",
+    "en": "That's a beautiful song."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-052",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-adjektivendungen",
+   "satz": "Die Gans trinkt gern [kaltes] Wasser.",
+   "hinweis": "kalt",
+   "glosse": {
+    "es": "fría",
+    "en": "cold"
+   },
+   "uebersetzung": {
+    "es": "A la gansa le gusta tomar agua fría.",
+    "en": "The goose likes drinking cold water."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-053",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-adjektivendungen",
+   "satz": "Die Gans trägt eine [große] Brille.",
+   "hinweis": "groß",
+   "glosse": {
+    "es": "grandes (lentes)",
+    "en": "big"
+   },
+   "uebersetzung": {
+    "es": "La gansa usa lentes grandes.",
+    "en": "The goose wears big glasses."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-054",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-adjektivendungen",
+   "satz": "Mit [frischem] Brot schmeckt alles besser.",
+   "hinweis": "frisch",
+   "glosse": {
+    "es": "fresco",
+    "en": "fresh"
+   },
+   "uebersetzung": {
+    "es": "Con pan fresco todo sabe mejor.",
+    "en": "Everything tastes better with fresh bread."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-055",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-adjektivendungen",
+   "satz": "Wir haben einen [netten] Lehrer.",
+   "hinweis": "nett",
+   "glosse": {
+    "es": "simpático",
+    "en": "nice"
+   },
+   "uebersetzung": {
+    "es": "Tenemos un maestro simpático.",
+    "en": "We have a nice teacher."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-056",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-futur-1",
+   "satz": "Ich [werde] dich nie vergessen.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "(nunca te) olvidaré",
+    "en": "will"
+   },
+   "uebersetzung": {
+    "es": "Nunca te voy a olvidar.",
+    "en": "I will never forget you."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-057",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-futur-1",
+   "satz": "Morgen wird es [regnen].",
+   "hinweis": "regnen",
+   "glosse": {
+    "es": "llover",
+    "en": "to rain"
+   },
+   "uebersetzung": {
+    "es": "Mañana va a llover.",
+    "en": "It's going to rain tomorrow."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-058",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-futur-1",
+   "satz": "Die Gans [wird] bald Chefin sein.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "será",
+    "en": "will"
+   },
+   "uebersetzung": {
+    "es": "La gansa pronto será la jefa.",
+    "en": "The goose will soon be the boss."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b1-059",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-futur-1",
+   "satz": "[Wirst] du mir helfen?",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "¿vas a…?",
+    "en": "will"
+   },
+   "uebersetzung": {
+    "es": "¿Me vas a ayudar?",
+    "en": "Will you help me?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b1-060",
+   "ziel": "de",
+   "niveau": "b1",
+   "thema": "de-b1-futur-1",
+   "satz": "Er wird wohl im Stau [stehen].",
+   "hinweis": "stehen",
+   "glosse": {
+    "es": "estar (atorado)",
+    "en": "to be stuck"
+   },
+   "uebersetzung": {
+    "es": "Seguramente está atorado en el tráfico.",
+    "en": "He's probably stuck in traffic."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}
