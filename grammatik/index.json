@@ -1,13 +1,13 @@
 {
  "art": "me-goosta-grammatik-index",
  "format": 1,
- "erstellt": "2026-12-01",
+ "erstellt": "2026-12-02",
  "pakete": [
   {
    "id": "de-a1",
    "ziel": "de",
    "niveau": "a1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "es",
     "en"
@@ -16,10 +16,10 @@
     "es": "maschinell",
     "en": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 7052,
-   "sha256": "a7a34fd2ad4984dd768b84e319414e23abbbb12e19f61f5094fd1ecb6b79e092",
+   "karten": 111,
+   "themen": 17,
+   "groesse": 11030,
+   "sha256": "683b15555b0b2ba05855cd442faa5cab4a56123b38291b2bbd148e5c7eeb8fa1",
    "datei": "mgd-grammatik-de-a1.zip",
    "vorschau": "vorschau/de-a1.png"
   },
@@ -27,7 +27,7 @@
    "id": "de-a2",
    "ziel": "de",
    "niveau": "a2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "es",
     "en"
@@ -36,10 +36,10 @@
     "es": "maschinell",
     "en": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 7448,
-   "sha256": "2c0d350a61f6fba85da64dc93c118be889bd86b7630884d99df9d4adb0aac373",
+   "karten": 118,
+   "themen": 18,
+   "groesse": 12451,
+   "sha256": "de2a1e07e10df9e2acc54afe5915dc74202bc2d5feca5d7d169bc9c6afbebe25",
    "datei": "mgd-grammatik-de-a2.zip",
    "vorschau": "vorschau/de-a2.png"
   },
@@ -47,7 +47,7 @@
    "id": "de-b1",
    "ziel": "de",
    "niveau": "b1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "es",
     "en"
@@ -56,10 +56,10 @@
     "es": "maschinell",
     "en": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 7796,
-   "sha256": "268b2423801917bb47277835d30c06bfc6cf36bad1594c287b329ccb062c4662",
+   "karten": 137,
+   "themen": 19,
+   "groesse": 14898,
+   "sha256": "8410e104e6ac45d64f51c33f3aeeccfdfa8d6941666161a18714c4e72a950f9f",
    "datei": "mgd-grammatik-de-b1.zip",
    "vorschau": "vorschau/de-b1.png"
   },
@@ -67,7 +67,7 @@
    "id": "de-b2",
    "ziel": "de",
    "niveau": "b2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "es",
     "en"
@@ -76,10 +76,10 @@
     "es": "maschinell",
     "en": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 8428,
-   "sha256": "f32c026b458be10d1fe3ecc201edda0893a8d4bb139e2944087d3401a0fc7c34",
+   "karten": 107,
+   "themen": 16,
+   "groesse": 12849,
+   "sha256": "940f714fb838d6d3554bbe1ac4ab41ebadf64a8ed09ebc0034f1ac0212e5d4db",
    "datei": "mgd-grammatik-de-b2.zip",
    "vorschau": "vorschau/de-b2.png"
   },
@@ -87,7 +87,7 @@
    "id": "de-c1",
    "ziel": "de",
    "niveau": "c1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "es",
     "en"
@@ -96,10 +96,10 @@
     "es": "maschinell",
     "en": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 9176,
-   "sha256": "d55eaa4ebfb97274ba2290950eb929e7d06233b93ad145b482f4a72d0c27e42b",
+   "karten": 85,
+   "themen": 14,
+   "groesse": 11670,
+   "sha256": "b42ec89fadf9762c1c9458271d86cfcd9d8cf50b1dda48833204d0e2c815fb82",
    "datei": "mgd-grammatik-de-c1.zip",
    "vorschau": "vorschau/de-c1.png"
   },
@@ -107,17 +107,17 @@
    "id": "es-a1",
    "ziel": "es",
    "niveau": "a1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 5777,
-   "sha256": "98c980abd63c1530a836ccb5fb9281f5247414f2f289876850eb12517cae7b62",
+   "karten": 113,
+   "themen": 16,
+   "groesse": 8731,
+   "sha256": "3717cd32e37a75e861a06358cc463477363fbff2bf36215a795a35bedaea7540",
    "datei": "mgd-grammatik-es-a1.zip",
    "vorschau": "vorschau/es-a1.png"
   },
@@ -125,17 +125,17 @@
    "id": "es-a2",
    "ziel": "es",
    "niveau": "a2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6027,
-   "sha256": "ebd491ebaedc094baf8e475c1160d29ef07d91dc10edb8eb173d6ccfdb3403f2",
+   "karten": 118,
+   "themen": 18,
+   "groesse": 9414,
+   "sha256": "6ca969f924f667611dadbb03eaa74400e5501726eaab7e6dff0d9b50b18b99d7",
    "datei": "mgd-grammatik-es-a2.zip",
    "vorschau": "vorschau/es-a2.png"
   },
@@ -143,17 +143,17 @@
    "id": "es-b1",
    "ziel": "es",
    "niveau": "b1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6401,
-   "sha256": "4fb4a718bf27d6a7a9208f27d2749d8d304f22fa66fd097b81205e0c309df20d",
+   "karten": 131,
+   "themen": 18,
+   "groesse": 10665,
+   "sha256": "8e89152ad79458c4ddd8b0e3c48e817da88e027cf274053d7b2d44af62a5b485",
    "datei": "mgd-grammatik-es-b1.zip",
    "vorschau": "vorschau/es-b1.png"
   },
@@ -161,17 +161,17 @@
    "id": "es-b2",
    "ziel": "es",
    "niveau": "b2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6634,
-   "sha256": "1de60e1f9e7f40c8b205b793bb7f5f542013ac3e33f64f916ab01f2a9a3a6b68",
+   "karten": 102,
+   "themen": 15,
+   "groesse": 9448,
+   "sha256": "a4985846003a9be72cc5aa1f5fb9952db50561546df469f83568e56934c42308",
    "datei": "mgd-grammatik-es-b2.zip",
    "vorschau": "vorschau/es-b2.png"
   },
@@ -179,17 +179,17 @@
    "id": "es-c1",
    "ziel": "es",
    "niveau": "c1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 7073,
-   "sha256": "9abd08d465991a0b8c269b381e5f469f4e07444e0939b766150992ed5532d731",
+   "karten": 85,
+   "themen": 14,
+   "groesse": 8759,
+   "sha256": "a691ed14371897b7f02c3208bb525161f6e859ff95d1b5e0429a993a6100dedf",
    "datei": "mgd-grammatik-es-c1.zip",
    "vorschau": "vorschau/es-c1.png"
   },
@@ -197,17 +197,17 @@
    "id": "en-a1",
    "ziel": "en",
    "niveau": "a1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 5469,
-   "sha256": "6bff3e5e47230d8974f8a256e9cd5510d493af71a2e5bb066b8ad5fad3f608ee",
+   "karten": 112,
+   "themen": 16,
+   "groesse": 8182,
+   "sha256": "b031c120d877a81fdab692e694b50b15b82e5abc8886d2c8f993c1c3986c8704",
    "datei": "mgd-grammatik-en-a1.zip",
    "vorschau": "vorschau/en-a1.png"
   },
@@ -215,17 +215,17 @@
    "id": "en-a2",
    "ziel": "en",
    "niveau": "a2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 5899,
-   "sha256": "734550df7451d3497813d55696b4acc9a80a380d6f2ac57b99955887a9099362",
+   "karten": 118,
+   "themen": 18,
+   "groesse": 9383,
+   "sha256": "bae911b7eeeda9cf265a194a3cfd9bd1d6502227fd2700bd6d2fb74f17e880ee",
    "datei": "mgd-grammatik-en-a2.zip",
    "vorschau": "vorschau/en-a2.png"
   },
@@ -233,17 +233,17 @@
    "id": "en-b1",
    "ziel": "en",
    "niveau": "b1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6276,
-   "sha256": "7d05fe1ac5cd7686e628b55983d029465e428b8440907a563ca85a79550ffe3b",
+   "karten": 129,
+   "themen": 18,
+   "groesse": 10426,
+   "sha256": "c8d70a4ca5aff16bd6ec51bcb903b2e18396ffddc55061a08c49b0a370c2abc3",
    "datei": "mgd-grammatik-en-b1.zip",
    "vorschau": "vorschau/en-b1.png"
   },
@@ -251,17 +251,17 @@
    "id": "en-b2",
    "ziel": "en",
    "niveau": "b2",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6756,
-   "sha256": "22e61aebaa269f5c51f6cb517e162b20f1ae54b4db1990dba6030f0b2603373f",
+   "karten": 104,
+   "themen": 15,
+   "groesse": 9782,
+   "sha256": "bc7543c7d7dc96c180fdc761a245d09eb192e0c03bf5421bf98b444dac55ad3e",
    "datei": "mgd-grammatik-en-b2.zip",
    "vorschau": "vorschau/en-b2.png"
   },
@@ -269,17 +269,17 @@
    "id": "en-c1",
    "ziel": "en",
    "niveau": "c1",
-   "version": 1,
+   "version": 2,
    "hilfen": [
     "de"
    ],
    "pruefung": {
     "de": "maschinell"
    },
-   "karten": 60,
-   "themen": 12,
-   "groesse": 6898,
-   "sha256": "bf3ee8c94aa73242ca0fb3921c1da3531c7e54bdd961bd4fd9ecaa250ec06ef6",
+   "karten": 85,
+   "themen": 14,
+   "groesse": 8690,
+   "sha256": "b25007a572fa1344de0c88e2e843d33f2f54c872dd15c5f028446fb53986ec26",
    "datei": "mgd-grammatik-en-c1.zip",
    "vorschau": "vorschau/en-c1.png"
   }

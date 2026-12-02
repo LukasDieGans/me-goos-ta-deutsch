@@ -5,7 +5,7 @@
    WEB_MELDER, damit die Seite ihn zeigen kann, während der Worker rechnet. */
 import { loadPyodide } from "./pyodide/pyodide.mjs";
 
-const PROGRAMM = "py/programm.zip", PROGRAMM_HASH = "f93c088190db4074", REPORTLAB = "pyodide/reportlab-5.0.1-py3-none-any.whl";
+const PROGRAMM = "py/programm.zip", PROGRAMM_HASH = "5b3db44acd2a414e", REPORTLAB = "pyodide/reportlab-5.0.1-py3-none-any.whl";
 const PAKETE = ["numpy", "pillow", "charset-normalizer"];
 const ORDNER = "/mgd";
 let py = null, gans = null, dreckig = false, uhr = null, schreibt = Promise.resolve(), unterbrechen = null;
