@@ -505,6 +505,8 @@ Mit dem Tool **„🧩 Grammatik lernen“** übst du Grammatik mit **Lückensat
 
 **Richtung wählen:** Oben stehen zwei große Schalter. **„Deutsch lernen“** zeigt deutsche Sätze mit Hilfe in der Kartensprache. **„… lernen“** (die Kartensprache) zeigt Sätze in der Kartensprache mit Hilfe auf Deutsch. Daneben stellst du **„Mein Niveau“** (A1–C1) ein – die Stufe darüber leuchtet als **„Als Nächstes“**.
 
+**Was steckt in einem Paket?** Je Stufe ein Paket mit der Grammatik dieser Stufe – Themen von leicht nach schwer; wo es viele Formen gibt (z. B. Adjektivendungen), mehr Karten, bei einer Einzelregel weniger. Die Kachel zeigt die Kartenzahl. Ein Paket deckt die Grammatik ab, nicht die ganze Stufe: Hören, Lesen, Sprechen und Wortschatz übst du dazu – die Gans drückt dir die Daumen (bzw. die Flügel).
+
 | Bereich | Was du dort findest |
 | --- | --- |
 | Fertige Karten | fünf Kacheln A1–C1 in den Stufenfarben: Kartenzahl, Zustand (noch nicht geladen · geladen · Aktualisierung da) und der Knopf **„B2-Karten herunterladen“**; „Noch nicht von Muttersprachlern geprüft“ heißt: maschinell erstellt und sorgfältig geprüft, aber noch ohne Muttersprachler-Blick |

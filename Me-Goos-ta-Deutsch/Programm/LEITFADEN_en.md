@@ -505,6 +505,8 @@ With the **“🧩 Learn grammar”** tool you practise grammar with **gap-sente
 
 **Pick a direction:** At the top there are two big switches. **“Learn German”** shows German sentences with help in the card language. **“Learn …”** (the card language) shows sentences in the card language with help in German. Next to them you set **“My level”** (A1–C1) – the level above lights up as **“Up next”**.
 
+**What's in a pack?** One pack per level with the grammar of that level – topics from easy to hard; where there are many forms (e.g. adjective endings) more cards, for a single rule fewer. The tile shows the number of cards. A pack covers the grammar, not the whole level: keep practicing listening, reading, speaking and vocabulary too – the goose is keeping its wings crossed for you.
+
 | Area | What you’ll find there |
 | --- | --- |
 | Ready-made cards | five tiles A1–C1 in the level colors: number of cards, status (not downloaded yet · downloaded · update available) and the **“Download B2 cards”** button; “Not yet checked by native speakers” means: machine-made and carefully checked, but not yet seen by a native speaker |

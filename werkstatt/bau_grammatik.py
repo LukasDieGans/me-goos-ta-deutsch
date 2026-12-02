@@ -3,13 +3,16 @@
 """
 Me Goos-ta Deutsch – Grammatik-Pakete prüfen und bauen (seit G05, Auftrag 29.11.2026)
 =====================================================================================
-Quellen (Quellbaum, MIT): werkstatt/grammatik/themen/<ziel>.json  {"ziel", "themen": [Thema mit niveau]}
+Quellen (Quellbaum, MIT): werkstatt/grammatik/themen/<ziel>.json  {"ziel", "themen": [Thema mit niveau, karten (Soll)]}
                           werkstatt/grammatik/<ziel>/<niveau>.json {"ziel", "niveau", "version", "pruefung" {hilfe: stand},
                                                                     "karten": [Karte]}
 Hilfssprachen eines Pakets = Schlüssel von „pruefung“ (Reihenfolge wie dort). Format der Karten/Themen: grammatik.py.
+Themenplan (seit G13, Umfang nach Inventar): je Stufe 10–22 Themen, je Thema Soll `karten` (Standard 5; Richtwerte 5/8/10/12),
+Summe je Stufe ≤ 200. `karten` bleibt in der Quelle – ins Paket kommt es nicht (3.0 nimmt die Pakete so weiter an).
 
     python werkstatt/bau_grammatik.py --pruefen [--quelle <ordner>] [--teil]
-        alle Quellen: Format, genau eine Lücke, IDs, Doppelte (Sätze), 12 Themen × 5 Karten je Stufe (--teil: nur Hinweis),
+        alle Quellen: Format, genau eine Lücke, IDs, Doppelte (Sätze), Themenplan (10–22 Themen, Summe ≤ 200), vollständig =
+        jedes Thema der Stufe hat genau sein Soll an Karten (--teil: fehlende Karten nur Hinweis, zu viele bleiben Fehler),
         Übersetzung + Regel je Hilfssprache vollständig, grammatik_bild.passt je Hilfssprache (Platz, Zeichen der Schriften)
     python werkstatt/bau_grammatik.py --bauen [<Ziel>] [--quelle <ordner>]
         nur fehlerfreie, vollständige Stufen → <Ziel>/grammatik/ (Standard: grammatik-bau/ im Arbeitsordner, git-ignoriert):
@@ -32,7 +35,7 @@ ARBEIT = HIER.parent
 PROGRAMM = ARBEIT / "Me-Goos-ta-Deutsch" / "Programm"
 QUELLE = HIER / "grammatik"
 ZIEL = ARBEIT / "grammatik-bau"
-THEMEN_JE_STUFE, KARTEN_JE_THEMA = 12, 5
+THEMEN_MIN, THEMEN_MAX, KARTEN_STANDARD, KARTEN_MAX_THEMA, KARTEN_MAX_STUFE = 10, 22, 5, 30, 200
 if str(PROGRAMM) not in sys.path:
     sys.path.insert(0, str(PROGRAMM))
 
@@ -63,9 +66,36 @@ def paket_aus_quelle(quelle, ziel, niveau):
         raise g.GrammatikFehler("sprache", feld="ziel")
     pruefung = st.get("pruefung") or {}
     benutzt = {k.get("thema") for k in st.get("karten") or [] if isinstance(k, dict)}
-    themen = [t for t in th.get("themen") or [] if isinstance(t, dict) and t.get("niveau") == niveau and t.get("id") in benutzt]
+    themen = [{f: v for f, v in t.items() if f != "karten"} for t in th.get("themen") or []   # Soll bleibt in der Quelle
+              if isinstance(t, dict) and t.get("niveau") == niveau and t.get("id") in benutzt]
     return dict(art=g.ART, format=g.FORMAT, id=f"{ziel}-{niveau}", ziel=ziel, niveau=niveau, version=st.get("version"),
                 hilfen=list(pruefung), pruefung=pruefung, themen=themen, karten=st.get("karten") or [])
+
+
+def soll(t, roh=False):
+    """Soll-Kartenzahl eines Themas im Themenplan (fehlt → 5; ungültig → 0, roh=True: Wert wie in der Quelle)."""
+    s = t.get("karten", KARTEN_STANDARD) if isinstance(t, dict) else KARTEN_STANDARD
+    if roh:
+        return s
+    return s if isinstance(s, int) and not isinstance(s, bool) and 1 <= s <= KARTEN_MAX_THEMA else 0
+
+
+def themenplan(quelle, ziel, niveau):
+    """→ (Themen der Stufe aus themen/<ziel>.json in Reihenfolge, [Fehler des Plans])."""
+    p = Path(quelle) / "themen" / f"{ziel}.json"
+    th = _json(p) if p.is_file() else {"themen": []}
+    plan = [t for t in th.get("themen") or [] if isinstance(t, dict) and t.get("niveau") == niveau]
+    fehler = []
+    for t in plan:
+        s = soll(t, roh=True)
+        if not soll(t):
+            fehler.append(f"{ziel}/{niveau} Thema {t.get('id')}: Soll „karten“ ungültig ({s!r}, erlaubt 1–{KARTEN_MAX_THEMA})")
+    if not THEMEN_MIN <= len(plan) <= THEMEN_MAX:
+        fehler.append(f"{ziel}/{niveau}: Themenplan hat {len(plan)} Themen – erlaubt {THEMEN_MIN}–{THEMEN_MAX}")
+    summe = sum(soll(t) for t in plan)
+    if summe > KARTEN_MAX_STUFE:
+        fehler.append(f"{ziel}/{niveau}: Themenplan verlangt {summe} Karten – höchstens {KARTEN_MAX_STUFE} je Paket")
+    return plan, fehler
 
 
 def pruefe_stufe(quelle, ziel, niveau, teil=False):
@@ -81,14 +111,19 @@ def pruefe_stufe(quelle, ziel, niveau, teil=False):
     if len(d["themen"]) != len(roh["themen"]):
         fehler.append(f"{ziel}/{niveau}: Themen doppelt oder ungültig")
     themen = {t["id"]: t for t in d["themen"]}
+    plan, planfehler = themenplan(quelle, ziel, niveau)
+    fehler += planfehler
     je = {}
     for k in d["karten"]:
         je.setdefault(k["thema"], []).append(k)
-    vollstaendig = len(themen) == THEMEN_JE_STUFE and all(len(je.get(t, [])) == KARTEN_JE_THEMA for t in themen)
-    if not vollstaendig:
+    zu_viele = [f"{t['id']} ({len(je.get(t['id'], []))}/{soll(t)})" for t in plan if len(je.get(t["id"], [])) > soll(t)]
+    fehlen = [f"{t['id']} ({len(je.get(t['id'], []))}/{soll(t)})" for t in plan if len(je.get(t["id"], [])) < soll(t)]
+    if zu_viele:
+        fehler.append(f"{ziel}/{niveau}: Soll ≠ Ist – mehr Karten als im Themenplan: {', '.join(zu_viele[:4])}")
+    if fehlen:
         (hinweise if teil else fehler).append(
-            f"{ziel}/{niveau}: {len(themen)} Themen, Karten je Thema {sorted(len(v) for v in je.values())} – erwartet "
-            f"{THEMEN_JE_STUFE} × {KARTEN_JE_THEMA}")
+            f"{ziel}/{niveau}: Soll ≠ Ist – {len(d['karten'])} von {sum(soll(t) for t in plan)} Karten; es fehlen Karten bei "
+            f"{len(fehlen)} Themen, z. B. {', '.join(fehlen[:4])}")
     saetze = {}
     for k in d["karten"]:
         s = " ".join(k["satz"].lower().split())

@@ -6,6 +6,7 @@
    "niveau": "a1",
    "etikett": "ser y estar",
    "symbol": "form",
+   "karten": 10,
    "regel": {
     "de": "ser: wer, was, woher (soy de Bonn) · estar: Ort und Zustand (estoy en casa, está cansada)."
    }
@@ -15,6 +16,7 @@
    "niveau": "a1",
    "etikett": "Presente",
    "symbol": "form",
+   "karten": 10,
    "regel": {
     "de": "-ar: hablo, hablas, habla, hablamos, hablan · -er/-ir: como, vivimos. Unregelmäßig: tengo, puedo, quiero."
    }
@@ -24,6 +26,7 @@
    "niveau": "a1",
    "etikett": "Artículos y género",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "el, un = maskulin · la, una = feminin · Plural los, las, unos, unas. -o meist maskulin, -a meist feminin."
    }
@@ -33,6 +36,7 @@
    "niveau": "a1",
    "etikett": "Plural y concordancia",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "Adjektiv passt sich an: carro rojo, casa roja, carros rojos. Plural: Vokal + s, Konsonant + es (lápiz → lápices)."
    }
@@ -42,6 +46,7 @@
    "niveau": "a1",
    "etikett": "gustar",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "gusta + eine Sache oder Infinitiv, gustan + mehrere: me gusta el café, me gustan los tacos. Person: me, te, le, nos, les."
    }
@@ -51,6 +56,7 @@
    "niveau": "a1",
    "etikett": "hay y está",
    "symbol": "ort",
+   "karten": 5,
    "regel": {
     "de": "hay = es gibt (hay un banco, hay dos parques) · está/están = wo etwas Bestimmtes ist (el banco está aquí)."
    }
@@ -60,6 +66,7 @@
    "niveau": "a1",
    "etikett": "Posesivos",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "mi, tu, su + Singular · mis, tus, sus + Plural · nuestro/nuestra passt sich an. su = sein, ihr, Ihr."
    }
@@ -69,6 +76,7 @@
    "niveau": "a1",
    "etikett": "Preguntas",
    "symbol": "frage",
+   "karten": 8,
    "regel": {
     "de": "Fragewörter mit Akzent: qué, quién, dónde, cuándo, cómo, cuánto, por qué. Vorne ¿, hinten ?"
    }
@@ -78,6 +86,7 @@
    "niveau": "a1",
    "etikett": "Verbos reflexivos",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "Pronomen vor dem Verb: me levanto, te levantas, se levanta, nos levantamos, se levantan."
    }
@@ -87,6 +96,7 @@
    "niveau": "a1",
    "etikett": "a, en, de",
    "symbol": "ort",
+   "karten": 5,
    "regel": {
     "de": "a = Richtung (voy a Cancún) · en = Ort, Verkehrsmittel (en casa, en metro) · de = Herkunft, Besitz."
    }
@@ -96,6 +106,7 @@
    "niveau": "a1",
    "etikett": "ir a + infinitivo",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "Nahe Zukunft: ir (voy, vas, va, vamos, van) + a + Infinitiv: voy a comer, vamos a bailar."
    }
@@ -105,8 +116,49 @@
    "niveau": "a1",
    "etikett": "La hora",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "Es la una, aber son las dos, las tres … · y cuarto, y media · a las ocho = um acht. Mexiko: diez para las ocho."
+   }
+  },
+  {
+   "id": "es-a1-demostrativos",
+   "niveau": "a1",
+   "etikett": "este, ese, aquel",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "este (hier, bei mir), ese (dort, bei dir), aquel (weit weg) – passen sich an: esta casa, esos carros."
+   }
+  },
+  {
+   "id": "es-a1-irregulares",
+   "niveau": "a1",
+   "etikett": "Presente irregular",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Stammwechsel e → ie (quiero), o → ue (puedo), e → i (pido) – nicht bei nosotros: queremos, podemos."
+   }
+  },
+  {
+   "id": "es-a1-tener-que",
+   "niveau": "a1",
+   "etikett": "tener y tener que",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "tener = haben (tengo, tienes, tiene) · tener que + Infinitiv = müssen: Tengo que trabajar."
+   }
+  },
+  {
+   "id": "es-a1-y-pero-porque",
+   "niveau": "a1",
+   "etikett": "y, pero, porque",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "y (und; vor i-/hi- wird es zu e), pero (aber), o (oder), porque (weil): Estudio español porque me gusta."
    }
   },
   {
@@ -114,6 +166,7 @@
    "niveau": "a2",
    "etikett": "Pretérito",
    "symbol": "zeit",
+   "karten": 10,
    "regel": {
     "de": "Abgeschlossen: -ar: hablé, hablaste, habló, hablamos, hablaron · -er/-ir: comí, comiste, comió, comieron."
    }
@@ -123,6 +176,7 @@
    "niveau": "a2",
    "etikett": "Imperfecto",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "Beschreibung und Gewohnheit früher: -ar → -aba (hablaba), -er/-ir → -ía (comía). Unregelmäßig: era, iba, veía."
    }
@@ -132,6 +186,7 @@
    "niveau": "a2",
    "etikett": "Pretérito o imperfecto",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "Imperfecto = Hintergrund, Gewohnheit (llovía) · Pretérito = neue, abgeschlossene Handlung (sonó el teléfono)."
    }
@@ -141,6 +196,7 @@
    "niveau": "a2",
    "etikett": "estar + gerundio",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "Gerade jetzt: estar + Gerundium: -ar → -ando (hablando), -er/-ir → -iendo (comiendo)."
    }
@@ -150,6 +206,7 @@
    "niveau": "a2",
    "etikett": "Pronombres de objeto",
    "symbol": "fall",
+   "karten": 8,
    "regel": {
     "de": "Direkt: lo, la, los, las · indirekt: le, les. Sie stehen vor dem konjugierten Verb: lo veo, le escribo."
    }
@@ -159,6 +216,7 @@
    "niveau": "a2",
    "etikett": "Comparativos",
    "symbol": "vergleich",
+   "karten": 8,
    "regel": {
     "de": "más/menos + Adjektiv + que · tan … como = genauso … wie. Unregelmäßig: mejor, peor, mayor, menor."
    }
@@ -168,6 +226,7 @@
    "niveau": "a2",
    "etikett": "por y para",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "para = Ziel, Zweck, Empfänger · por = Grund, Weg, Tausch, Tageszeit (por la mañana)."
    }
@@ -177,6 +236,7 @@
    "niveau": "a2",
    "etikett": "Imperativo",
    "symbol": "hoeflichkeit",
+   "karten": 5,
    "regel": {
     "de": "tú: wie 3. Person Präsens (habla, come) · usted/ustedes: hable, coman. Unregelmäßig: ven, pon, haz, di."
    }
@@ -186,6 +246,7 @@
    "niveau": "a2",
    "etikett": "Futuro",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "Infinitiv + -é, -ás, -á, -emos, -án (hablaré). Unregelmäßig: tendré, haré, podré, saldré, vendré, diré."
    }
@@ -195,6 +256,7 @@
    "niveau": "a2",
    "etikett": "muy y mucho",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "de": "muy + Adjektiv/Adverb (muy rico) · mucho/-a/-os/-as + Nomen (mucha gente) · Verb + mucho (come mucho)."
    }
@@ -204,6 +266,7 @@
    "niveau": "a2",
    "etikett": "Pretérito perfecto",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "he, has, ha, hemos, han + Partizip (-ado/-ido). In Mexiko seltener: meist Pretérito (¿ya comiste?)."
    }
@@ -213,8 +276,69 @@
    "niveau": "a2",
    "etikett": "algo, nada, nunca",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "de": "algo, alguien = etwas, jemand · nada, nadie, nunca = nichts, niemand, nie. Stehen sie hinter dem Verb, kommt no davor."
+   }
+  },
+  {
+   "id": "es-a2-ya-todavia",
+   "niveau": "a2",
+   "etikett": "ya y todavía",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "ya = schon · todavía = noch · todavía no = noch nicht · ya no = nicht mehr: Ya comí. Todavía no llega."
+   }
+  },
+  {
+   "id": "es-a2-hace-desde",
+   "niveau": "a2",
+   "etikett": "hace, desde hace",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "hace + Zeit = vor (llegué hace dos años) · desde hace + Präsens = seit (vivo aquí desde hace un año)."
+   }
+  },
+  {
+   "id": "es-a2-preterito-irregular",
+   "niveau": "a2",
+   "etikett": "Pretérito irregular",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Unregelmäßig und ohne Akzent: tuve, estuve, hice, pude, puse, dije, vine – ir und ser: fui, fuiste, fue."
+   }
+  },
+  {
+   "id": "es-a2-mente",
+   "niveau": "a2",
+   "etikett": "Adverbios en -mente",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb = weibliche Form + -mente: rápida → rápidamente, fácil → fácilmente. bien und mal sind eigene Wörter."
+   }
+  },
+  {
+   "id": "es-a2-conmigo",
+   "niveau": "a2",
+   "etikett": "para mí, conmigo",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Nach Präposition: para mí, para ti, con él … Ausnahme: conmigo, contigo. mí mit Akzent, ti ohne."
+   }
+  },
+  {
+   "id": "es-a2-soler",
+   "niveau": "a2",
+   "etikett": "soler + infinitivo",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "soler + Infinitiv = etwas gewöhnlich tun: Suelo desayunar a las siete. In der Vergangenheit: solía."
    }
   },
   {
@@ -222,6 +346,7 @@
    "niveau": "b1",
    "etikett": "Subjuntivo presente",
    "symbol": "wunsch",
+   "karten": 12,
    "regel": {
     "de": "Nach querer que, esperar que, es importante que: -ar → -e (hable), -er/-ir → -a (coma, viva)."
    }
@@ -231,6 +356,7 @@
    "niveau": "b1",
    "etikett": "ojalá, para que",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "de": "ojalá (que), para que, antes de que, sin que + Subjuntivo: ojalá que tengas suerte."
    }
@@ -240,6 +366,7 @@
    "niveau": "b1",
    "etikett": "Imperativo negativo",
    "symbol": "hoeflichkeit",
+   "karten": 10,
    "regel": {
     "de": "Verneint = no + Subjuntivo: no hables, no comas, no vayas. Pronomen stehen davor: no lo toques."
    }
@@ -249,6 +376,7 @@
    "niveau": "b1",
    "etikett": "Pluscuamperfecto",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "Vorvergangenheit: había, habías, había, habíamos, habían + Partizip: ya había comido."
    }
@@ -258,6 +386,7 @@
    "niveau": "b1",
    "etikett": "Condicional",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "de": "Höflich, Wunsch, Rat: Infinitiv + -ía (hablaría). Unregelmäßig: tendría, haría, podría, querría, diría."
    }
@@ -267,6 +396,7 @@
    "niveau": "b1",
    "etikett": "Oraciones de relativo",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "que für Personen und Sachen · quien(es) nach Präposition (con quien) · donde für Orte."
    }
@@ -276,6 +406,7 @@
    "niveau": "b1",
    "etikett": "se lo",
    "symbol": "fall",
+   "karten": 8,
    "regel": {
     "de": "Zwei Pronomen: indirekt vor direkt (me lo, te la). le/les + lo/la → se lo: se lo doy (= le doy el libro)."
    }
@@ -285,6 +416,7 @@
    "niveau": "b1",
    "etikett": "Estilo indirecto",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "Mit dice que bleibt die Zeit: «Estoy cansada» → dice que está cansada. mi/tu passen sich an, Fragen mit si."
    }
@@ -294,6 +426,7 @@
    "niveau": "b1",
    "etikett": "Conectores",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "porque (Grund) · aunque (obwohl) · así que (also) · sin embargo (trotzdem) · además (außerdem)."
    }
@@ -303,6 +436,7 @@
    "niveau": "b1",
    "etikett": "ponerse, volverse",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "de": "ponerse = kurzer Zustand (se puso rojo) · volverse = Wesen ändert sich · hacerse = durch Mühe (se hizo médica)."
    }
@@ -312,6 +446,7 @@
    "niveau": "b1",
    "etikett": "acabar de, volver a",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "acabar de + Inf. = gerade eben (acabo de llegar) · volver a + Inf. = wieder (volví a leerlo) · dejar de = aufhören."
    }
@@ -321,8 +456,69 @@
    "niveau": "b1",
    "etikett": "se impersonal",
    "symbol": "passiv",
+   "karten": 5,
    "regel": {
     "de": "se + 3. Person = man: se habla español · se venden casas (Plural bei Plural-Nomen)."
+   }
+  },
+  {
+   "id": "es-b1-emociones",
+   "niveau": "b1",
+   "etikett": "Me alegra que",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Gefühl + que + Subjuntivo bei Subjektwechsel: Me alegra que vengas. Gleiches Subjekt: Me alegra venir."
+   }
+  },
+  {
+   "id": "es-b1-cuando-futuro",
+   "niveau": "b1",
+   "etikett": "cuando + subjuntivo",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Für Zukünftiges nach cuando, en cuanto, hasta que steht der Subjuntivo: Cuando llegues, llámame."
+   }
+  },
+  {
+   "id": "es-b1-subjuntivo-irregular",
+   "niveau": "b1",
+   "etikett": "Subjuntivo irregular",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Unregelmäßig: sea, vaya, haya, sepa, esté, dé · aus der yo-Form: tengo → tenga, hago → haga, digo → diga."
+   }
+  },
+  {
+   "id": "es-b1-lo-que",
+   "niveau": "b1",
+   "etikett": "lo que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "lo que = (das,) was: Lo que más me gusta es bailar. No entiendo lo que dices."
+   }
+  },
+  {
+   "id": "es-b1-estar-participio",
+   "niveau": "b1",
+   "etikett": "estar + participio",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "estar + Partizip = Zustand, passt sich an: La puerta está abierta. Los boletos están vendidos."
+   }
+  },
+  {
+   "id": "es-b1-cortesia",
+   "niveau": "b1",
+   "etikett": "¿Podría…? Me gustaría",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich mit dem Condicional: ¿Podría ayudarme? Me gustaría un café. ¿Le importaría cerrar la ventana?"
    }
   },
   {
@@ -330,6 +526,7 @@
    "niveau": "b2",
    "etikett": "Subjuntivo imperfecto",
    "symbol": "wunsch",
+   "karten": 12,
    "regel": {
     "de": "Vergangenheit des Subjuntivo: 3. Person Plural Pretérito -ron → -ra: hablaron → hablara, tuvieron → tuviera."
    }
@@ -339,6 +536,7 @@
    "niveau": "b2",
    "etikett": "Oraciones condicionales",
    "symbol": "wunsch",
+   "karten": 10,
    "regel": {
     "de": "Real: si + Präsens → Präsens/Futur. Irreal: si + Subj. imperfecto → Condicional: si tuviera tiempo, iría."
    }
@@ -348,6 +546,7 @@
    "niveau": "b2",
    "etikett": "cuando y aunque",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "Zukunft nach cuando, en cuanto, hasta que → Subjuntivo. aunque + Subj. = selbst wenn · + Indikativ = obwohl."
    }
@@ -357,6 +556,7 @@
    "niveau": "b2",
    "etikett": "Estilo indirecto (pasado)",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "Mit dijo que rückt die Zeit zurück: Presente → Imperfecto, Pretérito → Pluscuamperfecto, Futuro → Condicional."
    }
@@ -366,6 +566,7 @@
    "niveau": "b2",
    "etikett": "Pasiva y pasiva refleja",
    "symbol": "passiv",
+   "karten": 8,
    "regel": {
     "de": "ser + Partizip (passt sich an): fue construida por … · ohne Täter meist mit se: se construyó en 1950."
    }
@@ -375,6 +576,7 @@
    "niveau": "b2",
    "etikett": "Relativo con preposición",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "de": "Präposition + Artikel + que/cual: la casa en la que vivo, el tema del que hablamos, la razón por la cual."
    }
@@ -384,6 +586,7 @@
    "niveau": "b2",
    "etikett": "Futuro de probabilidad",
    "symbol": "frage",
+   "karten": 5,
    "regel": {
     "de": "Vermutung über jetzt mit Futuro (estará en casa) · über früher mit Condicional (serían las diez)."
    }
@@ -393,6 +596,7 @@
    "niveau": "b2",
    "etikett": "ser y estar: sentido",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "de": "Manche Adjektive ändern die Bedeutung: ser listo (klug) / estar listo (fertig), ser rico (reich) / estar rico (lecker)."
    }
@@ -402,6 +606,7 @@
    "niveau": "b2",
    "etikett": "Opinión y duda",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "de": "creo que, pienso que + Indikativ · no creo que, dudo que, es posible que + Subjuntivo."
    }
@@ -411,6 +616,7 @@
    "niveau": "b2",
    "etikett": "Perfecto de subjuntivo",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "haya, hayas, haya, hayamos, hayan + Partizip: me alegra que hayas venido."
    }
@@ -420,6 +626,7 @@
    "niveau": "b2",
    "etikett": "como si",
    "symbol": "vergleich",
+   "karten": 5,
    "regel": {
     "de": "como si + Subjuntivo imperfecto = als ob: habla como si fuera la jefa · Vorvergangenheit: como si hubiera visto …"
    }
@@ -429,8 +636,39 @@
    "niveau": "b2",
    "etikett": "se me olvidó",
    "symbol": "fall",
+   "karten": 5,
    "regel": {
     "de": "Ungewolltes mit se + Pronomen: se me olvidó (ich habe vergessen), se le cayó, se nos acabó."
+   }
+  },
+  {
+   "id": "es-b2-antes-de-que",
+   "niveau": "b2",
+   "etikett": "antes de que, sin que",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "antes de que, sin que, a menos que stehen immer mit Subjuntivo: Sal antes de que llueva."
+   }
+  },
+  {
+   "id": "es-b2-influencia",
+   "niveau": "b2",
+   "etikett": "pedir que, aconsejar que",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Bitten, raten, verbieten + que + Subjuntivo: Te pido que me esperes. Me aconsejó que descansara."
+   }
+  },
+  {
+   "id": "es-b2-consecutivas",
+   "niveau": "b2",
+   "etikett": "así que, de modo que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Folge mit así que, por eso, de modo que + Indikativ: Llovía, así que nos quedamos en casa."
    }
   },
   {
@@ -438,6 +676,7 @@
    "niveau": "c1",
    "etikett": "Pluscuamperfecto de subjuntivo",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "de": "hubiera (hubiese) + Partizip = unerfüllt in der Vergangenheit: si hubiera sabido, habría venido."
    }
@@ -447,6 +686,7 @@
    "niveau": "c1",
    "etikett": "Condicionales mixtas",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "de": "Vergangene Bedingung, heutige Folge: si hubiera estudiado, ahora sería médica · auch umgekehrt."
    }
@@ -456,6 +696,7 @@
    "niveau": "c1",
    "etikett": "Concordancia de tiempos",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "Hauptsatz Gegenwart/Futur → Subj. presente (pide que vengas) · Vergangenheit/Condicional → Subj. imperfecto (pidió que vinieras)."
    }
@@ -465,6 +706,7 @@
    "niveau": "c1",
    "etikett": "Nominalización",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "de": "Im formellen Stil wird aus dem Verb ein Nomen: aumentar → el aumento, decidir → la decisión, llegar → la llegada."
    }
@@ -474,6 +716,7 @@
    "niveau": "c1",
    "etikett": "Perífrasis verbales",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "de": "llevar + Gerundium = seit (llevo un año aquí) · seguir + Ger. = weiterhin · ponerse a = anfangen · tener + Partizip = fertig haben."
    }
@@ -483,6 +726,7 @@
    "niveau": "c1",
    "etikett": "lo + adjetivo",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "de": "lo + Adjektiv = das …e (lo bueno, lo mejor) · lo que = was · lo + Adj. + que = wie (no sabes lo difícil que es)."
    }
@@ -492,6 +736,7 @@
    "niveau": "c1",
    "etikett": "Marcadores del discurso",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "de": "es decir (das heißt) · por lo tanto (folglich) · no obstante (dennoch) · en cambio (dagegen) · de hecho (tatsächlich)."
    }
@@ -501,6 +746,7 @@
    "niveau": "c1",
    "etikett": "Registro: usted, ustedes",
    "symbol": "hoeflichkeit",
+   "karten": 5,
    "regel": {
     "de": "usted = formell (Verb 3. Singular) · ustedes = ihr und Sie (Plural, 3. Person) – in Mexiko kein vosotros."
    }
@@ -510,6 +756,7 @@
    "niveau": "c1",
    "etikett": "Relativo con subjuntivo",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "de": "Unbekannt oder nicht vorhanden → Subjuntivo (busco a alguien que hable alemán) · bekannt → Indikativ (tengo un amigo que habla)."
    }
@@ -519,6 +766,7 @@
    "niveau": "c1",
    "etikett": "Oraciones concesivas",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "de": "por más que, por mucho que, aun cuando, a pesar de que + Subj. (Annahme) oder Indikativ (Tatsache)."
    }
@@ -528,6 +776,7 @@
    "niveau": "c1",
    "etikett": "Condiciones sin si",
    "symbol": "wunsch",
+   "karten": 5,
    "regel": {
     "de": "a menos que, con tal de que, siempre y cuando, en caso de que + Subjuntivo · de + Infinitiv = wenn: de haberlo sabido …"
    }
@@ -537,8 +786,29 @@
    "niveau": "c1",
    "etikett": "Futuro perfecto",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "de": "habrá + Partizip = wird … haben, hat wohl (habrá salido) · habría + Partizip = hätte (yo no lo habría hecho)."
+   }
+  },
+  {
+   "id": "es-c1-el-hecho-de-que",
+   "niveau": "c1",
+   "etikett": "el hecho de que",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "el hecho de que steht meist mit Subjuntivo, auch bei Tatsachen: El hecho de que llegue tarde me molesta."
+   }
+  },
+  {
+   "id": "es-c1-enfaticas",
+   "niveau": "c1",
+   "etikett": "Construcciones enfáticas",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Hervorhebung mit ser: Fue Ana quien lo dijo. Es aquí donde vivo. Lo que necesito es descansar."
    }
   }
  ]

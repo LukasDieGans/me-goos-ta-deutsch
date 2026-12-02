@@ -505,6 +505,8 @@ Con la herramienta **«🧩 Aprender gramática»** practicas gramática con **c
 
 **Elige la dirección:** Arriba hay dos interruptores grandes. **«Aprender alemán»** muestra frases en alemán con ayuda en el idioma de las cartas. **«Aprender …»** (el idioma de las cartas) muestra frases en ese idioma con ayuda en alemán. Al lado eliges **«Mi nivel»** (A1–C1); el nivel de arriba se ilumina como **«Lo siguiente»**.
 
+**¿Qué trae un paquete?** Un paquete por nivel con la gramática de ese nivel: temas de fácil a difícil; donde hay muchas formas (p. ej., terminaciones de adjetivos), más cartas, y menos para una regla sencilla. La tarjeta muestra el número de cartas. Un paquete cubre la gramática, no todo el nivel: sigue practicando comprensión, lectura, conversación y vocabulario; el ganso te desea mucha suerte.
+
 | Sección | Qué encuentras ahí |
 | --- | --- |
 | Cartas listas | cinco mosaicos A1–C1 en los colores de cada nivel: número de cartas, estado (aún sin descargar · descargado · hay actualización) y el botón **«Descargar cartas B2»**; «Aún sin revisar por hablantes nativos» significa: hecho a máquina y revisado con cuidado, pero todavía sin la mirada de un hablante nativo |

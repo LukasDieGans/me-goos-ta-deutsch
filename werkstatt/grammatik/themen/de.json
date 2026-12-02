@@ -6,6 +6,7 @@
    "niveau": "a1",
    "etikett": "Präsens",
    "symbol": "form",
+   "karten": 10,
    "regel": {
     "es": "Presente: raíz + terminación: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
     "en": "Present tense: stem + ending: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en."
@@ -16,6 +17,7 @@
    "niveau": "a1",
    "etikett": "sein und haben",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "sein y haben son irregulares: ich bin, du bist, er ist, wir sind · ich habe, du hast, er hat.",
     "en": "sein and haben are irregular: ich bin, du bist, er ist, wir sind · ich habe, du hast, er hat."
@@ -26,6 +28,7 @@
    "niveau": "a1",
    "etikett": "Verbstellung",
    "symbol": "stellung",
+   "karten": 5,
    "regel": {
     "es": "En la oración principal el verbo conjugado va en 2.ª posición, aunque la frase empiece con tiempo o lugar.",
     "en": "In a main clause the conjugated verb is in 2nd position, even if the sentence starts with time or place."
@@ -36,6 +39,7 @@
    "niveau": "a1",
    "etikett": "Fragen",
    "symbol": "frage",
+   "karten": 8,
    "regel": {
     "es": "Pregunta con W: palabra W + verbo + sujeto. Pregunta de sí o no: el verbo va primero.",
     "en": "W-question: question word + verb + subject. Yes/no question: the verb comes first."
@@ -46,6 +50,7 @@
    "niveau": "a1",
    "etikett": "Artikel und Genus",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Cada sustantivo tiene género: der (masculino), die (femenino), das (neutro). En plural siempre die.",
     "en": "Every noun has a gender: der (masculine), die (feminine), das (neuter). In the plural it's always die."
@@ -56,6 +61,7 @@
    "niveau": "a1",
    "etikett": "Akkusativ",
    "symbol": "fall",
+   "karten": 8,
    "regel": {
     "es": "Acusativo (complemento directo): solo cambia el masculino: der → den, ein → einen.",
     "en": "Accusative (direct object): only the masculine changes: der → den, ein → einen."
@@ -66,6 +72,7 @@
    "niveau": "a1",
    "etikett": "nicht und kein",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "kein niega sustantivos (kein, keine, keinen); nicht niega verbos y adjetivos.",
     "en": "kein negates nouns (kein, keine, keinen); nicht negates verbs and adjectives."
@@ -76,6 +83,7 @@
    "niveau": "a1",
    "etikett": "Pronomen",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "Pronombres: ich, du, er, sie, es, wir, ihr, sie/Sie. Posesivos: mein, dein, sein, ihr, unser, euer, ihr/Ihr.",
     "en": "Pronouns: ich, du, er, sie, es, wir, ihr, sie/Sie. Possessives: mein, dein, sein, ihr, unser, euer, ihr/Ihr."
@@ -86,6 +94,7 @@
    "niveau": "a1",
    "etikett": "Modalverben",
    "symbol": "stellung",
+   "karten": 8,
    "regel": {
     "es": "Verbo modal en 2.ª posición, el infinitivo va al final: Sie kann gut schwimmen.",
     "en": "Modal verb in 2nd position, the infinitive goes to the end: Sie kann gut schwimmen."
@@ -96,6 +105,7 @@
    "niveau": "a1",
    "etikett": "Trennbare Verben",
    "symbol": "stellung",
+   "karten": 5,
    "regel": {
     "es": "Verbos separables: el prefijo va al final: aufstehen → Ich stehe um 7 Uhr auf.",
     "en": "Separable verbs: the prefix goes to the end: aufstehen → Ich stehe um 7 Uhr auf."
@@ -106,6 +116,7 @@
    "niveau": "a1",
    "etikett": "Imperativ",
    "symbol": "hoeflichkeit",
+   "karten": 5,
    "regel": {
     "es": "Imperativo: du → raíz sin -st (Komm!), ihr → forma de ihr (Kommt!), Sie → Kommen Sie!",
     "en": "Imperative: du → stem without -st (Komm!), ihr → the ihr form (Kommt!), Sie → Kommen Sie!"
@@ -116,9 +127,65 @@
    "niveau": "a1",
    "etikett": "Zeitpräpositionen",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "es": "Tiempo: um + hora, am + día o parte del día, im + mes o estación, von … bis …",
     "en": "Time: um + clock time, am + day or part of the day, im + month or season, von … bis …"
+   }
+  },
+  {
+   "id": "de-a1-plural",
+   "niveau": "a1",
+   "etikett": "Plural",
+   "symbol": "zahl",
+   "karten": 8,
+   "regel": {
+    "es": "Plural con varias terminaciones: -e (Tage), -en (Frauen), -er (Kinder), -s (Autos), a veces con Umlaut (Äpfel).",
+    "en": "Plural endings vary: -e (Tage), -en (Frauen), -er (Kinder), -s (Autos), sometimes with umlaut (Äpfel)."
+   }
+  },
+  {
+   "id": "de-a1-possessiv",
+   "niveau": "a1",
+   "etikett": "mein, dein, sein",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "es": "Posesivos: mein, dein, sein/ihr, unser, euer, ihr/Ihr – con las terminaciones de ein: meine Mutter, meinen Bruder.",
+    "en": "Possessives: mein, dein, sein/ihr, unser, euer, ihr/Ihr – with the endings of ein: meine Mutter, meinen Bruder."
+   }
+  },
+  {
+   "id": "de-a1-und-aber",
+   "niveau": "a1",
+   "etikett": "und, aber, oder, denn",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "es": "und, aber, oder, denn unen dos oraciones sin cambiar el orden: Ich bleibe hier, denn es regnet.",
+    "en": "und, aber, oder, denn join two clauses without changing word order: Ich bleibe hier, denn es regnet."
+   }
+  },
+  {
+   "id": "de-a1-mit-bei-zu",
+   "niveau": "a1",
+   "etikett": "mit, bei, zu",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "es": "mit, bei, zu, von, aus, nach siempre llevan dativo: mit dem Bus, bei der Arbeit, zum (= zu dem) Arzt.",
+    "en": "mit, bei, zu, von, aus, nach always take the dative: mit dem Bus, bei der Arbeit, zum (= zu dem) Arzt."
+   }
+  },
+  {
+   "id": "de-a1-perfekt-start",
+   "niveau": "a1",
+   "etikett": "Perfekt: erste Schritte",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "es": "Para hablar del pasado: haben + participio al final: Ich habe Pizza gegessen. Con movimiento, sein: Ich bin gefahren.",
+    "en": "To talk about the past: haben + participle at the end: Ich habe Pizza gegessen. Movement uses sein: Ich bin gefahren."
    }
   },
   {
@@ -126,6 +193,7 @@
    "niveau": "a2",
    "etikett": "Dativ",
    "symbol": "fall",
+   "karten": 8,
    "regel": {
     "es": "Dativo: quien recibe algo. der/das → dem, die → der, plural → den + -n.",
     "en": "Dative: whoever receives something. der/das → dem, die → der, plural → den + -n."
@@ -136,6 +204,7 @@
    "niveau": "a2",
    "etikett": "Wechselpräpositionen",
    "symbol": "ort",
+   "karten": 8,
    "regel": {
     "es": "Wo? (¿dónde?) → dativo. Wohin? (¿a dónde?) → acusativo. Así funcionan in, an, auf, unter, vor …",
     "en": "Wo? (where?) → dative. Wohin? (where to?) → accusative. That's how in, an, auf, unter, vor … work."
@@ -146,6 +215,7 @@
    "niveau": "a2",
    "etikett": "Perfekt",
    "symbol": "zeit",
+   "karten": 12,
    "regel": {
     "es": "Perfekt: haben/sein + participio II al final. Movimiento de A a B o cambio de estado → sein.",
     "en": "Perfect: haben/sein + past participle at the end. Movement from A to B or a change of state → sein."
@@ -156,6 +226,7 @@
    "niveau": "a2",
    "etikett": "war, hatte, konnte",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "es": "En pasado se usa sobre todo el Präteritum: sein → war, haben → hatte, können → konnte, müssen → musste.",
     "en": "These verbs mostly use the simple past: sein → war, haben → hatte, können → konnte, müssen → musste."
@@ -166,6 +237,7 @@
    "niveau": "a2",
    "etikett": "weil, dass, wenn",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "es": "weil, dass, wenn: en la oración subordinada el verbo conjugado va al final.",
     "en": "weil, dass, wenn: in the subordinate clause the conjugated verb goes to the end."
@@ -176,6 +248,7 @@
    "niveau": "a2",
    "etikett": "Komparation",
    "symbol": "vergleich",
+   "karten": 8,
    "regel": {
     "es": "Comparativo: adjetivo + -er (+ als). Superlativo: am + -sten. ¡Ojo! gut → besser → am besten.",
     "en": "Comparative: adjective + -er (+ als). Superlative: am + -sten. Watch out: gut → besser → am besten."
@@ -186,6 +259,7 @@
    "niveau": "a2",
    "etikett": "Adjektive nach der/die/das",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Tras der/die/das: -e en nominativo singular (y acusativo fem. y neutro); en los demás casos, -en.",
     "en": "After der/die/das: -e in the nominative singular (and accusative fem./neuter); everywhere else -en."
@@ -196,6 +270,7 @@
    "niveau": "a2",
    "etikett": "Reflexive Verben",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "Verbos reflexivos con pronombre: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch.",
     "en": "Reflexive verbs take a pronoun: ich → mich, du → dich, er/sie/es → sich, wir → uns, ihr → euch."
@@ -206,6 +281,7 @@
    "niveau": "a2",
    "etikett": "Verben mit Präposition",
    "symbol": "fall",
+   "karten": 5,
    "regel": {
     "es": "Muchos verbos llevan preposición fija: warten auf + acus., denken an + acus., träumen von + dat.",
     "en": "Many verbs take a fixed preposition: warten auf + acc., denken an + acc., träumen von + dat."
@@ -216,6 +292,7 @@
    "niveau": "a2",
    "etikett": "deshalb und trotzdem",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "deshalb (por eso) y trotzdem (aun así) ocupan la posición 1: después viene el verbo.",
     "en": "deshalb (that's why) and trotzdem (still) take position 1, then the verb follows."
@@ -226,6 +303,7 @@
    "niveau": "a2",
    "etikett": "Indefinitpronomen",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "Pronombres indefinidos: jemand y niemand (personas), etwas y nichts (cosas), alle, viele, man.",
     "en": "Indefinite pronouns: jemand and niemand (people), etwas and nichts (things), alle, viele, man."
@@ -236,9 +314,76 @@
    "niveau": "a2",
    "etikett": "Zeitangaben",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "es": "Tiempo: vor + dativo (hace), seit + dativo (desde hace), nach + dativo (después de); jeden Tag (acusativo).",
     "en": "Time: vor + dative (ago), seit + dative (for, since), nach + dative (after); jeden Tag (accusative)."
+   }
+  },
+  {
+   "id": "de-a2-dativ-verben",
+   "niveau": "a2",
+   "etikett": "Verben mit Dativ",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "es": "helfen, danken, gefallen, gehören, schmecken llevan dativo: Das Buch gehört mir. Kannst du ihm helfen?",
+    "en": "helfen, danken, gefallen, gehören, schmecken take the dative: Das Buch gehört mir. Kannst du ihm helfen?"
+   }
+  },
+  {
+   "id": "de-a2-adjektiv-ein",
+   "niveau": "a2",
+   "etikett": "Adjektive nach ein, mein",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "es": "Tras ein/kein/mein el adjetivo muestra el género: ein großer Hund, ein kleines Haus, mit einem neuen Auto.",
+    "en": "After ein/kein/mein the adjective shows the gender: ein großer Hund, ein kleines Haus, mit einem neuen Auto."
+   }
+  },
+  {
+   "id": "de-a2-hoeflich",
+   "niveau": "a2",
+   "etikett": "würde, könnte, hätte gern",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "es": "Cortesía con Konjunktiv II: Ich hätte gern einen Tee. Könnten Sie mir helfen? Würdest du das Fenster öffnen?",
+    "en": "Politeness with Konjunktiv II: Ich hätte gern einen Tee. Könnten Sie mir helfen? Würdest du das Fenster öffnen?"
+   }
+  },
+  {
+   "id": "de-a2-indirekte-fragen",
+   "niveau": "a2",
+   "etikett": "Indirekte Fragen",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "es": "Pregunta indirecta: palabra W u ob + verbo al final: Weißt du, wo der Bahnhof ist? Ich frage, ob er kommt.",
+    "en": "Indirect question: W-word or ob + verb at the end: Weißt du, wo der Bahnhof ist? Ich frage, ob er kommt."
+   }
+  },
+  {
+   "id": "de-a2-wohin-woher",
+   "niveau": "a2",
+   "etikett": "Wohin? Woher?",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "es": "Wohin? nach (ciudades, países), zu (personas, lugares), in (+ acusativo). Woher? aus, von: Ich komme aus Peru.",
+    "en": "Wohin? nach (cities, countries), zu (people, places), in (+ accusative). Woher? aus, von: Ich komme aus Peru."
+   }
+  },
+  {
+   "id": "de-a2-ordinalzahlen",
+   "niveau": "a2",
+   "etikett": "Datum und Ordinalzahlen",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "es": "Ordinales: der erste, zweite, dritte, siebte, zwanzigste. Fecha: am dritten Mai, heute ist der 3. Mai.",
+    "en": "Ordinals: der erste, zweite, dritte, siebte, zwanzigste. Dates: am dritten Mai, heute ist der 3. Mai."
    }
   },
   {
@@ -246,6 +391,7 @@
    "niveau": "b1",
    "etikett": "Präteritum",
    "symbol": "zeit",
+   "karten": 12,
    "regel": {
     "es": "Pretérito: verbos regulares raíz + -te (sie lebte); irregulares cambian la raíz (ging, fand, sprach).",
     "en": "Simple past: regular verbs stem + -te (sie lebte); irregular verbs change the stem (ging, fand, sprach)."
@@ -256,6 +402,7 @@
    "niveau": "b1",
    "etikett": "Plusquamperfekt",
    "symbol": "zeit",
+   "karten": 8,
    "regel": {
     "es": "Pluscuamperfecto: hatte/war + participio II. Expresa lo que pasó antes de otro hecho pasado.",
     "en": "Past perfect: hatte/war + past participle. It expresses what happened before another past event."
@@ -266,6 +413,7 @@
    "niveau": "b1",
    "etikett": "Passiv",
    "symbol": "passiv",
+   "karten": 10,
    "regel": {
     "es": "Pasiva: werden conjugado + participio II al final. Quién lo hace: von + dativo.",
     "en": "Passive: conjugated werden + past participle at the end. Who does it: von + dative."
@@ -276,6 +424,7 @@
    "niveau": "b1",
    "etikett": "Konjunktiv II",
    "symbol": "wunsch",
+   "karten": 10,
    "regel": {
     "es": "Konjunktiv II para deseos, cortesía e irrealidad: würde + infinitivo; haben → hätte, sein → wäre.",
     "en": "Subjunctive II for wishes, politeness and unreal situations: würde + infinitive; haben → hätte, sein → wäre."
@@ -286,6 +435,7 @@
    "niveau": "b1",
    "etikett": "Relativsatz",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "es": "Pronombre relativo: género y número de la palabra, caso según su función. El verbo va al final.",
     "en": "Relative pronoun: gender and number of the noun, case from its role. The verb goes to the end."
@@ -296,6 +446,7 @@
    "niveau": "b1",
    "etikett": "Infinitiv mit zu",
    "symbol": "stellung",
+   "karten": 8,
    "regel": {
     "es": "Infinitivo con zu tras ciertos verbos y expresiones (Lust haben, versuchen, vergessen): zu + infinitivo al final.",
     "en": "Infinitive with zu after certain verbs and phrases (Lust haben, versuchen, vergessen): zu + infinitive at the end."
@@ -306,6 +457,7 @@
    "niveau": "b1",
    "etikett": "um … zu und damit",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "um … zu + infinitivo si el sujeto es el mismo; damit + oración (verbo al final) si cambia el sujeto.",
     "en": "um … zu + infinitive when the subject is the same; damit + clause (verb at the end) when it changes."
@@ -316,6 +468,7 @@
    "niveau": "b1",
    "etikett": "Genitiv",
    "symbol": "fall",
+   "karten": 5,
    "regel": {
     "es": "Genitivo (posesión): des + -s/-es (masculino y neutro), der (femenino y plural). También con wegen.",
     "en": "Genitive (possession): des + -s/-es (masculine and neuter), der (feminine and plural). Also after wegen."
@@ -326,6 +479,7 @@
    "niveau": "b1",
    "etikett": "n-Deklination",
    "symbol": "fall",
+   "karten": 5,
    "regel": {
     "es": "Declinación n: algunos masculinos (Junge, Kollege, Student, Mensch) llevan -n/-en en todos los casos menos el nominativo.",
     "en": "n-declension: some masculine nouns (Junge, Kollege, Student, Mensch) take -n/-en in every case except the nominative."
@@ -336,6 +490,7 @@
    "niveau": "b1",
    "etikett": "obwohl und trotzdem",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "obwohl abre una subordinada (verbo al final); trotzdem va en posición 1 de la principal. Ambos: aunque / aun así.",
     "en": "obwohl starts a subordinate clause (verb at the end); trotzdem stands in position 1 of a main clause. Both: although / still."
@@ -346,6 +501,7 @@
    "niveau": "b1",
    "etikett": "Adjektivendungen",
    "symbol": "form",
+   "karten": 12,
    "regel": {
     "es": "Tras ein/kein/mein el adjetivo muestra el género si el artículo no lo hace: ein großer Hund. Sin artículo, como der/die/das.",
     "en": "After ein/kein/mein the adjective shows the gender if the article doesn't: ein großer Hund. With no article, like der/die/das."
@@ -356,9 +512,87 @@
    "niveau": "b1",
    "etikett": "Futur I",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "es": "Futuro I: werden conjugado + infinitivo al final. Expresa planes, promesas y suposiciones.",
     "en": "Future I: conjugated werden + infinitive at the end. Used for plans, promises and guesses."
+   }
+  },
+  {
+   "id": "de-b1-als-wenn-waehrend",
+   "niveau": "b1",
+   "etikett": "als, wenn, während",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "es": "als: una vez en el pasado · wenn: cada vez o en el futuro · während: al mismo tiempo. El verbo va al final.",
+    "en": "als: once in the past · wenn: every time or in the future · während: at the same time. The verb goes last."
+   }
+  },
+  {
+   "id": "de-b1-bevor-nachdem",
+   "niveau": "b1",
+   "etikett": "bevor, nachdem, seit, bis",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "es": "bevor (antes de), nachdem (después de; + pluscuamperfecto), seit (desde), bis (hasta). El verbo va al final.",
+    "en": "bevor (before), nachdem (after; + past perfect), seit (since), bis (until). The verb goes last."
+   }
+  },
+  {
+   "id": "de-b1-da-wo-woerter",
+   "niveau": "b1",
+   "etikett": "da- und wo-Wörter",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "es": "Verbo con preposición + cosa: darauf, damit, dafür (dar- ante vocal). Pregunta: Worauf wartest du? Personas: auf wen?",
+    "en": "Verb with preposition + thing: darauf, damit, dafür (dar- before a vowel). Question: Worauf wartest du? People: auf wen?"
+   }
+  },
+  {
+   "id": "de-b1-lassen",
+   "niveau": "b1",
+   "etikett": "lassen",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "es": "lassen + infinitivo: dejar o mandar hacer algo: Ich lasse mein Fahrrad reparieren. Lass mich das machen!",
+    "en": "lassen + infinitive: let someone do or have something done: Ich lasse mein Fahrrad reparieren. Lass mich das machen!"
+   }
+  },
+  {
+   "id": "de-b1-brauchen-zu",
+   "niveau": "b1",
+   "etikett": "nicht brauchen … zu",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "es": "nicht/nur brauchen + zu + infinitivo = no tener que / solo tener que: Du brauchst nicht zu warten.",
+    "en": "nicht/nur brauchen + zu + infinitive = don't have to / only have to: Du brauchst nicht zu warten."
+   }
+  },
+  {
+   "id": "de-b1-wegen-trotz",
+   "niveau": "b1",
+   "etikett": "wegen und trotz",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "es": "wegen (por) y trotz (a pesar de) + genitivo: wegen des Regens, trotz des Wetters. Al hablar, a veces con dativo.",
+    "en": "wegen (because of) and trotz (despite) + genitive: wegen des Regens, trotz des Wetters. In speech sometimes dative."
+   }
+  },
+  {
+   "id": "de-b1-entweder-oder",
+   "niveau": "b1",
+   "etikett": "entweder … oder, sowohl … als auch",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "es": "entweder … oder (o … o), sowohl … als auch (tanto … como): Wir fahren entweder heute oder morgen.",
+    "en": "entweder … oder (either … or), sowohl … als auch (both … and): Wir fahren entweder heute oder morgen."
    }
   },
   {
@@ -366,6 +600,7 @@
    "niveau": "b2",
    "etikett": "Modal- und Zustandspassiv",
    "symbol": "passiv",
+   "karten": 8,
    "regel": {
     "es": "Pasiva con modal: modal + participio II + werden (al final). Pasiva de estado: sein + participio II (resultado).",
     "en": "Passive with a modal: modal + past participle + werden (at the end). Stative passive: sein + past participle (result)."
@@ -376,6 +611,7 @@
    "niveau": "b2",
    "etikett": "Passiversatz",
    "symbol": "passiv",
+   "karten": 8,
    "regel": {
     "es": "Alternativas a la pasiva: man, sich lassen + infinitivo, sein + zu + infinitivo, adjetivos en -bar.",
     "en": "Alternatives to the passive: man, sich lassen + infinitive, sein + zu + infinitive, adjectives ending in -bar."
@@ -386,6 +622,7 @@
    "niveau": "b2",
    "etikett": "Konjunktiv I",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Discurso indirecto: Konjunktiv I (raíz + -e): er sagt, er habe, sei, komme… Si coincide con el indicativo, Konjunktiv II.",
     "en": "Reported speech: Subjunctive I (stem + -e): er sagt, er habe, sei, komme… If it matches the indicative, use Subjunctive II."
@@ -396,6 +633,7 @@
    "niveau": "b2",
    "etikett": "Partizipien als Adjektiv",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Participio I (infinitivo + -d) = acción en curso: das weinende Kind. Participio II = acción terminada: das gekochte Ei.",
     "en": "Present participle (infinitive + -d) = ongoing: das weinende Kind. Past participle = completed: das gekochte Ei."
@@ -406,6 +644,7 @@
    "niveau": "b2",
    "etikett": "Nominalisierung",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Nominalización: de verbo a sustantivo (ankommen → die Ankunft, entscheiden → die Entscheidung); típica de textos formales.",
     "en": "Nominalization: verb to noun (ankommen → die Ankunft, entscheiden → die Entscheidung); typical of formal texts."
@@ -416,6 +655,7 @@
    "niveau": "b2",
    "etikett": "Zweiteilige Konnektoren",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "Conectores dobles: sowohl … als auch, weder … noch, entweder … oder, zwar … aber, nicht nur … sondern auch.",
     "en": "Two-part connectors: sowohl … als auch, weder … noch, entweder … oder, zwar … aber, nicht nur … sondern auch."
@@ -426,6 +666,7 @@
    "niveau": "b2",
    "etikett": "Präpositionen mit Genitiv",
    "symbol": "fall",
+   "karten": 5,
    "regel": {
     "es": "Preposiciones con genitivo (registro formal): wegen, trotz, während, innerhalb, außerhalb, aufgrund, statt.",
     "en": "Prepositions with the genitive (formal register): wegen, trotz, während, innerhalb, außerhalb, aufgrund, statt."
@@ -436,6 +677,7 @@
    "niveau": "b2",
    "etikett": "Relativsätze mit wo, was, Präposition",
    "symbol": "verbindung",
+   "karten": 8,
    "regel": {
     "es": "Preposición + pronombre relativo (mit dem, für die…); wo para lugares; was tras alles, etwas, nichts o una oración entera.",
     "en": "Preposition + relative pronoun (mit dem, für die…); wo for places; was after alles, etwas, nichts or a whole clause."
@@ -446,6 +688,7 @@
    "niveau": "b2",
    "etikett": "Modalverben: Vermutung",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Modales de suposición: muss (casi seguro), dürfte (probable), kann (posible), soll (dicen que), will (afirma que).",
     "en": "Modals for assumptions: muss (almost certain), dürfte (probable), kann (possible), soll (they say), will (claims)."
@@ -456,6 +699,7 @@
    "niveau": "b2",
    "etikett": "Futur II",
    "symbol": "zeit",
+   "karten": 5,
    "regel": {
     "es": "Futuro II: werden + participio II + haben/sein. Para algo terminado en el futuro o una suposición sobre el pasado.",
     "en": "Future II: werden + past participle + haben/sein. For something finished in the future or a guess about the past."
@@ -466,6 +710,7 @@
    "niveau": "b2",
    "etikett": "Konjunktiv II Vergangenheit",
    "symbol": "wunsch",
+   "karten": 8,
    "regel": {
     "es": "Irreal en el pasado: hätte/wäre + participio II. Con modal: hätte + infinitivo + modal (hätte kommen sollen).",
     "en": "Unreal past: hätte/wäre + past participle. With a modal: hätte + infinitive + modal (hätte kommen sollen)."
@@ -476,9 +721,54 @@
    "niveau": "b2",
    "etikett": "Nomen-Verb-Verbindungen",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "Combinaciones fijas sustantivo + verbo: eine Entscheidung treffen, Rücksicht nehmen, eine Frage stellen, in Frage kommen.",
     "en": "Fixed noun + verb combinations: eine Entscheidung treffen, Rücksicht nehmen, eine Frage stellen, in Frage kommen."
+   }
+  },
+  {
+   "id": "de-b2-passiv-zeiten",
+   "niveau": "b2",
+   "etikett": "Passiv in allen Zeiten",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "es": "Pasiva en todos los tiempos: wird gebaut, wurde gebaut, ist gebaut worden, war gebaut worden.",
+    "en": "Passive in all tenses: wird gebaut, wurde gebaut, ist gebaut worden, war gebaut worden."
+   }
+  },
+  {
+   "id": "de-b2-adjektiv-praep",
+   "niveau": "b2",
+   "etikett": "Adjektive mit Präposition",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "es": "Adjetivos con preposición fija: stolz auf, zufrieden mit, interessiert an, abhängig von, bereit zu.",
+    "en": "Adjectives with a fixed preposition: stolz auf, zufrieden mit, interessiert an, abhängig von, bereit zu."
+   }
+  },
+  {
+   "id": "de-b2-indem-sodass",
+   "niveau": "b2",
+   "etikett": "indem, sodass, sofern",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "es": "indem (haciendo algo), sodass (de modo que), sofern (siempre que): Er lernt, indem er Lieder hört. Verbo al final.",
+    "en": "indem (by doing), sodass (so that), sofern (provided that): Er lernt, indem er Lieder hört. Verb at the end."
+   }
+  },
+  {
+   "id": "de-b2-verbalisierung",
+   "niveau": "b2",
+   "etikett": "Verbalisierung",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "es": "De sustantivo a oración: nach dem Essen → nachdem wir gegessen haben; wegen des Staus → weil es Stau gab.",
+    "en": "From noun to clause: nach dem Essen → nachdem wir gegessen haben; wegen des Staus → weil es Stau gab."
    }
   },
   {
@@ -486,6 +776,7 @@
    "niveau": "c1",
    "etikett": "Partizipialattribute",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Atributo participial extendido: toda una información va entre artículo y sustantivo: der seit Jahren leerstehende Laden.",
     "en": "Extended participial attribute: a whole phrase sits between article and noun: der seit Jahren leerstehende Laden."
@@ -496,6 +787,7 @@
    "niveau": "c1",
    "etikett": "Nominal- und Verbalstil",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Estilo nominal (formal): nach der Ankunft → estilo verbal: nachdem wir angekommen waren. Hay que dominar ambos.",
     "en": "Nominal style (formal): nach der Ankunft → verbal style: nachdem wir angekommen waren. Master both."
@@ -506,6 +798,7 @@
    "niveau": "c1",
    "etikett": "Konjunktiv I im Bericht",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "En noticias e informes, el Konjunktiv I cita sin opinar: man prüfe den Fall. Pasado: habe/sei + participio.",
     "en": "In news and reports, Subjunctive I quotes without taking sides: man prüfe den Fall. Past: habe/sei + participle."
@@ -516,6 +809,7 @@
    "niveau": "c1",
    "etikett": "Modalpartikeln",
    "symbol": "hoeflichkeit",
+   "karten": 8,
    "regel": {
     "es": "Partículas modales (doch, mal, ja, denn, eben, halt) no cambian el contenido, sino el tono: más amable, sorprendido, enfático.",
     "en": "Modal particles (doch, mal, ja, denn, eben, halt) don't change the content, just the tone: friendlier, surprised, emphatic."
@@ -526,6 +820,7 @@
    "niveau": "c1",
    "etikett": "Konzessivsätze",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "Concesivas: obwohl, obgleich, auch wenn, so … auch, wie … auch: Wie sehr er sich auch bemüht… Con ungeachtet + genitivo.",
     "en": "Concessive clauses: obwohl, obgleich, auch wenn, so … auch, wie … auch: Wie sehr er sich auch bemüht… Also ungeachtet + genitive."
@@ -536,6 +831,7 @@
    "niveau": "c1",
    "etikett": "Konditional ohne wenn",
    "symbol": "verbindung",
+   "karten": 5,
    "regel": {
     "es": "Condicional sin wenn: el verbo pasa a la posición 1: Hast du Zeit, komm vorbei. También: falls, sofern, im Falle + genitivo.",
     "en": "Conditional without wenn: the verb moves to position 1: Hast du Zeit, komm vorbei. Also: falls, sofern, im Falle + genitive."
@@ -546,6 +842,7 @@
    "niveau": "c1",
    "etikett": "Funktionsverbgefüge",
    "symbol": "form",
+   "karten": 5,
    "regel": {
     "es": "Verbo funcional + sustantivo en vez de un verbo simple: zur Verfügung stellen (proporcionar), in Kraft treten (entrar en vigor).",
     "en": "Function verb + noun instead of a simple verb: zur Verfügung stellen (to provide), in Kraft treten (to take effect)."
@@ -556,6 +853,7 @@
    "niveau": "c1",
    "etikett": "es-Konstruktionen",
    "symbol": "stellung",
+   "karten": 5,
    "regel": {
     "es": "es como sujeto vacío (es regnet), como anticipo de una oración (Es freut mich, dass…) y en posición 1 (Es kamen viele).",
     "en": "es as a dummy subject (es regnet), as a placeholder for a clause (Es freut mich, dass…) and in position 1 (Es kamen viele)."
@@ -566,6 +864,7 @@
    "niveau": "c1",
    "etikett": "je … desto, je … umso",
    "symbol": "vergleich",
+   "karten": 5,
    "regel": {
     "es": "je + comparativo (verbo al final), desto/umso + comparativo + verbo: Je mehr ich übe, desto besser spreche ich.",
     "en": "je + comparative (verb at the end), desto/umso + comparative + verb: Je mehr ich übe, desto besser spreche ich."
@@ -576,6 +875,7 @@
    "niveau": "c1",
    "etikett": "Wortbildung",
    "symbol": "form",
+   "karten": 8,
    "regel": {
     "es": "Formación de palabras: prefijos (un-, miss-), sufijos (-ung, -heit, -keit, -lich, -bar) y compuestos (Gänse + Feder).",
     "en": "Word formation: prefixes (un-, miss-), suffixes (-ung, -heit, -keit, -lich, -bar) and compounds (Gänse + Feder)."
@@ -586,6 +886,7 @@
    "niveau": "c1",
    "etikett": "sein zu und sich lassen",
    "symbol": "passiv",
+   "karten": 5,
    "regel": {
     "es": "Posibilidad o necesidad: sein + zu + infinitivo (Das ist zu schaffen) y sich lassen + infinitivo (Das lässt sich ändern).",
     "en": "Possibility or necessity: sein + zu + infinitive (Das ist zu schaffen) and sich lassen + infinitive (Das lässt sich ändern)."
@@ -596,9 +897,32 @@
    "niveau": "c1",
    "etikett": "als ob, als wenn",
    "symbol": "vergleich",
+   "karten": 5,
    "regel": {
     "es": "Comparación irreal: als ob/als wenn + Konjunktiv II (verbo al final) o als + Konjunktiv II (verbo tras als): als wäre er müde.",
     "en": "Unreal comparison: als ob/als wenn + Subjunctive II (verb at the end) or als + Subjunctive II (verb right after als): als wäre er müde."
+   }
+  },
+  {
+   "id": "de-c1-zumal-wohingegen",
+   "niveau": "c1",
+   "etikett": "zumal, wohingegen",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "es": "zumal (más aún porque) y wohingegen (mientras que, contraste) introducen subordinadas: verbo al final.",
+    "en": "zumal (especially since) and wohingegen (whereas) introduce subordinate clauses: verb at the end."
+   }
+  },
+  {
+   "id": "de-c1-modal-passiv-perfekt",
+   "niveau": "c1",
+   "etikett": "Modalverben im Passiv und Perfekt",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "es": "Doble infinitivo: Er hat kommen müssen. Pasiva: Das muss repariert werden / hätte repariert werden müssen.",
+    "en": "Double infinitive: Er hat kommen müssen. Passive: Das muss repariert werden / hätte repariert werden müssen."
    }
   }
  ]

@@ -8968,13 +8968,13 @@ def test_grammatik_pakete(p, tmp):
     meld2 = []
     n2, gut2 = bg.pruefen(q2, melde=meld2.append)
     n3, _ = bg.pruefen(q2, teil=True, melde=lambda *_: None)
-    pruefe("bau_grammatik.py --pruefen mit Beispielquelle: 12 × 5 ohne Fehler; --bauen schreibt signierte ZIP (gleicher Inhalt = gleiche "
-           "Bytes), Vorschau-PNG und signierten Index; Fehlerquelle: gleicher Satz, fehlende Übersetzung (en) und 12 × 4 werden gemeldet",
+    pruefe("bau_grammatik.py --pruefen mit Beispielquelle: 12 Themen × 5 (Soll ohne Feld karten = 5) ohne Fehler; --bauen schreibt signierte ZIP (gleicher Inhalt = gleiche "
+           "Bytes), Vorschau-PNG und signierten Index; Fehlerquelle: gleicher Satz, fehlende Übersetzung (en) und 4 statt 5 Karten (Soll ≠ Ist) werden gemeldet",
            n == 0 and list(gut) == [("de", "a1")] and len(idx["pakete"]) == 1 and d.get("hilfen") == ["es", "en"] and len(d.get("karten", [])) == 60
            and (out / "vorschau" / "de-a1.png").read_bytes()[:4] == b"\x89PNG" and gleich
            and len(g.index_aus((out / "index.json").read_bytes(), (out / "index.json.minisig").read_bytes(), test)["pakete"]) == 1
            and n2 >= 3 and not gut2 and any("gleicher Satz" in m for m in meld2) and any("Übersetzung (en) fehlt" in m for m in meld2)
-           and any("12 × 5" in m for m in meld2) and n3 == n2 - 1, (n, n2, n3, meld2[:4]))
+           and any("Soll ≠ Ist" in m for m in meld2) and n3 == n2 - 1, (n, n2, n3, meld2[:4]))
     html, js = bw.downloadseite("3.0", None, "https://lukasdiegans.github.io/me-goos-ta-deutsch/", idx)
     leer, _ = bw.downloadseite("3.0", None, "https://lukasdiegans.github.io/me-goos-ta-deutsch/", None)
     ziele = re.findall(r'(?:href|src)="([^"]+)"', html)
@@ -9217,8 +9217,8 @@ def test_grammatik_druck(p, tmp):
 
 
 def test_grammatik_inhalte(tmp):
-    """E69 (G08/G09, Auftrag 29.11.2026): fertige Grammatik-Inhalte in werkstatt/grammatik – bau_grammatik.pruefen ohne Fehler
-    (Format, 12 Themen × 5 Karten je Stufe, Doppelte, Übersetzung + Regel je Hilfssprache, passt() inkl. Zeichen der Schriften),
+    """E69 (G08/G09, seit G13 nach Themenplan): Grammatik-Inhalte in werkstatt/grammatik – bau_grammatik.pruefen (--teil) ohne Fehler
+    (Format, Soll je Thema, Stufen ab version 2 vollständig, Doppelte, Übersetzung + Regel je Hilfssprache, passt() inkl. Zeichen der Schriften),
     Themenpläne vollständig, IDs über alle Quellen eindeutig, jede Lücke ergibt den Lösungssatz, Prüfstand gültig, etwa jede
     dritte deutsche Karte eine Gans-Szene, Typografie (¿ ¡), Deutsch A1–C1 mit Hilfe es + en; ohne werkstatt/ übersprungen."""
     print("\n[E69] Grammatik-Inhalte (werkstatt/grammatik)")
@@ -9231,10 +9231,13 @@ def test_grammatik_inhalte(tmp):
     import bau_grammatik as bg
     import grammatik as g
     meld = []
-    n, gut = bg.pruefen(q, melde=meld.append)
+    n, gut = bg.pruefen(q, teil=True, melde=meld.append)
     stufen = bg.quellen(q)
-    pruefe("E69 bau_grammatik.pruefen: alle Stufen fehlerfrei und vollständig (12 × 5)", n == 0 and len(gut) == len(stufen) > 0,
-           [m for m in meld if m.startswith("✕")][:5])
+    offen = [f"{z}/{niv}" for z, niv, pf in stufen if (z, niv) not in gut
+             and json.loads(pf.read_text(encoding="utf-8")).get("version", 1) >= 2]   # Ausbau fertig (version 2) ⇒ vollständig
+    print(f"  ({len(gut)} von {len(stufen)} Stufen vollständig nach Themenplan)")
+    pruefe("E69 bau_grammatik.pruefen (--teil): alle Stufen fehlerfrei, Stufen ab version 2 vollständig (Soll = Ist je Thema)",
+           n == 0 and len(stufen) > 0 and not offen, ([m for m in meld if m.startswith("✕")][:5], offen))
     fehl = []
     for tdatei in sorted((q / "themen").glob("*.json")):
         th = json.loads(tdatei.read_text(encoding="utf-8"))
@@ -9249,11 +9252,12 @@ def test_grammatik_inhalte(tmp):
             if not t["id"].startswith(f"{th['ziel']}-{t['niveau']}-") or any(len(r) > 140 for r in t["regel"].values()):
                 fehl.append(t["id"])
         for niv, ts in je.items():
-            if len(ts) != bg.THEMEN_JE_STUFE or any(not hilfen <= set(t["regel"]) for t in ts):
+            if not bg.THEMEN_MIN <= len(ts) <= bg.THEMEN_MAX or sum(bg.soll(t) for t in ts) > bg.KARTEN_MAX_STUFE \
+                    or any(not hilfen <= set(t["regel"]) for t in ts):
                 fehl.append(f"{th['ziel']}/{niv}")
         if len(set(ids)) != len(ids):
             fehl.append(tdatei.name + " doppelt")
-    pruefe("E69 Themenpläne: 12 Themen je Stufe, IDs eindeutig, Regel je Hilfssprache ≤ 140 Zeichen", not fehl, fehl[:5])
+    pruefe("E69 Themenpläne: 10–22 Themen und ≤ 200 Karten je Stufe, IDs eindeutig, Regel je Hilfssprache ≤ 140 Zeichen", not fehl, fehl[:5])
     alle, gans, typo, luecke, stand = [], {}, [], [], []
     for z, niv, pf in stufen:
         d = json.loads(pf.read_text(encoding="utf-8"))
@@ -9279,8 +9283,9 @@ def test_grammatik_inhalte(tmp):
     pruefe("E69 etwa jede dritte deutsche Karte eine Gans-Szene, Spanisch mit ¿ ¡, nie „Warnung“", not wenig and not typo,
            (wenig, typo[:5]))
     de = {niv: json.loads(pf.read_text(encoding="utf-8")) for z, niv, pf in stufen if z == "de"}
-    pruefe("E69 Deutsch A1–C1 vollständig (300 Karten) mit Hilfe es + en",
-           sorted(de) == sorted(g.NIVEAUS) and sum(len(d["karten"]) for d in de.values()) == 300
+    alt30 = {f"g-{z}-{niv}-{i:03d}" for z in ("de", "es", "en") for niv in g.NIVEAUS for i in range(1, 61)}   # IDs von 3.0
+    pruefe("E69 Deutsch A1–C1 mit Hilfe es + en, alle 300 Karten von 3.0 (IDs 001–060 je Stufe) noch da",
+           sorted(de) == sorted(g.NIVEAUS) and {k["id"] for d in de.values() for k in d["karten"]} >= {a for a in alt30 if a.startswith("g-de-")}
            and all({"es", "en"} <= set(d["pruefung"]) for d in de.values()), sorted(de))
     # G10/G11: Spanisch und Englisch lernen (Hilfe de) – vollständig, ¿ ¡ im Satz, Mexiko ohne vosotros, US-Schreibung
     fremd, falsch = {}, []
@@ -9299,10 +9304,115 @@ def test_grammatik_inhalte(tmp):
                 falsch.append(k["id"])
             if z == "en" and brit.search(s):
                 falsch.append(k["id"])
-    pruefe("E69 Spanisch und Englisch lernen A1–C1 (je 300, Hilfe de), ¿ ¡, Mexiko ohne vosotros, US-Schreibung",
-           all(sorted(n for n, _, _ in fremd.get(z, [])) == sorted(g.NIVEAUS) and sum(a for _, a, _ in fremd[z]) == 300
+    pruefe("E69 Spanisch und Englisch lernen A1–C1 (mindestens die 300 von 3.0, Hilfe de), ¿ ¡, Mexiko ohne vosotros, US-Schreibung",
+           set(alle) >= alt30 and all(sorted(n for n, _, _ in fremd.get(z, [])) == sorted(g.NIVEAUS) and sum(a for _, a, _ in fremd[z]) >= 300
                and all(h == {"de"} for _, _, h in fremd[z]) for z in ("es", "en")) and not falsch,
            (sorted(fremd), falsch[:5]))
+
+
+GR_RICHTWERTE = {"a1": (16, 18, 100, 115), "a2": (18, 18, 110, 120), "b1": (18, 20, 120, 140), "b2": (15, 16, 95, 110),
+                 "c1": (13, 14, 80, 90)}      # UMSETZUNGSPLAN „Umfang je Stufe“ (01.12.2026): Themen min/max, Karten min/max
+
+
+def _e70_quelle(o, n_th=15, n_k=10, soll=10, hilfen=("es", "en")):
+    """Quelle mit Themenplan (Feld karten) für bau_grammatik.py: n_th Themen × n_k Karten, Soll je Thema."""
+    import grammatik as g
+    (o / "themen").mkdir(parents=True, exist_ok=True)
+    (o / "de").mkdir(parents=True, exist_ok=True)
+    themen = [dict(id=f"t{i:02d}-umfang", niveau="a1", etikett=f"Thema {i}", symbol=g.SYMBOLE[i % 12], karten=soll,
+                   regel={h: f"Regel {i} ({h})" for h in hilfen}) for i in range(n_th)]
+    karten = [dict(id=f"g-de-a1-{i * n_k + j + 1:03d}", ziel="de", niveau="a1", thema=f"t{i:02d}-umfang",
+                   satz=f"Gans {j + 1} [wohnt] in Haus {i + 1}.", hinweis="wohnen",
+                   uebersetzung={h: f"{h}: {j + 1}/{i + 1}" for h in hilfen}) for i in range(n_th) for j in range(n_k)]
+    (o / "themen" / "de.json").write_text(json.dumps(dict(ziel="de", themen=themen), ensure_ascii=False), encoding="utf-8")
+    (o / "de" / "a1.json").write_text(json.dumps(dict(ziel="de", niveau="a1", version=2, pruefung={h: "maschinell" for h in hilfen},
+                                                      karten=karten), ensure_ascii=False), encoding="utf-8")
+    return themen, karten
+
+
+def test_grammatik_umfang(tmp):
+    """E70 (G13, Auftrag 29.11.2026): Umfang nach Inventar – bau_grammatik prüft gegen den Themenplan (Soll je Thema, 10–22 Themen,
+    ≤ 200 Karten); ein Paket mit 150 Karten besteht die 3.0-Prüfung (pruefe_paket, ohne Feld karten), Thema ohne Karten und
+    Soll ≠ Ist sind Fehler; Programmtext ohne feste Kartenzahl."""
+    print("\n[E70] Grammatik: Umfang nach Inventar (Themenplan)")
+    zeilen = [z for z in (HIER / "ui" / "index.html").read_text(encoding="utf-8").splitlines() if "gr_pakete_text:" in z]
+    texte = [re.search(r'gr_pakete_text: "([^"]+)"', z).group(1) for z in zeilen]
+    pruefe("E70 Programmtext „Fertige Karten“ in de/en/es ohne feste Kartenzahl (keine 60, keine 12 Themen × 5)",
+           len(texte) == 3 and not any(re.search(r"\d", s) for s in texte), texte)
+    werkstatt = HIER.parent.parent / "werkstatt"
+    if not (werkstatt / "bau_grammatik.py").is_file():
+        print("  (bau_grammatik.py nur im Quellbaum – übersprungen)")
+        return
+    sys.path.insert(0, str(werkstatt))
+    import secrets
+    import bau_grammatik as bg
+    import grammatik as g
+    import signatur as sg
+    q = Path(tmp) / "quelle-e70"
+    _e70_quelle(q)
+    meld = []
+    n, gut = bg.pruefen(q, melde=meld.append)
+    d = gut.get(("de", "a1")) or {}
+    roh = bg.paket_aus_quelle(q, "de", "a1")
+    seed, sid = secrets.token_bytes(32), secrets.token_bytes(8)
+    test = [("test", sid, sg.ed25519_oeffentlich(seed))]
+    idx = bg.bauen(q, Path(tmp) / "bau-e70", lambda x, k: sg.signiere(seed, sid, x, k), melde=lambda *_: None, heute="2026-12-02")
+    zp = Path(tmp) / "bau-e70" / "grammatik" / "pakete" / "mgd-grammatik-de-a1.zip"
+    try:
+        geladen = g.paket_aus_zip(zp.read_bytes(), test)
+    except (OSError, g.GrammatikFehler) as e:
+        geladen = {"fehler": str(e)}
+    pruefe("E70 Paket mit 150 Karten (15 Themen × Soll 10): --pruefen ohne Fehler, Feld „karten“ nicht im Paket, pruefe_paket "
+           "(Format 3.0) und signierte ZIP nehmen es an, Index zählt 150",
+           n == 0 and len(d.get("karten", [])) == 150 and not any("karten" in t_ for t_ in roh["themen"])
+           and len(g.pruefe_paket(roh)["karten"]) == 150 and len(geladen.get("karten", [])) == 150
+           and idx["pakete"][0]["karten"] == 150, (n, meld[:3], geladen.get("fehler")))
+    # Thema ohne Karten, Soll ≠ Ist (zu wenig/zu viel), ungültiges Soll, Grenzen des Plans
+    faelle = {}
+    for name, aendern in [
+        ("ohne_karten", lambda th, ka: th.append(dict(th[0], id="t99-leer", karten=5))),
+        ("zu_wenig", lambda th, ka: th[0].update(karten=8)),
+        ("zu_viel", lambda th, ka: th[0].update(karten=4)),
+        ("soll_ungueltig", lambda th, ka: th[0].update(karten="zehn")),
+        ("neun_themen", None),
+        ("ueber_200", None),
+    ]:
+        o = Path(tmp) / f"quelle-e70-{name}"
+        if name == "neun_themen":
+            _e70_quelle(o, n_th=9, n_k=1)
+        elif name == "ueber_200":
+            _e70_quelle(o, n_th=21, n_k=1)
+        else:
+            th, ka = _e70_quelle(o, n_k=5, soll=5)
+            aendern(th, ka)
+            (o / "themen" / "de.json").write_text(json.dumps(dict(ziel="de", themen=th), ensure_ascii=False), encoding="utf-8")
+        m1, m2 = [], []
+        n1, _ = bg.pruefen(o, melde=m1.append)
+        n2, g2 = bg.pruefen(o, teil=True, melde=m2.append)
+        faelle[name] = (n1, n2, len(g2), " ".join(m for m in m1 if m.startswith("✕")))
+    f = faelle
+    pruefe("E70 Thema ohne Karten und zu wenig Karten: Fehler „Soll ≠ Ist“ (mit --teil nur Hinweis); zu viele Karten, ungültiges Soll, "
+           "9 Themen und 210 Karten je Stufe bleiben auch mit --teil Fehler",
+           f["ohne_karten"][0] == 1 and "t99-leer (0/5)" in f["ohne_karten"][3] and f["ohne_karten"][1:3] == (0, 0)
+           and f["zu_wenig"][0] == 1 and "(5/8)" in f["zu_wenig"][3] and f["zu_wenig"][1] == 0
+           and f["zu_viel"][0] == f["zu_viel"][1] == 1 and "mehr Karten" in f["zu_viel"][3]
+           and f["soll_ungueltig"][1] >= 1 and "ungültig" in f["soll_ungueltig"][3]
+           and f["neun_themen"][1] == 1 and "9 Themen" in f["neun_themen"][3]
+           and f["ueber_200"][1] == 1 and "210 Karten" in f["ueber_200"][3], f)
+    # echter Themenplan de/es/en: Richtwerte je Stufe, Soll 5/8/10/12, alte Themen behalten Stufe (IDs von 3.0)
+    q = werkstatt / "grammatik"
+    if not (q / "themen").is_dir():
+        return
+    fehl = []
+    for tdatei in sorted((q / "themen").glob("*.json")):
+        th = json.loads(tdatei.read_text(encoding="utf-8"))
+        for niv, (a, b, c, e) in GR_RICHTWERTE.items():
+            ts = [t_ for t_ in th["themen"] if t_["niveau"] == niv]
+            summe = sum(t_.get("karten", 5) for t_ in ts)
+            if not (a <= len(ts) <= b and c <= summe <= e) or any(t_.get("karten") not in (5, 8, 10, 12) for t_ in ts):
+                fehl.append(f"{th['ziel']}/{niv}: {len(ts)} Themen, {summe} Karten")
+    pruefe("E70 Themenpläne nach Inventar: je Stufe Themen und Karten im Richtwert (A1 16–18/100–115 … C1 13–14/80–90), Soll je "
+           "Thema 5/8/10/12", not fehl and (q / "themen" / "de.json").is_file(), fehl[:5])
 
 
 def main():
@@ -9390,6 +9500,7 @@ def main():
         test_grammatik_oberflaeche(p, Path(tmp))
         test_grammatik_druck(p, Path(tmp))
         test_grammatik_inhalte(Path(tmp))
+        test_grammatik_umfang(Path(tmp))
     ok =sum(1 for e in tg.ergebnisse if e[1])
     print(f"\n{ok} von {len(tg.ergebnisse)} Prüfungen bestanden ({time.time() - t0:.0f} s).")
     if ok == len(tg.ergebnisse):

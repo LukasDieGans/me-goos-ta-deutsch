@@ -6,6 +6,12 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 
 ## [Unreleased]
 
+### Changed
+- Grammar packs grow with the real grammar of each level: a topic plan per language now sets how many cards each topic
+  gets (5 for a single rule, 8–12 where there are many forms) and adds the topics that were missing – about 85–140 cards
+  per level instead of 60. Existing cards keep their IDs, so your learning progress stays. The program no longer says
+  “60 cards”: each tile shows the number of cards in the pack.
+
 ## [3.0] – 2026-12-01
 
 ### Changed

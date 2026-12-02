@@ -1059,7 +1059,9 @@ Vorschau `einspielen {art: "eigene", grund: ohne_signatur|signatur_falsch|export
 als eigene Karten übernommen (IDs fest aus der Paket-ID abgeleitet: erneutes Einspielen ersetzt; Rückgängig-Schritt
 `grammatik_karte`); `GET /api/grammatik-export` → ZIP mit `eigene.json` + `LIESMICH.txt`. Der Karten-Import erkennt
 Grammatik-Dateien und verweist auf 🧩 Grammatik. Bau: `werkstatt/bau_grammatik.py` (Quellen `werkstatt/grammatik/themen/<ziel>.json`
-und `werkstatt/grammatik/<ziel>/<stufe>.json`, `--pruefen`: Format, Lücke, Doppelte, 12 × 5, Übersetzung + Regel je Hilfssprache,
+und `werkstatt/grammatik/<ziel>/<stufe>.json`, `--pruefen`: Format, Lücke, Doppelte, Themenplan (seit G13: je Thema Soll `karten` 5/8/10/12, je Stufe 10–22 Themen und
+≤ 200 Karten; vollständig = Soll = Ist, `--teil`: fehlende Karten nur Hinweis; `karten` kommt nicht ins Paket, 3.0 nimmt es an),
+Übersetzung + Regel je Hilfssprache,
 `grammatik_bild.passt`; `--bauen`: signierte ZIPs, Vorschau, Index → `grammatik-bau/`), `bau_webapp.py` übernimmt den Bau nach
 `web-app/grammatik/` (außerhalb des App-Vorrats, `sw.js` `EIGENE_SEITEN`) und baut den Abschnitt „Grammatik-Karten“ der
 Download-Seite (Wahl „Ich lerne …“, Kachel je Stufe, drei Schritte). Prüfungen E66.
