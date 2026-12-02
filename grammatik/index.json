@@ -7,7 +7,7 @@
    "id": "de-a1",
    "ziel": "de",
    "niveau": "a1",
-   "version": 3,
+   "version": 4,
    "hilfen": [
     "es",
     "en",
@@ -15,7 +15,11 @@
     "it",
     "pl",
     "tr",
-    "ru"
+    "ru",
+    "ar",
+    "zh",
+    "ja",
+    "ko"
    ],
    "pruefung": {
     "es": "maschinell",
@@ -24,12 +28,16 @@
     "it": "maschinell",
     "pl": "maschinell",
     "tr": "maschinell",
-    "ru": "maschinell"
+    "ru": "maschinell",
+    "ar": "maschinell",
+    "zh": "maschinell",
+    "ja": "maschinell",
+    "ko": "maschinell"
    },
    "karten": 111,
    "themen": 17,
-   "groesse": 26340,
-   "sha256": "08b655377aeb5dcb0b2261141e73702a55e513fae5e02a15630aa9a24ef1e7be",
+   "groesse": 42650,
+   "sha256": "59cbafe9f25be421b45f37ff1767e366d6d35c0e0105a17fcf4e6934b1e3a6c4",
    "datei": "mgd-grammatik-de-a1.zip",
    "vorschau": "vorschau/de-a1.png"
   },
@@ -37,7 +45,7 @@
    "id": "de-a2",
    "ziel": "de",
    "niveau": "a2",
-   "version": 3,
+   "version": 4,
    "hilfen": [
     "es",
     "en",
@@ -45,7 +53,11 @@
     "it",
     "pl",
     "tr",
-    "ru"
+    "ru",
+    "ar",
+    "zh",
+    "ja",
+    "ko"
    ],
    "pruefung": {
     "es": "maschinell",
@@ -54,12 +66,16 @@
     "it": "maschinell",
     "pl": "maschinell",
     "tr": "maschinell",
-    "ru": "maschinell"
+    "ru": "maschinell",
+    "ar": "maschinell",
+    "zh": "maschinell",
+    "ja": "maschinell",
+    "ko": "maschinell"
    },
    "karten": 118,
    "themen": 18,
-   "groesse": 30058,
-   "sha256": "d0f82ab3d356b44d137b54e4c904db145439528627dfb5230d175cefa705db2b",
+   "groesse": 47670,
+   "sha256": "c7b1e7a05c63bf1c0a289ba811b71612c81ad468c44feaf2715e505ee350846f",
    "datei": "mgd-grammatik-de-a2.zip",
    "vorschau": "vorschau/de-a2.png"
   },
@@ -67,7 +83,7 @@
    "id": "de-b1",
    "ziel": "de",
    "niveau": "b1",
-   "version": 3,
+   "version": 4,
    "hilfen": [
     "es",
     "en",
@@ -75,7 +91,11 @@
     "it",
     "pl",
     "tr",
-    "ru"
+    "ru",
+    "ar",
+    "zh",
+    "ja",
+    "ko"
    ],
    "pruefung": {
     "es": "maschinell",
@@ -84,12 +104,16 @@
     "it": "maschinell",
     "pl": "maschinell",
     "tr": "maschinell",
-    "ru": "maschinell"
+    "ru": "maschinell",
+    "ar": "maschinell",
+    "zh": "maschinell",
+    "ja": "maschinell",
+    "ko": "maschinell"
    },
    "karten": 137,
    "themen": 19,
-   "groesse": 37474,
-   "sha256": "85127e95b48f3212f9642f4a39b3657063a2035e2db5ec57743feac46e89978e",
+   "groesse": 60323,
+   "sha256": "45f53affc7bd127a3d47f3208d52b49117fe247651e8b9c57f562a3a77b84487",
    "datei": "mgd-grammatik-de-b1.zip",
    "vorschau": "vorschau/de-b1.png"
   },
@@ -97,7 +121,7 @@
    "id": "de-b2",
    "ziel": "de",
    "niveau": "b2",
-   "version": 3,
+   "version": 4,
    "hilfen": [
     "es",
     "en",
@@ -105,7 +129,11 @@
     "it",
     "pl",
     "tr",
-    "ru"
+    "ru",
+    "ar",
+    "zh",
+    "ja",
+    "ko"
    ],
    "pruefung": {
     "es": "maschinell",
@@ -114,12 +142,16 @@
     "it": "maschinell",
     "pl": "maschinell",
     "tr": "maschinell",
-    "ru": "maschinell"
+    "ru": "maschinell",
+    "ar": "maschinell",
+    "zh": "maschinell",
+    "ja": "maschinell",
+    "ko": "maschinell"
    },
    "karten": 107,
    "themen": 16,
-   "groesse": 31787,
-   "sha256": "855593c7ef8b731b82e27fbbf2bcbb6c1f06a27c9a925ae4f0371b2f0184d4a9",
+   "groesse": 50579,
+   "sha256": "7ab55f2f4ce6fa97531a34f19c2f31a71e9b65f3023d553e5e1a9d6441f2ec89",
    "datei": "mgd-grammatik-de-b2.zip",
    "vorschau": "vorschau/de-b2.png"
   },
@@ -127,7 +159,7 @@
    "id": "de-c1",
    "ziel": "de",
    "niveau": "c1",
-   "version": 3,
+   "version": 4,
    "hilfen": [
     "es",
     "en",
@@ -135,7 +167,11 @@
     "it",
     "pl",
     "tr",
-    "ru"
+    "ru",
+    "ar",
+    "zh",
+    "ja",
+    "ko"
    ],
    "pruefung": {
     "es": "maschinell",
@@ -144,12 +180,16 @@
     "it": "maschinell",
     "pl": "maschinell",
     "tr": "maschinell",
-    "ru": "maschinell"
+    "ru": "maschinell",
+    "ar": "maschinell",
+    "zh": "maschinell",
+    "ja": "maschinell",
+    "ko": "maschinell"
    },
    "karten": 85,
    "themen": 14,
-   "groesse": 28555,
-   "sha256": "26c073f202ef5a52cd4d8cf80c3e495d0aa1fc81d9ae6d718c1c121b703aadca",
+   "groesse": 45401,
+   "sha256": "37e7b9432ab9d981848e26693f87f1bf37978114481c42ec15c411669386a4a7",
    "datei": "mgd-grammatik-de-c1.zip",
    "vorschau": "vorschau/de-c1.png"
   },
@@ -782,6 +822,366 @@
    "sha256": "e447f3a89ac8d680c53cfa1656f94601130b3cf99c066b72836d0e4fe7d96e20",
    "datei": "mgd-grammatik-ru-c1.zip",
    "vorschau": "vorschau/ru-c1.png"
+  },
+  {
+   "id": "ja-a1",
+   "ziel": "ja",
+   "niveau": "a1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 102,
+   "themen": 16,
+   "groesse": 9310,
+   "sha256": "2348b4dc083cfb9f11a7231c01ac55be278b4d65893eee91683ad354a3cc7dc2",
+   "datei": "mgd-grammatik-ja-a1.zip",
+   "vorschau": "vorschau/ja-a1.png"
+  },
+  {
+   "id": "ja-a2",
+   "ziel": "ja",
+   "niveau": "a2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 110,
+   "themen": 18,
+   "groesse": 11430,
+   "sha256": "edbe9fa478a037f31286fd934fcb5eb4d31ed056f41d337253e1a727372311fc",
+   "datei": "mgd-grammatik-ja-a2.zip",
+   "vorschau": "vorschau/ja-a2.png"
+  },
+  {
+   "id": "ja-b1",
+   "ziel": "ja",
+   "niveau": "b1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 120,
+   "themen": 18,
+   "groesse": 11291,
+   "sha256": "1c8b04e50f361de0f3fb8115cf60914a02214e2fdebefee5a75b46021f810e4a",
+   "datei": "mgd-grammatik-ja-b1.zip",
+   "vorschau": "vorschau/ja-b1.png"
+  },
+  {
+   "id": "ja-b2",
+   "ziel": "ja",
+   "niveau": "b2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 95,
+   "themen": 15,
+   "groesse": 10268,
+   "sha256": "6f7e0b467c89d533cd119a2dce70c96baf66779d6a5f1b50df3257d5ba7d9f00",
+   "datei": "mgd-grammatik-ja-b2.zip",
+   "vorschau": "vorschau/ja-b2.png"
+  },
+  {
+   "id": "ja-c1",
+   "ziel": "ja",
+   "niveau": "c1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 80,
+   "themen": 13,
+   "groesse": 9272,
+   "sha256": "80c6c21f3560cdb18a288ef754be9b2dd9e58890fe8c4ba1a671f4eab4e69078",
+   "datei": "mgd-grammatik-ja-c1.zip",
+   "vorschau": "vorschau/ja-c1.png"
+  },
+  {
+   "id": "zh-a1",
+   "ziel": "zh",
+   "niveau": "a1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 102,
+   "themen": 16,
+   "groesse": 8956,
+   "sha256": "918fde0e79bee6a8313518ce506f9beaa88fc9095f05e59fa7e0cac8107b74c1",
+   "datei": "mgd-grammatik-zh-a1.zip",
+   "vorschau": "vorschau/zh-a1.png"
+  },
+  {
+   "id": "zh-a2",
+   "ziel": "zh",
+   "niveau": "a2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 110,
+   "themen": 18,
+   "groesse": 11287,
+   "sha256": "77d1e779fceb1e9658f2278ea52f11e0fa2439f9534e0b08af9a40d8c759294d",
+   "datei": "mgd-grammatik-zh-a2.zip",
+   "vorschau": "vorschau/zh-a2.png"
+  },
+  {
+   "id": "zh-b1",
+   "ziel": "zh",
+   "niveau": "b1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 120,
+   "themen": 18,
+   "groesse": 10682,
+   "sha256": "9e28b15f234c8ea91b51915a01571eb73b03c48a1b3459158888b0f652960823",
+   "datei": "mgd-grammatik-zh-b1.zip",
+   "vorschau": "vorschau/zh-b1.png"
+  },
+  {
+   "id": "zh-b2",
+   "ziel": "zh",
+   "niveau": "b2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 95,
+   "themen": 15,
+   "groesse": 9786,
+   "sha256": "9259da3f8a042a728e7925820e487f6ec4d41c6716d2b161ec6e758d69954ad5",
+   "datei": "mgd-grammatik-zh-b2.zip",
+   "vorschau": "vorschau/zh-b2.png"
+  },
+  {
+   "id": "zh-c1",
+   "ziel": "zh",
+   "niveau": "c1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 80,
+   "themen": 13,
+   "groesse": 9082,
+   "sha256": "084d7771fb5dc25cdde85c98b6189b58dd1063a71f09e53de1b3db7e05d4431c",
+   "datei": "mgd-grammatik-zh-c1.zip",
+   "vorschau": "vorschau/zh-c1.png"
+  },
+  {
+   "id": "ko-a1",
+   "ziel": "ko",
+   "niveau": "a1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 102,
+   "themen": 16,
+   "groesse": 8722,
+   "sha256": "756ff8f8d93eeb75179561c83e49b3522940f95f73edc65f8ecef060b2ee8ab2",
+   "datei": "mgd-grammatik-ko-a1.zip",
+   "vorschau": "vorschau/ko-a1.png"
+  },
+  {
+   "id": "ko-a2",
+   "ziel": "ko",
+   "niveau": "a2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 110,
+   "themen": 18,
+   "groesse": 10565,
+   "sha256": "dec7e2a94285ab2aec2ea83545e1805d91926ff1a7b7f1711d21a0f3118a35bb",
+   "datei": "mgd-grammatik-ko-a2.zip",
+   "vorschau": "vorschau/ko-a2.png"
+  },
+  {
+   "id": "ko-b1",
+   "ziel": "ko",
+   "niveau": "b1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 120,
+   "themen": 18,
+   "groesse": 10589,
+   "sha256": "e5a033dc37a534fc5c95d742710e3a22314d3c9aba448a8b5083c9565c195a83",
+   "datei": "mgd-grammatik-ko-b1.zip",
+   "vorschau": "vorschau/ko-b1.png"
+  },
+  {
+   "id": "ko-b2",
+   "ziel": "ko",
+   "niveau": "b2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 95,
+   "themen": 15,
+   "groesse": 9707,
+   "sha256": "630e127c073a38876820a46de527341e86a81deb67653caaeaeea67b6eb81c7e",
+   "datei": "mgd-grammatik-ko-b2.zip",
+   "vorschau": "vorschau/ko-b2.png"
+  },
+  {
+   "id": "ko-c1",
+   "ziel": "ko",
+   "niveau": "c1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 80,
+   "themen": 13,
+   "groesse": 8551,
+   "sha256": "4641e543a8e7bac6cffe018a2f3d8c7e86aaedf203567b7555f864fef4c093cc",
+   "datei": "mgd-grammatik-ko-c1.zip",
+   "vorschau": "vorschau/ko-c1.png"
+  },
+  {
+   "id": "ar-a1",
+   "ziel": "ar",
+   "niveau": "a1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 102,
+   "themen": 16,
+   "groesse": 9569,
+   "sha256": "61cadbfaa19292508376745a0d53e821e4d5ca87b11a97671b25bc93035be460",
+   "datei": "mgd-grammatik-ar-a1.zip",
+   "vorschau": "vorschau/ar-a1.png"
+  },
+  {
+   "id": "ar-a2",
+   "ziel": "ar",
+   "niveau": "a2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 110,
+   "themen": 18,
+   "groesse": 11610,
+   "sha256": "791034d8af85bef84d71da5ea5fa98dae1c5b6276a8dedf42b8211e420bd9083",
+   "datei": "mgd-grammatik-ar-a2.zip",
+   "vorschau": "vorschau/ar-a2.png"
+  },
+  {
+   "id": "ar-b1",
+   "ziel": "ar",
+   "niveau": "b1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 120,
+   "themen": 18,
+   "groesse": 11180,
+   "sha256": "d6da324e03c0e3cdbf1c2a19682ac303bc4997891d6435616ed76e5663bfef02",
+   "datei": "mgd-grammatik-ar-b1.zip",
+   "vorschau": "vorschau/ar-b1.png"
+  },
+  {
+   "id": "ar-b2",
+   "ziel": "ar",
+   "niveau": "b2",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 95,
+   "themen": 15,
+   "groesse": 9637,
+   "sha256": "1f15d09d952f1b4d9b6dc0a1d78d7b16f43ae2d380b81d77cfd0ab917da36a8e",
+   "datei": "mgd-grammatik-ar-b2.zip",
+   "vorschau": "vorschau/ar-b2.png"
+  },
+  {
+   "id": "ar-c1",
+   "ziel": "ar",
+   "niveau": "c1",
+   "version": 1,
+   "hilfen": [
+    "de"
+   ],
+   "pruefung": {
+    "de": "maschinell"
+   },
+   "karten": 80,
+   "themen": 13,
+   "groesse": 8615,
+   "sha256": "6a83b0dc914745a74ecbe11103e9cf8ee813856aa87f1f2a94de730b01702a38",
+   "datei": "mgd-grammatik-ar-c1.zip",
+   "vorschau": "vorschau/ar-c1.png"
   }
  ]
 }
