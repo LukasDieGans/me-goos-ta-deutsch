@@ -1,7 +1,7 @@
 {
  "ziel": "es",
  "niveau": "a2",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "de": "maschinell"
  },
@@ -1169,6 +1169,1136 @@
    },
    "uebersetzung": {
     "de": "Ich komme nie zu spät zur Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-061",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito",
+   "satz": "Anoche la gansa [bailó] hasta las dos.",
+   "hinweis": "bailar (ella)",
+   "glosse": {
+    "de": "tanzte"
+   },
+   "uebersetzung": {
+    "de": "Gestern Abend hat die Gans bis zwei getanzt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-062",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito",
+   "satz": "¿[Compraste] los boletos?",
+   "hinweis": "comprar (tú)",
+   "glosse": {
+    "de": "hast gekauft"
+   },
+   "uebersetzung": {
+    "de": "Hast du die Tickets gekauft?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-063",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito",
+   "satz": "Mis primos [vivieron] en Monterrey.",
+   "hinweis": "vivir (ellos)",
+   "glosse": {
+    "de": "lebten"
+   },
+   "uebersetzung": {
+    "de": "Meine Cousins haben in Monterrey gewohnt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-064",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito",
+   "satz": "Nosotros [escribimos] una postal.",
+   "hinweis": "escribir (nosotros)",
+   "glosse": {
+    "de": "schrieben"
+   },
+   "uebersetzung": {
+    "de": "Wir haben eine Postkarte geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-065",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito",
+   "satz": "Ayer yo [salí] tarde del trabajo.",
+   "hinweis": "salir (yo)",
+   "glosse": {
+    "de": "ging (weg)"
+   },
+   "uebersetzung": {
+    "de": "Gestern bin ich spät aus der Arbeit gekommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-066",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-imperfecto",
+   "satz": "De chica, yo [leía] cómics.",
+   "hinweis": "leer (yo)",
+   "glosse": {
+    "de": "las"
+   },
+   "uebersetzung": {
+    "de": "Als Kind habe ich Comics gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-067",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-imperfecto",
+   "satz": "Antes no [había] tanto tráfico.",
+   "hinweis": "haber (hay)",
+   "glosse": {
+    "de": "gab"
+   },
+   "uebersetzung": {
+    "de": "Früher gab es nicht so viel Verkehr."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-068",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-imperfecto",
+   "satz": "La gansa siempre [llevaba] sombrero.",
+   "hinweis": "llevar",
+   "glosse": {
+    "de": "trug"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trug immer einen Hut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-069",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-contraste",
+   "satz": "Yo leía cuando [sonó] el teléfono.",
+   "hinweis": "sonar",
+   "glosse": {
+    "de": "klingelte"
+   },
+   "uebersetzung": {
+    "de": "Ich las gerade, als das Telefon klingelte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-070",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-contraste",
+   "satz": "Cuando [era] niño, tenía un perro.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Als ich ein Kind war, hatte ich einen Hund."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-071",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-contraste",
+   "satz": "La gansa [nadaba] cuando empezó a llover.",
+   "hinweis": "nadar",
+   "glosse": {
+    "de": "schwamm (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwamm gerade, als es anfing zu regnen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-072",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-objeto",
+   "satz": "¿Y la gansa? No [la] veo.",
+   "hinweis": "pronombre · la gansa",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Und die Gans? Ich sehe sie nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-073",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-objeto",
+   "satz": "¿El libro? Ya [lo] leí.",
+   "hinweis": "pronombre · el libro",
+   "glosse": {
+    "de": "es"
+   },
+   "uebersetzung": {
+    "de": "Das Buch? Das habe ich schon gelesen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-074",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-objeto",
+   "satz": "La gansa [les] cuenta chistes a los patos.",
+   "hinweis": "pronombre · a los patos",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans erzählt den Enten Witze."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-075",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-comparativos",
+   "satz": "La gansa nada [mejor] que el pato.",
+   "hinweis": "bien (+)",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt besser als die Ente."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-076",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-comparativos",
+   "satz": "Mi celular es [peor] que el tuyo.",
+   "hinweis": "malo (+)",
+   "glosse": {
+    "de": "schlechter"
+   },
+   "uebersetzung": {
+    "de": "Mein Handy ist schlechter als deins."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-077",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-comparativos",
+   "satz": "Tengo tantos libros [como] tú.",
+   "hinweis": "libros (=)",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Ich habe genauso viele Bücher wie du."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-078",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-por-para",
+   "satz": "Salimos [para] Cancún mañana.",
+   "hinweis": "destino",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren morgen nach Cancún."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-079",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-por-para",
+   "satz": "La gansa duerme [por] la tarde.",
+   "hinweis": "momento del día",
+   "glosse": {
+    "de": "nachmittags"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft nachmittags."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-080",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-por-para",
+   "satz": "Necesito la tarea [para] el lunes.",
+   "hinweis": "plazo",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Ich brauche die Hausaufgabe bis Montag."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-081",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-perfecto",
+   "satz": "¿Has [estado] en Chiapas?",
+   "hinweis": "estar (participio)",
+   "glosse": {
+    "de": "warst"
+   },
+   "uebersetzung": {
+    "de": "Warst du schon mal in Chiapas?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-082",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-perfecto",
+   "satz": "La gansa ha [escrito] un libro de cocina.",
+   "hinweis": "escribir (participio irregular)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein Kochbuch geschrieben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-083",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-perfecto",
+   "satz": "Hoy [hemos] trabajado mucho.",
+   "hinweis": "haber (nosotros)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Heute haben wir viel gearbeitet."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-084",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-ya-todavia",
+   "satz": "¿[Ya] comiste?",
+   "hinweis": "adverbio · antes de ahora",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Hast du schon gegessen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-085",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-ya-todavia",
+   "satz": "La gansa [todavía] no sabe volar.",
+   "hinweis": "adverbio · no + aún",
+   "glosse": {
+    "de": "noch (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann noch nicht fliegen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-086",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-ya-todavia",
+   "satz": "[Ya] no vivo en Puebla.",
+   "hinweis": "adverbio · no + más",
+   "glosse": {
+    "de": "nicht mehr"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne nicht mehr in Puebla."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-087",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-ya-todavia",
+   "satz": "¿[Todavía] trabajas en el banco?",
+   "hinweis": "adverbio · sigue",
+   "glosse": {
+    "de": "noch"
+   },
+   "uebersetzung": {
+    "de": "Arbeitest du noch bei der Bank?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-088",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-ya-todavia",
+   "satz": "La gansa [ya] terminó su tarea.",
+   "hinweis": "adverbio · listo",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ihre Hausaufgaben schon fertig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-089",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-hace-desde",
+   "satz": "Llegué a México [hace] dos años.",
+   "hinweis": "tiempo · pasado",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Ich bin vor zwei Jahren nach Mexiko gekommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-090",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-hace-desde",
+   "satz": "Vivo aquí desde [hace] un año.",
+   "hinweis": "desde …",
+   "glosse": {
+    "de": "(seit)"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne seit einem Jahr hier."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-091",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-hace-desde",
+   "satz": "La gansa espera el camión [desde] hace media hora.",
+   "hinweis": "… hace",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wartet seit einer halben Stunde auf den Bus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-092",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-hace-desde",
+   "satz": "Conocí a Kenji [hace] mucho tiempo.",
+   "hinweis": "tiempo · pasado",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Kenji vor langer Zeit kennengelernt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-093",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-hace-desde",
+   "satz": "¿Desde [hace] cuánto estudias alemán?",
+   "hinweis": "desde …",
+   "glosse": {
+    "de": "(seit)"
+   },
+   "uebersetzung": {
+    "de": "Seit wann lernst du Deutsch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-094",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "Ayer [tuve] mucho trabajo.",
+   "hinweis": "tener (yo)",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Gestern hatte ich viel Arbeit."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-095",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "La gansa [hizo] un pastel enorme.",
+   "hinweis": "hacer (ella)",
+   "glosse": {
+    "de": "machte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einen riesigen Kuchen gebacken."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-096",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "¿Dónde [estuviste] el fin de semana?",
+   "hinweis": "estar (tú)",
+   "glosse": {
+    "de": "warst"
+   },
+   "uebersetzung": {
+    "de": "Wo warst du am Wochenende?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-097",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "No [pude] dormir anoche.",
+   "hinweis": "poder (yo)",
+   "glosse": {
+    "de": "konnte"
+   },
+   "uebersetzung": {
+    "de": "Ich konnte letzte Nacht nicht schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-098",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "Mis papás [vinieron] a visitarme.",
+   "hinweis": "venir (ellos)",
+   "glosse": {
+    "de": "kamen"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern kamen mich besuchen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-099",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "La gansa me [dijo] un secreto.",
+   "hinweis": "decir (ella)",
+   "glosse": {
+    "de": "sagte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat mir ein Geheimnis verraten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-100",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "¿Dónde [pusiste] mis lentes?",
+   "hinweis": "poner (tú)",
+   "glosse": {
+    "de": "hast hingelegt"
+   },
+   "uebersetzung": {
+    "de": "Wo hast du meine Brille hingelegt?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "wuetend",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-101",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "El concierto [fue] increíble.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Das Konzert war unglaublich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-102",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "Ayer la gansa [fue] al dentista.",
+   "hinweis": "ir (ella)",
+   "glosse": {
+    "de": "ging"
+   },
+   "uebersetzung": {
+    "de": "Gestern ging die Gans zum Zahnarzt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-103",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-preterito-irregular",
+   "satz": "Nosotros [supimos] la noticia ayer.",
+   "hinweis": "saber (nosotros)",
+   "glosse": {
+    "de": "erfuhren"
+   },
+   "uebersetzung": {
+    "de": "Wir haben die Nachricht gestern erfahren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-104",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-mente",
+   "satz": "La gansa camina [lentamente].",
+   "hinweis": "lento",
+   "glosse": {
+    "de": "langsam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht langsam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-105",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-mente",
+   "satz": "Habla alemán [perfectamente].",
+   "hinweis": "perfecto",
+   "glosse": {
+    "de": "perfekt"
+   },
+   "uebersetzung": {
+    "de": "Sie spricht perfekt Deutsch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-106",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-mente",
+   "satz": "Resolví el problema [fácilmente].",
+   "hinweis": "fácil",
+   "glosse": {
+    "de": "mühelos"
+   },
+   "uebersetzung": {
+    "de": "Ich habe das Problem mühelos gelöst."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-107",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-mente",
+   "satz": "[Normalmente] desayuno a las ocho.",
+   "hinweis": "normal",
+   "glosse": {
+    "de": "normalerweise"
+   },
+   "uebersetzung": {
+    "de": "Normalerweise frühstücke ich um acht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-es-a2-108",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-mente",
+   "satz": "La gansa canta muy [bien].",
+   "hinweis": "bueno (adverbio)",
+   "glosse": {
+    "de": "gut"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt sehr gut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-109",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-conmigo",
+   "satz": "¿Quieres venir [conmigo]?",
+   "hinweis": "con + yo",
+   "glosse": {
+    "de": "mit mir"
+   },
+   "uebersetzung": {
+    "de": "Willst du mit mir kommen?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-110",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-conmigo",
+   "satz": "Este regalo es para [ti].",
+   "hinweis": "para + tú",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für dich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-111",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-conmigo",
+   "satz": "La gansa siempre habla de [mí].",
+   "hinweis": "de + yo",
+   "glosse": {
+    "de": "mir"
+   },
+   "uebersetzung": {
+    "de": "Die Gans redet immer über mich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-112",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-conmigo",
+   "satz": "Mañana voy al cine [contigo].",
+   "hinweis": "con + tú",
+   "glosse": {
+    "de": "mit dir"
+   },
+   "uebersetzung": {
+    "de": "Morgen gehe ich mit dir ins Kino."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-113",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-conmigo",
+   "satz": "Para [él], el futbol es todo.",
+   "hinweis": "para + Kwame (pronombre)",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Für ihn ist Fußball alles."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-114",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-soler",
+   "satz": "[Suelo] correr en el parque.",
+   "hinweis": "soler (yo)",
+   "glosse": {
+    "de": "laufe gewöhnlich"
+   },
+   "uebersetzung": {
+    "de": "Ich laufe normalerweise im Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-115",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-soler",
+   "satz": "La gansa [suele] dormir la siesta.",
+   "hinweis": "soler (ella)",
+   "glosse": {
+    "de": "hält gewöhnlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hält gewöhnlich Mittagsschlaf."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-116",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-soler",
+   "satz": "¿A qué hora [sueles] cenar?",
+   "hinweis": "soler (tú)",
+   "glosse": {
+    "de": "isst gewöhnlich"
+   },
+   "uebersetzung": {
+    "de": "Wann isst du normalerweise zu Abend?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-117",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-soler",
+   "satz": "De niños, [solíamos] ir a la playa.",
+   "hinweis": "soler (nosotros, pasado)",
+   "glosse": {
+    "de": "gingen immer"
+   },
+   "uebersetzung": {
+    "de": "Als Kinder sind wir immer an den Strand gefahren."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-a2-118",
+   "ziel": "es",
+   "niveau": "a2",
+   "thema": "es-a2-soler",
+   "satz": "Los sábados mis abuelos [suelen] ir al mercado.",
+   "hinweis": "soler (ellos)",
+   "glosse": {
+    "de": "gehen meistens"
+   },
+   "uebersetzung": {
+    "de": "Samstags gehen meine Großeltern meistens auf den Markt."
    },
    "motiv": {
     "pose": "laufen",

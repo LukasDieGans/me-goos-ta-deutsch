@@ -1,7 +1,7 @@
 {
  "ziel": "de",
  "niveau": "b2",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "es": "maschinell",
   "en": "maschinell"
@@ -1317,6 +1317,1017 @@
     "pose": "zeigen",
     "ausdruck": "froh",
     "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-061",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Die Tür [ist] schon seit Stunden geöffnet.",
+   "hinweis": "sein (Zustand)",
+   "glosse": {
+    "es": "está (abierta)",
+    "en": "is (open)"
+   },
+   "uebersetzung": {
+    "es": "La puerta lleva horas abierta.",
+    "en": "The door has been open for hours."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-062",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Der Brief der Gans sollte noch heute verschickt [werden].",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (enviada)",
+    "en": "be (sent)"
+   },
+   "uebersetzung": {
+    "es": "La carta de la gansa debería enviarse hoy mismo.",
+    "en": "The goose's letter should be sent today."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-063",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-modal-zustand",
+   "satz": "Der Antrag muss heute [unterschrieben] werden.",
+   "hinweis": "unterschreiben",
+   "glosse": {
+    "es": "firmada",
+    "en": "signed"
+   },
+   "uebersetzung": {
+    "es": "La solicitud tiene que firmarse hoy.",
+    "en": "The application has to be signed today."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-064",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Der Kuchen der Gans ist leider nicht [essbar].",
+   "hinweis": "essen + -bar",
+   "glosse": {
+    "es": "comestible",
+    "en": "edible"
+   },
+   "uebersetzung": {
+    "es": "Por desgracia, el pastel de la gansa no se puede comer.",
+    "en": "Unfortunately the goose's cake isn't edible."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-065",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "Dieser Fehler [lässt] sich leicht korrigieren.",
+   "hinweis": "lassen",
+   "glosse": {
+    "es": "se puede (corregir)",
+    "en": "can be (corrected)"
+   },
+   "uebersetzung": {
+    "es": "Este error se puede corregir fácilmente.",
+    "en": "This mistake can easily be corrected."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-066",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiversatz",
+   "satz": "In diesem Restaurant [isst] man hervorragend.",
+   "hinweis": "essen (man)",
+   "glosse": {
+    "es": "se come",
+    "en": "one eats"
+   },
+   "uebersetzung": {
+    "es": "En este restaurante se come de maravilla.",
+    "en": "The food at this restaurant is excellent."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-067",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Die Gans erzählt, sie [habe] im Lotto gewonnen.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "había (ganado)",
+    "en": "had (won)"
+   },
+   "uebersetzung": {
+    "es": "La gansa cuenta que ganó la lotería.",
+    "en": "The goose says she won the lottery."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-068",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Der Minister sagte, die Lage [werde] sich bald bessern.",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "iba a (mejorar)",
+    "en": "would (improve)"
+   },
+   "uebersetzung": {
+    "es": "El ministro dijo que la situación pronto mejoraría.",
+    "en": "The minister said the situation would soon improve."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-069",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-1",
+   "satz": "Mei meint, sie [wisse] nichts davon.",
+   "hinweis": "wissen",
+   "glosse": {
+    "es": "sabía",
+    "en": "knew"
+   },
+   "uebersetzung": {
+    "es": "Mei dice que no sabe nada de eso.",
+    "en": "Mei says she doesn't know anything about it."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-070",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Die Gans liebt [frisch gebackenes] Brot.",
+   "hinweis": "frisch backen",
+   "glosse": {
+    "es": "recién horneado",
+    "en": "freshly baked"
+   },
+   "uebersetzung": {
+    "es": "A la gansa le encanta el pan recién horneado.",
+    "en": "The goose loves freshly baked bread."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-071",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Der [bellende] Hund erschreckt die Gans.",
+   "hinweis": "bellen",
+   "glosse": {
+    "es": "que ladra",
+    "en": "barking"
+   },
+   "uebersetzung": {
+    "es": "El perro que ladra asusta a la gansa.",
+    "en": "The barking dog scares the goose."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-072",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-partizip-adjektiv",
+   "satz": "Wir haben den [verlorenen] Schlüssel wiedergefunden.",
+   "hinweis": "verlieren",
+   "glosse": {
+    "es": "perdida",
+    "en": "lost"
+   },
+   "uebersetzung": {
+    "es": "Encontramos la llave perdida.",
+    "en": "We found the lost key."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-073",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Die [Erklärung] der Lehrerin war sehr klar.",
+   "hinweis": "erklären",
+   "glosse": {
+    "es": "explicación",
+    "en": "explanation"
+   },
+   "uebersetzung": {
+    "es": "La explicación de la maestra fue muy clara.",
+    "en": "The teacher's explanation was very clear."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-074",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Die [Teilnahme] am Kurs ist kostenlos.",
+   "hinweis": "teilnehmen",
+   "glosse": {
+    "es": "participación",
+    "en": "participation"
+   },
+   "uebersetzung": {
+    "es": "La participación en el curso es gratuita.",
+    "en": "Taking part in the course is free."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-075",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-nominalisierung",
+   "satz": "Die [Begeisterung] der Gans für Opern ist grenzenlos.",
+   "hinweis": "sich begeistern",
+   "glosse": {
+    "es": "entusiasmo",
+    "en": "enthusiasm"
+   },
+   "uebersetzung": {
+    "es": "El entusiasmo de la gansa por la ópera no tiene límites.",
+    "en": "The goose's enthusiasm for opera knows no bounds."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-076",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Das ist das Thema, über [das] wir gestern gesprochen haben.",
+   "hinweis": "das Thema",
+   "glosse": {
+    "es": "del que",
+    "en": "(about) which"
+   },
+   "uebersetzung": {
+    "es": "Es el tema del que hablamos ayer.",
+    "en": "That's the topic we talked about yesterday."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-077",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Es gibt nichts, [was] die Gans mehr liebt als Brot.",
+   "hinweis": "nichts",
+   "glosse": {
+    "es": "que",
+    "en": "that"
+   },
+   "uebersetzung": {
+    "es": "No hay nada que a la gansa le guste más que el pan.",
+    "en": "There's nothing the goose loves more than bread."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-078",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-relativ-erweitert",
+   "satz": "Die Freunde, auf [die] ich mich verlassen kann, sind wenige.",
+   "hinweis": "die Freunde",
+   "glosse": {
+    "es": "en quienes",
+    "en": "(on) whom"
+   },
+   "uebersetzung": {
+    "es": "Los amigos en quienes puedo confiar son pocos.",
+    "en": "The friends I can rely on are few."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-079",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Die Gans [müsste] eigentlich schon da sein.",
+   "hinweis": "eigentlich sicher",
+   "glosse": {
+    "es": "debería",
+    "en": "should"
+   },
+   "uebersetzung": {
+    "es": "La gansa ya debería estar aquí.",
+    "en": "The goose should be here by now."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-080",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Es [könnte] heute noch regnen.",
+   "hinweis": "möglich",
+   "glosse": {
+    "es": "podría",
+    "en": "could"
+   },
+   "uebersetzung": {
+    "es": "Todavía podría llover hoy.",
+    "en": "It could still rain today."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-081",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-modal-vermutung",
+   "satz": "Das Restaurant [soll] sehr gut sein.",
+   "hinweis": "man sagt",
+   "glosse": {
+    "es": "dicen que",
+    "en": "is supposed to"
+   },
+   "uebersetzung": {
+    "es": "Dicen que el restaurante es muy bueno.",
+    "en": "The restaurant is supposed to be very good."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-082",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Die Gans hätte fast den Preis [gewonnen].",
+   "hinweis": "gewinnen",
+   "glosse": {
+    "es": "ganado",
+    "en": "won"
+   },
+   "uebersetzung": {
+    "es": "La gansa casi gana el premio.",
+    "en": "The goose almost won the prize."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-083",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Wenn du gekommen [wärst], hättest du die Gans gesehen.",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "hubieras (venido)",
+    "en": "had (come)"
+   },
+   "uebersetzung": {
+    "es": "Si hubieras venido, habrías visto a la gansa.",
+    "en": "If you had come, you would have seen the goose."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-084",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-konjunktiv-2-vergangenheit",
+   "satz": "Ich hätte dir gern [geholfen].",
+   "hinweis": "helfen",
+   "glosse": {
+    "es": "ayudado",
+    "en": "helped"
+   },
+   "uebersetzung": {
+    "es": "Me habría gustado ayudarte.",
+    "en": "I would have liked to help you."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-085",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Die Brücke [wird] gerade gebaut.",
+   "hinweis": "Präsens",
+   "glosse": {
+    "es": "se está (construyendo)",
+    "en": "is being (built)"
+   },
+   "uebersetzung": {
+    "es": "Están construyendo el puente.",
+    "en": "The bridge is being built."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-086",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Die Brücke [wurde] 1990 gebaut.",
+   "hinweis": "Präteritum",
+   "glosse": {
+    "es": "fue (construido)",
+    "en": "was (built)"
+   },
+   "uebersetzung": {
+    "es": "El puente se construyó en 1990.",
+    "en": "The bridge was built in 1990."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-087",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Die Brücke ist 1990 gebaut [worden].",
+   "hinweis": "Perfekt",
+   "glosse": {
+    "es": "sido",
+    "en": "been"
+   },
+   "uebersetzung": {
+    "es": "El puente se construyó en 1990.",
+    "en": "The bridge was built in 1990."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-088",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Die Gans ist zur Königin des Teichs gewählt [worden].",
+   "hinweis": "Perfekt",
+   "glosse": {
+    "es": "sido",
+    "en": "been"
+   },
+   "uebersetzung": {
+    "es": "La gansa fue elegida reina del estanque.",
+    "en": "The goose has been elected queen of the pond."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-089",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Als wir ankamen, [war] das Essen schon serviert worden.",
+   "hinweis": "Plusquamperfekt",
+   "glosse": {
+    "es": "ya habían (servido)",
+    "en": "had been"
+   },
+   "uebersetzung": {
+    "es": "Cuando llegamos, ya habían servido la comida.",
+    "en": "When we arrived, the food had already been served."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-090",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Der neue Bahnhof [wird] nächstes Jahr eröffnet werden.",
+   "hinweis": "Futur",
+   "glosse": {
+    "es": "será",
+    "en": "will be"
+   },
+   "uebersetzung": {
+    "es": "La nueva estación se inaugurará el próximo año.",
+    "en": "The new station will be opened next year."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-091",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Die Kekse der Gans sind alle [gegessen] worden.",
+   "hinweis": "essen",
+   "glosse": {
+    "es": "comidas",
+    "en": "eaten"
+   },
+   "uebersetzung": {
+    "es": "Se comieron todas las galletas de la gansa.",
+    "en": "All the goose's cookies have been eaten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-092",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-passiv-zeiten",
+   "satz": "Von wem ist das Bild [gemalt] worden?",
+   "hinweis": "malen",
+   "glosse": {
+    "es": "pintado",
+    "en": "painted"
+   },
+   "uebersetzung": {
+    "es": "¿Quién pintó el cuadro?",
+    "en": "Who painted the picture?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-093",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-adjektiv-praep",
+   "satz": "Die Gans ist sehr stolz [auf] ihre Küken.",
+   "hinweis": "stolz …",
+   "glosse": {
+    "es": "de",
+    "en": "of"
+   },
+   "uebersetzung": {
+    "es": "La gansa está muy orgullosa de sus pollitos.",
+    "en": "The goose is very proud of her goslings."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-094",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-adjektiv-praep",
+   "satz": "Bist du zufrieden [mit] dem Ergebnis?",
+   "hinweis": "zufrieden …",
+   "glosse": {
+    "es": "con",
+    "en": "with"
+   },
+   "uebersetzung": {
+    "es": "¿Estás satisfecho con el resultado?",
+    "en": "Are you happy with the result?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-095",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-adjektiv-praep",
+   "satz": "Priya ist an moderner Kunst sehr [interessiert].",
+   "hinweis": "Interesse · an",
+   "glosse": {
+    "es": "interesada",
+    "en": "interested"
+   },
+   "uebersetzung": {
+    "es": "Priya está muy interesada en el arte moderno.",
+    "en": "Priya is very interested in modern art."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-096",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-adjektiv-praep",
+   "satz": "Die Ernte ist stark [vom] Wetter abhängig.",
+   "hinweis": "abhängig …",
+   "glosse": {
+    "es": "del",
+    "en": "on"
+   },
+   "uebersetzung": {
+    "es": "La cosecha depende mucho del clima.",
+    "en": "The harvest depends heavily on the weather."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-097",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-adjektiv-praep",
+   "satz": "Die Gans ist [zu] allem bereit, solange es Brot gibt.",
+   "hinweis": "bereit …",
+   "glosse": {
+    "es": "a",
+    "en": "for"
+   },
+   "uebersetzung": {
+    "es": "La gansa está dispuesta a todo, mientras haya pan.",
+    "en": "The goose is up for anything, as long as there's bread."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-098",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-indem-sodass",
+   "satz": "Die Gans lernt Deutsch, [indem] sie Schlager singt.",
+   "hinweis": "Art und Weise",
+   "glosse": {
+    "es": "(cantando)",
+    "en": "by (singing)"
+   },
+   "uebersetzung": {
+    "es": "La gansa aprende alemán cantando canciones populares.",
+    "en": "The goose learns German by singing pop songs."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-099",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-indem-sodass",
+   "satz": "Es schneite stark, [sodass] die Schule ausfiel.",
+   "hinweis": "Folge",
+   "glosse": {
+    "es": "así que",
+    "en": "so that"
+   },
+   "uebersetzung": {
+    "es": "Nevó tanto que se cancelaron las clases.",
+    "en": "It snowed heavily, so school was canceled."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-100",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-indem-sodass",
+   "satz": "[Sofern] das Wetter mitspielt, grillen wir am Samstag.",
+   "hinweis": "Bedingung",
+   "glosse": {
+    "es": "siempre que",
+    "en": "provided that"
+   },
+   "uebersetzung": {
+    "es": "Siempre que el clima lo permita, haremos carne asada el sábado.",
+    "en": "Provided the weather cooperates, we'll barbecue on Saturday."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-101",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-indem-sodass",
+   "satz": "Man spart Energie, [indem] man das Licht ausschaltet.",
+   "hinweis": "Art und Weise",
+   "glosse": {
+    "es": "(apagando)",
+    "en": "by (switching off)"
+   },
+   "uebersetzung": {
+    "es": "Se ahorra energía apagando la luz.",
+    "en": "You save energy by switching off the light."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-102",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-indem-sodass",
+   "satz": "Die Gans hat laut geschnattert, [sodass] alle aufwachten.",
+   "hinweis": "Folge",
+   "glosse": {
+    "es": "de modo que",
+    "en": "so that"
+   },
+   "uebersetzung": {
+    "es": "La gansa graznó tan fuerte que todos se despertaron.",
+    "en": "The goose honked so loudly that everyone woke up."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-103",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-verbalisierung",
+   "satz": "Bei Regen → Wenn es [regnet], bleiben wir drinnen.",
+   "hinweis": "regnen",
+   "glosse": {
+    "es": "llueve",
+    "en": "rains"
+   },
+   "uebersetzung": {
+    "es": "Si llueve, nos quedamos adentro.",
+    "en": "If it rains, we'll stay inside."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-b2-104",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-verbalisierung",
+   "satz": "Nach dem Essen → Nachdem sie gegessen [hatte], schlief sie.",
+   "hinweis": "haben",
+   "glosse": {
+    "es": "había (comido)",
+    "en": "had (eaten)"
+   },
+   "uebersetzung": {
+    "es": "Después de comer, se durmió.",
+    "en": "After she had eaten, she fell asleep."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-105",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-verbalisierung",
+   "satz": "Wegen des Staus → Wir kamen zu spät, weil es Stau [gab].",
+   "hinweis": "geben",
+   "glosse": {
+    "es": "había",
+    "en": "there was"
+   },
+   "uebersetzung": {
+    "es": "Llegamos tarde porque había tráfico.",
+    "en": "We were late because there was a traffic jam."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-106",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-verbalisierung",
+   "satz": "Trotz der Müdigkeit → [Obwohl] die Gans müde war, tanzte sie.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "es": "aunque",
+    "en": "although"
+   },
+   "uebersetzung": {
+    "es": "Aunque estaba cansada, la gansa bailó.",
+    "en": "Although the goose was tired, she danced."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-b2-107",
+   "ziel": "de",
+   "niveau": "b2",
+   "thema": "de-b2-verbalisierung",
+   "satz": "Zur Entspannung → Ich höre Musik, um mich zu [entspannen].",
+   "hinweis": "entspannen",
+   "glosse": {
+    "es": "relajarme",
+    "en": "to relax"
+   },
+   "uebersetzung": {
+    "es": "Escucho música para relajarme.",
+    "en": "I listen to music to relax."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
    }
   }
  ]

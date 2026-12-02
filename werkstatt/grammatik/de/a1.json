@@ -1,7 +1,7 @@
 {
  "ziel": "de",
  "niveau": "a1",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "es": "maschinell",
   "en": "maschinell"
@@ -1298,6 +1298,1102 @@
     "extras": [
      "krone"
     ]
+   }
+  },
+  {
+   "id": "g-de-a1-061",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "Wir [kochen] heute Abend zusammen.",
+   "hinweis": "kochen",
+   "glosse": {
+    "es": "cocinar",
+    "en": "to cook"
+   },
+   "uebersetzung": {
+    "es": "Hoy en la noche cocinamos juntos.",
+    "en": "We're cooking together tonight."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-062",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "Ihr [tanzt] sehr gut!",
+   "hinweis": "tanzen",
+   "glosse": {
+    "es": "bailar",
+    "en": "to dance"
+   },
+   "uebersetzung": {
+    "es": "¡Ustedes bailan muy bien!",
+    "en": "You all dance really well!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-063",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "Die Gans [schläft] im Bus.",
+   "hinweis": "schlafen (a → ä)",
+   "glosse": {
+    "es": "dormir",
+    "en": "to sleep"
+   },
+   "uebersetzung": {
+    "es": "La gansa duerme en el camión.",
+    "en": "The goose sleeps on the bus."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-064",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "Kenji und Aylin [lernen] zusammen Deutsch.",
+   "hinweis": "lernen",
+   "glosse": {
+    "es": "aprender, estudiar",
+    "en": "to learn"
+   },
+   "uebersetzung": {
+    "es": "Kenji y Aylin aprenden alemán juntos.",
+    "en": "Kenji and Aylin learn German together."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-065",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-praesens",
+   "satz": "[Sprichst] du auch Gänsisch?",
+   "hinweis": "sprechen (e → i)",
+   "glosse": {
+    "es": "hablar",
+    "en": "to speak"
+   },
+   "uebersetzung": {
+    "es": "¿También hablas gansés?",
+    "en": "Do you speak Goosish too?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-066",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-fragen",
+   "satz": "[Wann] beginnt der Film?",
+   "hinweis": "Fragewort · Zeit",
+   "glosse": {
+    "es": "¿cuándo?",
+    "en": "when?"
+   },
+   "uebersetzung": {
+    "es": "¿A qué hora empieza la película?",
+    "en": "When does the movie start?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-067",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-fragen",
+   "satz": "[Was] isst die Gans am liebsten?",
+   "hinweis": "Fragewort · Sache",
+   "glosse": {
+    "es": "¿qué?",
+    "en": "what?"
+   },
+   "uebersetzung": {
+    "es": "¿Qué es lo que más le gusta comer a la gansa?",
+    "en": "What does the goose like to eat best?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-068",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-fragen",
+   "satz": "[Woher] kommt Lucía?",
+   "hinweis": "Fragewort · Herkunft",
+   "glosse": {
+    "es": "¿de dónde?",
+    "en": "where … from?"
+   },
+   "uebersetzung": {
+    "es": "¿De dónde es Lucía?",
+    "en": "Where is Lucía from?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-069",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-artikel",
+   "satz": "[Die] Gans wohnt am See.",
+   "hinweis": "Gans · feminin",
+   "glosse": {
+    "es": "la (femenino)",
+    "en": "the (feminine)"
+   },
+   "uebersetzung": {
+    "es": "La gansa vive junto al lago.",
+    "en": "The goose lives by the lake."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-070",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-artikel",
+   "satz": "[Der] Kaffee ist heiß.",
+   "hinweis": "Kaffee · maskulin",
+   "glosse": {
+    "es": "el (masculino)",
+    "en": "the (masculine)"
+   },
+   "uebersetzung": {
+    "es": "El café está caliente.",
+    "en": "The coffee is hot."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-071",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-artikel",
+   "satz": "[Das] Fenster ist offen.",
+   "hinweis": "Fenster · neutral",
+   "glosse": {
+    "es": "el (neutro)",
+    "en": "the (neuter)"
+   },
+   "uebersetzung": {
+    "es": "La ventana está abierta.",
+    "en": "The window is open."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-072",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-akkusativ",
+   "satz": "Ich brauche [einen] Regenschirm.",
+   "hinweis": "ein Regenschirm",
+   "glosse": {
+    "es": "un (acusativo)",
+    "en": "a (direct object)"
+   },
+   "uebersetzung": {
+    "es": "Necesito un paraguas.",
+    "en": "I need an umbrella."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-073",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-akkusativ",
+   "satz": "Die Gans liest [einen] Krimi.",
+   "hinweis": "ein Krimi",
+   "glosse": {
+    "es": "una (novela) – acusativo",
+    "en": "a (direct object)"
+   },
+   "uebersetzung": {
+    "es": "La gansa lee una novela policiaca.",
+    "en": "The goose is reading a crime novel."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch",
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-074",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-akkusativ",
+   "satz": "Kennst du [den] Mann dort?",
+   "hinweis": "der Mann",
+   "glosse": {
+    "es": "al (acusativo)",
+    "en": "the (direct object)"
+   },
+   "uebersetzung": {
+    "es": "¿Conoces al hombre de allá?",
+    "en": "Do you know the man over there?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-075",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-negation",
+   "satz": "Die Gans hat [kein] Auto.",
+   "hinweis": "das Auto",
+   "glosse": {
+    "es": "ningún, no … un",
+    "en": "no (with nouns)"
+   },
+   "uebersetzung": {
+    "es": "La gansa no tiene carro.",
+    "en": "The goose doesn't have a car."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-076",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-negation",
+   "satz": "Ich komme heute [nicht].",
+   "hinweis": "Verneinung · Verb",
+   "glosse": {
+    "es": "no",
+    "en": "not"
+   },
+   "uebersetzung": {
+    "es": "Hoy no vengo.",
+    "en": "I'm not coming today."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-077",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-negation",
+   "satz": "Das sind [keine] Äpfel, das sind Birnen.",
+   "hinweis": "die Äpfel",
+   "glosse": {
+    "es": "no son … (plural)",
+    "en": "not … (plural)"
+   },
+   "uebersetzung": {
+    "es": "No son manzanas, son peras.",
+    "en": "Those aren't apples, they're pears."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-078",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-modalverben",
+   "satz": "Die Gans [will] heute nicht arbeiten.",
+   "hinweis": "wollen",
+   "glosse": {
+    "es": "querer",
+    "en": "to want"
+   },
+   "uebersetzung": {
+    "es": "La gansa no quiere trabajar hoy.",
+    "en": "The goose doesn't want to work today."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-079",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-modalverben",
+   "satz": "Ihr [könnt] hier warten.",
+   "hinweis": "können",
+   "glosse": {
+    "es": "poder",
+    "en": "can"
+   },
+   "uebersetzung": {
+    "es": "Ustedes pueden esperar aquí.",
+    "en": "You all can wait here."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-080",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-modalverben",
+   "satz": "Wir [müssen] jetzt leider gehen.",
+   "hinweis": "müssen",
+   "glosse": {
+    "es": "tener que",
+    "en": "have to"
+   },
+   "uebersetzung": {
+    "es": "Lamentablemente ya nos tenemos que ir.",
+    "en": "Unfortunately we have to go now."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-081",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Die Gans hat zwei [Kinder].",
+   "hinweis": "das Kind",
+   "glosse": {
+    "es": "niños, hijos",
+    "en": "children"
+   },
+   "uebersetzung": {
+    "es": "La gansa tiene dos hijos.",
+    "en": "The goose has two kids."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-082",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Im Garten stehen drei [Bäume].",
+   "hinweis": "der Baum",
+   "glosse": {
+    "es": "árboles",
+    "en": "trees"
+   },
+   "uebersetzung": {
+    "es": "En el jardín hay tres árboles.",
+    "en": "There are three trees in the yard."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-083",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Wir kaufen fünf [Äpfel].",
+   "hinweis": "der Apfel",
+   "glosse": {
+    "es": "manzanas",
+    "en": "apples"
+   },
+   "uebersetzung": {
+    "es": "Compramos cinco manzanas.",
+    "en": "We're buying five apples."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-084",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Auf dem Tisch liegen zwei [Bücher].",
+   "hinweis": "das Buch",
+   "glosse": {
+    "es": "libros",
+    "en": "books"
+   },
+   "uebersetzung": {
+    "es": "Hay dos libros sobre la mesa.",
+    "en": "There are two books on the table."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-085",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Die [Autos] fahren schnell.",
+   "hinweis": "das Auto",
+   "glosse": {
+    "es": "carros",
+    "en": "cars"
+   },
+   "uebersetzung": {
+    "es": "Los carros van rápido.",
+    "en": "The cars are going fast."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-086",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Die Gans hat viele [Freundinnen].",
+   "hinweis": "die Freundin",
+   "glosse": {
+    "es": "amigas",
+    "en": "(female) friends"
+   },
+   "uebersetzung": {
+    "es": "La gansa tiene muchas amigas.",
+    "en": "The goose has lots of friends."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-087",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Ich trinke jeden Tag zwei [Tassen] Tee.",
+   "hinweis": "die Tasse",
+   "glosse": {
+    "es": "tazas",
+    "en": "cups"
+   },
+   "uebersetzung": {
+    "es": "Tomo dos tazas de té todos los días.",
+    "en": "I drink two cups of tea every day."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-088",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-plural",
+   "satz": "Wie viele [Tage] hat eine Woche?",
+   "hinweis": "der Tag",
+   "glosse": {
+    "es": "días",
+    "en": "days"
+   },
+   "uebersetzung": {
+    "es": "¿Cuántos días tiene una semana?",
+    "en": "How many days are in a week?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-089",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Das ist [mein] Bruder Omar.",
+   "hinweis": "ich · der Bruder",
+   "glosse": {
+    "es": "mi",
+    "en": "my"
+   },
+   "uebersetzung": {
+    "es": "Este es mi hermano Omar.",
+    "en": "This is my brother Omar."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-090",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Wo ist [deine] Jacke?",
+   "hinweis": "du · die Jacke",
+   "glosse": {
+    "es": "tu",
+    "en": "your"
+   },
+   "uebersetzung": {
+    "es": "¿Dónde está tu chamarra?",
+    "en": "Where's your jacket?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-091",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Die Gans sucht [ihren] Schal.",
+   "hinweis": "sie · der Schal (Akk.)",
+   "glosse": {
+    "es": "su (de ella)",
+    "en": "her"
+   },
+   "uebersetzung": {
+    "es": "La gansa busca su bufanda.",
+    "en": "The goose is looking for her scarf."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-092",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Kwame ruft [seine] Mutter an.",
+   "hinweis": "er · die Mutter",
+   "glosse": {
+    "es": "su (de él)",
+    "en": "his"
+   },
+   "uebersetzung": {
+    "es": "Kwame le llama a su mamá.",
+    "en": "Kwame calls his mother."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-093",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "[Unser] Haus ist klein, aber gemütlich.",
+   "hinweis": "wir · das Haus",
+   "glosse": {
+    "es": "nuestra",
+    "en": "our"
+   },
+   "uebersetzung": {
+    "es": "Nuestra casa es pequeña, pero acogedora.",
+    "en": "Our house is small but cozy."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-094",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Wie heißt [euer] Hund?",
+   "hinweis": "ihr · der Hund",
+   "glosse": {
+    "es": "su (de ustedes)",
+    "en": "your (you all)"
+   },
+   "uebersetzung": {
+    "es": "¿Cómo se llama su perro?",
+    "en": "What's your dog's name?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-095",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Frau Weber, ist das [Ihr] Koffer?",
+   "hinweis": "Sie · der Koffer",
+   "glosse": {
+    "es": "su (de usted)",
+    "en": "your (formal)"
+   },
+   "uebersetzung": {
+    "es": "Señora Weber, ¿esta es su maleta?",
+    "en": "Ms. Weber, is this your suitcase?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-096",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-possessiv",
+   "satz": "Die Gänse lieben [ihren] See.",
+   "hinweis": "sie (Plural) · der See (Akk.)",
+   "glosse": {
+    "es": "su (de ellos)",
+    "en": "their"
+   },
+   "uebersetzung": {
+    "es": "Los gansos aman su lago.",
+    "en": "The geese love their lake."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-097",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-und-aber",
+   "satz": "Ich trinke Tee [und] die Gans trinkt Kaffee.",
+   "hinweis": "Konnektor · plus",
+   "glosse": {
+    "es": "y",
+    "en": "and"
+   },
+   "uebersetzung": {
+    "es": "Yo tomo té y la gansa toma café.",
+    "en": "I drink tea and the goose drinks coffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-098",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-und-aber",
+   "satz": "Die Gans ist klein, [aber] sie ist sehr stark.",
+   "hinweis": "Konnektor · Gegensatz",
+   "glosse": {
+    "es": "pero",
+    "en": "but"
+   },
+   "uebersetzung": {
+    "es": "La gansa es pequeña, pero muy fuerte.",
+    "en": "The goose is small, but she's very strong."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-099",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-und-aber",
+   "satz": "Kommst du mit [oder] bleibst du hier?",
+   "hinweis": "Konnektor · Wahl",
+   "glosse": {
+    "es": "o",
+    "en": "or"
+   },
+   "uebersetzung": {
+    "es": "¿Vienes conmigo o te quedas aquí?",
+    "en": "Are you coming along or staying here?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-100",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-und-aber",
+   "satz": "Ich nehme den Bus, [denn] es regnet.",
+   "hinweis": "Konnektor · Grund",
+   "glosse": {
+    "es": "porque, pues",
+    "en": "because"
+   },
+   "uebersetzung": {
+    "es": "Tomo el camión porque está lloviendo.",
+    "en": "I'm taking the bus because it's raining."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-101",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-und-aber",
+   "satz": "Die Gans fliegt nicht, [denn] sie ist zu müde.",
+   "hinweis": "Konnektor · Grund",
+   "glosse": {
+    "es": "porque, pues",
+    "en": "because"
+   },
+   "uebersetzung": {
+    "es": "La gansa no vuela, porque está demasiado cansada.",
+    "en": "The goose isn't flying because she's too tired."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-102",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-mit-bei-zu",
+   "satz": "Ich fahre mit [dem] Fahrrad.",
+   "hinweis": "das Fahrrad",
+   "glosse": {
+    "es": "en (la bici)",
+    "en": "by (bike)"
+   },
+   "uebersetzung": {
+    "es": "Voy en bicicleta.",
+    "en": "I'm going by bike."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-103",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-mit-bei-zu",
+   "satz": "Amira wohnt noch bei [ihren] Eltern.",
+   "hinweis": "ihre Eltern",
+   "glosse": {
+    "es": "con (sus papás)",
+    "en": "with (her parents)"
+   },
+   "uebersetzung": {
+    "es": "Amira todavía vive con sus papás.",
+    "en": "Amira still lives with her parents."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-104",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-mit-bei-zu",
+   "satz": "Die Gans geht [zum] Friseur.",
+   "hinweis": "zu + der Friseur",
+   "glosse": {
+    "es": "a la (estética)",
+    "en": "to the (hairdresser)"
+   },
+   "uebersetzung": {
+    "es": "La gansa va a la estética.",
+    "en": "The goose is going to the hairdresser."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-105",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-mit-bei-zu",
+   "satz": "Nach der Arbeit gehe ich [zur] Post.",
+   "hinweis": "zu + die Post",
+   "glosse": {
+    "es": "al (correo)",
+    "en": "to the (post office)"
+   },
+   "uebersetzung": {
+    "es": "Después del trabajo voy al correo.",
+    "en": "After work I go to the post office."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-106",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-mit-bei-zu",
+   "satz": "Die Gans spricht mit [der] Ente.",
+   "hinweis": "die Ente",
+   "glosse": {
+    "es": "con (la pata)",
+    "en": "with (the duck)"
+   },
+   "uebersetzung": {
+    "es": "La gansa habla con la pata.",
+    "en": "The goose is talking to the duck."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-107",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-perfekt-start",
+   "satz": "Ich [habe] Pizza gegessen.",
+   "hinweis": "haben / sein",
+   "glosse": {
+    "es": "he (comido)",
+    "en": "have (eaten)"
+   },
+   "uebersetzung": {
+    "es": "Comí pizza.",
+    "en": "I ate pizza."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-108",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-perfekt-start",
+   "satz": "Die Gans hat lange [geschlafen].",
+   "hinweis": "schlafen",
+   "glosse": {
+    "es": "dormido",
+    "en": "slept"
+   },
+   "uebersetzung": {
+    "es": "La gansa durmió mucho.",
+    "en": "The goose slept for a long time."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-a1-109",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-perfekt-start",
+   "satz": "Wir [sind] nach Berlin gefahren.",
+   "hinweis": "haben / sein",
+   "glosse": {
+    "es": "fuimos (sein: movimiento)",
+    "en": "went (sein: movement)"
+   },
+   "uebersetzung": {
+    "es": "Fuimos a Berlín.",
+    "en": "We went to Berlin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-110",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-perfekt-start",
+   "satz": "Hast du schon [gefrühstückt]?",
+   "hinweis": "frühstücken",
+   "glosse": {
+    "es": "desayunado",
+    "en": "had breakfast"
+   },
+   "uebersetzung": {
+    "es": "¿Ya desayunaste?",
+    "en": "Have you had breakfast yet?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-a1-111",
+   "ziel": "de",
+   "niveau": "a1",
+   "thema": "de-a1-perfekt-start",
+   "satz": "Die Gans [ist] in den See gesprungen.",
+   "hinweis": "haben / sein",
+   "glosse": {
+    "es": "se aventó (sein: movimiento)",
+    "en": "jumped (sein: movement)"
+   },
+   "uebersetzung": {
+    "es": "La gansa se aventó al lago.",
+    "en": "The goose jumped into the lake."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
    }
   }
  ]

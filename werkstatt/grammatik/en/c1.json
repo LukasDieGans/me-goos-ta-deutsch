@@ -1,7 +1,7 @@
 {
  "ziel": "en",
  "niveau": "c1",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "de": "maschinell"
  },
@@ -1224,6 +1224,516 @@
     "pose": "denken",
     "ausdruck": "nachdenklich",
     "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-061",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If I had saved more, I [would] own a house by now.",
+   "hinweis": "result now",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich mehr gespart, würde mir jetzt ein Haus gehören."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-062",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If the goose [were] braver, she would have sung at the wedding.",
+   "hinweis": "be · now",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre die Gans mutiger, hätte sie auf der Hochzeit gesungen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-063",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-mixed-conditionals",
+   "satz": "If we hadn't moved, we wouldn't [know] each other.",
+   "hinweis": "know · now",
+   "glosse": {
+    "de": "kennen"
+   },
+   "uebersetzung": {
+    "de": "Wären wir nicht umgezogen, würden wir uns nicht kennen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-064",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "[Never] have I seen such a stylish goose.",
+   "hinweis": "strong negative",
+   "glosse": {
+    "de": "noch nie"
+   },
+   "uebersetzung": {
+    "de": "Noch nie habe ich eine so stilvolle Gans gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-065",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "Not only [did] she win, but she also broke the record.",
+   "hinweis": "do (past)",
+   "glosse": {
+    "de": "(hat)"
+   },
+   "uebersetzung": {
+    "de": "Sie hat nicht nur gewonnen, sondern auch den Rekord gebrochen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-066",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-inversion",
+   "satz": "[Were] I in your position, I would accept the offer.",
+   "hinweis": "if … · be",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich an deiner Stelle, würde ich das Angebot annehmen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-067",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "It was in Mexico [that] the goose learned to dance.",
+   "hinweis": "place · emphasis",
+   "glosse": {
+    "de": "(wo)"
+   },
+   "uebersetzung": {
+    "de": "In Mexiko hat die Gans tanzen gelernt."
+   },
+   "auch": [
+    "where"
+   ],
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-068",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "[What] surprised me was her calm voice.",
+   "hinweis": "thing · emphasis",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was mich überraschte, war ihre ruhige Stimme."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-069",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-cleft",
+   "satz": "It's you [who] should apologize, not me.",
+   "hinweis": "person · emphasis",
+   "glosse": {
+    "de": "(der/die)"
+   },
+   "uebersetzung": {
+    "de": "Du solltest dich entschuldigen, nicht ich."
+   },
+   "auch": [
+    "that"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-070",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "It [appears] that the goose has left town.",
+   "hinweis": "appearance",
+   "glosse": {
+    "de": "scheint"
+   },
+   "uebersetzung": {
+    "de": "Es scheint, als hätte die Gans die Stadt verlassen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-071",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "The results [might] indicate a trend.",
+   "hinweis": "possibility",
+   "glosse": {
+    "de": "könnten"
+   },
+   "uebersetzung": {
+    "de": "Die Ergebnisse könnten auf einen Trend hindeuten."
+   },
+   "auch": [
+    "may",
+    "could"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-072",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-hedging",
+   "satz": "There is [some] evidence that geese enjoy jazz.",
+   "hinweis": "not much, not none",
+   "glosse": {
+    "de": "gewisse"
+   },
+   "uebersetzung": {
+    "de": "Es gibt gewisse Hinweise darauf, dass Gänse Jazz mögen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-073",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "The goose is famous. [Nonetheless], she takes the bus.",
+   "hinweis": "contrast",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist berühmt. Trotzdem fährt sie Bus."
+   },
+   "auch": [
+    "Nevertheless",
+    "Still"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-074",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "[As a result] of the storm, all flights were canceled.",
+   "hinweis": "result",
+   "glosse": {
+    "de": "infolge"
+   },
+   "uebersetzung": {
+    "de": "Infolge des Sturms wurden alle Flüge gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-075",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-discourse-markers",
+   "satz": "First, preheat the oven. [Then], mix the flour and eggs.",
+   "hinweis": "sequence",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Zuerst den Ofen vorheizen. Dann Mehl und Eier verrühren."
+   },
+   "auch": [
+    "Next"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-076",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-future-in-past",
+   "satz": "I [was] going to call you, but my phone died.",
+   "hinweis": "be (past)",
+   "glosse": {
+    "de": "wollte"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte dich anrufen, aber mein Akku war leer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-077",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-future-in-past",
+   "satz": "The goose knew she [would] win the race.",
+   "hinweis": "will (past)",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wusste, dass sie das Rennen gewinnen würde."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-078",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-future-in-past",
+   "satz": "We were about [to] leave when it started to snow.",
+   "hinweis": "about …",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Wir wollten gerade gehen, als es zu schneien begann."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-079",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-future-in-past",
+   "satz": "He promised he [would] be home by midnight.",
+   "hinweis": "will (past)",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Er versprach, bis Mitternacht zu Hause zu sein."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-080",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-future-in-past",
+   "satz": "They were going to [get] married in June.",
+   "hinweis": "get",
+   "glosse": {
+    "de": "heiraten"
+   },
+   "uebersetzung": {
+    "de": "Sie wollten im Juni heiraten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-081",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-quantifiers",
+   "satz": "[Few] people came – the room was almost empty.",
+   "hinweis": "countable · almost none",
+   "glosse": {
+    "de": "wenige"
+   },
+   "uebersetzung": {
+    "de": "Nur wenige kamen – der Raum war fast leer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-082",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-quantifiers",
+   "satz": "There's [little] hope that the bakery will reopen.",
+   "hinweis": "uncountable · almost none",
+   "glosse": {
+    "de": "wenig"
+   },
+   "uebersetzung": {
+    "de": "Es gibt wenig Hoffnung, dass die Bäckerei wieder öffnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-083",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-quantifiers",
+   "satz": "The goose has a [few] close friends.",
+   "hinweis": "countable · some",
+   "glosse": {
+    "de": "ein paar"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein paar enge Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-c1-084",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-quantifiers",
+   "satz": "There's hardly [any] milk left.",
+   "hinweis": "almost no",
+   "glosse": {
+    "de": "(kaum)"
+   },
+   "uebersetzung": {
+    "de": "Es ist kaum noch Milch da."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-c1-085",
+   "ziel": "en",
+   "niveau": "c1",
+   "thema": "en-c1-quantifiers",
+   "satz": "Could I have a [little] sugar in my tea?",
+   "hinweis": "uncountable · some",
+   "glosse": {
+    "de": "ein wenig"
+   },
+   "uebersetzung": {
+    "de": "Könnte ich ein wenig Zucker in meinen Tee haben?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
    }
   }
  ]

@@ -188,7 +188,7 @@ ob ein Thema der Stufe fehlt – keine Listen, Beispielsätze oder Reihenfolgen 
 | zumal, wohingegen (`zumal-wohingegen`) | 5 | neu: weitere Konnektoren der Schriftsprache |
 | Modalverben im Passiv und Perfekt (`modal-passiv-perfekt`) | 8 | neu: Ersatzinfinitiv, Modalverb + Passiv |
 
-Summe Deutsch: 558 Karten.
+Summe Deutsch: 558 Karten (vollständig seit G14/G15, `version` 2).
 
 ### Spanisch (es)
 
@@ -299,7 +299,7 @@ Summe Deutsch: 558 Karten.
 | el hecho de que (`el-hecho-de-que`) | 5 | neu: Subjuntivo bei Tatsachen |
 | Construcciones enfáticas (`enfaticas`) | 5 | neu: Spaltsätze |
 
-Summe Spanisch: 549 Karten.
+Summe Spanisch: 549 Karten (vollständig seit G16, `version` 2).
 
 ### Englisch (en)
 
@@ -410,4 +410,4 @@ Summe Spanisch: 549 Karten.
 | was going to, would (`future-in-past`) | 5 | neu: Zukunft in der Vergangenheit |
 | few, little, hardly any (`quantifiers`) | 5 | neu: feine Mengenangaben |
 
-Summe Englisch: 548 Karten.
+Summe Englisch: 548 Karten (vollständig seit G17, `version` 2).

@@ -1,7 +1,7 @@
 {
  "ziel": "es",
  "niveau": "c1",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "de": "maschinell"
  },
@@ -1234,6 +1234,500 @@
    "uebersetzung": {
     "de": "In zehn Jahren wird sich die Stadt sehr verändert haben."
    },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-061",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-plusc-subjuntivo",
+   "satz": "Me habría gustado que [hubieras] venido.",
+   "hinweis": "haber (tú)",
+   "glosse": {
+    "de": "wärst"
+   },
+   "uebersetzung": {
+    "de": "Es wäre schön gewesen, wenn du gekommen wärst."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-062",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-plusc-subjuntivo",
+   "satz": "Si la gansa no hubiera [gritado], nadie la habría visto.",
+   "hinweis": "gritar",
+   "glosse": {
+    "de": "geschrien"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans nicht geschrien, hätte sie niemand gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-063",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-plusc-subjuntivo",
+   "satz": "No creí que ya [hubieran] terminado.",
+   "hinweis": "haber (ellos)",
+   "glosse": {
+    "de": "hätten"
+   },
+   "uebersetzung": {
+    "de": "Ich glaubte nicht, dass sie schon fertig wären."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-064",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-condicional-mixto",
+   "satz": "Si hubiera ahorrado, ahora [tendría] una casa.",
+   "hinweis": "tener · ahora",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich gespart, hätte ich jetzt ein Haus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-065",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-condicional-mixto",
+   "satz": "Si la gansa supiera nadar, no se [habría] asustado.",
+   "hinweis": "haber · antes",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Könnte die Gans schwimmen, hätte sie sich nicht erschreckt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-066",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-condicional-mixto",
+   "satz": "Si no hubiéramos perdido el mapa, ya [estaríamos] en casa.",
+   "hinweis": "estar · ahora",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Hätten wir die Karte nicht verloren, wären wir schon zu Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-c1-067",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-concordancia-tiempos",
+   "satz": "Le dije que me [esperara] en la estación.",
+   "hinweis": "esperar · dije",
+   "glosse": {
+    "de": "warten"
+   },
+   "uebersetzung": {
+    "de": "Ich sagte ihr, sie solle am Bahnhof auf mich warten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-068",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-concordancia-tiempos",
+   "satz": "Les pediré que [traigan] algo de comer.",
+   "hinweis": "traer · pediré",
+   "glosse": {
+    "de": "mitbringen"
+   },
+   "uebersetzung": {
+    "de": "Ich werde sie bitten, etwas zu essen mitzubringen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-069",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-concordancia-tiempos",
+   "satz": "La gansa quería que todos la [aplaudieran].",
+   "hinweis": "aplaudir · quería",
+   "glosse": {
+    "de": "applaudieren"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wollte, dass alle ihr applaudieren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-es-c1-070",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-perifrasis-c1",
+   "satz": "La gansa [lleva] una hora esperando el camión.",
+   "hinweis": "llevar",
+   "glosse": {
+    "de": "wartet seit"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wartet schon seit einer Stunde auf den Bus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-071",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-perifrasis-c1",
+   "satz": "Dejé [de] fumar hace un año.",
+   "hinweis": "dejar … infinitivo",
+   "glosse": {
+    "de": "aufhören (zu)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vor einem Jahr mit dem Rauchen aufgehört."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-072",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-perifrasis-c1",
+   "satz": "Vamos [preparando] la cena mientras llegan.",
+   "hinweis": "preparar · gerundio",
+   "glosse": {
+    "de": "(schon mal) zubereiten"
+   },
+   "uebersetzung": {
+    "de": "Lass uns schon mal das Abendessen machen, bis sie kommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-073",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-marcadores",
+   "satz": "[En resumen], el proyecto fue un éxito.",
+   "hinweis": "conclusión",
+   "glosse": {
+    "de": "kurz gesagt"
+   },
+   "uebersetzung": {
+    "de": "Kurz gesagt: Das Projekt war ein Erfolg."
+   },
+   "auch": [
+    "En conclusión",
+    "En suma"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-074",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-marcadores",
+   "satz": "No me gusta el frío; [sin embargo], amo la nieve.",
+   "hinweis": "contraste",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Ich mag keine Kälte; trotzdem liebe ich Schnee."
+   },
+   "auch": [
+    "no obstante"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-es-c1-075",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-marcadores",
+   "satz": "La gansa es famosa; [por cierto], ¿la conoces?",
+   "hinweis": "cambio de tema",
+   "glosse": {
+    "de": "übrigens"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist berühmt – übrigens, kennst du sie?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-076",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-el-hecho-de-que",
+   "satz": "El hecho de que [llegues] tarde me molesta.",
+   "hinweis": "llegar (tú)",
+   "glosse": {
+    "de": "kommst"
+   },
+   "uebersetzung": {
+    "de": "Dass du zu spät kommst, ärgert mich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-077",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-el-hecho-de-que",
+   "satz": "El hecho de que la gansa [hable] tres idiomas impresiona a todos.",
+   "hinweis": "hablar",
+   "glosse": {
+    "de": "spricht"
+   },
+   "uebersetzung": {
+    "de": "Dass die Gans drei Sprachen spricht, beeindruckt alle."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-078",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-el-hecho-de-que",
+   "satz": "No me importa el hecho de que [seas] famoso.",
+   "hinweis": "ser (tú)",
+   "glosse": {
+    "de": "bist"
+   },
+   "uebersetzung": {
+    "de": "Es ist mir egal, dass du berühmt bist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-079",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-el-hecho-de-que",
+   "satz": "El hecho de que [haya] menos tráfico ayuda mucho.",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "gibt"
+   },
+   "uebersetzung": {
+    "de": "Dass es weniger Verkehr gibt, hilft sehr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-080",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-el-hecho-de-que",
+   "satz": "El hecho de que no [llamaras] me preocupó.",
+   "hinweis": "llamar (tú, pasado)",
+   "glosse": {
+    "de": "angerufen hast"
+   },
+   "uebersetzung": {
+    "de": "Dass du nicht angerufen hast, hat mich beunruhigt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-081",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-enfaticas",
+   "satz": "Fue Ana [quien] encontró las llaves.",
+   "hinweis": "énfasis · persona",
+   "glosse": {
+    "de": "die (es war Ana, die …)"
+   },
+   "uebersetzung": {
+    "de": "Es war Ana, die die Schlüssel gefunden hat."
+   },
+   "auch": [
+    "la que"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-082",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-enfaticas",
+   "satz": "Es aquí [donde] vive la gansa.",
+   "hinweis": "énfasis · lugar",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Hier ist es, wo die Gans wohnt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-083",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-enfaticas",
+   "satz": "[Lo que] necesito es dormir.",
+   "hinweis": "énfasis · cosa",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was ich brauche, ist Schlaf."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-084",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-enfaticas",
+   "satz": "Fue en 2019 [cuando] nos conocimos.",
+   "hinweis": "énfasis · tiempo",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Es war 2019, als wir uns kennenlernten."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-c1-085",
+   "ziel": "es",
+   "niveau": "c1",
+   "thema": "es-c1-enfaticas",
+   "satz": "Es por eso [por lo que] la gansa no vuela.",
+   "hinweis": "énfasis · causa",
+   "glosse": {
+    "de": "weshalb"
+   },
+   "uebersetzung": {
+    "de": "Genau deshalb fliegt die Gans nicht."
+   },
+   "auch": [
+    "por lo cual"
+   ],
    "motiv": {
     "pose": "denken",
     "ausdruck": "nachdenklich",

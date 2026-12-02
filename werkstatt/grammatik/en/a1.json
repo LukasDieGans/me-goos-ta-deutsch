@@ -1,7 +1,7 @@
 {
  "ziel": "en",
  "niveau": "a1",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "de": "maschinell"
  },
@@ -1188,6 +1188,1016 @@
     "ausdruck": "froh",
     "extras": [
      "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-061",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-to-be",
+   "satz": "It [is] cold today.",
+   "hinweis": "be (it)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-062",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-to-be",
+   "satz": "The geese [are] on the lake.",
+   "hinweis": "be (they)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse sind auf dem See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-063",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-to-be",
+   "satz": "I['m] sorry, I'm late!",
+   "hinweis": "be (I) · short",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Tut mir leid, ich bin zu spät!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-064",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-to-be",
+   "satz": "[Is] the goose your friend?",
+   "hinweis": "be (she)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ist die Gans deine Freundin?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-065",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-to-be",
+   "satz": "Kenji [isn't] tired at all.",
+   "hinweis": "be + not (he)",
+   "glosse": {
+    "de": "ist nicht"
+   },
+   "uebersetzung": {
+    "de": "Kenji ist überhaupt nicht müde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-066",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "We [live] in a small town.",
+   "hinweis": "live",
+   "glosse": {
+    "de": "wohnen"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in einer kleinen Stadt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-067",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "The goose [goes] to bed at nine.",
+   "hinweis": "go",
+   "glosse": {
+    "de": "geht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht um neun ins Bett."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-068",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "Ana [studies] German at night.",
+   "hinweis": "study",
+   "glosse": {
+    "de": "lernt"
+   },
+   "uebersetzung": {
+    "de": "Ana lernt abends Deutsch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-069",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "I [don't] like coffee.",
+   "hinweis": "do + not",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Ich mag keinen Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-070",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "[Do] you speak Spanish?",
+   "hinweis": "do",
+   "glosse": {
+    "de": "(Frage)"
+   },
+   "uebersetzung": {
+    "de": "Sprichst du Spanisch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-071",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "The goose [has] breakfast at seven.",
+   "hinweis": "have",
+   "glosse": {
+    "de": "frühstückt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frühstückt um sieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-072",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-simple",
+   "satz": "My cat [doesn't] like water.",
+   "hinweis": "do + not (it)",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Meine Katze mag kein Wasser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-073",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-articles",
+   "satz": "The goose has [an] umbrella.",
+   "hinweis": "article · umbrella",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einen Regenschirm."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-074",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-articles",
+   "satz": "Can you close [the] door, please?",
+   "hinweis": "article · that door",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Kannst du bitte die Tür zumachen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-075",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-articles",
+   "satz": "My sister is [a] nurse.",
+   "hinweis": "article · nurse",
+   "glosse": {
+    "de": "(ein)"
+   },
+   "uebersetzung": {
+    "de": "Meine Schwester ist Krankenschwester."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-076",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-plurals",
+   "satz": "I need two [knives].",
+   "hinweis": "knife",
+   "glosse": {
+    "de": "Messer"
+   },
+   "uebersetzung": {
+    "de": "Ich brauche zwei Messer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-077",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-plurals",
+   "satz": "The goose has big [feet].",
+   "hinweis": "foot",
+   "glosse": {
+    "de": "Füße"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat große Füße."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-078",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-plurals",
+   "satz": "There are five [women] in the team.",
+   "hinweis": "woman",
+   "glosse": {
+    "de": "Frauen"
+   },
+   "uebersetzung": {
+    "de": "Im Team sind fünf Frauen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-079",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-possessives",
+   "satz": "We love [our] new apartment.",
+   "hinweis": "we",
+   "glosse": {
+    "de": "unsere"
+   },
+   "uebersetzung": {
+    "de": "Wir lieben unsere neue Wohnung."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-080",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-possessives",
+   "satz": "Kwame is calling [his] grandma.",
+   "hinweis": "he",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Kwame ruft seine Oma an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-081",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-possessives",
+   "satz": "The dog wants [its] ball.",
+   "hinweis": "it",
+   "glosse": {
+    "de": "seinen"
+   },
+   "uebersetzung": {
+    "de": "Der Hund will seinen Ball."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-082",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-questions",
+   "satz": "[Who] is that man?",
+   "hinweis": "? · person",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist der Mann?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-083",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-questions",
+   "satz": "How [much] is this hat?",
+   "hinweis": "How … ? · price",
+   "glosse": {
+    "de": "viel"
+   },
+   "uebersetzung": {
+    "de": "Wie viel kostet dieser Hut?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-084",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-questions",
+   "satz": "[Which] color do you like, red or blue?",
+   "hinweis": "? · choice",
+   "glosse": {
+    "de": "welche"
+   },
+   "uebersetzung": {
+    "de": "Welche Farbe magst du, Rot oder Blau?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-085",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-questions",
+   "satz": "[How] do you get to work?",
+   "hinweis": "? · way",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie kommst du zur Arbeit?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-086",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-questions",
+   "satz": "[Do] geese like bread?",
+   "hinweis": "yes/no question",
+   "glosse": {
+    "de": "(Frage)"
+   },
+   "uebersetzung": {
+    "de": "Mögen Gänse Brot?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-087",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-in-on-at",
+   "satz": "The keys are [in] my bag.",
+   "hinweis": "place · inside",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Die Schlüssel sind in meiner Tasche."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-088",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-in-on-at",
+   "satz": "The goose was born [in] 2020.",
+   "hinweis": "time · year",
+   "glosse": {
+    "de": "(im Jahr)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist 2020 geschlüpft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-089",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-in-on-at",
+   "satz": "See you [on] Friday!",
+   "hinweis": "time · day",
+   "glosse": {
+    "de": "am"
+   },
+   "uebersetzung": {
+    "de": "Bis Freitag!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-090",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "I'm [cooking] dinner.",
+   "hinweis": "cook",
+   "glosse": {
+    "de": "koche (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Ich koche gerade das Abendessen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-091",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "Look! The goose [is] swimming.",
+   "hinweis": "be (she)",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Schau! Die Gans schwimmt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-092",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "We [are] watching a movie.",
+   "hinweis": "be (we)",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Wir schauen gerade einen Film."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-093",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "Shh! Ravi is [sleeping].",
+   "hinweis": "sleep",
+   "glosse": {
+    "de": "schläft (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Psst! Ravi schläft."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-094",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "[Are] you listening to me?",
+   "hinweis": "be (you)",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Hörst du mir zu?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-095",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "It's [raining] again.",
+   "hinweis": "rain",
+   "glosse": {
+    "de": "regnet (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Es regnet schon wieder."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-096",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "The goose isn't [wearing] her hat today.",
+   "hinweis": "wear",
+   "glosse": {
+    "de": "trägt (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trägt heute ihren Hut nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-097",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-present-continuous",
+   "satz": "The kids [are] playing in the yard.",
+   "hinweis": "be (they)",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen im Garten."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-098",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-subject-pronouns",
+   "satz": "This is my sister. [She] is a pilot.",
+   "hinweis": "my sister",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Das ist meine Schwester. Sie ist Pilotin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-099",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-subject-pronouns",
+   "satz": "I have a new phone. [It] is very fast.",
+   "hinweis": "the phone",
+   "glosse": {
+    "de": "es"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein neues Handy. Es ist sehr schnell."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-100",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-subject-pronouns",
+   "satz": "Mateo and I are friends. [We] play chess.",
+   "hinweis": "Mateo and I",
+   "glosse": {
+    "de": "wir"
+   },
+   "uebersetzung": {
+    "de": "Mateo und ich sind Freunde. Wir spielen Schach."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-101",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-subject-pronouns",
+   "satz": "Where is Omar? [He] is at school.",
+   "hinweis": "Omar",
+   "glosse": {
+    "de": "er"
+   },
+   "uebersetzung": {
+    "de": "Wo ist Omar? Er ist in der Schule."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-102",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-subject-pronouns",
+   "satz": "The geese are hungry. [They] want bread.",
+   "hinweis": "the geese",
+   "glosse": {
+    "de": "sie (Plural)"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse haben Hunger. Sie wollen Brot."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-103",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-and-but-because",
+   "satz": "I like tea [and] cookies.",
+   "hinweis": "link · plus",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Tee und Kekse."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-104",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-and-but-because",
+   "satz": "The goose is small, [but] she is very brave.",
+   "hinweis": "link · contrast",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klein, aber sehr mutig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-105",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-and-but-because",
+   "satz": "I stay home [because] it's raining.",
+   "hinweis": "link · reason",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Ich bleibe zu Hause, weil es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-106",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-and-but-because",
+   "satz": "Do you want pizza [or] pasta?",
+   "hinweis": "link · choice",
+   "glosse": {
+    "de": "oder"
+   },
+   "uebersetzung": {
+    "de": "Willst du Pizza oder Pasta?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-107",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-and-but-because",
+   "satz": "The goose is happy [because] it's her birthday.",
+   "hinweis": "link · reason",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist froh, weil sie Geburtstag hat."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a1-108",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-like-ing",
+   "satz": "I like [swimming] in the lake.",
+   "hinweis": "swim",
+   "glosse": {
+    "de": "schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Ich schwimme gern im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-109",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-like-ing",
+   "satz": "The goose loves [dancing].",
+   "hinweis": "dance",
+   "glosse": {
+    "de": "tanzen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tanzt für ihr Leben gern."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-110",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-like-ing",
+   "satz": "Do you like [cooking]?",
+   "hinweis": "cook",
+   "glosse": {
+    "de": "kochen"
+   },
+   "uebersetzung": {
+    "de": "Kochst du gern?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-111",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-like-ing",
+   "satz": "My brother hates [getting] up early.",
+   "hinweis": "get",
+   "glosse": {
+    "de": "aufstehen"
+   },
+   "uebersetzung": {
+    "de": "Mein Bruder hasst es, früh aufzustehen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a1-112",
+   "ziel": "en",
+   "niveau": "a1",
+   "thema": "en-a1-like-ing",
+   "satz": "Priya enjoys [reading] at the beach.",
+   "hinweis": "read",
+   "glosse": {
+    "de": "lesen"
+   },
+   "uebersetzung": {
+    "de": "Priya liest gern am Strand."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
     ]
    }
   }

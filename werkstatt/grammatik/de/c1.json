@@ -1,7 +1,7 @@
 {
  "ziel": "de",
  "niveau": "c1",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "es": "maschinell",
   "en": "maschinell"
@@ -1333,6 +1333,548 @@
    "motiv": {
     "pose": "zeigen",
     "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-061",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Die von allen [bewunderte] Gans gab keine Interviews.",
+   "hinweis": "bewundern",
+   "glosse": {
+    "es": "admirada",
+    "en": "admired"
+   },
+   "uebersetzung": {
+    "es": "La gansa, admirada por todos, no daba entrevistas.",
+    "en": "The goose, admired by everyone, gave no interviews."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-062",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Der gestern im Rathaus [vorgestellte] Plan überzeugt nicht.",
+   "hinweis": "vorstellen",
+   "glosse": {
+    "es": "presentado",
+    "en": "presented"
+   },
+   "uebersetzung": {
+    "es": "El plan presentado ayer en el ayuntamiento no convence.",
+    "en": "The plan presented at city hall yesterday isn't convincing."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-063",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-partizipialattribut",
+   "satz": "Die laut [schnatternden] Gänse weckten das ganze Dorf.",
+   "hinweis": "schnattern",
+   "glosse": {
+    "es": "que graznaban",
+    "en": "honking"
+   },
+   "uebersetzung": {
+    "es": "Los gansos, que graznaban fuerte, despertaron a todo el pueblo.",
+    "en": "The loudly honking geese woke the whole village."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-064",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Nach [Eingang] Ihrer Zahlung versenden wir die Ware.",
+   "hinweis": "eingehen",
+   "glosse": {
+    "es": "recepción",
+    "en": "receipt"
+   },
+   "uebersetzung": {
+    "es": "Una vez recibido su pago, enviaremos la mercancía.",
+    "en": "Once we receive your payment, we'll ship the goods."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-065",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Weil die Gans sich [verspätet] hatte, begann das Konzert später.",
+   "hinweis": "sich verspäten",
+   "glosse": {
+    "es": "se había retrasado",
+    "en": "had been late"
+   },
+   "uebersetzung": {
+    "es": "Como la gansa se había retrasado, el concierto empezó más tarde.",
+    "en": "Because the goose was late, the concert started later."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-066",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-nominalstil",
+   "satz": "Zur [Verbesserung] der Luft wurden Bäume gepflanzt.",
+   "hinweis": "verbessern",
+   "glosse": {
+    "es": "mejora",
+    "en": "improvement"
+   },
+   "uebersetzung": {
+    "es": "Para mejorar el aire se plantaron árboles.",
+    "en": "Trees were planted to improve the air."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-067",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Das ist [ja] eine tolle Überraschung!",
+   "hinweis": "Staunen",
+   "glosse": {
+    "es": "¡vaya!",
+    "en": "wow, really"
+   },
+   "uebersetzung": {
+    "es": "¡Vaya, qué sorpresa tan padre!",
+    "en": "Wow, what a great surprise!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-068",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Ruf mich [doch] einfach morgen an.",
+   "hinweis": "freundlich auffordern",
+   "glosse": {
+    "es": "nomás, pues",
+    "en": "just"
+   },
+   "uebersetzung": {
+    "es": "Nomás llámame mañana.",
+    "en": "Just give me a call tomorrow."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-069",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modalpartikeln",
+   "satz": "Wo bleibt die Gans [denn] so lange?",
+   "hinweis": "Frage · ungeduldig",
+   "glosse": {
+    "es": "pues",
+    "en": "(impatient)"
+   },
+   "uebersetzung": {
+    "es": "¿Pues dónde se metió la gansa?",
+    "en": "Where on earth is the goose?"
+   },
+   "auch": [
+    "nur"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-070",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Die Gans ist für ihre [Pünktlichkeit] bekannt.",
+   "hinweis": "pünktlich",
+   "glosse": {
+    "es": "puntualidad",
+    "en": "punctuality"
+   },
+   "uebersetzung": {
+    "es": "La gansa es conocida por su puntualidad.",
+    "en": "The goose is known for her punctuality."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-071",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Das Wetter ist heute recht [ungemütlich].",
+   "hinweis": "gemütlich (Gegenteil)",
+   "glosse": {
+    "es": "desagradable",
+    "en": "unpleasant"
+   },
+   "uebersetzung": {
+    "es": "Hoy el clima está bastante desagradable.",
+    "en": "The weather is pretty unpleasant today."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-072",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-wortbildung",
+   "satz": "Die Anleitung ist leicht [verständlich].",
+   "hinweis": "verstehen",
+   "glosse": {
+    "es": "comprensible",
+    "en": "understandable"
+   },
+   "uebersetzung": {
+    "es": "Las instrucciones son fáciles de entender.",
+    "en": "The instructions are easy to understand."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-073",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-zumal-wohingegen",
+   "satz": "Die Gans blieb zu Hause, [zumal] es draußen stürmte.",
+   "hinweis": "besonders weil",
+   "glosse": {
+    "es": "más aún porque",
+    "en": "especially since"
+   },
+   "uebersetzung": {
+    "es": "La gansa se quedó en casa, más aún porque afuera había tormenta.",
+    "en": "The goose stayed home, especially since it was stormy outside."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-074",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-zumal-wohingegen",
+   "satz": "Ich mag den Winter, [wohingegen] Ana den Sommer liebt.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "es": "mientras que",
+    "en": "whereas"
+   },
+   "uebersetzung": {
+    "es": "Me gusta el invierno, mientras que Ana adora el verano.",
+    "en": "I like winter, whereas Ana loves summer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-075",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-zumal-wohingegen",
+   "satz": "Wir sollten früh aufbrechen, zumal die Straßen glatt [sind].",
+   "hinweis": "sein",
+   "glosse": {
+    "es": "están",
+    "en": "are"
+   },
+   "uebersetzung": {
+    "es": "Deberíamos salir temprano, más aún porque las calles están resbalosas.",
+    "en": "We should leave early, especially since the roads are icy."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-076",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-zumal-wohingegen",
+   "satz": "Die Ente schläft lange, [wohingegen] die Gans um fünf aufsteht.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "es": "mientras que",
+    "en": "whereas"
+   },
+   "uebersetzung": {
+    "es": "La pata duerme hasta tarde, mientras que la gansa se levanta a las cinco.",
+    "en": "The duck sleeps in, whereas the goose gets up at five."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-077",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-zumal-wohingegen",
+   "satz": "Der Vorschlag überzeugt, [zumal] er kaum Kosten verursacht.",
+   "hinweis": "besonders weil",
+   "glosse": {
+    "es": "sobre todo porque",
+    "en": "especially as"
+   },
+   "uebersetzung": {
+    "es": "La propuesta convence, sobre todo porque casi no genera costos.",
+    "en": "The proposal is convincing, especially as it costs very little."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-078",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Die Gans hat gestern länger arbeiten [müssen].",
+   "hinweis": "müssen (Ersatzinfinitiv)",
+   "glosse": {
+    "es": "tuvo que",
+    "en": "had to"
+   },
+   "uebersetzung": {
+    "es": "Ayer la gansa tuvo que trabajar más tiempo.",
+    "en": "Yesterday the goose had to work late."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-079",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Ich habe leider nicht kommen [können].",
+   "hinweis": "können (Ersatzinfinitiv)",
+   "glosse": {
+    "es": "pude",
+    "en": "could"
+   },
+   "uebersetzung": {
+    "es": "Lamentablemente no pude venir.",
+    "en": "Unfortunately I couldn't come."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-080",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Das Dach muss dringend repariert [werden].",
+   "hinweis": "werden",
+   "glosse": {
+    "es": "ser (reparado)",
+    "en": "be (repaired)"
+   },
+   "uebersetzung": {
+    "es": "El techo tiene que repararse urgentemente.",
+    "en": "The roof urgently needs to be repaired."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-081",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Der Fehler hätte früher bemerkt werden [müssen].",
+   "hinweis": "müssen",
+   "glosse": {
+    "es": "debería haberse",
+    "en": "should have"
+   },
+   "uebersetzung": {
+    "es": "El error debería haberse notado antes.",
+    "en": "The mistake should have been noticed earlier."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-082",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Die Kinder haben bis Mitternacht aufbleiben [dürfen].",
+   "hinweis": "dürfen (Ersatzinfinitiv)",
+   "glosse": {
+    "es": "pudieron",
+    "en": "were allowed to"
+   },
+   "uebersetzung": {
+    "es": "Los niños pudieron quedarse despiertos hasta la medianoche.",
+    "en": "The kids were allowed to stay up until midnight."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-083",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Hier darf nicht [geparkt] werden.",
+   "hinweis": "parken",
+   "glosse": {
+    "es": "estacionarse",
+    "en": "parked"
+   },
+   "uebersetzung": {
+    "es": "Aquí no se permite estacionarse.",
+    "en": "Parking is not allowed here."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-de-c1-084",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Die Gans [hat] das Rätsel nicht lösen können.",
+   "hinweis": "haben / sein",
+   "glosse": {
+    "es": "no pudo",
+    "en": "couldn't"
+   },
+   "uebersetzung": {
+    "es": "La gansa no pudo resolver el acertijo.",
+    "en": "The goose couldn't solve the riddle."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-de-c1-085",
+   "ziel": "de",
+   "niveau": "c1",
+   "thema": "de-c1-modal-passiv-perfekt",
+   "satz": "Das Problem hätte leicht gelöst werden [können].",
+   "hinweis": "können",
+   "glosse": {
+    "es": "podría haberse",
+    "en": "could have"
+   },
+   "uebersetzung": {
+    "es": "El problema podría haberse resuelto fácilmente.",
+    "en": "The problem could easily have been solved."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
     "extras": []
    }
   }

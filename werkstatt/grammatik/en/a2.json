@@ -1,7 +1,7 @@
 {
  "ziel": "en",
  "niveau": "a2",
- "version": 1,
+ "version": 2,
  "pruefung": {
   "de": "maschinell"
  },
@@ -1189,6 +1189,1136 @@
    "motiv": {
     "pose": "laufen",
     "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-061",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-past-simple",
+   "satz": "The goose [visited] her aunt last week.",
+   "hinweis": "visit",
+   "glosse": {
+    "de": "besuchte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat letzte Woche ihre Tante besucht."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-062",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-past-simple",
+   "satz": "We [didn't] watch TV yesterday.",
+   "hinweis": "do + not (past)",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben gestern nicht ferngesehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-063",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-past-simple",
+   "satz": "Where did you [buy] that hat?",
+   "hinweis": "buy",
+   "glosse": {
+    "de": "gekauft"
+   },
+   "uebersetzung": {
+    "de": "Wo hast du den Hut gekauft?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-064",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-continuous",
+   "satz": "My parents [are] traveling in Peru this month.",
+   "hinweis": "be (they)",
+   "glosse": {
+    "de": "(gerade)"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern reisen diesen Monat durch Peru."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-065",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-continuous",
+   "satz": "Why is the goose [laughing]?",
+   "hinweis": "laugh",
+   "glosse": {
+    "de": "lacht"
+   },
+   "uebersetzung": {
+    "de": "Warum lacht die Gans?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-066",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-continuous",
+   "satz": "I'm not [working] tomorrow.",
+   "hinweis": "work",
+   "glosse": {
+    "de": "arbeite"
+   },
+   "uebersetzung": {
+    "de": "Morgen arbeite ich nicht."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-067",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-going-to",
+   "satz": "The goose is going to [learn] Japanese.",
+   "hinweis": "learn",
+   "glosse": {
+    "de": "lernen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird Japanisch lernen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-068",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-going-to",
+   "satz": "What [are] you going to cook tonight?",
+   "hinweis": "be (you)",
+   "glosse": {
+    "de": "(wirst)"
+   },
+   "uebersetzung": {
+    "de": "Was kochst du heute Abend?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-069",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-going-to",
+   "satz": "Careful! You're going to [fall]!",
+   "hinweis": "fall",
+   "glosse": {
+    "de": "fallen"
+   },
+   "uebersetzung": {
+    "de": "Vorsicht! Du fällst gleich!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-070",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-comparatives",
+   "satz": "My new phone is [cheaper] than my old one.",
+   "hinweis": "cheap",
+   "glosse": {
+    "de": "billiger"
+   },
+   "uebersetzung": {
+    "de": "Mein neues Handy ist billiger als mein altes."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-071",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-comparatives",
+   "satz": "This is the [most] beautiful lake in the country.",
+   "hinweis": "beautiful (++)",
+   "glosse": {
+    "de": "schönste"
+   },
+   "uebersetzung": {
+    "de": "Das ist der schönste See des Landes."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-072",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-comparatives",
+   "satz": "The goose sings [worse] than the duck.",
+   "hinweis": "badly",
+   "glosse": {
+    "de": "schlechter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt schlechter als die Ente."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-073",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-perfect",
+   "satz": "I've [known] Lucía for ten years.",
+   "hinweis": "know",
+   "glosse": {
+    "de": "kenne"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne Lucía seit zehn Jahren."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-074",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-perfect",
+   "satz": "The goose [has] never seen snow.",
+   "hinweis": "have (she)",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat noch nie Schnee gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-075",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-perfect",
+   "satz": "They have already [left].",
+   "hinweis": "leave",
+   "glosse": {
+    "de": "gegangen"
+   },
+   "uebersetzung": {
+    "de": "Sie sind schon gegangen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-076",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-perfect",
+   "satz": "[Has] your brother called you yet?",
+   "hinweis": "have (he)",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Hat dein Bruder dich schon angerufen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-077",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-present-perfect",
+   "satz": "I haven't [finished] my coffee yet.",
+   "hinweis": "finish",
+   "glosse": {
+    "de": "ausgetrunken"
+   },
+   "uebersetzung": {
+    "de": "Ich habe meinen Kaffee noch nicht ausgetrunken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-078",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-must-have-to",
+   "satz": "The goose [doesn't] have to work today.",
+   "hinweis": "do + not",
+   "glosse": {
+    "de": "muss nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans muss heute nicht arbeiten."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-079",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-must-have-to",
+   "satz": "Did you have [to] wait long?",
+   "hinweis": "have …",
+   "glosse": {
+    "de": "(musstest)"
+   },
+   "uebersetzung": {
+    "de": "Musstest du lange warten?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-080",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-must-have-to",
+   "satz": "Children [mustn't] swim here alone.",
+   "hinweis": "not allowed",
+   "glosse": {
+    "de": "dürfen nicht"
+   },
+   "uebersetzung": {
+    "de": "Kinder dürfen hier nicht allein schwimmen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-081",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-conditional-0-1",
+   "satz": "If you mix blue and yellow, you [get] green.",
+   "hinweis": "get",
+   "glosse": {
+    "de": "bekommt"
+   },
+   "uebersetzung": {
+    "de": "Wenn man Blau und Gelb mischt, bekommt man Grün."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-082",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-conditional-0-1",
+   "satz": "If the goose [finds] her hat, she'll come to the party.",
+   "hinweis": "find",
+   "glosse": {
+    "de": "findet"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans ihren Hut findet, kommt sie zur Party."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-083",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-conditional-0-1",
+   "satz": "I'll call you if I [have] time.",
+   "hinweis": "have",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich an, wenn ich Zeit habe."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-084",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "Yesterday I [bought] a new bike.",
+   "hinweis": "buy",
+   "glosse": {
+    "de": "kaufte"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich ein neues Fahrrad gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-085",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "The goose [flew] to Canada last fall.",
+   "hinweis": "fly",
+   "glosse": {
+    "de": "flog"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist letzten Herbst nach Kanada geflogen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-086",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "We [saw] a great movie on Sunday.",
+   "hinweis": "see",
+   "glosse": {
+    "de": "sahen"
+   },
+   "uebersetzung": {
+    "de": "Wir haben am Sonntag einen tollen Film gesehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-087",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "Mei [wrote] a song for her mom.",
+   "hinweis": "write",
+   "glosse": {
+    "de": "schrieb"
+   },
+   "uebersetzung": {
+    "de": "Mei hat ein Lied für ihre Mutter geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-088",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "I [forgot] my umbrella at home.",
+   "hinweis": "forget",
+   "glosse": {
+    "de": "vergaß"
+   },
+   "uebersetzung": {
+    "de": "Ich habe meinen Schirm zu Hause vergessen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-089",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "The goose [took] the bus to the beach.",
+   "hinweis": "take",
+   "glosse": {
+    "de": "nahm"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat den Bus zum Strand genommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-090",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "Who [broke] the window?",
+   "hinweis": "break",
+   "glosse": {
+    "de": "zerbrach"
+   },
+   "uebersetzung": {
+    "de": "Wer hat das Fenster kaputtgemacht?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-091",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "We [met] in Mexico City.",
+   "hinweis": "meet",
+   "glosse": {
+    "de": "trafen"
+   },
+   "uebersetzung": {
+    "de": "Wir haben uns in Mexiko-Stadt kennengelernt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-092",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "Kwame [told] me a funny story.",
+   "hinweis": "tell",
+   "glosse": {
+    "de": "erzählte"
+   },
+   "uebersetzung": {
+    "de": "Kwame hat mir eine lustige Geschichte erzählt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-093",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-irregular-past",
+   "satz": "The goose [found] a coin in the grass.",
+   "hinweis": "find",
+   "glosse": {
+    "de": "fand"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat eine Münze im Gras gefunden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-094",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-could",
+   "satz": "I [could] swim when I was five.",
+   "hinweis": "can (past)",
+   "glosse": {
+    "de": "konnte"
+   },
+   "uebersetzung": {
+    "de": "Mit fünf konnte ich schon schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-095",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-could",
+   "satz": "[Could] you help me, please?",
+   "hinweis": "polite request",
+   "glosse": {
+    "de": "könntest du"
+   },
+   "uebersetzung": {
+    "de": "Könntest du mir bitte helfen?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-096",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-could",
+   "satz": "The goose [couldn't] find her keys.",
+   "hinweis": "can + not (past)",
+   "glosse": {
+    "de": "konnte nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans konnte ihre Schlüssel nicht finden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-097",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-could",
+   "satz": "We couldn't [sleep] because of the noise.",
+   "hinweis": "sleep",
+   "glosse": {
+    "de": "schlafen"
+   },
+   "uebersetzung": {
+    "de": "Wir konnten wegen des Lärms nicht schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-098",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-could",
+   "satz": "Could I [have] some water, please?",
+   "hinweis": "have",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Könnte ich bitte etwas Wasser haben?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-099",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-mine-yours",
+   "satz": "This bag isn't yours. It's [mine].",
+   "hinweis": "I",
+   "glosse": {
+    "de": "meine"
+   },
+   "uebersetzung": {
+    "de": "Die Tasche gehört nicht dir. Das ist meine."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-100",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-mine-yours",
+   "satz": "Is this phone [yours]?",
+   "hinweis": "you",
+   "glosse": {
+    "de": "deins"
+   },
+   "uebersetzung": {
+    "de": "Ist das dein Handy?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-101",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-mine-yours",
+   "satz": "The hat with the feathers is [hers].",
+   "hinweis": "she",
+   "glosse": {
+    "de": "ihrer"
+   },
+   "uebersetzung": {
+    "de": "Der Hut mit den Federn gehört ihr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-102",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-mine-yours",
+   "satz": "Their garden is bigger than [ours].",
+   "hinweis": "we",
+   "glosse": {
+    "de": "unserer"
+   },
+   "uebersetzung": {
+    "de": "Ihr Garten ist größer als unserer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-103",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-mine-yours",
+   "satz": "That car isn't Omar's. [His] is red.",
+   "hinweis": "he",
+   "glosse": {
+    "de": "seins"
+   },
+   "uebersetzung": {
+    "de": "Das Auto gehört nicht Omar. Seins ist rot."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-104",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-movement",
+   "satz": "The goose walked [into] the kitchen.",
+   "hinweis": "movement · inside",
+   "glosse": {
+    "de": "in … hinein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spazierte in die Küche."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-105",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-movement",
+   "satz": "A cat jumped [out] of the box.",
+   "hinweis": "movement · from inside",
+   "glosse": {
+    "de": "aus … heraus"
+   },
+   "uebersetzung": {
+    "de": "Eine Katze sprang aus der Kiste."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-106",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-movement",
+   "satz": "We swam [across] the lake.",
+   "hinweis": "movement · to the other side",
+   "glosse": {
+    "de": "über, quer durch"
+   },
+   "uebersetzung": {
+    "de": "Wir schwammen über den See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-107",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-movement",
+   "satz": "The train goes [through] a long tunnel.",
+   "hinweis": "movement · in → out",
+   "glosse": {
+    "de": "durch"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt durch einen langen Tunnel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-108",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-movement",
+   "satz": "The goose walked [past] the bakery – twice.",
+   "hinweis": "movement · go by",
+   "glosse": {
+    "de": "an … vorbei"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lief an der Bäckerei vorbei – zweimal."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-109",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-too-enough",
+   "satz": "This coffee is [too] hot.",
+   "hinweis": "more than OK",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Der Kaffee ist zu heiß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-110",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-too-enough",
+   "satz": "Are you old [enough] to drive?",
+   "hinweis": "as much as needed",
+   "glosse": {
+    "de": "alt genug"
+   },
+   "uebersetzung": {
+    "de": "Bist du alt genug, um Auto zu fahren?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-111",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-too-enough",
+   "satz": "The goose is [too] tired to fly.",
+   "hinweis": "more than OK",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist zu müde zum Fliegen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-112",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-too-enough",
+   "satz": "We don't have [enough] chairs.",
+   "hinweis": "as many as needed",
+   "glosse": {
+    "de": "genug"
+   },
+   "uebersetzung": {
+    "de": "Wir haben nicht genug Stühle."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-113",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-too-enough",
+   "satz": "The jacket isn't warm [enough] for winter.",
+   "hinweis": "as much as needed",
+   "glosse": {
+    "de": "warm genug"
+   },
+   "uebersetzung": {
+    "de": "Die Jacke ist nicht warm genug für den Winter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-en-a2-114",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-adverbs-ly",
+   "satz": "The goose walks [slowly].",
+   "hinweis": "slow",
+   "glosse": {
+    "de": "langsam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht langsam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-115",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-adverbs-ly",
+   "satz": "Please speak [quietly].",
+   "hinweis": "quiet",
+   "glosse": {
+    "de": "leise"
+   },
+   "uebersetzung": {
+    "de": "Bitte sprich leise."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-116",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-adverbs-ly",
+   "satz": "Ravi plays the guitar very [well].",
+   "hinweis": "good",
+   "glosse": {
+    "de": "gut"
+   },
+   "uebersetzung": {
+    "de": "Ravi spielt sehr gut Gitarre."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-117",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-adverbs-ly",
+   "satz": "She answered [easily].",
+   "hinweis": "easy",
+   "glosse": {
+    "de": "mühelos"
+   },
+   "uebersetzung": {
+    "de": "Sie hat mühelos geantwortet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-en-a2-118",
+   "ziel": "en",
+   "niveau": "a2",
+   "thema": "en-a2-adverbs-ly",
+   "satz": "The goose ran [fast] to the bakery.",
+   "hinweis": "fast",
+   "glosse": {
+    "de": "schnell"
+   },
+   "uebersetzung": {
+    "de": "Die Gans rannte schnell zur Bäckerei."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
     "extras": []
    }
   }

@@ -11,6 +11,9 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
   gets (5 for a single rule, 8–12 where there are many forms) and adds the topics that were missing – about 85–140 cards
   per level instead of 60. Existing cards keep their IDs, so your learning progress stays. The program no longer says
   “60 cards”: each tile shows the number of cards in the pack.
+- All 15 grammar packs are now complete (version 2): German A1–C1 with Spanish and English help (558 cards), Spanish A1–C1
+  (549 cards) and English A1–C1 (548 cards) for German speakers – 755 new cards, from plurals and possessives to
+  Konjunktiv II, the subjunctive and mixed conditionals, with the goose cheering you on in about every third German card.
 
 ## [3.0] – 2026-12-01
 
