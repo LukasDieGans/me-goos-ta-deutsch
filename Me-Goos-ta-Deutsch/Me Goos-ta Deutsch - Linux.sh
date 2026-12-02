@@ -1,6 +1,6 @@
 #!/bin/sh
 # ============================================================================
-#  Me Goos-ta Deutsch – start for Linux                            Version 3.0  
+#  Me Goos-ta Deutsch – start for Linux                            Version 3.1  
 #
 #  In a terminal:  sh "Me Goos-ta Deutsch - Linux.sh"
 #  In the file manager: right-click → “Run as a program” (without a terminal

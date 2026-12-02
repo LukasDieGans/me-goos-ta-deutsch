@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Selbsttest der Erweiterungen                   Version 3.0 (01.12.2026)
+ME GOOS-TA DEUTSCH – Selbsttest der Erweiterungen                   Version 3.1 (02.12.2026)
 Prüft Import/Export, Ideen, Programmstart-Wahl, die Schutzregeln des Deinstallierens und die Hilfe – wie der Selbsttest in
 einer Kopie des Projekts mit den Beispielkarten und einem eigenen Datenordner (nichts Eigenes wird berührt, nichts
 wird wirklich deinstalliert, kein Browser wird geöffnet). Ergänzt test_gans_lernkarten.py (der bleibt unverändert).
@@ -6923,8 +6923,8 @@ def test_sichere_fassungen(tmp):
     print(f"  E57 {time.time() - t0:.1f} s")
 
 
-E58_SHA = {"actions/setup-python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0", "ossf/scorecard-action": "fa7117db83c52d787ae5a89f350999701505d78e",
-           "github/codeql-action/upload-sarif": "33d7b85da1a04171e211befe2c739303b9a4c066"}     # Fassungen aus Dependabot-PR 2 + 3
+E58_SHA = {"actions/setup-python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0", "ossf/scorecard-action": "23f22cd43608bae7a1f1fa2603d7314dee9538a5",
+           "github/codeql-action/upload-sarif": "915412ff23e8b7659517e607487dbeae018f2934"}     # Fassungen aus Dependabot-PR 2 + 5
 E58_MAIN = "if: github.event_name != 'push' || github.ref != 'refs/heads/main'"
 
 

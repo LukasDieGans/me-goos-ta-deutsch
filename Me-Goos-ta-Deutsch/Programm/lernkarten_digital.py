@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Digitale Lernkarten                            Version 3.0 (01.12.2026)
+ME GOOS-TA DEUTSCH – Digitale Lernkarten                            Version 3.1 (02.12.2026)
 =============================================================================================
 Macht aus den fertigen Karten (verbesserte Vorderseiten aus dem Zwischenspeicher + Wort auf Spanisch) Dateien
 zum digitalen Lernen – am Rechner und auf dem Handy. Aufgerufen vom Generator mit `--nur digital`.

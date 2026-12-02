@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Rückgängig und Wiederholen                     Version 3.0 (01.12.2026)
+ME GOOS-TA DEUTSCH – Rückgängig und Wiederholen                     Version 3.1 (02.12.2026)
 =============================================================================================
 Jede Anfrage, die eigene Daten ändert (Karten, Bilder, „Bilder vorbereiten“, Ideen, Gänse-Bild), wird ein Schritt:
 

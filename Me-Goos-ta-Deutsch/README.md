@@ -27,15 +27,13 @@ program counts.
 **Already have it?** From version 2.4 on, **Tools → “Keep the program up to date”** finds a new version and installs it
 in the same folder – no second folder, your cards stay.
 
-## New in 3.0
+## New in 3.1
 
-**Grammar cards** – the new tool “🧩 Learn grammar” (off until you activate it): gap sentences with the goose, levels
-A1–C1 in two directions (“Learn German” with your card language as help, or another language with German as help).
-Ready-made, signed packs arrive with one click – only when you click and only from the project website: German A1–C1 with
-help in Spanish and English, Spanish (as spoken in Mexico) and English (US) A1–C1 with help in German, 300 cards each. Build
-your own grammar cards in a friendly editor; learning, printing, Anki, the study page and the phone app all know them ·
-**a new goose**: icon, card back and the example pictures are freshly drawn. Updating keeps your cards, ideas, settings and
-learning progress.
+**Grammar packs grow up** – every level now covers the whole grammar of its level: a topic plan per language decides how
+many cards each topic gets (5 for a single rule, 8–12 where there are many forms), so a pack has about 85–140 cards
+instead of 60. German A1–C1 (help in Spanish and English) now has 558 cards, Spanish A1–C1 549 and English A1–C1 548 –
+755 new cards. Already have a pack? “Update” brings version 2; your learning progress stays, because the existing cards
+keep their IDs. Each tile shows the number of cards in its pack.
 
 Earlier versions: see `CHANGELOG.md`.
 

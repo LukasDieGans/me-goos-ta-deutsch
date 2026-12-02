@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-ME GOOS-TA DEUTSCH – Gänse-Figur                                    Version 3.0 (01.12.2026)
+ME GOOS-TA DEUTSCH – Gänse-Figur                                    Version 3.1 (02.12.2026)
 =============================================================================================
 Die Cartoon-Gans des Programms als Vektor-Figur: eine Quelle für Programmsymbol (werkstatt/zeichne_symbol.py),
 Rückseite (gans_lernkarten.zeichne_gans), Beispielbilder und Grammatikkarten. Gezeichnet wird nur mit

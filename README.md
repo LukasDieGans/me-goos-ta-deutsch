@@ -31,7 +31,7 @@ learn them right in the program with spaced repetition.
 | --- | --- |
 | ![Learning a card: picture, answer and the four FSRS buttons](docs/bilder/lernen.png) | **Learn your cards** with FSRS-6 spaced repetition (like Anki): every card comes back right before you would forget it. 🔊 reads the word and the German text aloud with your system’s offline voices. |
 | ![A home-print sheet with eight cards on A4](docs/bilder/druck.png) | **Print** files for home (A4 or Letter), for print shops (with bleed) and a proof sheet – or go digital: Anki package, offline study page, screen PDF, CSV. |
-| ![A grammar card: “Ich ___ in Hamburg.” with the goose and the hint “wohnen”, the back with “Ich wohne in Hamburg.”, the Spanish translation and the rule](docs/bilder/grammatik.png) | **Grammar cards** (new in 3.0, tool “🧩 Learn grammar”): a sentence with one gap, the goose gives a hint; the back shows the answer, a translation and a short rule. Ready-made, signed packs A1–C1 with one click – German with help in Spanish or English, Spanish and English with help in German, 300 cards each – or build your own. |
+| ![A grammar card: “Ich ___ in Hamburg.” with the goose and the hint “wohnen”, the back with “Ich wohne in Hamburg.”, the Spanish translation and the rule](docs/bilder/grammatik.png) | **Grammar cards** (since 3.0, tool “🧩 Learn grammar”): a sentence with one gap, the goose gives a hint; the back shows the answer, a translation and a short rule. Ready-made, signed packs A1–C1 with one click – German with help in Spanish or English, Spanish and English with help in German, 300 cards each – or build your own. |
 
 - **Prepare images** in bulk – format, size and sharpness are checked, AI image enhancement (Real-ESRGAN in pure NumPy,
   no GPU) and realistic AI goose images run offline.
@@ -109,7 +109,7 @@ The technical specification is `Me-Goos-ta-Deutsch/Programm/SPEC.md` (German).
 
 Me Goos-ta Deutsch macht aus Bildern mit „Gans …“-Wortwitz Lernkarten – vorne das Bild, hinten das Wort auf Spanisch
 (oder in 14 weiteren Sprachen). Zum Drucken oder zum Lernen mit Wiederholung im richtigen Moment, für Windows, macOS,
-Linux und als Handy-App. Neu in 3.0: Grammatikkarten (Lückensätze mit der Gans, A1–C1, fertige Pakete mit einem Klick).
+Linux und als Handy-App. Neu in 3.1: Grammatikpakete in voller Größe (A1–C1, rund 550 Karten je Sprache, fertig mit einem Klick).
 Kostenlos, offline, MIT. Download und Anleitung mit Bildern:
 https://lukasdiegans.github.io/me-goos-ta-deutsch/download/#de
 
@@ -117,8 +117,8 @@ https://lukasdiegans.github.io/me-goos-ta-deutsch/download/#de
 
 Me Goos-ta Deutsch convierte imágenes con juegos de palabras de gansos («Gans …») en tarjetas: adelante la imagen,
 atrás la palabra en español (como se habla en México) o en otros 14 idiomas. Para imprimir o estudiar con repetición
-espaciada, en Windows, macOS, Linux y como app del celular. Nuevo en 3.0: tarjetas de gramática (oraciones con un hueco y
-la gansa, A1–C1, paquetes listos con un clic). Gratis, sin conexión, MIT. Descarga y guía con imágenes:
+espaciada, en Windows, macOS, Linux y como app del celular. Nuevo en 3.1: paquetes de gramática completos (A1–C1,
+unas 550 tarjetas por idioma, listos con un clic). Gratis, sin conexión, MIT. Descarga y guía con imágenes:
 https://lukasdiegans.github.io/me-goos-ta-deutsch/download/#es
 
 ## License

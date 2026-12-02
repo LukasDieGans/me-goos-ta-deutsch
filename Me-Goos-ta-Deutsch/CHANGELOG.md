@@ -6,6 +6,8 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 
 ## [Unreleased]
 
+## [3.1] – 2026-12-02
+
 ### Changed
 - Grammar packs grow with the real grammar of each level: a topic plan per language now sets how many cards each topic
   gets (5 for a single rule, 8–12 where there are many forms) and adds the topics that were missing – about 85–140 cards
@@ -202,7 +204,8 @@ version such as 2.5.1). Updating always keeps your cards, images, ideas, setting
 ### Changed
 - Updating keeps your own cards: the example cards ship as `beispiel-karten.csv` and `beispiel-bilder/`.
 
-[Unreleased]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v3.0...HEAD
+[Unreleased]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v3.1...HEAD
+[3.1]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v3.0...v3.1
 [3.0]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.6...v3.0
 [2.6]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.5.1...v2.6
 [2.5.1]: https://github.com/lukasdiegans/me-goos-ta-deutsch/compare/v2.5...v2.5.1
