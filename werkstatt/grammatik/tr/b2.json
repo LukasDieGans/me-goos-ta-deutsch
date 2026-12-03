@@ -1,0 +1,1853 @@
+{
+ "ziel": "tr",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-tr-b2-001",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "[Doğduğum] şehir çok küçük.",
+   "hinweis": "doğmak · ben",
+   "glosse": {
+    "de": "in der ich geboren bin"
+   },
+   "uebersetzung": {
+    "de": "Die Stadt, in der ich geboren bin, ist sehr klein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-002",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "Düğünün [yapılacağı] yer belli değil.",
+   "hinweis": "yapılmak · Zukunft",
+   "glosse": {
+    "de": "wo … stattfinden wird"
+   },
+   "uebersetzung": {
+    "de": "Wo die Hochzeit stattfindet, ist noch unklar."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-003",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "[Pişmiş] patatesleri kaz çok sever.",
+   "hinweis": "pişmek · fertig",
+   "glosse": {
+    "de": "gekocht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt gekochte Kartoffeln."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-004",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "Kazın [büyüdüğü] göl kurudu.",
+   "hinweis": "büyümek · o",
+   "glosse": {
+    "de": "an dem sie aufwuchs"
+   },
+   "uebersetzung": {
+    "de": "Der See, an dem die Gans aufwuchs, ist ausgetrocknet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-005",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "Sınavı [geçmiş olan] öğrenciler sevindi.",
+   "hinweis": "geçmek · fertig",
+   "glosse": {
+    "de": "die bestanden haben"
+   },
+   "uebersetzung": {
+    "de": "Die Schüler, die bestanden haben, freuten sich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-006",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "[Kaybolan] anahtar bulundu.",
+   "hinweis": "kaybolmak · Subjekt",
+   "glosse": {
+    "de": "verloren"
+   },
+   "uebersetzung": {
+    "de": "Der verlorene Schlüssel wurde gefunden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-007",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "[Geleceğimiz] günü henüz bilmiyoruz.",
+   "hinweis": "gelmek · biz · Zukunft",
+   "glosse": {
+    "de": "an dem wir kommen"
+   },
+   "uebersetzung": {
+    "de": "Den Tag, an dem wir kommen, wissen wir noch nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-008",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "Kazın [yazdığı] kitap çok satıyor.",
+   "hinweis": "yazmak · o",
+   "glosse": {
+    "de": "das sie geschrieben hat"
+   },
+   "uebersetzung": {
+    "de": "Das Buch, das die Gans geschrieben hat, verkauft sich sehr gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-009",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "[Okunmuş] gazeteler masada.",
+   "hinweis": "okunmak · fertig",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Die gelesenen Zeitungen liegen auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-010",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-sifat-fiil-b2",
+   "satz": "Herkesin [konuştuğu] film bu mu?",
+   "hinweis": "konuşmak · herkes",
+   "glosse": {
+    "de": "über den alle reden"
+   },
+   "uebersetzung": {
+    "de": "Ist das der Film, über den alle reden?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-011",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Ali [geliyorsa] ben de gelirim.",
+   "hinweis": "gelmek · gerade",
+   "glosse": {
+    "de": "wenn er kommt"
+   },
+   "uebersetzung": {
+    "de": "Wenn Ali kommt, komme ich auch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-012",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Kaz [uyumuşsa] onu uyandırma.",
+   "hinweis": "uyumak · fertig",
+   "glosse": {
+    "de": "wenn sie eingeschlafen ist"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans eingeschlafen ist, weck sie nicht."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-013",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Yağmur [yağacaksa] şemsiye al.",
+   "hinweis": "yağmak · Zukunft",
+   "glosse": {
+    "de": "wenn es regnen wird"
+   },
+   "uebersetzung": {
+    "de": "Wenn es regnen soll, nimm einen Schirm."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-014",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Yangın [çıkması] halinde merdiveni kullanın.",
+   "hinweis": "çıkmak · formell",
+   "glosse": {
+    "de": "(im Falle eines)"
+   },
+   "uebersetzung": {
+    "de": "Im Brandfall benutzen Sie bitte die Treppe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-015",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Bilseydim, sana [söylerdim].",
+   "hinweis": "söylemek · irreal",
+   "glosse": {
+    "de": "hätte gesagt"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es gewusst, hätte ich es dir gesagt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-016",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Erken [çıksaydık] treni kaçırmazdık.",
+   "hinweis": "çıkmak · irreal",
+   "glosse": {
+    "de": "wären wir losgegangen"
+   },
+   "uebersetzung": {
+    "de": "Wären wir früher losgegangen, hätten wir den Zug nicht verpasst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-017",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Ne [olursa] olsun, seni destekliyorum.",
+   "hinweis": "olmak",
+   "glosse": {
+    "de": "was auch immer"
+   },
+   "uebersetzung": {
+    "de": "Was auch immer passiert, ich unterstütze dich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-018",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kosul-b2",
+   "satz": "Kaz [olmasaydı] kimse fark etmezdi.",
+   "hinweis": "olmak · verneint, irreal",
+   "glosse": {
+    "de": "wäre nicht gewesen"
+   },
+   "uebersetzung": {
+    "de": "Ohne die Gans hätte es niemand bemerkt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-019",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Bina 1990'da [yaptırıldı].",
+   "hinweis": "yapmak · lassen · Passiv",
+   "glosse": {
+    "de": "wurde gebaut (in Auftrag)"
+   },
+   "uebersetzung": {
+    "de": "Das Gebäude wurde 1990 gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-020",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Bu kitap [yazdırılmış].",
+   "hinweis": "yazmak · lassen · Passiv",
+   "glosse": {
+    "de": "wurde schreiben lassen"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch wurde (von einem Ghostwriter) geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-021",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Öğrencilere test [çözdürüldü].",
+   "hinweis": "çözmek · lassen · Passiv",
+   "glosse": {
+    "de": "wurde lösen lassen"
+   },
+   "uebersetzung": {
+    "de": "Die Schüler mussten einen Test lösen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-022",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Kaza şarkı [söyletildi].",
+   "hinweis": "söylemek · lassen · Passiv",
+   "glosse": {
+    "de": "wurde singen lassen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zum Singen gebracht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-023",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Yol yarın [açılacak].",
+   "hinweis": "açmak · Passiv · Zukunft",
+   "glosse": {
+    "de": "wird eröffnet"
+   },
+   "uebersetzung": {
+    "de": "Die Straße wird morgen eröffnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-024",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Mektup çoktan [gönderilmiş].",
+   "hinweis": "göndermek · Passiv · -miş",
+   "glosse": {
+    "de": "ist (wohl) verschickt"
+   },
+   "uebersetzung": {
+    "de": "Der Brief ist offenbar längst verschickt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-025",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Arabalar burada [yıkatılır].",
+   "hinweis": "yıkamak · lassen · Passiv",
+   "glosse": {
+    "de": "werden gewaschen"
+   },
+   "uebersetzung": {
+    "de": "Hier werden Autos gewaschen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-026",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-ettirgen-edilgen",
+   "satz": "Toplantı [ertelendi].",
+   "hinweis": "ertelemek · Passiv",
+   "glosse": {
+    "de": "wurde verschoben"
+   },
+   "uebersetzung": {
+    "de": "Das Treffen wurde verschoben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-027",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "[Geldiğini] biliyorum.",
+   "hinweis": "gelmek · o",
+   "glosse": {
+    "de": "dass er gekommen ist"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß, dass er gekommen ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-028",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "[Geleceğini] sanmıyorum.",
+   "hinweis": "gelmek · o · Zukunft",
+   "glosse": {
+    "de": "dass er kommen wird"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass er kommt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-029",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "Kazın yarışı [kazandığını] duydun mu?",
+   "hinweis": "kazanmak · o",
+   "glosse": {
+    "de": "dass sie gewonnen hat"
+   },
+   "uebersetzung": {
+    "de": "Hast du gehört, dass die Gans gewonnen hat?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-030",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "Ne [yapacağımı] bilmiyorum.",
+   "hinweis": "yapmak · ben · Zukunft",
+   "glosse": {
+    "de": "was ich tun soll"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, was ich tun soll."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-031",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "Nerede [oturduğunu] unuttum.",
+   "hinweis": "oturmak · o",
+   "glosse": {
+    "de": "wo sie wohnt"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vergessen, wo sie wohnt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-032",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "[Haklı olduğunu] kabul ediyorum.",
+   "hinweis": "haklı olmak · sen",
+   "glosse": {
+    "de": "dass du recht hast"
+   },
+   "uebersetzung": {
+    "de": "Ich gebe zu, dass du recht hast."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-033",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "Kazın [uçabildiğine] inanmıyor.",
+   "hinweis": "uçabilmek · o",
+   "glosse": {
+    "de": "dass sie fliegen kann"
+   },
+   "uebersetzung": {
+    "de": "Er glaubt nicht, dass die Gans fliegen kann."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-034",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-isim-fiil-b2",
+   "satz": "[Geç kaldığım] için özür dilerim.",
+   "hinweis": "geç kalmak · ben",
+   "glosse": {
+    "de": "dass ich zu spät bin"
+   },
+   "uebersetzung": {
+    "de": "Entschuldigung, dass ich zu spät bin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-035",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Yorgun [olduğu] halde çalıştı.",
+   "hinweis": "olmak · o",
+   "glosse": {
+    "de": "obwohl sie … war"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie müde war, arbeitete sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-036",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Eve [gelir gelmez] uyudum.",
+   "hinweis": "gelmek",
+   "glosse": {
+    "de": "sobald ich kam"
+   },
+   "uebersetzung": {
+    "de": "Sobald ich heimkam, schlief ich ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-037",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Kaz yağmur [dininceye] kadar bekledi.",
+   "hinweis": "dinmek",
+   "glosse": {
+    "de": "bis … aufhörte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wartete, bis der Regen aufhörte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-038",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "[Ölesiye] yoruldum.",
+   "hinweis": "ölmek · -esiye",
+   "glosse": {
+    "de": "zum Umfallen"
+   },
+   "uebersetzung": {
+    "de": "Ich bin todmüde."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-039",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Kahvaltı [ettikten] sonra çıktık.",
+   "hinweis": "kahvaltı etmek",
+   "glosse": {
+    "de": "nach dem Frühstück"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Frühstück gingen wir los."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-040",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Kaz suyu [görür görmez] atladı.",
+   "hinweis": "görmek",
+   "glosse": {
+    "de": "sobald sie sah"
+   },
+   "uebersetzung": {
+    "de": "Sobald die Gans das Wasser sah, sprang sie hinein."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-041",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Davet [edildiğim] halde gitmedim.",
+   "hinweis": "edilmek · ben",
+   "glosse": {
+    "de": "obwohl ich eingeladen war"
+   },
+   "uebersetzung": {
+    "de": "Obwohl ich eingeladen war, ging ich nicht hin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-042",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zarf-fiil-b2",
+   "satz": "Sen [gelinceye] kadar bekleriz.",
+   "hinweis": "gelmek · sen",
+   "glosse": {
+    "de": "bis du kommst"
+   },
+   "uebersetzung": {
+    "de": "Wir warten, bis du kommst."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-043",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Bana [söyleyebilirdin].",
+   "hinweis": "söylemek · können",
+   "glosse": {
+    "de": "hättest sagen können"
+   },
+   "uebersetzung": {
+    "de": "Du hättest es mir sagen können."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-044",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Daha erken [gelmeliydin].",
+   "hinweis": "gelmek · sollen",
+   "glosse": {
+    "de": "hättest kommen sollen"
+   },
+   "uebersetzung": {
+    "de": "Du hättest früher kommen sollen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-045",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Tam [çıkacaktım] ki telefon çaldı.",
+   "hinweis": "çıkmak · gerade",
+   "glosse": {
+    "de": "wollte gerade gehen"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte gerade gehen, als das Telefon klingelte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-046",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Kaz gölde [yüzebilirdi] ama istemedi.",
+   "hinweis": "yüzmek · können",
+   "glosse": {
+    "de": "hätte schwimmen können"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hätte im See schwimmen können, wollte aber nicht."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-047",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "O zaman bunu [bilemezdim].",
+   "hinweis": "bilmek · nicht können",
+   "glosse": {
+    "de": "konnte nicht wissen"
+   },
+   "uebersetzung": {
+    "de": "Damals konnte ich das nicht wissen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-048",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Bu işi dün [bitirmeliydik].",
+   "hinweis": "bitirmek · sollen",
+   "glosse": {
+    "de": "hätten beenden sollen"
+   },
+   "uebersetzung": {
+    "de": "Wir hätten die Arbeit gestern beenden sollen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-049",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Daha dikkatli [olmalıydım].",
+   "hinweis": "olmak · sollen",
+   "glosse": {
+    "de": "hätte sein sollen"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte vorsichtiger sein sollen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-050",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-kip-birlesik",
+   "satz": "Sensiz [yapamazdım].",
+   "hinweis": "yapmak · nicht können",
+   "glosse": {
+    "de": "hätte nicht geschafft"
+   },
+   "uebersetzung": {
+    "de": "Ohne dich hätte ich es nicht geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-051",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-mektense",
+   "satz": "Evde [oturmaktansa] dışarı çıkalım.",
+   "hinweis": "oturmak",
+   "glosse": {
+    "de": "statt zu sitzen"
+   },
+   "uebersetzung": {
+    "de": "Statt zu Hause zu sitzen, lass uns rausgehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-052",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-mektense",
+   "satz": "Taksiye [binmektense] yürürüm.",
+   "hinweis": "binmek",
+   "glosse": {
+    "de": "statt zu nehmen"
+   },
+   "uebersetzung": {
+    "de": "Statt ein Taxi zu nehmen, laufe ich lieber."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-053",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-mektense",
+   "satz": "Kaz [beklemektense] uçmayı tercih eder.",
+   "hinweis": "beklemek",
+   "glosse": {
+    "de": "statt zu warten"
+   },
+   "uebersetzung": {
+    "de": "Statt zu warten, fliegt die Gans lieber."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-054",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-mektense",
+   "satz": "[Yalan söylemektense] susarım.",
+   "hinweis": "yalan söylemek",
+   "glosse": {
+    "de": "statt zu lügen"
+   },
+   "uebersetzung": {
+    "de": "Statt zu lügen, schweige ich lieber."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-055",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-mektense",
+   "satz": "Televizyon [izlemektense] kitap oku.",
+   "hinweis": "izlemek",
+   "glosse": {
+    "de": "statt zu schauen"
+   },
+   "uebersetzung": {
+    "de": "Lies ein Buch, statt fernzusehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-056",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-cesine",
+   "satz": "Kaz [uçarcasına] koşuyor.",
+   "hinweis": "uçmak",
+   "glosse": {
+    "de": "als würde sie fliegen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans rennt, als würde sie fliegen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-057",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-cesine",
+   "satz": "[Delicesine] âşık oldu.",
+   "hinweis": "deli",
+   "glosse": {
+    "de": "wahnsinnig"
+   },
+   "uebersetzung": {
+    "de": "Er verliebte sich wahnsinnig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-058",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-cesine",
+   "satz": "Bana [ağlarcasına] baktı.",
+   "hinweis": "ağlamak",
+   "glosse": {
+    "de": "als würde er weinen"
+   },
+   "uebersetzung": {
+    "de": "Er sah mich an, als würde er gleich weinen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-059",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-cesine",
+   "satz": "Her şeyi [bilircesine] konuşuyor.",
+   "hinweis": "bilmek",
+   "glosse": {
+    "de": "als wüsste er"
+   },
+   "uebersetzung": {
+    "de": "Er redet, als wüsste er alles."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-060",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-cesine",
+   "satz": "[Çılgıncasına] dans ettiler.",
+   "hinweis": "çılgın",
+   "glosse": {
+    "de": "wie verrückt"
+   },
+   "uebersetzung": {
+    "de": "Sie tanzten wie verrückt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-061",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-dir",
+   "satz": "Giriş [ücretsizdir].",
+   "hinweis": "ücretsiz",
+   "glosse": {
+    "de": "ist kostenlos"
+   },
+   "uebersetzung": {
+    "de": "Der Eintritt ist kostenlos."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-062",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-dir",
+   "satz": "Sigara içmek [yasaktır].",
+   "hinweis": "yasak",
+   "glosse": {
+    "de": "ist verboten"
+   },
+   "uebersetzung": {
+    "de": "Rauchen ist verboten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-063",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-dir",
+   "satz": "Kaz şimdi [uyuyordur].",
+   "hinweis": "uyumak · Vermutung",
+   "glosse": {
+    "de": "schläft wohl"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft jetzt wohl."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-064",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-dir",
+   "satz": "Üç [yıldır] Türkçe öğreniyorum.",
+   "hinweis": "yıl · Dauer",
+   "glosse": {
+    "de": "seit drei Jahren"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne seit drei Jahren Türkisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-065",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-dir",
+   "satz": "Bu şehir çok [eskidir].",
+   "hinweis": "eski",
+   "glosse": {
+    "de": "ist sehr alt"
+   },
+   "uebersetzung": {
+    "de": "Diese Stadt ist sehr alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-066",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-baglaclar-b2",
+   "satz": "Gelmedi; [oysa] söz vermişti.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "dabei"
+   },
+   "uebersetzung": {
+    "de": "Er kam nicht – dabei hatte er es versprochen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-067",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-baglaclar-b2",
+   "satz": "Ev çok güzel, [üstelik] ucuz.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist sehr schön, außerdem billig."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-068",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-baglaclar-b2",
+   "satz": "Kaz yorgundu, [bu yüzden] erken yattı.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war müde, deshalb ging sie früh schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-069",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-baglaclar-b2",
+   "satz": "Hava soğuktu; [yine de] yüzdük.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Es war kalt; trotzdem schwammen wir."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-070",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-baglaclar-b2",
+   "satz": "Kızmadı, [aksine] çok güldü.",
+   "hinweis": "Gegenteil",
+   "glosse": {
+    "de": "im Gegenteil"
+   },
+   "uebersetzung": {
+    "de": "Er wurde nicht böse, im Gegenteil, er lachte viel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-071",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zorunda",
+   "satz": "Bugün çalışmak [zorundayım].",
+   "hinweis": "zorunda · ben",
+   "glosse": {
+    "de": "muss (gezwungen)"
+   },
+   "uebersetzung": {
+    "de": "Heute muss ich arbeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-072",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zorunda",
+   "satz": "Kazın erken [kalkması] gerekiyor.",
+   "hinweis": "kalkmak · o",
+   "glosse": {
+    "de": "(dass sie aufsteht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans muss früh aufstehen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-073",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zorunda",
+   "satz": "Bu formu [doldurmanız] gerekiyor.",
+   "hinweis": "doldurmak · siz",
+   "glosse": {
+    "de": "(dass Sie ausfüllen)"
+   },
+   "uebersetzung": {
+    "de": "Sie müssen dieses Formular ausfüllen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-074",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zorunda",
+   "satz": "Beklemek [zorunda] değilsin.",
+   "hinweis": "nicht müssen",
+   "glosse": {
+    "de": "(nicht) gezwungen"
+   },
+   "uebersetzung": {
+    "de": "Du musst nicht warten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-075",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-zorunda",
+   "satz": "Yarın [gitmemiz] lazım.",
+   "hinweis": "gitmek · biz",
+   "glosse": {
+    "de": "(dass wir gehen)"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen morgen gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-076",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-diye",
+   "satz": "„Geliyorum“ [diye] bağırdı.",
+   "hinweis": "nach Zitat",
+   "glosse": {
+    "de": "(rief)"
+   },
+   "uebersetzung": {
+    "de": "„Ich komme!“, rief sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-077",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-diye",
+   "satz": "Geç kalırım [diye] koştum.",
+   "hinweis": "Grund (Sorge)",
+   "glosse": {
+    "de": "weil ich dachte"
+   },
+   "uebersetzung": {
+    "de": "Ich bin gerannt, weil ich dachte, ich komme zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-078",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-diye",
+   "satz": "Kaz herkes duysun [diye] bağırdı.",
+   "hinweis": "Zweck",
+   "glosse": {
+    "de": "damit"
+   },
+   "uebersetzung": {
+    "de": "Die Gans rief laut, damit alle es hören."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-079",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-diye",
+   "satz": "Ne [diye] gülüyorsun?",
+   "hinweis": "warum",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lachst du?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-080",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-diye",
+   "satz": "Üşümesin [diye] battaniye verdim.",
+   "hinweis": "Zweck",
+   "glosse": {
+    "de": "damit"
+   },
+   "uebersetzung": {
+    "de": "Ich gab ihm eine Decke, damit er nicht friert."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-081",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-misken",
+   "satz": "Buraya [gelmişken] müzeyi görelim.",
+   "hinweis": "gelmek",
+   "glosse": {
+    "de": "wo wir schon hier sind"
+   },
+   "uebersetzung": {
+    "de": "Wo wir schon hier sind, sehen wir uns das Museum an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-082",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-misken",
+   "satz": "[Kalkmışken] bana su getirir misin?",
+   "hinweis": "kalkmak",
+   "glosse": {
+    "de": "(wo du schon stehst)"
+   },
+   "uebersetzung": {
+    "de": "Wo du schon stehst, bringst du mir Wasser?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-083",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-misken",
+   "satz": "Kaz [başlamışken] bitirmek istiyor.",
+   "hinweis": "başlamak",
+   "glosse": {
+    "de": "wo sie schon angefangen hat"
+   },
+   "uebersetzung": {
+    "de": "Wo die Gans schon angefangen hat, will sie es auch beenden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-084",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-misken",
+   "satz": "Sen [gitmişken] ekmek de al.",
+   "hinweis": "gitmek",
+   "glosse": {
+    "de": "wo du schon gehst"
+   },
+   "uebersetzung": {
+    "de": "Wo du schon gehst, kauf auch Brot."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-085",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-misken",
+   "satz": "Konu [açılmışken] bir şey söyleyeyim.",
+   "hinweis": "açılmak",
+   "glosse": {
+    "de": "wo es schon Thema ist"
+   },
+   "uebersetzung": {
+    "de": "Wo das Thema schon mal da ist, sage ich etwas."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-086",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-bence",
+   "satz": "[Bence] bu film harika.",
+   "hinweis": "ben · Meinung",
+   "glosse": {
+    "de": "meiner Meinung nach"
+   },
+   "uebersetzung": {
+    "de": "Ich finde, der Film ist toll."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-087",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-bence",
+   "satz": "[Sence] hangisi daha güzel?",
+   "hinweis": "sen · Meinung",
+   "glosse": {
+    "de": "deiner Meinung nach"
+   },
+   "uebersetzung": {
+    "de": "Welches ist deiner Meinung nach schöner?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-088",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-bence",
+   "satz": "Habere [göre] yarın kar yağacak.",
+   "hinweis": "laut",
+   "glosse": {
+    "de": "laut"
+   },
+   "uebersetzung": {
+    "de": "Laut den Nachrichten schneit es morgen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-b2-089",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-bence",
+   "satz": "[Kaza] göre en iyi yemek ekmek.",
+   "hinweis": "kaz · Dativ",
+   "glosse": {
+    "de": "(nach) der Gans"
+   },
+   "uebersetzung": {
+    "de": "Laut der Gans ist Brot das beste Essen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-090",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-bence",
+   "satz": "Bu iş [resmen] bitti.",
+   "hinweis": "resmî",
+   "glosse": {
+    "de": "offiziell"
+   },
+   "uebersetzung": {
+    "de": "Diese Sache ist offiziell erledigt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-091",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-lerce",
+   "satz": "Gölde [yüzlerce] kaz var.",
+   "hinweis": "yüz",
+   "glosse": {
+    "de": "Hunderte"
+   },
+   "uebersetzung": {
+    "de": "Auf dem See sind Hunderte Gänse."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-092",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-lerce",
+   "satz": "[Saatlerce] bekledik.",
+   "hinweis": "saat",
+   "glosse": {
+    "de": "stundenlang"
+   },
+   "uebersetzung": {
+    "de": "Wir haben stundenlang gewartet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-093",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-lerce",
+   "satz": "Herkese [birer] elma verdim.",
+   "hinweis": "bir · je",
+   "glosse": {
+    "de": "je einen"
+   },
+   "uebersetzung": {
+    "de": "Ich gab jedem einen Apfel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-094",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-lerce",
+   "satz": "Çocuklar [ikişer] ikişer yürüdü.",
+   "hinweis": "iki · je",
+   "glosse": {
+    "de": "zu zweit"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder gingen paarweise."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-b2-095",
+   "ziel": "tr",
+   "niveau": "b2",
+   "thema": "tr-b2-lerce",
+   "satz": "Yüzden [fazla] kişi geldi.",
+   "hinweis": "mehr als",
+   "glosse": {
+    "de": "mehr"
+   },
+   "uebersetzung": {
+    "de": "Mehr als hundert Leute kamen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  }
+ ]
+}

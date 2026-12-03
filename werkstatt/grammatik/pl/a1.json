@@ -1,0 +1,1984 @@
+{
+ "ziel": "pl",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-pl-a1-001",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "[Jestem] z Niemiec.",
+   "hinweis": "być (ja)",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-002",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Gęś [jest] bardzo mądra.",
+   "hinweis": "być (ona)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr klug."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-003",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "My [jesteśmy] w domu.",
+   "hinweis": "być (my)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Wir sind zu Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-004",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Ty [jesteś] studentem?",
+   "hinweis": "być (ty)",
+   "glosse": {
+    "de": "bist"
+   },
+   "uebersetzung": {
+    "de": "Bist du Student?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-005",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Wy [jesteście] z Krakowa?",
+   "hinweis": "być (wy)",
+   "glosse": {
+    "de": "seid"
+   },
+   "uebersetzung": {
+    "de": "Seid ihr aus Krakau?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-006",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Oni [są] w parku.",
+   "hinweis": "być (oni)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Sie sind im Park."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-007",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "To [jest] mój brat Tomek.",
+   "hinweis": "być (to)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Bruder Tomek."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-008",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Dzieci [są] zmęczone.",
+   "hinweis": "być (dzieci)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sind müde."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-009",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Gdzie [jest] dworzec?",
+   "hinweis": "być",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Wo ist der Bahnhof?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-010",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-byc",
+   "satz": "Kenji i Mei [są] w ogrodzie.",
+   "hinweis": "być (oni)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Kenji und Mei sind im Garten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-011",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "[Czytam] książkę.",
+   "hinweis": "czytać (ja)",
+   "glosse": {
+    "de": "lese"
+   },
+   "uebersetzung": {
+    "de": "Ich lese ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-012",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Gęś [śpiewa] pod prysznicem.",
+   "hinweis": "śpiewać (ona)",
+   "glosse": {
+    "de": "singt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt unter der Dusche."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-013",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Gdzie [mieszkasz]?",
+   "hinweis": "mieszkać (ty)",
+   "glosse": {
+    "de": "wohnst"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnst du?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-014",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "[Piszę] list do babci.",
+   "hinweis": "pisać (ja)",
+   "glosse": {
+    "de": "schreibe"
+   },
+   "uebersetzung": {
+    "de": "Ich schreibe einen Brief an Oma."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-015",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Co [robisz] wieczorem?",
+   "hinweis": "robić (ty)",
+   "glosse": {
+    "de": "machst"
+   },
+   "uebersetzung": {
+    "de": "Was machst du heute Abend?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-016",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Amira [pracuje] w szpitalu.",
+   "hinweis": "pracować (ona)",
+   "glosse": {
+    "de": "arbeitet"
+   },
+   "uebersetzung": {
+    "de": "Amira arbeitet im Krankenhaus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-017",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "My [mówimy] trochę po polsku.",
+   "hinweis": "mówić (my)",
+   "glosse": {
+    "de": "sprechen"
+   },
+   "uebersetzung": {
+    "de": "Wir sprechen ein bisschen Polnisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-018",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Czy wy [znacie] Ewę?",
+   "hinweis": "znać (wy)",
+   "glosse": {
+    "de": "kennt"
+   },
+   "uebersetzung": {
+    "de": "Kennt ihr Ewa?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-019",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Dzieci [grają] w piłkę.",
+   "hinweis": "grać (oni)",
+   "glosse": {
+    "de": "spielen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen Fußball."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-020",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-koniugacje",
+   "satz": "Rano gęś [pije] kawę.",
+   "hinweis": "pić (ona)",
+   "glosse": {
+    "de": "trinkt"
+   },
+   "uebersetzung": {
+    "de": "Morgens trinkt die Gans Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-021",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "To jest [nowy] samochód.",
+   "hinweis": "nowy · samochód (m.)",
+   "glosse": {
+    "de": "neu (m.)"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein neues Auto."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-022",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "Ta lampa jest [stara].",
+   "hinweis": "stary · lampa (f.)",
+   "glosse": {
+    "de": "alt (f.)"
+   },
+   "uebersetzung": {
+    "de": "Diese Lampe ist alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-023",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "Okno jest [otwarte].",
+   "hinweis": "otwarty · okno (n.)",
+   "glosse": {
+    "de": "offen (n.)"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster ist offen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-024",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "Gęś jest [biała].",
+   "hinweis": "biały · gęś (f.)",
+   "glosse": {
+    "de": "weiß (f.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist weiß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-025",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "Mam [czerwony] rower.",
+   "hinweis": "czerwony · rower (m.)",
+   "glosse": {
+    "de": "rot (m.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein rotes Fahrrad."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-026",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "To jest [ładne] miasto.",
+   "hinweis": "ładny · miasto (n.)",
+   "glosse": {
+    "de": "schön (n.)"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine schöne Stadt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-027",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "Kawa jest [gorąca].",
+   "hinweis": "gorący · kawa (f.)",
+   "glosse": {
+    "de": "heiß (f.)"
+   },
+   "uebersetzung": {
+    "de": "Der Kaffee ist heiß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-028",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-rodzaj",
+   "satz": "[Ten] dom jest duży.",
+   "hinweis": "ten/ta/to · dom (m.)",
+   "glosse": {
+    "de": "dieses (m.)"
+   },
+   "uebersetzung": {
+    "de": "Dieses Haus ist groß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-029",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Piję [kawę].",
+   "hinweis": "kawa",
+   "glosse": {
+    "de": "Kaffee (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-030",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Mam [kota].",
+   "hinweis": "kot (belebt)",
+   "glosse": {
+    "de": "eine Katze (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe eine Katze."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-031",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Gęś je [kanapkę].",
+   "hinweis": "kanapka",
+   "glosse": {
+    "de": "ein Brot (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst ein Butterbrot."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-032",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Czytam [gazetę].",
+   "hinweis": "gazeta",
+   "glosse": {
+    "de": "Zeitung (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich lese die Zeitung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-033",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Znasz [Ewę]?",
+   "hinweis": "Ewa",
+   "glosse": {
+    "de": "Ewa (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Kennst du Ewa?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-034",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Kupuję [chleb].",
+   "hinweis": "chleb (unbelebt)",
+   "glosse": {
+    "de": "Brot (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich kaufe Brot."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-035",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Mamy [psa].",
+   "hinweis": "pies (belebt)",
+   "glosse": {
+    "de": "einen Hund (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben einen Hund."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-036",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-biernik",
+   "satz": "Oglądamy [film].",
+   "hinweis": "film (unbelebt)",
+   "glosse": {
+    "de": "einen Film (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Wir schauen einen Film."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-037",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Jak] masz na imię?",
+   "hinweis": "Name",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt du?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-038",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Gdzie] mieszka gęś?",
+   "hinweis": "Ort",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnt die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-039",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Kiedy] jest koncert?",
+   "hinweis": "Zeit",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann ist das Konzert?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-040",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Dlaczego] się śmiejesz?",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lachst du?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-041",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Kto] to jest?",
+   "hinweis": "Person",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist das?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-042",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Czy] masz czas?",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "(Fragewort)"
+   },
+   "uebersetzung": {
+    "de": "Hast du Zeit?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-043",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Ile] kosztuje bilet?",
+   "hinweis": "Preis",
+   "glosse": {
+    "de": "wie viel"
+   },
+   "uebersetzung": {
+    "de": "Wie viel kostet die Fahrkarte?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-044",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-pytania",
+   "satz": "[Co] robisz jutro?",
+   "hinweis": "Sache",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was machst du morgen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-045",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie mam [czasu].",
+   "hinweis": "czas",
+   "glosse": {
+    "de": "Zeit (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe keine Zeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-046",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Gęś nie pije [kawy].",
+   "hinweis": "kawa",
+   "glosse": {
+    "de": "Kaffee (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt keinen Kaffee."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-047",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie ma [chleba].",
+   "hinweis": "chleb",
+   "glosse": {
+    "de": "Brot (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Es gibt kein Brot."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-048",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie znam [Tomka].",
+   "hinweis": "Tomek",
+   "glosse": {
+    "de": "Tomek (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne Tomek nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-049",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie lubię [mleka].",
+   "hinweis": "mleko",
+   "glosse": {
+    "de": "Milch (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich mag keine Milch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-050",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie mamy [samochodu].",
+   "hinweis": "samochód",
+   "glosse": {
+    "de": "Auto (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben kein Auto."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-051",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "W domu nie ma [nikogo].",
+   "hinweis": "nikt",
+   "glosse": {
+    "de": "niemand(en)"
+   },
+   "uebersetzung": {
+    "de": "Zu Hause ist niemand."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-052",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dopelniacz-negacja",
+   "satz": "Nie widzę [gęsi].",
+   "hinweis": "gęś",
+   "glosse": {
+    "de": "die Gans (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich sehe die Gans nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-053",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miec",
+   "satz": "[Mam] dwadzieścia lat.",
+   "hinweis": "mieć (ja)",
+   "glosse": {
+    "de": "habe (bin … alt)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin zwanzig Jahre alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-054",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miec",
+   "satz": "Gęś [ma] nowy kapelusz.",
+   "hinweis": "mieć (ona)",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einen neuen Hut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-055",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miec",
+   "satz": "[Masz] rodzeństwo?",
+   "hinweis": "mieć (ty)",
+   "glosse": {
+    "de": "hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du Geschwister?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-056",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miec",
+   "satz": "Oni [mają] duży dom.",
+   "hinweis": "mieć (oni)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Sie haben ein großes Haus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-057",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miec",
+   "satz": "[Macie] ochotę na lody?",
+   "hinweis": "mieć (wy)",
+   "glosse": {
+    "de": "habt"
+   },
+   "uebersetzung": {
+    "de": "Habt ihr Lust auf Eis?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-058",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dzierzawcze",
+   "satz": "To jest [moja] siostra.",
+   "hinweis": "ja · siostra (f.)",
+   "glosse": {
+    "de": "meine"
+   },
+   "uebersetzung": {
+    "de": "Das ist meine Schwester."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-059",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dzierzawcze",
+   "satz": "Gdzie jest [twój] telefon?",
+   "hinweis": "ty · telefon (m.)",
+   "glosse": {
+    "de": "dein"
+   },
+   "uebersetzung": {
+    "de": "Wo ist dein Telefon?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-060",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dzierzawcze",
+   "satz": "To [nasz] nowy sąsiad.",
+   "hinweis": "my · sąsiad (m.)",
+   "glosse": {
+    "de": "unser"
+   },
+   "uebersetzung": {
+    "de": "Das ist unser neuer Nachbar."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-061",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dzierzawcze",
+   "satz": "Gęś kocha [swoje] jezioro.",
+   "hinweis": "reflexiv · jezioro (n.)",
+   "glosse": {
+    "de": "ihr (eigenes)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt ihren See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-062",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-dzierzawcze",
+   "satz": "To jest [jej] pokój.",
+   "hinweis": "ona",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Das ist ihr Zimmer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-063",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-liczba-mnoga",
+   "satz": "Mam dwa [koty].",
+   "hinweis": "kot",
+   "glosse": {
+    "de": "Katzen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Katzen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-064",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-liczba-mnoga",
+   "satz": "Na stole są trzy [książki].",
+   "hinweis": "książka",
+   "glosse": {
+    "de": "Bücher"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Tisch liegen drei Bücher."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-065",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-liczba-mnoga",
+   "satz": "Te [okna] są brudne.",
+   "hinweis": "okno",
+   "glosse": {
+    "de": "Fenster (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Diese Fenster sind schmutzig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-066",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-liczba-mnoga",
+   "satz": "[Gęsi] lecą na południe.",
+   "hinweis": "gęś",
+   "glosse": {
+    "de": "Gänse"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse fliegen nach Süden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-067",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-liczba-mnoga",
+   "satz": "Ci [studenci] są z Polski.",
+   "hinweis": "student",
+   "glosse": {
+    "de": "Studenten"
+   },
+   "uebersetzung": {
+    "de": "Diese Studenten sind aus Polen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-068",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miejscownik",
+   "satz": "Mieszkam w [Krakowie].",
+   "hinweis": "Kraków",
+   "glosse": {
+    "de": "in Krakau"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne in Krakau."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-069",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miejscownik",
+   "satz": "Gęś pływa w [jeziorze].",
+   "hinweis": "jezioro",
+   "glosse": {
+    "de": "im See"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-070",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miejscownik",
+   "satz": "Jestem teraz w [domu].",
+   "hinweis": "dom",
+   "glosse": {
+    "de": "zu Hause"
+   },
+   "uebersetzung": {
+    "de": "Ich bin jetzt zu Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-071",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miejscownik",
+   "satz": "Pracuję na [poczcie].",
+   "hinweis": "poczta",
+   "glosse": {
+    "de": "bei der Post"
+   },
+   "uebersetzung": {
+    "de": "Ich arbeite bei der Post."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-072",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-miejscownik",
+   "satz": "Książka leży na [stole].",
+   "hinweis": "stół",
+   "glosse": {
+    "de": "auf dem Tisch"
+   },
+   "uebersetzung": {
+    "de": "Das Buch liegt auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-073",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-narzednik-zawod",
+   "satz": "Jestem [nauczycielem].",
+   "hinweis": "nauczyciel",
+   "glosse": {
+    "de": "Lehrer (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Lehrer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-074",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-narzednik-zawod",
+   "satz": "Ewa jest [lekarką].",
+   "hinweis": "lekarka",
+   "glosse": {
+    "de": "Ärztin (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Ewa ist Ärztin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-075",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-narzednik-zawod",
+   "satz": "Gęś jest [kucharką].",
+   "hinweis": "kucharka",
+   "glosse": {
+    "de": "Köchin (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist Köchin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-076",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-narzednik-zawod",
+   "satz": "Tomek jest [Polakiem].",
+   "hinweis": "Polak",
+   "glosse": {
+    "de": "Pole (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Tomek ist Pole."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-077",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-narzednik-zawod",
+   "satz": "Jesteś [studentką]?",
+   "hinweis": "studentka",
+   "glosse": {
+    "de": "Studentin (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Bist du Studentin?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-078",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-lubic",
+   "satz": "[Lubię] pływać.",
+   "hinweis": "lubić (ja)",
+   "glosse": {
+    "de": "mag (… gern)"
+   },
+   "uebersetzung": {
+    "de": "Ich schwimme gern."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-079",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-lubic",
+   "satz": "Gęś lubi [chleb].",
+   "hinweis": "chleb · Akk.",
+   "glosse": {
+    "de": "Brot"
+   },
+   "uebersetzung": {
+    "de": "Die Gans mag Brot."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-080",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-lubic",
+   "satz": "Czy [lubisz] muzykę?",
+   "hinweis": "lubić (ty)",
+   "glosse": {
+    "de": "magst"
+   },
+   "uebersetzung": {
+    "de": "Magst du Musik?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-081",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-lubic",
+   "satz": "Nie lubię [herbaty].",
+   "hinweis": "herbata · Gen.",
+   "glosse": {
+    "de": "Tee"
+   },
+   "uebersetzung": {
+    "de": "Ich mag keinen Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-082",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-lubic",
+   "satz": "Dzieci [lubią] lody.",
+   "hinweis": "lubić (oni)",
+   "glosse": {
+    "de": "mögen"
+   },
+   "uebersetzung": {
+    "de": "Kinder mögen Eis."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-083",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-godzina",
+   "satz": "Jest [ósma].",
+   "hinweis": "8 Uhr",
+   "glosse": {
+    "de": "acht (Uhr)"
+   },
+   "uebersetzung": {
+    "de": "Es ist acht Uhr."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-084",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-godzina",
+   "satz": "Koncert jest o [siódmej].",
+   "hinweis": "7 Uhr",
+   "glosse": {
+    "de": "um sieben"
+   },
+   "uebersetzung": {
+    "de": "Das Konzert ist um sieben."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-085",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-godzina",
+   "satz": "Gęś wstaje o [szóstej].",
+   "hinweis": "6 Uhr",
+   "glosse": {
+    "de": "um sechs"
+   },
+   "uebersetzung": {
+    "de": "Die Gans steht um sechs auf."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-086",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-godzina",
+   "satz": "[O] której jest film?",
+   "hinweis": "um",
+   "glosse": {
+    "de": "um (wie viel Uhr)"
+   },
+   "uebersetzung": {
+    "de": "Um wie viel Uhr ist der Film?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-087",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-godzina",
+   "satz": "Jest [pierwsza].",
+   "hinweis": "1 Uhr",
+   "glosse": {
+    "de": "eins (Uhr)"
+   },
+   "uebersetzung": {
+    "de": "Es ist ein Uhr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-088",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-ten-ta-to",
+   "satz": "[Ta] książka jest ciekawa.",
+   "hinweis": "książka (f.)",
+   "glosse": {
+    "de": "dieses"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch ist interessant."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-089",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-ten-ta-to",
+   "satz": "[Ten] kapelusz jest piękny.",
+   "hinweis": "kapelusz (m.)",
+   "glosse": {
+    "de": "dieser"
+   },
+   "uebersetzung": {
+    "de": "Dieser Hut ist wunderschön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-090",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-ten-ta-to",
+   "satz": "[To] okno jest otwarte.",
+   "hinweis": "okno (n.)",
+   "glosse": {
+    "de": "dieses"
+   },
+   "uebersetzung": {
+    "de": "Dieses Fenster ist offen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-091",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-ten-ta-to",
+   "satz": "[Te] gęsi są z Kanady.",
+   "hinweis": "gęsi (Pl.)",
+   "glosse": {
+    "de": "diese"
+   },
+   "uebersetzung": {
+    "de": "Diese Gänse sind aus Kanada."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-092",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-ten-ta-to",
+   "satz": "[Ci] panowie czekają na autobus.",
+   "hinweis": "panowie (Männer)",
+   "glosse": {
+    "de": "diese"
+   },
+   "uebersetzung": {
+    "de": "Diese Herren warten auf den Bus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-093",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-isc-jechac",
+   "satz": "Teraz [idę] do domu.",
+   "hinweis": "zu Fuß (ja)",
+   "glosse": {
+    "de": "gehe"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe jetzt nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-094",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-isc-jechac",
+   "satz": "Jutro [jadę] do Gdańska.",
+   "hinweis": "fahren (ja)",
+   "glosse": {
+    "de": "fahre"
+   },
+   "uebersetzung": {
+    "de": "Morgen fahre ich nach Danzig."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-095",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-isc-jechac",
+   "satz": "Gęś [idzie] do parku.",
+   "hinweis": "zu Fuß (ona)",
+   "glosse": {
+    "de": "geht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht in den Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-096",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-isc-jechac",
+   "satz": "Czym [jedziesz] do pracy?",
+   "hinweis": "fahren (ty)",
+   "glosse": {
+    "de": "fährst"
+   },
+   "uebersetzung": {
+    "de": "Womit fährst du zur Arbeit?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-097",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-isc-jechac",
+   "satz": "[Idziemy] do kina?",
+   "hinweis": "zu Fuß (my)",
+   "glosse": {
+    "de": "gehen"
+   },
+   "uebersetzung": {
+    "de": "Gehen wir ins Kino?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-098",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-i-ale",
+   "satz": "Lubię kawę [i] herbatę.",
+   "hinweis": "plus",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Kaffee und Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-099",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-i-ale",
+   "satz": "Gęś jest mała, [ale] silna.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klein, aber stark."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-a1-100",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-i-ale",
+   "satz": "Zostaję w domu, [bo] pada deszcz.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Ich bleibe zu Hause, weil es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-101",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-i-ale",
+   "satz": "Ja piję kawę, [a] gęś pije herbatę.",
+   "hinweis": "Kontrast",
+   "glosse": {
+    "de": "und (dagegen)"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Kaffee, und die Gans trinkt Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-a1-102",
+   "ziel": "pl",
+   "niveau": "a1",
+   "thema": "pl-a1-i-ale",
+   "satz": "Chcesz herbatę [czy] kawę?",
+   "hinweis": "Wahl (Frage)",
+   "glosse": {
+    "de": "oder"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

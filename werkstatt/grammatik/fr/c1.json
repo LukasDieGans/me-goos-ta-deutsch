@@ -1,0 +1,1562 @@
+{
+ "ziel": "fr",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-fr-c1-001",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Le roi [entra] dans la salle.",
+   "hinweis": "entrer",
+   "glosse": {
+    "de": "trat ein"
+   },
+   "uebersetzung": {
+    "de": "Der König trat in den Saal."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-002",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "L'oie [fut] très surprise.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war sehr überrascht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-003",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Ils [arrivèrent] au château le soir.",
+   "hinweis": "arriver",
+   "glosse": {
+    "de": "kamen an"
+   },
+   "uebersetzung": {
+    "de": "Am Abend kamen sie im Schloss an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-004",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Elle [prit] la lettre et sortit.",
+   "hinweis": "prendre",
+   "glosse": {
+    "de": "nahm"
+   },
+   "uebersetzung": {
+    "de": "Sie nahm den Brief und ging hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-005",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Soudain, l'oie [eut] une idée.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich hatte die Gans eine Idee."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-006",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Ils [firent] la paix.",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "schlossen"
+   },
+   "uebersetzung": {
+    "de": "Sie schlossen Frieden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-007",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Il [vint] nous voir en hiver.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Er besuchte uns im Winter."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-008",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-passe-simple",
+   "satz": "Nous [vîmes] des milliers d'oies.",
+   "hinweis": "voir",
+   "glosse": {
+    "de": "sahen"
+   },
+   "uebersetzung": {
+    "de": "Wir sahen Tausende von Gänsen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-009",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-subj-imparfait",
+   "satz": "Il fallait qu'il [fût] patient.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "wäre (sei)"
+   },
+   "uebersetzung": {
+    "de": "Er musste geduldig sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-010",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-subj-imparfait",
+   "satz": "Elle voulait qu'on l'[écoutât].",
+   "hinweis": "écouter",
+   "glosse": {
+    "de": "zuhöre"
+   },
+   "uebersetzung": {
+    "de": "Sie wollte, dass man ihr zuhöre."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-011",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-subj-imparfait",
+   "satz": "Bien qu'il [eût] raison, personne ne le crut.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er recht hatte, glaubte ihm niemand."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-012",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-subj-imparfait",
+   "satz": "L'oie attendit qu'il [fît] nuit.",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "wurde (Nacht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wartete, bis es Nacht wurde."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-013",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-subj-imparfait",
+   "satz": "Il craignait qu'elle ne [partît].",
+   "hinweis": "partir",
+   "glosse": {
+    "de": "ginge"
+   },
+   "uebersetzung": {
+    "de": "Er fürchtete, sie könnte gehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-014",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Je savais qu'elle [viendrait].",
+   "hinweis": "Nachzeitigkeit",
+   "glosse": {
+    "de": "kommen würde"
+   },
+   "uebersetzung": {
+    "de": "Ich wusste, dass sie kommen würde."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-015",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Il croyait que nous [étions] partis.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "waren"
+   },
+   "uebersetzung": {
+    "de": "Er dachte, wir wären schon gegangen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-016",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "L'oie ignorait que le lac [était] gelé.",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wusste nicht, dass der See zugefroren war."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-017",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "On m'a dit que tu [avais] déménagé.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "seist (umgezogen)"
+   },
+   "uebersetzung": {
+    "de": "Man hat mir gesagt, du seist umgezogen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-018",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Elle espérait qu'il [ferait] beau.",
+   "hinweis": "Nachzeitigkeit",
+   "glosse": {
+    "de": "würde (sein)"
+   },
+   "uebersetzung": {
+    "de": "Sie hoffte, es würde schönes Wetter geben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-019",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Je ne savais pas qu'il [parlait] russe.",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "sprach"
+   },
+   "uebersetzung": {
+    "de": "Ich wusste nicht, dass er Russisch spricht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-020",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Ils pensaient que le train [serait] à l'heure.",
+   "hinweis": "Nachzeitigkeit",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Sie dachten, der Zug würde pünktlich sein."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-021",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-concordance",
+   "satz": "Il a avoué qu'il [avait] menti.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Er gab zu, gelogen zu haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-022",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "L'[augmentation] des prix inquiète.",
+   "hinweis": "augmenter",
+   "glosse": {
+    "de": "Anstieg"
+   },
+   "uebersetzung": {
+    "de": "Der Preisanstieg beunruhigt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-023",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "Le [départ] est prévu à huit heures.",
+   "hinweis": "partir",
+   "glosse": {
+    "de": "Abfahrt"
+   },
+   "uebersetzung": {
+    "de": "Die Abfahrt ist für acht Uhr geplant."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-024",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "Le [choix] n'a pas été facile.",
+   "hinweis": "choisir",
+   "glosse": {
+    "de": "Wahl"
+   },
+   "uebersetzung": {
+    "de": "Die Wahl war nicht leicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-025",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "La [construction] du pont a duré trois ans.",
+   "hinweis": "construire",
+   "glosse": {
+    "de": "Bau"
+   },
+   "uebersetzung": {
+    "de": "Der Bau der Brücke dauerte drei Jahre."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-026",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "L'[arrivée] de l'oie a fait sensation.",
+   "hinweis": "arriver",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Die Ankunft der Gans sorgte für Aufsehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-027",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "La [fermeture] de l'usine est confirmée.",
+   "hinweis": "fermer",
+   "glosse": {
+    "de": "Schließung"
+   },
+   "uebersetzung": {
+    "de": "Die Schließung der Fabrik ist bestätigt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-028",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "Après la [signature] du contrat, ils ont fêté.",
+   "hinweis": "signer",
+   "glosse": {
+    "de": "Unterzeichnung"
+   },
+   "uebersetzung": {
+    "de": "Nach der Vertragsunterzeichnung feierten sie."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-029",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-nominalisation",
+   "satz": "La [réussite] du projet dépend de nous.",
+   "hinweis": "réussir",
+   "glosse": {
+    "de": "Erfolg"
+   },
+   "uebersetzung": {
+    "de": "Der Erfolg des Projekts hängt von uns ab."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-030",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Le bus est lent ; [en revanche], il est bon marché.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "dagegen"
+   },
+   "uebersetzung": {
+    "de": "Der Bus ist langsam; dafür ist er billig."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-031",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "L'oie était fatiguée ; elle a [néanmoins] fini la course.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "dennoch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war müde; dennoch beendete sie das Rennen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-032",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Il voulait partir. [Or], le train était annulé.",
+   "hinweis": "Wendung",
+   "glosse": {
+    "de": "nun aber"
+   },
+   "uebersetzung": {
+    "de": "Er wollte abreisen. Nun war aber der Zug gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-033",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Il a menti ; [dès lors], personne ne le croit.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "seitdem / folglich"
+   },
+   "uebersetzung": {
+    "de": "Er hat gelogen; folglich glaubt ihm niemand."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-034",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Je ne viendrai pas ; [d'ailleurs], je suis malade.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "übrigens"
+   },
+   "uebersetzung": {
+    "de": "Ich komme nicht; übrigens bin ich krank."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-035",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Il a plu toute la journée ; nous sommes [toutefois] sortis.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "jedoch"
+   },
+   "uebersetzung": {
+    "de": "Es regnete den ganzen Tag; wir gingen jedoch hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-036",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "Le projet est risqué ; il est [par ailleurs] coûteux.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt ist riskant; außerdem ist es teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-037",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-connecteurs-logiques",
+   "satz": "[Ainsi], l'oie devint la reine du lac.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "so"
+   },
+   "uebersetzung": {
+    "de": "So wurde die Gans zur Königin des Sees."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-038",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "Je viendrai à condition que tu [sois] là.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "bist"
+   },
+   "uebersetzung": {
+    "de": "Ich komme, vorausgesetzt du bist da."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-039",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "Prends un parapluie au cas où il [pleuvrait].",
+   "hinweis": "pleuvoir",
+   "glosse": {
+    "de": "regnen sollte"
+   },
+   "uebersetzung": {
+    "de": "Nimm einen Schirm mit, falls es regnen sollte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-040",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "Nous partirons à [moins] qu'il ne neige.",
+   "hinweis": "es sei denn",
+   "glosse": {
+    "de": "(es sei denn)"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren los, es sei denn, es schneit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-041",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "L'oie chantera [pourvu] qu'on l'applaudisse.",
+   "hinweis": "vorausgesetzt",
+   "glosse": {
+    "de": "sofern"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt, sofern man ihr applaudiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-042",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "Au cas où tu [aurais] besoin d'aide, appelle-moi.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "brauchen solltest"
+   },
+   "uebersetzung": {
+    "de": "Falls du Hilfe brauchst, ruf mich an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-043",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "À condition de [partir] tôt, on arrivera à temps.",
+   "hinweis": "partir",
+   "glosse": {
+    "de": "aufbrechen"
+   },
+   "uebersetzung": {
+    "de": "Wenn wir früh aufbrechen, kommen wir rechtzeitig an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-044",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "En supposant qu'il [dise] vrai, que faire ?",
+   "hinweis": "dire",
+   "glosse": {
+    "de": "sagt"
+   },
+   "uebersetzung": {
+    "de": "Angenommen, er sagt die Wahrheit – was tun?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-045",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-hypothese",
+   "satz": "[Pour peu] qu'on l'encourage, il réussira.",
+   "hinweis": "wenn nur",
+   "glosse": {
+    "de": "wenn (nur)"
+   },
+   "uebersetzung": {
+    "de": "Wenn man ihn nur ein wenig ermutigt, schafft er es."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-046",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-inversion",
+   "satz": "Peut-être [viendra]-t-il demain.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "kommt (er)"
+   },
+   "uebersetzung": {
+    "de": "Vielleicht kommt er morgen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-047",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-inversion",
+   "satz": "À peine était-elle partie [que] l'oie arriva.",
+   "hinweis": "à peine …",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Kaum war sie gegangen, als die Gans kam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-048",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-inversion",
+   "satz": "Sans doute [a]-t-il raison.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hat (er)"
+   },
+   "uebersetzung": {
+    "de": "Wahrscheinlich hat er recht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-049",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-inversion",
+   "satz": "Ainsi [parla] le sage.",
+   "hinweis": "parler",
+   "glosse": {
+    "de": "sprach"
+   },
+   "uebersetzung": {
+    "de": "So sprach der Weise."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-050",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-inversion",
+   "satz": "« Bonjour », [dit]-elle.",
+   "hinweis": "dire",
+   "glosse": {
+    "de": "sagte"
+   },
+   "uebersetzung": {
+    "de": "„Guten Tag“, sagte sie."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-051",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-ne-expletif",
+   "satz": "Partons avant qu'il [ne] pleuve.",
+   "hinweis": "avant que …",
+   "glosse": {
+    "de": "(ohne Verneinung)"
+   },
+   "uebersetzung": {
+    "de": "Gehen wir, bevor es regnet."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-052",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-ne-expletif",
+   "satz": "Je crains qu'elle ne [soit] malade.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ich fürchte, sie ist krank."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-053",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-ne-expletif",
+   "satz": "C'est plus difficile que je [ne] le pensais.",
+   "hinweis": "plus … que",
+   "glosse": {
+    "de": "(ohne Verneinung)"
+   },
+   "uebersetzung": {
+    "de": "Es ist schwieriger, als ich dachte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-054",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-ne-expletif",
+   "satz": "L'oie partira à moins qu'on [ne] l'invite.",
+   "hinweis": "à moins que …",
+   "glosse": {
+    "de": "(ohne Verneinung)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht, es sei denn, man lädt sie ein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-055",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-ne-expletif",
+   "satz": "Évitez qu'il ne [tombe].",
+   "hinweis": "tomber",
+   "glosse": {
+    "de": "fällt"
+   },
+   "uebersetzung": {
+    "de": "Verhindern Sie, dass er fällt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-056",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-participe-compose",
+   "satz": "[Ayant] fini son travail, l'oie rentra.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "nachdem … hatte"
+   },
+   "uebersetzung": {
+    "de": "Nachdem sie ihre Arbeit beendet hatte, ging die Gans heim."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-057",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-participe-compose",
+   "satz": "[Étant] arrivée en retard, elle s'excusa.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "da … war"
+   },
+   "uebersetzung": {
+    "de": "Da sie zu spät gekommen war, entschuldigte sie sich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-058",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-participe-compose",
+   "satz": "Une fois le repas [terminé], ils dansèrent.",
+   "hinweis": "terminer",
+   "glosse": {
+    "de": "beendet"
+   },
+   "uebersetzung": {
+    "de": "Sobald das Essen beendet war, tanzten sie."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-059",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-participe-compose",
+   "satz": "Ayant [perdu] ses clés, il appela un serrurier.",
+   "hinweis": "perdre",
+   "glosse": {
+    "de": "verloren"
+   },
+   "uebersetzung": {
+    "de": "Da er seine Schlüssel verloren hatte, rief er einen Schlosser."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-060",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-participe-compose",
+   "satz": "Les invités [étant] partis, on rangea la salle.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "nachdem … waren"
+   },
+   "uebersetzung": {
+    "de": "Nachdem die Gäste gegangen waren, räumte man den Saal auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-061",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-impersonnel",
+   "satz": "Dans ce livre, il [s'agit] d'une oie courageuse.",
+   "hinweis": "s'agir de",
+   "glosse": {
+    "de": "geht es um"
+   },
+   "uebersetzung": {
+    "de": "In diesem Buch geht es um eine mutige Gans."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-062",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-impersonnel",
+   "satz": "Il importe que chacun [soit] informé.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "informiert ist"
+   },
+   "uebersetzung": {
+    "de": "Es ist wichtig, dass jeder informiert ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-063",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-impersonnel",
+   "satz": "Il se peut qu'il [pleuve] ce soir.",
+   "hinweis": "pleuvoir",
+   "glosse": {
+    "de": "regnet"
+   },
+   "uebersetzung": {
+    "de": "Es kann sein, dass es heute Abend regnet."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-064",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-impersonnel",
+   "satz": "Il [reste] encore trois places.",
+   "hinweis": "rester",
+   "glosse": {
+    "de": "bleiben (übrig)"
+   },
+   "uebersetzung": {
+    "de": "Es sind noch drei Plätze frei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-065",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-impersonnel",
+   "satz": "Il [vaut] mieux partir maintenant.",
+   "hinweis": "valoir",
+   "glosse": {
+    "de": "ist (besser)"
+   },
+   "uebersetzung": {
+    "de": "Es ist besser, jetzt zu gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-066",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-quoi-que",
+   "satz": "Quoi que tu [fasses], je t'aiderai.",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "tust"
+   },
+   "uebersetzung": {
+    "de": "Was du auch tust, ich helfe dir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-067",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-quoi-que",
+   "satz": "Où que tu [ailles], l'oie te suivra.",
+   "hinweis": "aller",
+   "glosse": {
+    "de": "gehst"
+   },
+   "uebersetzung": {
+    "de": "Wohin du auch gehst, die Gans folgt dir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-068",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-quoi-que",
+   "satz": "[Quel] que soit le temps, nous sortirons.",
+   "hinweis": "le temps · m.",
+   "glosse": {
+    "de": "wie (auch immer)"
+   },
+   "uebersetzung": {
+    "de": "Bei jedem Wetter gehen wir hinaus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-069",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-quoi-que",
+   "satz": "Ne parle à qui que ce [soit] !",
+   "hinweis": "être",
+   "glosse": {
+    "de": "(niemandem)"
+   },
+   "uebersetzung": {
+    "de": "Sprich mit niemandem darüber!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-070",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-quoi-que",
+   "satz": "[Quelle] que soit la réponse, dis-la.",
+   "hinweis": "la réponse · f.",
+   "glosse": {
+    "de": "wie (auch immer)"
+   },
+   "uebersetzung": {
+    "de": "Wie die Antwort auch lautet, sag sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-071",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-opposition",
+   "satz": "Elle travaille [tandis que] lui dort.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Sie arbeitet, während er schläft."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-072",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-opposition",
+   "satz": "[Au lieu de] râler, aide-nous !",
+   "hinweis": "statt",
+   "glosse": {
+    "de": "statt"
+   },
+   "uebersetzung": {
+    "de": "Statt zu meckern, hilf uns!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-073",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-opposition",
+   "satz": "[Loin] de se plaindre, l'oie sourit.",
+   "hinweis": "weit davon entfernt",
+   "glosse": {
+    "de": "weit (davon entfernt)"
+   },
+   "uebersetzung": {
+    "de": "Statt sich zu beklagen, lächelt die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-074",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-opposition",
+   "satz": "[Contrairement] à son frère, elle adore lire.",
+   "hinweis": "im Gegensatz",
+   "glosse": {
+    "de": "im Gegensatz (zu)"
+   },
+   "uebersetzung": {
+    "de": "Im Gegensatz zu ihrem Bruder liest sie gern."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-075",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-opposition",
+   "satz": "Il dépense tout [alors qu']il gagne peu.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "obwohl / während"
+   },
+   "uebersetzung": {
+    "de": "Er gibt alles aus, obwohl er wenig verdient."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-076",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-registre",
+   "satz": "[Nous] partons demain (au lieu de « on part »).",
+   "hinweis": "gehoben für on",
+   "glosse": {
+    "de": "wir"
+   },
+   "uebersetzung": {
+    "de": "Wir reisen morgen ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-077",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-registre",
+   "satz": "[Voulez]-vous un café ?",
+   "hinweis": "vouloir · Inversion",
+   "glosse": {
+    "de": "möchten (Sie)"
+   },
+   "uebersetzung": {
+    "de": "Möchten Sie einen Kaffee?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-c1-078",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-registre",
+   "satz": "[Cela] ne me plaît guère.",
+   "hinweis": "gehoben für ça",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das gefällt mir kaum."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-079",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-registre",
+   "satz": "Je [ne] sais pas (et non « je sais pas »).",
+   "hinweis": "gehobene Verneinung",
+   "glosse": {
+    "de": "(nicht)"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß es nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-c1-080",
+   "ziel": "fr",
+   "niveau": "c1",
+   "thema": "fr-c1-registre",
+   "satz": "[Pourriez]-vous m'indiquer où se trouve la gare ?",
+   "hinweis": "pouvoir · höflich",
+   "glosse": {
+    "de": "könnten (Sie)"
+   },
+   "uebersetzung": {
+    "de": "Könnten Sie mir sagen, wo der Bahnhof ist?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

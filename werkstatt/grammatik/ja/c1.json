@@ -1,0 +1,1554 @@
+{
+ "ziel": "ja",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ja-c1-001",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "ご注文を[承りました]。",
+   "hinweis": "受ける · 謙譲語：うけたまわる",
+   "glosse": {
+    "de": "nahm entgegen"
+   },
+   "uebersetzung": {
+    "de": "Wir haben Ihre Bestellung entgegengenommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-002",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "お会いできて光栄に[存じます]。",
+   "hinweis": "思う · 謙譲語：ぞんじる",
+   "glosse": {
+    "de": "empfinde (bescheiden)"
+   },
+   "uebersetzung": {
+    "de": "Es ist mir eine Ehre, Sie kennenzulernen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-003",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "[御社]の製品に興味がございます。",
+   "hinweis": "相手の会社：おんしゃ",
+   "glosse": {
+    "de": "Ihre Firma"
+   },
+   "uebersetzung": {
+    "de": "Ich interessiere mich für die Produkte Ihrer Firma."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-004",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "[弊社]のガチョウがご案内いたします。",
+   "hinweis": "自分の会社：へいしゃ",
+   "glosse": {
+    "de": "unsere Firma"
+   },
+   "uebersetzung": {
+    "de": "Die Gans unserer Firma wird Sie führen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-005",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "お忙しい中、お越し[いただき]、ありがとうございます。",
+   "hinweis": "来てもらう · 謙譲",
+   "glosse": {
+    "de": "(dass Sie) kamen"
+   },
+   "uebersetzung": {
+    "de": "Danke, dass Sie sich die Zeit genommen haben zu kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-006",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "ご意見を[賜れ]ば幸いです。",
+   "hinweis": "もらう：たまわる · ば形",
+   "glosse": {
+    "de": "erhalten dürfte"
+   },
+   "uebersetzung": {
+    "de": "Für Ihre Meinung wäre ich dankbar."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-007",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "今後とも[よろしく]お願い申し上げます。",
+   "hinweis": "挨拶の決まり文句：よ……",
+   "glosse": {
+    "de": "gut, freundlich"
+   },
+   "uebersetzung": {
+    "de": "Auf weiterhin gute Zusammenarbeit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-008",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-keigo-c1",
+   "satz": "ご不明な点が[ございましたら]、ご連絡ください。",
+   "hinweis": "ある · とてもていねい · たら",
+   "glosse": {
+    "de": "falls es gibt"
+   },
+   "uebersetzung": {
+    "de": "Falls es Unklarheiten gibt, melden Sie sich bitte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-009",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "約束を忘れて[は]ならぬ。",
+   "hinweis": "禁止：て……ならぬ",
+   "glosse": {
+    "de": "(Verbotspartikel)"
+   },
+   "uebersetzung": {
+    "de": "Versprechen darf man nicht vergessen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-010",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "これは歴史的な発見[である]。",
+   "hinweis": "「だ」の書き言葉",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Dies ist eine historische Entdeckung."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-011",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "真実を知る[べく]、ガチョウは旅に出た。",
+   "hinweis": "「ために」の文語",
+   "glosse": {
+    "de": "um zu"
+   },
+   "uebersetzung": {
+    "de": "Um die Wahrheit zu erfahren, ging die Gans auf Reisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-012",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "関係者[のみ]入場可。",
+   "hinweis": "「だけ」の書き言葉",
+   "glosse": {
+    "de": "nur"
+   },
+   "uebersetzung": {
+    "de": "Zutritt nur für Befugte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-013",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "東京[および]大阪で開催される。",
+   "hinweis": "「と」の書き言葉：およ……",
+   "glosse": {
+    "de": "sowie"
+   },
+   "uebersetzung": {
+    "de": "Es findet in Tokio sowie in Osaka statt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-014",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "我思う、[ゆえに]我あり。",
+   "hinweis": "「だから」の文語",
+   "glosse": {
+    "de": "daher"
+   },
+   "uebersetzung": {
+    "de": "Ich denke, also bin ich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-015",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "一言も言わ[ず]に立ち去った。",
+   "hinweis": "「ないで」の書き言葉",
+   "glosse": {
+    "de": "ohne (zu)"
+   },
+   "uebersetzung": {
+    "de": "Er ging, ohne ein Wort zu sagen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-016",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-bungo",
+   "satz": "首都、[すなわち]東京に人口が集中している。",
+   "hinweis": "言い換え（いいかえ）：す……",
+   "glosse": {
+    "de": "das heißt"
+   },
+   "uebersetzung": {
+    "de": "Die Bevölkerung ballt sich in der Hauptstadt, das heißt in Tokio."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-017",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "ベルが鳴る[や否や]、学生は教室を出た。",
+   "hinweis": "同時に（書き言葉）：やいなや",
+   "glosse": {
+    "de": "kaum dass"
+   },
+   "uebersetzung": {
+    "de": "Kaum klingelte es, verließen die Studenten den Raum."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-018",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "ガチョウは帰る[なり]、寝てしまった。",
+   "hinweis": "すぐに、同じ人が：二文字",
+   "glosse": {
+    "de": "gleich nach(dem)"
+   },
+   "uebersetzung": {
+    "de": "Gleich nach der Heimkehr schlief die Gans ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-019",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "教えた[そばから]、忘れてしまう。",
+   "hinweis": "すぐに、何度も（隣という言葉）",
+   "glosse": {
+    "de": "kaum … schon"
+   },
+   "uebersetzung": {
+    "de": "Kaum habe ich es beigebracht, ist es schon vergessen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-020",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "ガチョウが来てから[という]もの、毎日が楽しい。",
+   "hinweis": "てから……もの",
+   "glosse": {
+    "de": "(seit)"
+   },
+   "uebersetzung": {
+    "de": "Seit die Gans da ist, macht jeder Tag Spaß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-021",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "ノックする[が早いか]、彼はドアを開けた。",
+   "hinweis": "同時に · 早い：が……か",
+   "glosse": {
+    "de": "im selben Augenblick"
+   },
+   "uebersetzung": {
+    "de": "Im selben Augenblick, als er klopfte, öffnete er schon."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-022",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "昼食を[兼ねて]、打ち合わせをした。",
+   "hinweis": "二つの目的：かねる",
+   "glosse": {
+    "de": "zugleich als"
+   },
+   "uebersetzung": {
+    "de": "Wir hielten die Besprechung zugleich als Mittagessen ab."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-023",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "食事[がてら]、町を散歩した。",
+   "hinweis": "ついでに（名詞の後）：が……",
+   "glosse": {
+    "de": "bei Gelegenheit"
+   },
+   "uebersetzung": {
+    "de": "Beim Essengehen spazierten wir gleich durch die Stadt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-024",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-nari",
+   "satz": "散歩の[かたわら]、ガチョウは詩を作る。",
+   "hinweis": "本業のほかに：隣の意味",
+   "glosse": {
+    "de": "nebenher"
+   },
+   "uebersetzung": {
+    "de": "Neben dem Spazierengehen dichtet die Gans."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-025",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "専門家[といえども]、間違えることはある。",
+   "hinweis": "「でも」の書き言葉：とい……",
+   "glosse": {
+    "de": "auch ein, selbst"
+   },
+   "uebersetzung": {
+    "de": "Auch ein Experte irrt sich manchmal."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-026",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "貧しい[ながらも]、幸せな家庭だった。",
+   "hinweis": "「けれども」：同時の言葉＋も",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl arm, war es eine glückliche Familie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-027",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "春[とはいえ]、まだ寒い日が続く。",
+   "hinweis": "「といっても」：とは……",
+   "glosse": {
+    "de": "gleichwohl"
+   },
+   "uebersetzung": {
+    "de": "Es ist zwar Frühling, doch die Tage bleiben kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-028",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "早く言えばいい[ものを]、ガチョウは黙っていた。",
+   "hinweis": "不満の「のに」：もの……",
+   "glosse": {
+    "de": "hätte … doch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwieg, hätte sie es doch früher gesagt!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-029",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "たとえ王様[であれ]、規則は守るべきだ。",
+   "hinweis": "「でも」の改まった形：で……",
+   "glosse": {
+    "de": "sei es"
+   },
+   "uebersetzung": {
+    "de": "Selbst ein König muss sich an die Regeln halten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-030",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "残念[ながら]、今回は見送ります。",
+   "hinweis": "残念だが：決まった言い方",
+   "glosse": {
+    "de": "leider (obwohl)"
+   },
+   "uebersetzung": {
+    "de": "Leider verzichten wir dieses Mal."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-031",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "雨が降ろう[が]、ガチョウは泳ぎに行く。",
+   "hinweis": "意向形＋関係ない：一文字",
+   "glosse": {
+    "de": "(mag) auch"
+   },
+   "uebersetzung": {
+    "de": "Mag es auch regnen, die Gans geht schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-032",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-gyaku",
+   "satz": "何と[言われよう]と、私は続ける。",
+   "hinweis": "言う · 受身＋意向形",
+   "glosse": {
+    "de": "man auch sagen mag"
+   },
+   "uebersetzung": {
+    "de": "Was man auch sagen mag, ich mache weiter."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-033",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "今年[こそ]合格したい。",
+   "hinweis": "特に強調：二文字",
+   "glosse": {
+    "de": "gerade, wirklich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Jahr will ich wirklich bestehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-034",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "自分の名前[すら]書けない。",
+   "hinweis": "「さえ」の書き言葉",
+   "glosse": {
+    "de": "nicht einmal"
+   },
+   "uebersetzung": {
+    "de": "Er kann nicht einmal seinen Namen schreiben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-035",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "一日[たりとも]練習を休まない。",
+   "hinweis": "一……も……ない：た……",
+   "glosse": {
+    "de": "nicht einen einzigen"
+   },
+   "uebersetzung": {
+    "de": "Er lässt keinen einzigen Tag das Training aus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-036",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "これはガチョウ[ならでは]の発想だ。",
+   "hinweis": "他にはできない：なら……",
+   "glosse": {
+    "de": "nur bei … möglich"
+   },
+   "uebersetzung": {
+    "de": "Auf diese Idee kommt nur eine Gans."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-037",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "お客様[あっての]商売です。",
+   "hinweis": "それがあるから成り立つ",
+   "glosse": {
+    "de": "dank, nur durch"
+   },
+   "uebersetzung": {
+    "de": "Ohne Kunden gibt es kein Geschäft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-038",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "失敗した[からこそ]、成長できた。",
+   "hinweis": "理由の強調：から……",
+   "glosse": {
+    "de": "gerade weil"
+   },
+   "uebersetzung": {
+    "de": "Gerade weil ich scheiterte, konnte ich wachsen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-039",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "ガチョウ[ですら]知っていることだ。",
+   "hinweis": "「でさえ」と同じ：で……",
+   "glosse": {
+    "de": "sogar"
+   },
+   "uebersetzung": {
+    "de": "Das weiß sogar eine Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-040",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kyouchou",
+   "satz": "想像する[だに]恐ろしい。",
+   "hinweis": "「だけでも」の文語：二文字",
+   "glosse": {
+    "de": "allein schon"
+   },
+   "uebersetzung": {
+    "de": "Allein die Vorstellung ist schrecklich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-041",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kagiri-c1",
+   "satz": "優勝できて、嬉しい[限り]だ。",
+   "hinweis": "とても（気持ち）：かぎり",
+   "glosse": {
+    "de": "überaus"
+   },
+   "uebersetzung": {
+    "de": "Ich bin überaus glücklich über den Sieg."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-042",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kagiri-c1",
+   "satz": "彼の態度は失礼[極まりない]。",
+   "hinweis": "とても悪い：きわ……",
+   "glosse": {
+    "de": "äußerst"
+   },
+   "uebersetzung": {
+    "de": "Sein Benehmen ist äußerst unhöflich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-043",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kagiri-c1",
+   "satz": "皆様の幸せを願って[やみません]。",
+   "hinweis": "ずっと願う：やまない",
+   "glosse": {
+    "de": "innig"
+   },
+   "uebersetzung": {
+    "de": "Ich wünsche Ihnen allen von Herzen Glück."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-044",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kagiri-c1",
+   "satz": "お褒めいただき、光栄の[至り]です。",
+   "hinweis": "最高（さいこう）：いたり",
+   "glosse": {
+    "de": "höchste (Ehre)"
+   },
+   "uebersetzung": {
+    "de": "Ihr Lob ist mir die höchste Ehre."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-045",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kagiri-c1",
+   "satz": "ガチョウのことが心配で[ならない]。",
+   "hinweis": "がまんできないほど：な……",
+   "glosse": {
+    "de": "furchtbar (sehr)"
+   },
+   "uebersetzung": {
+    "de": "Ich mache mir furchtbare Sorgen um die Gans."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-046",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-meishika",
+   "satz": "調査を[実施]した。",
+   "hinweis": "計画を実際に行う：じっし",
+   "glosse": {
+    "de": "Durchführung"
+   },
+   "uebersetzung": {
+    "de": "Man führte eine Untersuchung durch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-047",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-meishika",
+   "satz": "高齢[化]が進んでいる。",
+   "hinweis": "変わること：か",
+   "glosse": {
+    "de": "(-ung, -isierung)"
+   },
+   "uebersetzung": {
+    "de": "Die Alterung der Gesellschaft schreitet voran."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-048",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-meishika",
+   "satz": "安全[性]を確認する必要がある。",
+   "hinweis": "どんな質か：せい",
+   "glosse": {
+    "de": "(-heit)"
+   },
+   "uebersetzung": {
+    "de": "Die Sicherheit muss überprüft werden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-049",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-meishika",
+   "satz": "ガチョウの意見は[論理的]だ。",
+   "hinweis": "論理（ろんり）＋に合う",
+   "glosse": {
+    "de": "logisch"
+   },
+   "uebersetzung": {
+    "de": "Die Meinung der Gans ist logisch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-050",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-meishika",
+   "satz": "ご検討の[ほど]、お願いいたします。",
+   "hinweis": "表現をやわらげる：二文字",
+   "glosse": {
+    "de": "(mildernd)"
+   },
+   "uebersetzung": {
+    "de": "Wir bitten Sie um wohlwollende Prüfung."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-051",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-suiryou",
+   "satz": "二度と嘘はつく[まい]と決めた。",
+   "hinweis": "「ないつもり」の書き言葉",
+   "glosse": {
+    "de": "will nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich beschloss, nie wieder zu lügen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-052",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-suiryou",
+   "satz": "このままでは事故が起き[かねない]。",
+   "hinweis": "悪い可能性：か……",
+   "glosse": {
+    "de": "könnte leicht"
+   },
+   "uebersetzung": {
+    "de": "So könnte es leicht zu einem Unfall kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-053",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-suiryou",
+   "satz": "津波の[恐れ]があります。",
+   "hinweis": "悪い可能性 · ニュース：おそれ",
+   "glosse": {
+    "de": "Gefahr"
+   },
+   "uebersetzung": {
+    "de": "Es besteht Tsunamigefahr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-054",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-suiryou",
+   "satz": "犯人はガチョウと[みられて]いる。",
+   "hinweis": "みる · 受身 · て形",
+   "glosse": {
+    "de": "wird angesehen"
+   },
+   "uebersetzung": {
+    "de": "Als Täterin gilt die Gans."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-055",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-suiryou",
+   "satz": "彼が来ない[とも]限らない。",
+   "hinweis": "可能性がある：……限らない",
+   "glosse": {
+    "de": "(nicht) ausgeschlossen"
+   },
+   "uebersetzung": {
+    "de": "Es ist nicht ausgeschlossen, dass er nicht kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-056",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hikaku-c1",
+   "satz": "真面目な兄[にひきかえ]、弟は怠け者だ。",
+   "hinweis": "反対に（不満）：にひ……",
+   "glosse": {
+    "de": "im Gegensatz zu"
+   },
+   "uebersetzung": {
+    "de": "Im Gegensatz zum fleißigen Bruder ist der jüngere faul."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-057",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hikaku-c1",
+   "satz": "光陰矢の[ごとし]。",
+   "hinweis": "「ようだ」の文語：ご……",
+   "glosse": {
+    "de": "ist wie"
+   },
+   "uebersetzung": {
+    "de": "Die Zeit fliegt wie ein Pfeil."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-058",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hikaku-c1",
+   "satz": "早く着くに[越した]ことはない。",
+   "hinweis": "それが一番いい：こす · 過去",
+   "glosse": {
+    "de": "(nichts) übertrifft"
+   },
+   "uebersetzung": {
+    "de": "Am besten ist es, früh anzukommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-059",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hikaku-c1",
+   "satz": "ガチョウは泣かん[ばかり]に頼んだ。",
+   "hinweis": "今にもしそう：ほとんど",
+   "glosse": {
+    "de": "beinahe"
+   },
+   "uebersetzung": {
+    "de": "Die Gans bat, den Tränen nahe."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-060",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hikaku-c1",
+   "satz": "味も[さることながら]、見た目も美しい。",
+   "hinweis": "それもそうだが：さる……",
+   "glosse": {
+    "de": "nicht nur, auch"
+   },
+   "uebersetzung": {
+    "de": "Nicht nur der Geschmack, auch das Aussehen ist schön."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-061",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kanyou",
+   "satz": "彼は[顔]が広い。",
+   "hinweis": "目、鼻、口がある所：かお",
+   "glosse": {
+    "de": "Gesicht (kennt viele)"
+   },
+   "uebersetzung": {
+    "de": "Er kennt viele Leute."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-062",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kanyou",
+   "satz": "忙しくて、[猫]の手も借りたい。",
+   "hinweis": "ニャーと鳴く動物：ねこ",
+   "glosse": {
+    "de": "Katze (jede Hilfe recht)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin so beschäftigt, dass mir jede Hilfe recht wäre."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-063",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kanyou",
+   "satz": "ガチョウは甘い物に[目]がない。",
+   "hinweis": "見るための体の部分：め",
+   "glosse": {
+    "de": "Auge (liebt sehr)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat eine Schwäche für Süßes."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-064",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kanyou",
+   "satz": "先生の言葉は[耳]が痛い。",
+   "hinweis": "聞くための体の部分：みみ",
+   "glosse": {
+    "de": "Ohr (trifft wunden Punkt)"
+   },
+   "uebersetzung": {
+    "de": "Die Worte des Lehrers treffen mich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-065",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-kanyou",
+   "satz": "彼の成功を[首]を長くして待っている。",
+   "hinweis": "頭と体の間：くび",
+   "glosse": {
+    "de": "Hals (sehnsüchtig)"
+   },
+   "uebersetzung": {
+    "de": "Wir warten sehnsüchtig auf seinen Erfolg."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-066",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-setsuzoku",
+   "satz": "需要が減った。[したがって]、価格も下がった。",
+   "hinweis": "論理的な結果：し……",
+   "glosse": {
+    "de": "folglich"
+   },
+   "uebersetzung": {
+    "de": "Die Nachfrage sank. Folglich fielen auch die Preise."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-067",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-setsuzoku",
+   "satz": "毎日泳ぐ。[もっとも]、冬は別だ。",
+   "hinweis": "例外を加える：も……",
+   "glosse": {
+    "de": "allerdings"
+   },
+   "uebersetzung": {
+    "de": "Ich schwimme täglich. Im Winter allerdings nicht."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-068",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-setsuzoku",
+   "satz": "[ちなみに]、このガチョウは私の上司です。",
+   "hinweis": "追加の情報：ち……",
+   "glosse": {
+    "de": "übrigens"
+   },
+   "uebersetzung": {
+    "de": "Übrigens, diese Gans ist meine Chefin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-069",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-setsuzoku",
+   "satz": "寒いというより、[むしろ]痛いほどだ。",
+   "hinweis": "というより……",
+   "glosse": {
+    "de": "vielmehr"
+   },
+   "uebersetzung": {
+    "de": "Es ist nicht kalt, sondern vielmehr schmerzhaft eisig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-070",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-setsuzoku",
+   "satz": "果物、[とりわけ]りんごが好きだ。",
+   "hinweis": "特に（とくに）：と……",
+   "glosse": {
+    "de": "besonders"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Obst, besonders Äpfel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-071",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hinan",
+   "satz": "電気をつけ[っぱなし]にするな。",
+   "hinweis": "そのまま放っておく：っぱ……",
+   "glosse": {
+    "de": "einfach gelassen"
+   },
+   "uebersetzung": {
+    "de": "Lass das Licht nicht einfach an."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-072",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hinan",
+   "satz": "ガチョウは泥[まみれ]で帰ってきた。",
+   "hinweis": "汚い物が全体に：ま……",
+   "glosse": {
+    "de": "voller (Schmutz)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam voller Schlamm nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-073",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hinan",
+   "satz": "最後には泣き出す[始末]だ。",
+   "hinweis": "悪い結末（けつまつ）：しまつ",
+   "glosse": {
+    "de": "(schlimmes) Ende"
+   },
+   "uebersetzung": {
+    "de": "Am Ende fing er sogar an zu weinen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-074",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hinan",
+   "satz": "彼は物事を大げさに言う[きらい]がある。",
+   "hinweis": "悪い傾向：「嫌い」と同じ音",
+   "glosse": {
+    "de": "(schlechte) Neigung"
+   },
+   "uebersetzung": {
+    "de": "Er neigt dazu, alles zu übertreiben."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-075",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-hinan",
+   "satz": "今年は良いこと[ずくめ]だった。",
+   "hinweis": "それだけでいっぱい：ず……",
+   "glosse": {
+    "de": "nichts als"
+   },
+   "uebersetzung": {
+    "de": "Dieses Jahr gab es nichts als Gutes."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-076",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-omoi",
+   "satz": "本日[をもって]閉店いたします。",
+   "hinweis": "期限（きげん）：を……",
+   "glosse": {
+    "de": "zum, mit"
+   },
+   "uebersetzung": {
+    "de": "Wir schließen das Geschäft zum heutigen Tag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-077",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-omoi",
+   "satz": "彼[をおいて]適任者はいない。",
+   "hinweis": "彼以外に……ない：を……",
+   "glosse": {
+    "de": "außer"
+   },
+   "uebersetzung": {
+    "de": "Außer ihm gibt es keinen Geeigneten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-078",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-omoi",
+   "satz": "連休[とあって]、道が混んでいる。",
+   "hinweis": "特別な状況なので：とあ……",
+   "glosse": {
+    "de": "da ja"
+   },
+   "uebersetzung": {
+    "de": "Da ja langes Wochenende ist, sind die Straßen voll."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-c1-079",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-omoi",
+   "satz": "ガチョウは五十歳[にして]初めて空を飛んだ。",
+   "hinweis": "その年齢でやっと：に……",
+   "glosse": {
+    "de": "erst mit"
+   },
+   "uebersetzung": {
+    "de": "Erst mit fünfzig flog die Gans zum ersten Mal."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-c1-080",
+   "ziel": "ja",
+   "niveau": "c1",
+   "thema": "ja-c1-omoi",
+   "satz": "規則に[即して]判断する。",
+   "hinweis": "それに合わせて：そくする",
+   "glosse": {
+    "de": "gemäß"
+   },
+   "uebersetzung": {
+    "de": "Man urteilt gemäß den Regeln."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  }
+ ]
+}

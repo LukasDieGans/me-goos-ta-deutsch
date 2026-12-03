@@ -1,0 +1,2104 @@
+{
+ "ziel": "ko",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ko-a1-001",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "저는 학생[이에요].",
+   "hinweis": "학생 (받침 ○)",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Student."
+   },
+   "umschrift": "Jeoneun haksaengieyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-002",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "저는 의사[예요].",
+   "hinweis": "의사 (받침 ×)",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Arzt."
+   },
+   "umschrift": "Jeoneun uisayeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-003",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "이것은 거위[예요].",
+   "hinweis": "거위 (받침 ×)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine Gans."
+   },
+   "umschrift": "Igeoseun geowiyeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-004",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "아미나 씨는 선생님[이에요].",
+   "hinweis": "선생님 (받침 ○)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Amina ist Lehrerin."
+   },
+   "umschrift": "Amina ssineun seonsaengnimieyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-005",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "오늘은 월요일[이에요].",
+   "hinweis": "월요일 (받침 ○)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Heute ist Montag."
+   },
+   "umschrift": "Oneureun woryoirieyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-006",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "저는 가수가 [아니에요].",
+   "hinweis": "부정",
+   "glosse": {
+    "de": "bin nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich bin kein Sänger."
+   },
+   "umschrift": "Jeoneun gasuga anieyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-007",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "거위는 오리가 [아니에요].",
+   "hinweis": "부정",
+   "glosse": {
+    "de": "ist nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist keine Ente."
+   },
+   "umschrift": "Geowineun origa anieyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-008",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "제 이름은 [마테오]예요.",
+   "hinweis": "이름: Mateo",
+   "glosse": {
+    "de": "Mateo"
+   },
+   "uebersetzung": {
+    "de": "Mein Name ist Mateo."
+   },
+   "umschrift": "Je ireumeun Mateoyeyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-009",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "여기는 서울[이에요].",
+   "hinweis": "서울 (받침 ○)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Hier ist Seoul."
+   },
+   "umschrift": "Yeogineun Seourieyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-010",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieyo",
+   "satz": "겐지 씨는 일본 [사람]이에요.",
+   "hinweis": "남자, 여자, 아이: 모두",
+   "glosse": {
+    "de": "Mensch"
+   },
+   "uebersetzung": {
+    "de": "Kenji ist Japaner."
+   },
+   "umschrift": "Genji ssineun Ilbon saramieyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-011",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "저[는] 독일 사람이에요.",
+   "hinweis": "주제 · 받침 ×",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Deutscher."
+   },
+   "umschrift": "Jeoneun Dogil saramieyo.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-012",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "동생[은] 학생이에요.",
+   "hinweis": "주제 · 받침 ○",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Mein kleiner Bruder ist Schüler."
+   },
+   "umschrift": "Dongsaengeun haksaengieyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-013",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "비[가] 와요.",
+   "hinweis": "새로운 일 · 받침 ×",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Es regnet."
+   },
+   "umschrift": "Biga wayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-014",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "거위[가] 있어요.",
+   "hinweis": "새로운 일 · 받침 ×",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Da ist eine Gans."
+   },
+   "umschrift": "Geowiga isseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-015",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "누[가] 와요?",
+   "hinweis": "질문: 사람 + 조사",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Wer kommt?"
+   },
+   "umschrift": "Nuga wayo?",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-016",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "이 책[이] 재미있어요.",
+   "hinweis": "주어 · 받침 ○",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch ist interessant."
+   },
+   "umschrift": "I chaegi jaemiisseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-017",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "거위[는] 물을 좋아해요.",
+   "hinweis": "주제 · 받침 ×",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Gänse mögen Wasser."
+   },
+   "umschrift": "Geowineun mureul joahaeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-018",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "[제가] 할게요.",
+   "hinweis": "저 + 가",
+   "glosse": {
+    "de": "ich (Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich mache das."
+   },
+   "umschrift": "Jega halgeyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-019",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "오늘[은] 날씨가 좋아요.",
+   "hinweis": "주제 · 받침 ○",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Heute ist das Wetter schön."
+   },
+   "umschrift": "Oneureun nalssiga joayo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-020",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eun-neun",
+   "satz": "거위 이름[이] 뭐예요?",
+   "hinweis": "질문의 주어 · 받침 ○",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt die Gans?"
+   },
+   "umschrift": "Geowi ireumi mwoyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-021",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "밥[을] 먹어요.",
+   "hinweis": "목적어 · 받침 ○",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich esse Reis."
+   },
+   "umschrift": "Babeul meogeoyo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-022",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "커피[를] 마셔요.",
+   "hinweis": "목적어 · 받침 ×",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Kaffee."
+   },
+   "umschrift": "Keopireul masyeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-023",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "거위가 노래[를] 해요.",
+   "hinweis": "목적어 · 받침 ×",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt ein Lied."
+   },
+   "umschrift": "Geowiga noraereul haeyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-024",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "저는 한국어[를] 공부해요.",
+   "hinweis": "목적어 · 받침 ×",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne Koreanisch."
+   },
+   "umschrift": "Jeoneun Hangugeoreul gongbuhaeyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-025",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "책[을] 읽어요.",
+   "hinweis": "목적어 · 받침 ○",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich lese ein Buch."
+   },
+   "umschrift": "Chaegeul ilgeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-026",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "거위가 빵[을] 좋아해요.",
+   "hinweis": "목적어 · 받침 ○",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans mag Brot."
+   },
+   "umschrift": "Geowiga ppangeul joahaeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-027",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "친구[를] 만나요.",
+   "hinweis": "목적어 · 받침 ×",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich treffe einen Freund."
+   },
+   "umschrift": "Chingureul mannayo.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-028",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-eul-reul",
+   "satz": "[무엇을] 사요?",
+   "hinweis": "질문: 물건 + 을",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was kaufst du?"
+   },
+   "umschrift": "Mueoseul sayo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-029",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "저는 학교에 [가요].",
+   "hinweis": "가다",
+   "glosse": {
+    "de": "gehe"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe zur Schule."
+   },
+   "umschrift": "Jeoneun hakgyoe gayo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-030",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "거위가 풀을 [먹어요].",
+   "hinweis": "먹다",
+   "glosse": {
+    "de": "frisst"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst Gras."
+   },
+   "umschrift": "Geowiga pureul meogeoyo.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-031",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "물을 [마셔요].",
+   "hinweis": "마시다",
+   "glosse": {
+    "de": "trinke"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Wasser."
+   },
+   "umschrift": "Mureul masyeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-032",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "매일 [운동해요].",
+   "hinweis": "운동하다",
+   "glosse": {
+    "de": "treibe Sport"
+   },
+   "uebersetzung": {
+    "de": "Ich treibe jeden Tag Sport."
+   },
+   "umschrift": "Maeil undonghaeyo.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-033",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "텔레비전을 [봐요].",
+   "hinweis": "보다",
+   "glosse": {
+    "de": "sehe"
+   },
+   "uebersetzung": {
+    "de": "Ich sehe fern."
+   },
+   "umschrift": "Tellebijeoneul bwayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-034",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "거위가 잘 [자요].",
+   "hinweis": "자다",
+   "glosse": {
+    "de": "schläft"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft gut."
+   },
+   "umschrift": "Geowiga jal jayo.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-035",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "집에서 음악을 [들어요].",
+   "hinweis": "듣다",
+   "glosse": {
+    "de": "höre"
+   },
+   "uebersetzung": {
+    "de": "Ich höre zu Hause Musik."
+   },
+   "umschrift": "Jibeseo eumageul deureoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-036",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ayo-eoyo",
+   "satz": "한국어를 [배워요].",
+   "hinweis": "배우다",
+   "glosse": {
+    "de": "lerne"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne Koreanisch."
+   },
+   "umschrift": "Hangugeoreul baewoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-037",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "저는 커피를 [안] 마셔요.",
+   "hinweis": "부정: 한 글자",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke keinen Kaffee."
+   },
+   "umschrift": "Jeoneun keopireul an masyeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-038",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "오늘은 춥지 [않아요].",
+   "hinweis": "부정: ~지 …",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es nicht kalt."
+   },
+   "umschrift": "Oneureun chupji anayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-039",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "거위는 고기를 [안] 먹어요.",
+   "hinweis": "부정: 한 글자",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst kein Fleisch."
+   },
+   "umschrift": "Geowineun gogireul an meogeoyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-040",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "저는 수영을 [못] 해요.",
+   "hinweis": "할 수 없어요: 한 글자",
+   "glosse": {
+    "de": "kann nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nicht schwimmen."
+   },
+   "umschrift": "Jeoneun suyeongeul mot haeyo.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-041",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "오늘은 [일하지] 않아요.",
+   "hinweis": "일하다 + ~지",
+   "glosse": {
+    "de": "arbeite (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Heute arbeite ich nicht."
+   },
+   "umschrift": "Oneureun ilhaji anayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-042",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "거위는 학교에 가[지] 않아요.",
+   "hinweis": "가다 + … 않아요",
+   "glosse": {
+    "de": "(Verneinung)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht nicht zur Schule."
+   },
+   "umschrift": "Geowineun hakgyoe gaji anayo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-043",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "숙제를 [안] 해요.",
+   "hinweis": "부정: 한 글자",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich mache keine Hausaufgaben."
+   },
+   "umschrift": "Sukjereul an haeyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-044",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-an",
+   "satz": "시간이 [없어요].",
+   "hinweis": "있어요 → 부정",
+   "glosse": {
+    "de": "habe nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich habe keine Zeit."
+   },
+   "umschrift": "Sigani eopsseoyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-045",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "동생이 [있어요].",
+   "hinweis": "네: 가족",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen kleinen Bruder."
+   },
+   "umschrift": "Dongsaengi isseoyo.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-046",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "돈이 [없어요].",
+   "hinweis": "아니요: 지갑이 비었어요",
+   "glosse": {
+    "de": "habe nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich habe kein Geld."
+   },
+   "umschrift": "Doni eopsseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-047",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "거위가 물에 [있어요].",
+   "hinweis": "어디에? · 네",
+   "glosse": {
+    "de": "ist (Ort)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist im Wasser."
+   },
+   "umschrift": "Geowiga mure isseoyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-048",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "질문이 [있어요]?",
+   "hinweis": "선생님이 학생들에게",
+   "glosse": {
+    "de": "gibt es"
+   },
+   "uebersetzung": {
+    "de": "Gibt es Fragen?"
+   },
+   "umschrift": "Jilmuni isseoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-049",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "책이 책상 [위]에 있어요.",
+   "hinweis": "아래 ↔",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Das Buch ist auf dem Tisch."
+   },
+   "umschrift": "Chaegi chaeksang wie isseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-050",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "거위가 문 [앞]에 있어요.",
+   "hinweis": "뒤 ↔",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist vor der Tür."
+   },
+   "umschrift": "Geowiga mun ape isseoyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-051",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "화장실이 [어디]에 있어요?",
+   "hinweis": "장소 질문",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo ist die Toilette?"
+   },
+   "umschrift": "Hwajangsiri eodie isseoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-052",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-isseoyo",
+   "satz": "거위는 이가 [없어요].",
+   "hinweis": "아니요: 이가 0개",
+   "glosse": {
+    "de": "hat nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat keine Zähne."
+   },
+   "umschrift": "Geowineun iga eopsseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-053",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-e-eseo",
+   "satz": "도서관[에서] 공부해요.",
+   "hinweis": "행동하는 장소",
+   "glosse": {
+    "de": "in (Handlung)"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne in der Bibliothek."
+   },
+   "umschrift": "Doseogwaneseo gongbuhaeyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-054",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-e-eseo",
+   "satz": "내일 부산[에] 가요.",
+   "hinweis": "가는 곳",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Ich fahre morgen nach Busan."
+   },
+   "umschrift": "Naeil Busane gayo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-055",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-e-eseo",
+   "satz": "일곱 시[에] 일어나요.",
+   "hinweis": "시간",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sieben Uhr auf."
+   },
+   "umschrift": "Ilgop sie ireonayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-056",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-e-eseo",
+   "satz": "거위가 호수[에서] 수영해요.",
+   "hinweis": "행동하는 장소",
+   "glosse": {
+    "de": "in (Handlung)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im See."
+   },
+   "umschrift": "Geowiga hosueseo suyeonghaeyo.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-057",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-e-eseo",
+   "satz": "저는 독일[에서] 왔어요.",
+   "hinweis": "출발한 곳",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "umschrift": "Jeoneun Dogireseo wasseoyo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-058",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ui",
+   "satz": "이것은 [제] 책이에요.",
+   "hinweis": "저의",
+   "glosse": {
+    "de": "mein (formell)"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Buch."
+   },
+   "umschrift": "Igeoseun je chaegieyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-059",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ui",
+   "satz": "거위[의] 모자가 예뻐요.",
+   "hinweis": "거위 → 모자",
+   "glosse": {
+    "de": "(Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Der Hut der Gans ist hübsch."
+   },
+   "umschrift": "Geowiui mojaga yeppeoyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-060",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ui",
+   "satz": "[누구]의 우산이에요?",
+   "hinweis": "사람 질문",
+   "glosse": {
+    "de": "wer, wessen"
+   },
+   "uebersetzung": {
+    "de": "Wessen Regenschirm ist das?"
+   },
+   "umschrift": "Nuguui usanieyo?",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-061",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ui",
+   "satz": "그건 [내] 빵이야, 거위야!",
+   "hinweis": "나의",
+   "glosse": {
+    "de": "mein (unter Freunden)"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Brot, Gans!"
+   },
+   "umschrift": "Geugeon nae ppangiya, geowiya!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-062",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ui",
+   "satz": "동생[의] 생일이 언제예요?",
+   "hinweis": "동생 → 생일",
+   "glosse": {
+    "de": "(Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Wann hat dein kleiner Bruder Geburtstag?"
+   },
+   "umschrift": "Dongsaengui saengiri eonjeyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-063",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieot",
+   "satz": "어제 영화를 [봤어요].",
+   "hinweis": "보다 · 어제",
+   "glosse": {
+    "de": "habe gesehen"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich einen Film gesehen."
+   },
+   "umschrift": "Eoje yeonghwareul bwasseoyo.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-064",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieot",
+   "satz": "거위가 빵을 다 [먹었어요].",
+   "hinweis": "먹다 · 어제",
+   "glosse": {
+    "de": "hat gefressen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat das ganze Brot gefressen."
+   },
+   "umschrift": "Geowiga ppangeul da meogeosseoyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-065",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieot",
+   "satz": "주말에 친구를 [만났어요].",
+   "hinweis": "만나다 · 지난 주말",
+   "glosse": {
+    "de": "habe getroffen"
+   },
+   "uebersetzung": {
+    "de": "Am Wochenende habe ich einen Freund getroffen."
+   },
+   "umschrift": "Jumare chingureul mannasseoyo.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-066",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieot",
+   "satz": "어제 뭐 [했어요]?",
+   "hinweis": "하다 · 어제",
+   "glosse": {
+    "de": "hast gemacht"
+   },
+   "uebersetzung": {
+    "de": "Was hast du gestern gemacht?"
+   },
+   "umschrift": "Eoje mwo haesseoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-067",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-ieot",
+   "satz": "거위가 사진을 [찍었어요].",
+   "hinweis": "찍다 · 어제",
+   "glosse": {
+    "de": "hat gemacht (Foto)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein Foto gemacht."
+   },
+   "umschrift": "Geowiga sajineul jjigeosseoyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-068",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-gosipda",
+   "satz": "한국에 [가고] 싶어요.",
+   "hinweis": "가다 + ~고",
+   "glosse": {
+    "de": "gehen"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte nach Korea reisen."
+   },
+   "umschrift": "Hanguge gago sipeoyo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-069",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-gosipda",
+   "satz": "뭐 먹고 [싶어요]?",
+   "hinweis": "희망 · 당신",
+   "glosse": {
+    "de": "möchtest"
+   },
+   "uebersetzung": {
+    "de": "Was möchtest du essen?"
+   },
+   "umschrift": "Mwo meokgo sipeoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-070",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-gosipda",
+   "satz": "거위가 수영하고 [싶어해요].",
+   "hinweis": "희망 · 거위 (3인칭)",
+   "glosse": {
+    "de": "möchte (3. Person)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans möchte schwimmen."
+   },
+   "umschrift": "Geowiga suyeonghago sipeohaeyo.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-071",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-gosipda",
+   "satz": "물을 [마시고] 싶어요.",
+   "hinweis": "마시다 + ~고",
+   "glosse": {
+    "de": "trinken"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte Wasser trinken."
+   },
+   "umschrift": "Mureul masigo sipeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-072",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-gosipda",
+   "satz": "오늘은 일하고 [싶지] 않아요.",
+   "hinweis": "싶다 + ~지",
+   "glosse": {
+    "de": "möchte (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Heute möchte ich nicht arbeiten."
+   },
+   "umschrift": "Oneureun ilhago sipji anayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-073",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-suja",
+   "satz": "거위가 세 [마리] 있어요.",
+   "hinweis": "단위: 동물",
+   "glosse": {
+    "de": "(Zähler für Tiere)"
+   },
+   "uebersetzung": {
+    "de": "Da sind drei Gänse."
+   },
+   "umschrift": "Geowiga se mari isseoyo.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-074",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-suja",
+   "satz": "커피 두 [잔] 주세요.",
+   "hinweis": "단위: 커피, 차",
+   "glosse": {
+    "de": "Tassen"
+   },
+   "uebersetzung": {
+    "de": "Zwei Tassen Kaffee bitte."
+   },
+   "umschrift": "Keopi du jan juseyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-075",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-suja",
+   "satz": "우리 가족은 네 [명]이에요.",
+   "hinweis": "단위: 사람",
+   "glosse": {
+    "de": "Personen"
+   },
+   "uebersetzung": {
+    "de": "Wir sind vier in der Familie."
+   },
+   "umschrift": "Uri gajogeun ne myeongieyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-076",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-suja",
+   "satz": "사과 [한] 개 주세요.",
+   "hinweis": "하나 + 개",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Einen Apfel bitte."
+   },
+   "umschrift": "Sagwa han gae juseyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-077",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-suja",
+   "satz": "책을 다섯 [권] 샀어요.",
+   "hinweis": "단위: 책",
+   "glosse": {
+    "de": "(Zähler für Bücher)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe fünf Bücher gekauft."
+   },
+   "umschrift": "Chaegeul daseot gwon sasseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-078",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-sigan",
+   "satz": "지금 [몇] 시예요?",
+   "hinweis": "숫자 질문",
+   "glosse": {
+    "de": "wie viel"
+   },
+   "uebersetzung": {
+    "de": "Wie spät ist es jetzt?"
+   },
+   "umschrift": "Jigeum myeot siyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-079",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-sigan",
+   "satz": "지금 [세] 시예요.",
+   "hinweis": "3:00",
+   "glosse": {
+    "de": "drei"
+   },
+   "uebersetzung": {
+    "de": "Es ist jetzt drei Uhr."
+   },
+   "umschrift": "Jigeum se siyeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-080",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-sigan",
+   "satz": "거위는 여섯 시 [반]에 일어나요.",
+   "hinweis": "6:30",
+   "glosse": {
+    "de": "halb (30 Min.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans steht um halb sieben auf."
+   },
+   "umschrift": "Geowineun yeoseot si bane ireonayo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-081",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-sigan",
+   "satz": "생일이 [언제]예요?",
+   "hinweis": "날짜 질문",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann hast du Geburtstag?"
+   },
+   "umschrift": "Saengiri eonjeyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-082",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-sigan",
+   "satz": "수업은 아홉 시 [십] 분에 시작해요.",
+   "hinweis": "9:10",
+   "glosse": {
+    "de": "zehn"
+   },
+   "uebersetzung": {
+    "de": "Der Unterricht beginnt um zehn nach neun."
+   },
+   "umschrift": "Sueobeun ahop si sip bune sijakaeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-083",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-i-geu-jeo",
+   "satz": "[이] 책은 제 손에 있어요.",
+   "hinweis": "나에게 가까워요",
+   "glosse": {
+    "de": "dieses (hier)"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch ist in meiner Hand."
+   },
+   "umschrift": "I chaegeun je sone isseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-084",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-i-geu-jeo",
+   "satz": "멀리 [저] 거위를 보세요!",
+   "hinweis": "우리에게서 멀어요",
+   "glosse": {
+    "de": "jene (dort)"
+   },
+   "uebersetzung": {
+    "de": "Schau, die Gans dort in der Ferne!"
+   },
+   "umschrift": "Meolli jeo geowireul boseyo!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-085",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-i-geu-jeo",
+   "satz": "저는 지금 [여기]에 있어요.",
+   "hinweis": "내가 있는 곳",
+   "glosse": {
+    "de": "hier"
+   },
+   "uebersetzung": {
+    "de": "Ich bin jetzt hier."
+   },
+   "umschrift": "Jeoneun jigeum yeogie isseoyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-086",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-i-geu-jeo",
+   "satz": "멀리 [저기]에 산이 있어요.",
+   "hinweis": "아주 먼 곳",
+   "glosse": {
+    "de": "dort drüben"
+   },
+   "uebersetzung": {
+    "de": "Dort drüben in der Ferne ist ein Berg."
+   },
+   "umschrift": "Meolli jeogie sani isseoyo.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-087",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-i-geu-jeo",
+   "satz": "당신 옆에 있는 [그] 거위는 누구예요?",
+   "hinweis": "당신에게 가까워요",
+   "glosse": {
+    "de": "die (bei dir)"
+   },
+   "uebersetzung": {
+    "de": "Wer ist die Gans da neben dir?"
+   },
+   "umschrift": "Dangsin yeope inneun geu geowineun nuguyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-088",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-jilmun",
+   "satz": "이거 [얼마]예요?",
+   "hinweis": "가격 질문",
+   "glosse": {
+    "de": "wie teuer"
+   },
+   "uebersetzung": {
+    "de": "Wie viel kostet das?"
+   },
+   "umschrift": "Igeo eolmayeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-089",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-jilmun",
+   "satz": "거위가 [뭐] 먹어요?",
+   "hinweis": "물건 질문: 한 글자",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was frisst die Gans?"
+   },
+   "umschrift": "Geowiga mwo meogeoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-090",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-jilmun",
+   "satz": "저 사람은 [누구]예요?",
+   "hinweis": "사람 질문",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist die Person dort?"
+   },
+   "umschrift": "Jeo sarameun nuguyeyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-091",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-jilmun",
+   "satz": "[왜] 안 먹어요?",
+   "hinweis": "이유 질문",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum isst du nicht?"
+   },
+   "umschrift": "Wae an meogeoyo?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-092",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-jilmun",
+   "satz": "학교에 [어떻게] 가요?",
+   "hinweis": "방법 질문: 버스? 지하철?",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie kommst du zur Schule?"
+   },
+   "umschrift": "Hakgyoe eotteoke gayo?",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-093",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-do-hago",
+   "satz": "저[도] 학생이에요.",
+   "hinweis": "당신은 학생, 저 …",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Ich bin auch Student."
+   },
+   "umschrift": "Jeodo haksaengieyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-094",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-do-hago",
+   "satz": "빵[하고] 우유를 샀어요.",
+   "hinweis": "빵 ＋ 우유: 두 글자",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Brot und Milch gekauft."
+   },
+   "umschrift": "Ppanghago uyureul sasseoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-095",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-do-hago",
+   "satz": "거위[도] 차를 마셔요.",
+   "hinweis": "나는 마셔요, 거위 …",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt auch Tee."
+   },
+   "umschrift": "Geowido chareul masyeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-096",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-do-hago",
+   "satz": "아홉 시부터 다섯 시[까지] 일해요.",
+   "hinweis": "끝나는 시간",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Ich arbeite von neun bis fünf Uhr."
+   },
+   "umschrift": "Ahop sibuteo daseot sikkaji ilhaeyo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-097",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-do-hago",
+   "satz": "저는 물[만] 마셔요.",
+   "hinweis": "다른 것은 안 마셔요",
+   "glosse": {
+    "de": "nur"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke nur Wasser."
+   },
+   "umschrift": "Jeoneun mulman masyeoyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-098",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-seyo",
+   "satz": "물 좀 [주세요].",
+   "hinweis": "부탁: 물건",
+   "glosse": {
+    "de": "bitte (geben Sie)"
+   },
+   "uebersetzung": {
+    "de": "Bitte geben Sie mir etwas Wasser."
+   },
+   "umschrift": "Mul jom juseyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-099",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-seyo",
+   "satz": "여기 [앉으세요].",
+   "hinweis": "앉다 · 부탁",
+   "glosse": {
+    "de": "setzen Sie sich"
+   },
+   "uebersetzung": {
+    "de": "Bitte setzen Sie sich hierher."
+   },
+   "umschrift": "Yeogi anjeuseyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-a1-100",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-seyo",
+   "satz": "안녕히 [가세요].",
+   "hinweis": "가다 · 인사",
+   "glosse": {
+    "de": "gehen Sie (gut)"
+   },
+   "uebersetzung": {
+    "de": "Auf Wiedersehen!"
+   },
+   "umschrift": "Annyeonghi gaseyo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-101",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-seyo",
+   "satz": "거위를 만지지 [마세요].",
+   "hinweis": "금지: ~지 …",
+   "glosse": {
+    "de": "bitte nicht"
+   },
+   "uebersetzung": {
+    "de": "Bitte fassen Sie die Gans nicht an."
+   },
+   "umschrift": "Geowireul manjiji maseyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-a1-102",
+   "ziel": "ko",
+   "niveau": "a1",
+   "thema": "ko-a1-seyo",
+   "satz": "천천히 [말하세요].",
+   "hinweis": "말하다 · 부탁",
+   "glosse": {
+    "de": "sprechen Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte sprechen Sie langsam."
+   },
+   "umschrift": "Cheoncheonhi malhaseyo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

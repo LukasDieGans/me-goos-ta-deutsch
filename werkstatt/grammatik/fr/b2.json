@@ -1,0 +1,1849 @@
+{
+ "ziel": "fr",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-fr-b2-001",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Si j'avais su, je [serais] venu.",
+   "hinweis": "être / avoir ?",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es gewusst, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-002",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "L'oie aurait [aimé] voir la mer.",
+   "hinweis": "aimer",
+   "glosse": {
+    "de": "gern (gesehen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hätte gern das Meer gesehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-003",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Tu [aurais] dû me le dire !",
+   "hinweis": "être / avoir ?",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Du hättest es mir sagen sollen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-004",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Si nous [étions] partis plus tôt, nous serions à l'heure.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Wären wir früher losgefahren, wären wir pünktlich."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-005",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Sans toi, je n'aurais jamais [réussi].",
+   "hinweis": "réussir",
+   "glosse": {
+    "de": "geschafft"
+   },
+   "uebersetzung": {
+    "de": "Ohne dich hätte ich es nie geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-006",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Elle serait [restée], mais elle était malade.",
+   "hinweis": "rester",
+   "glosse": {
+    "de": "geblieben"
+   },
+   "uebersetzung": {
+    "de": "Sie wäre geblieben, aber sie war krank."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-007",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Si l'oie [avait] gagné, elle aurait fait la fête.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans gewonnen, hätte sie gefeiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-008",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Vous auriez [pu] m'appeler.",
+   "hinweis": "pouvoir",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Sie hätten mich anrufen können."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-009",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "Selon la presse, le ministre [aurait] démissionné.",
+   "hinweis": "avoir · Gerücht",
+   "glosse": {
+    "de": "soll (… haben)"
+   },
+   "uebersetzung": {
+    "de": "Laut Presse soll der Minister zurückgetreten sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-010",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-conditionnel-passe",
+   "satz": "À ta place, j'[aurais] accepté.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle hätte ich angenommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-011",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Je pense qu'il [est] malade.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, er ist krank."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-012",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Je ne pense pas qu'il [soit] malade.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "ist (Zweifel)"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass er krank ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-013",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Je suis sûr que l'oie [viendra].",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "kommen wird"
+   },
+   "uebersetzung": {
+    "de": "Ich bin sicher, dass die Gans kommen wird."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-014",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Je doute qu'elle [vienne].",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "kommt"
+   },
+   "uebersetzung": {
+    "de": "Ich bezweifle, dass sie kommt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-015",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Il est évident que tu [as] raison.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hast"
+   },
+   "uebersetzung": {
+    "de": "Es ist offensichtlich, dass du recht hast."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-016",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Je suis heureuse que vous [soyez] venus.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "gekommen seid"
+   },
+   "uebersetzung": {
+    "de": "Ich freue mich, dass ihr gekommen seid."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-017",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "Crois-tu qu'il [fasse] beau demain ?",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "wird (sein)"
+   },
+   "uebersetzung": {
+    "de": "Glaubst du, dass morgen schönes Wetter ist?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-018",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-ou-ind",
+   "satz": "J'espère que tu [vas] mieux.",
+   "hinweis": "aller",
+   "glosse": {
+    "de": "geht (es dir)"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffe, es geht dir besser."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-019",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Je suis content que tu [sois] venu.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "gekommen bist"
+   },
+   "uebersetzung": {
+    "de": "Ich freue mich, dass du gekommen bist."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-020",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Bien qu'il [ait] plu, la fête était belle.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "geregnet hat"
+   },
+   "uebersetzung": {
+    "de": "Obwohl es geregnet hat, war das Fest schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-021",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Il est dommage que l'oie ait [perdu].",
+   "hinweis": "perdre",
+   "glosse": {
+    "de": "verloren hat"
+   },
+   "uebersetzung": {
+    "de": "Schade, dass die Gans verloren hat."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-022",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Je ne crois pas qu'ils [aient] compris.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "verstanden haben"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass sie es verstanden haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-023",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Il faut que tu aies [fini] avant midi.",
+   "hinweis": "finir",
+   "glosse": {
+    "de": "fertig sein"
+   },
+   "uebersetzung": {
+    "de": "Du musst bis Mittag fertig sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-024",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Je regrette que nous [soyons] partis si tôt.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "gegangen sind"
+   },
+   "uebersetzung": {
+    "de": "Ich bedauere, dass wir so früh gegangen sind."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-025",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "C'est le plus beau film que j'aie [vu].",
+   "hinweis": "voir",
+   "glosse": {
+    "de": "gesehen habe"
+   },
+   "uebersetzung": {
+    "de": "Das ist der schönste Film, den ich je gesehen habe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-026",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-subj-passe",
+   "satz": "Bien que l'oie se soit [levée] tôt, elle était en retard.",
+   "hinweis": "lever",
+   "glosse": {
+    "de": "aufgestanden ist"
+   },
+   "uebersetzung": {
+    "de": "Obwohl die Gans früh aufgestanden ist, kam sie zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-027",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Il a dit qu'il [était] fatigué.",
+   "hinweis": "« Je suis … »",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, er sei müde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-028",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Elle a dit qu'elle [viendrait] le lendemain.",
+   "hinweis": "« Je viendrai … »",
+   "glosse": {
+    "de": "würde kommen"
+   },
+   "uebersetzung": {
+    "de": "Sie sagte, sie komme am nächsten Tag."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-029",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "L'oie a raconté qu'elle [avait] vu un loup.",
+   "hinweis": "« J'ai vu … »",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans erzählte, sie habe einen Wolf gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-030",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Ils m'ont demandé [si] j'avais faim.",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Sie fragten mich, ob ich Hunger hätte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-031",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Tu as dit que tu [appellerais] !",
+   "hinweis": "« J'appellerai »",
+   "glosse": {
+    "de": "würdest anrufen"
+   },
+   "uebersetzung": {
+    "de": "Du hast gesagt, du würdest anrufen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-032",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Le guide a expliqué que le musée [fermait] à six heures.",
+   "hinweis": "« Le musée ferme … »",
+   "glosse": {
+    "de": "schloss"
+   },
+   "uebersetzung": {
+    "de": "Der Führer erklärte, das Museum schließe um sechs."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-033",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Elle voulait savoir [ce qui] s'était passé.",
+   "hinweis": "Qu'est-ce qui …?",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Sie wollte wissen, was passiert war."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-034",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indirect-passe",
+   "satz": "Il a promis qu'il [aurait] fini avant lundi.",
+   "hinweis": "« J'aurai fini … »",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Er versprach, bis Montag fertig zu sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-035",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Quand tu arriveras, j'[aurai] fini.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "werde (fertig) haben"
+   },
+   "uebersetzung": {
+    "de": "Wenn du ankommst, werde ich fertig sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-036",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "D'ici juin, l'oie aura [appris] le français.",
+   "hinweis": "apprendre",
+   "glosse": {
+    "de": "gelernt"
+   },
+   "uebersetzung": {
+    "de": "Bis Juni wird die Gans Französisch gelernt haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-037",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Dès que nous [serons] arrivés, je t'appellerai.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "sein werden"
+   },
+   "uebersetzung": {
+    "de": "Sobald wir angekommen sind, rufe ich dich an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-038",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Elle sera [partie] avant midi.",
+   "hinweis": "partir",
+   "glosse": {
+    "de": "gegangen sein"
+   },
+   "uebersetzung": {
+    "de": "Sie wird vor Mittag gegangen sein."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-039",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Tu m'appelleras quand tu [auras] lu le livre ?",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "gelesen haben wirst"
+   },
+   "uebersetzung": {
+    "de": "Rufst du mich an, wenn du das Buch gelesen hast?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-040",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Il n'est pas là ? Il aura [oublié].",
+   "hinweis": "oublier · Vermutung",
+   "glosse": {
+    "de": "vergessen (haben)"
+   },
+   "uebersetzung": {
+    "de": "Er ist nicht da? Er hat es wohl vergessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-041",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Dans un an, nous aurons [déménagé].",
+   "hinweis": "déménager",
+   "glosse": {
+    "de": "umgezogen"
+   },
+   "uebersetzung": {
+    "de": "In einem Jahr werden wir umgezogen sein."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-042",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-futur-anterieur",
+   "satz": "Après que l'oie [aura] mangé, elle dormira.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "gegessen hat"
+   },
+   "uebersetzung": {
+    "de": "Nachdem die Gans gegessen hat, wird sie schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-043",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "La table sur [laquelle] tu écris est vieille.",
+   "hinweis": "la table",
+   "glosse": {
+    "de": "dem (auf dem)"
+   },
+   "uebersetzung": {
+    "de": "Der Tisch, auf dem du schreibst, ist alt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-044",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "Le projet [auquel] je pense est ambitieux.",
+   "hinweis": "penser à · le projet",
+   "glosse": {
+    "de": "an das"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt, an das ich denke, ist ehrgeizig."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-045",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "Voici le stylo avec [lequel] j'ai signé.",
+   "hinweis": "le stylo",
+   "glosse": {
+    "de": "mit dem"
+   },
+   "uebersetzung": {
+    "de": "Hier ist der Stift, mit dem ich unterschrieben habe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-046",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "Les raisons pour [lesquelles] il est parti sont claires.",
+   "hinweis": "les raisons",
+   "glosse": {
+    "de": "aus denen"
+   },
+   "uebersetzung": {
+    "de": "Die Gründe, aus denen er gegangen ist, sind klar."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-047",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "Le parc près [duquel] j'habite est grand.",
+   "hinweis": "près de · le parc",
+   "glosse": {
+    "de": "bei dem"
+   },
+   "uebersetzung": {
+    "de": "Der Park, in dessen Nähe ich wohne, ist groß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-048",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "La conférence [à laquelle] j'ai assisté était longue.",
+   "hinweis": "assister à · la conférence",
+   "glosse": {
+    "de": "an der"
+   },
+   "uebersetzung": {
+    "de": "Die Konferenz, an der ich teilnahm, war lang."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-049",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "L'étang au bord [duquel] vit l'oie est joli.",
+   "hinweis": "au bord de · l'étang",
+   "glosse": {
+    "de": "an dessen"
+   },
+   "uebersetzung": {
+    "de": "Der Teich, an dessen Ufer die Gans lebt, ist hübsch."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-050",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-lequel",
+   "satz": "Ce sont des questions [auxquelles] je ne sais pas répondre.",
+   "hinweis": "répondre à · les questions",
+   "glosse": {
+    "de": "auf die"
+   },
+   "uebersetzung": {
+    "de": "Das sind Fragen, auf die ich keine Antwort weiß."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-051",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-participe-present",
+   "satz": "Les personnes [ayant] un billet peuvent entrer.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "die … haben"
+   },
+   "uebersetzung": {
+    "de": "Personen mit Eintrittskarte dürfen hinein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-052",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-participe-present",
+   "satz": "[Étant] malade, l'oie est restée au lit.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "da … war"
+   },
+   "uebersetzung": {
+    "de": "Da sie krank war, blieb die Gans im Bett."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-053",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-participe-present",
+   "satz": "Je cherche un collègue [parlant] chinois.",
+   "hinweis": "parler",
+   "glosse": {
+    "de": "der … spricht"
+   },
+   "uebersetzung": {
+    "de": "Ich suche einen Kollegen, der Chinesisch spricht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-054",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-participe-present",
+   "satz": "[Sachant] la vérité, il s'est tu.",
+   "hinweis": "savoir",
+   "glosse": {
+    "de": "da er … kannte"
+   },
+   "uebersetzung": {
+    "de": "Da er die Wahrheit kannte, schwieg er."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-055",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-participe-present",
+   "satz": "Les oies [venant] du Nord arrivent en octobre.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "die … kommen"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse aus dem Norden kommen im Oktober an."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-056",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-concession",
+   "satz": "[Bien qu']elle soit fatiguée, elle travaille.",
+   "hinweis": "mit Subjonctif",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie müde ist, arbeitet sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-057",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-concession",
+   "satz": "[Même si] le temps est mauvais, nous sortirons.",
+   "hinweis": "mit Indikativ",
+   "glosse": {
+    "de": "auch wenn"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn das Wetter schlecht ist, gehen wir raus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-058",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-concession",
+   "satz": "[Malgré] le froid, l'oie se baigne.",
+   "hinweis": "mit Nomen",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz der Kälte badet die Gans."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-059",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-concession",
+   "satz": "Quoiqu'il [soit] riche, il vit simplement.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er reich ist, lebt er bescheiden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-060",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-concession",
+   "satz": "Même si tu [as] raison, sois poli.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hast"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn du recht hast, sei höflich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-061",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-cause-consequence",
+   "satz": "[Comme] il pleuvait, nous sommes restés.",
+   "hinweis": "Grund · Satzanfang",
+   "glosse": {
+    "de": "da"
+   },
+   "uebersetzung": {
+    "de": "Da es regnete, blieben wir."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-062",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-cause-consequence",
+   "satz": "[Grâce] à toi, j'ai réussi.",
+   "hinweis": "positiver Grund",
+   "glosse": {
+    "de": "dank"
+   },
+   "uebersetzung": {
+    "de": "Dank dir habe ich es geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-063",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-cause-consequence",
+   "satz": "Il a neigé, [si bien que] l'école a fermé.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "sodass"
+   },
+   "uebersetzung": {
+    "de": "Es hat geschneit, sodass die Schule geschlossen hat."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-064",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-cause-consequence",
+   "satz": "Le vol est annulé [à cause de] la tempête.",
+   "hinweis": "negativer Grund",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Der Flug ist wegen des Sturms gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-065",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-cause-consequence",
+   "satz": "L'oie a tout mangé, [c'est pourquoi] elle dort.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat alles gegessen, deshalb schläft sie."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-066",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-passif-pronominal",
+   "satz": "Ce plat [se] mange froid.",
+   "hinweis": "Passiv-Ersatz",
+   "glosse": {
+    "de": "(man isst es)"
+   },
+   "uebersetzung": {
+    "de": "Dieses Gericht isst man kalt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-067",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-passif-pronominal",
+   "satz": "Ce livre se [vend] très bien.",
+   "hinweis": "vendre",
+   "glosse": {
+    "de": "verkauft sich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch verkauft sich sehr gut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-068",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-passif-pronominal",
+   "satz": "L'oie s'est fait [voler] son chapeau.",
+   "hinweis": "voler",
+   "glosse": {
+    "de": "stehlen (lassen)"
+   },
+   "uebersetzung": {
+    "de": "Der Gans wurde der Hut gestohlen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-069",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-passif-pronominal",
+   "satz": "Ça ne [se] fait pas !",
+   "hinweis": "Passiv-Ersatz",
+   "glosse": {
+    "de": "(das tut man nicht)"
+   },
+   "uebersetzung": {
+    "de": "Das macht man nicht!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-070",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-passif-pronominal",
+   "satz": "Il s'est [fait] renvoyer.",
+   "hinweis": "se … + Infinitiv",
+   "glosse": {
+    "de": "(wurde)"
+   },
+   "uebersetzung": {
+    "de": "Er wurde entlassen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-071",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-mise-en-relief",
+   "satz": "C'est l'oie [qui] a gagné la course.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat das Rennen gewonnen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-072",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-mise-en-relief",
+   "satz": "C'est demain [que] je pars.",
+   "hinweis": "Zeitangabe",
+   "glosse": {
+    "de": "(dass)"
+   },
+   "uebersetzung": {
+    "de": "Morgen fahre ich los."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-073",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-mise-en-relief",
+   "satz": "[Ce sont] mes parents qui ont payé.",
+   "hinweis": "Plural",
+   "glosse": {
+    "de": "es sind"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern haben bezahlt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-074",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-mise-en-relief",
+   "satz": "C'est à toi [que] je parle !",
+   "hinweis": "Objekt",
+   "glosse": {
+    "de": "(mit dir)"
+   },
+   "uebersetzung": {
+    "de": "Mit dir rede ich!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-075",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-mise-en-relief",
+   "satz": "Ce [qui] me plaît, c'est le calme.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was mir gefällt, ist die Ruhe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-076",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-infinitif-passe",
+   "satz": "Je regrette d'[avoir] dit ça.",
+   "hinweis": "avoir / être ?",
+   "glosse": {
+    "de": "(gesagt zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Es tut mir leid, das gesagt zu haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-077",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-infinitif-passe",
+   "satz": "Merci d'être [venus] !",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "gekommen (zu sein)"
+   },
+   "uebersetzung": {
+    "de": "Danke, dass ihr gekommen seid!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-078",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-infinitif-passe",
+   "satz": "L'oie est partie sans [avoir] dit au revoir.",
+   "hinweis": "avoir / être ?",
+   "glosse": {
+    "de": "(ohne … zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ging, ohne sich zu verabschieden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-079",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-infinitif-passe",
+   "satz": "Après [être] rentré, il a dormi.",
+   "hinweis": "avoir / être ?",
+   "glosse": {
+    "de": "(nachdem … war)"
+   },
+   "uebersetzung": {
+    "de": "Nachdem er heimgekommen war, schlief er."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-080",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-infinitif-passe",
+   "satz": "Elle pense avoir [trouvé] la solution.",
+   "hinweis": "trouver",
+   "glosse": {
+    "de": "gefunden (zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Sie glaubt, die Lösung gefunden zu haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-081",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indefinis",
+   "satz": "[Chacun] a son opinion.",
+   "hinweis": "jeder Einzelne",
+   "glosse": {
+    "de": "jeder"
+   },
+   "uebersetzung": {
+    "de": "Jeder hat seine Meinung."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-082",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indefinis",
+   "satz": "Tu peux t'asseoir [n'importe] où.",
+   "hinweis": "egal wo",
+   "glosse": {
+    "de": "(egal) wo"
+   },
+   "uebersetzung": {
+    "de": "Du kannst dich hinsetzen, wo du willst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-083",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indefinis",
+   "satz": "L'oie ne mange pas n'importe [quoi].",
+   "hinweis": "egal was",
+   "glosse": {
+    "de": "(nicht alles)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst nicht einfach alles."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-084",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indefinis",
+   "satz": "J'ai lu [plusieurs] livres sur ce sujet.",
+   "hinweis": "mehrere",
+   "glosse": {
+    "de": "mehrere"
+   },
+   "uebersetzung": {
+    "de": "Ich habe mehrere Bücher zu dem Thema gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-085",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-indefinis",
+   "satz": "[Quelqu'un] a frappé à la porte.",
+   "hinweis": "eine Person",
+   "glosse": {
+    "de": "jemand"
+   },
+   "uebersetzung": {
+    "de": "Jemand hat an die Tür geklopft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-086",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-ne-aucun",
+   "satz": "Je n'ai [aucune] idée.",
+   "hinweis": "kein einziger",
+   "glosse": {
+    "de": "keine (Ahnung)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe keine Ahnung."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-087",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-ne-aucun",
+   "satz": "L'oie ne trouve ses lunettes [nulle] part.",
+   "hinweis": "nirgends",
+   "glosse": {
+    "de": "nirgends"
+   },
+   "uebersetzung": {
+    "de": "Die Gans findet ihre Brille nirgends."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-088",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-ne-aucun",
+   "satz": "Il n'a [aucun] problème.",
+   "hinweis": "kein einziger",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Er hat kein einziges Problem."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-089",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-ne-aucun",
+   "satz": "Le film n'a pas [encore] commencé.",
+   "hinweis": "noch nicht",
+   "glosse": {
+    "de": "(noch) nicht"
+   },
+   "uebersetzung": {
+    "de": "Der Film hat noch nicht angefangen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-090",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-ne-aucun",
+   "satz": "Je ne la connais [guère].",
+   "hinweis": "kaum",
+   "glosse": {
+    "de": "kaum"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne sie kaum."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-091",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-verbe-a-de",
+   "satz": "L'oie a commencé [à] chanter.",
+   "hinweis": "commencer",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat angefangen zu singen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-092",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-verbe-a-de",
+   "satz": "J'ai décidé [de] partir.",
+   "hinweis": "décider",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe beschlossen zu gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-b2-093",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-verbe-a-de",
+   "satz": "Il a réussi [à] ouvrir la porte.",
+   "hinweis": "réussir",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Er hat es geschafft, die Tür zu öffnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-094",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-verbe-a-de",
+   "satz": "N'oublie pas [d']appeler ta mère.",
+   "hinweis": "oublier · Vokal",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Vergiss nicht, deine Mutter anzurufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-b2-095",
+   "ziel": "fr",
+   "niveau": "b2",
+   "thema": "fr-b2-verbe-a-de",
+   "satz": "Nous hésitons [à] acheter cette maison.",
+   "hinweis": "hésiter",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Wir zögern, dieses Haus zu kaufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

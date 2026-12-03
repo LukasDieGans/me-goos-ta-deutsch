@@ -1,0 +1,1562 @@
+{
+ "ziel": "ar",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ar-c1-001",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "غادر الوفد فور [انتهاء] الجلسة.",
+   "hinweis": "انتهى · مصدر",
+   "glosse": {
+    "de": "Ende"
+   },
+   "uebersetzung": {
+    "de": "Die Delegation ging sofort nach Ende der Sitzung."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-002",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "رغم [عدم] توفر الأدلة استمر التحقيق.",
+   "hinweis": "نفي المصدر",
+   "glosse": {
+    "de": "Nicht-, Fehlen"
+   },
+   "uebersetzung": {
+    "de": "Trotz fehlender Beweise ging die Untersuchung weiter."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-003",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "بعد [وصول] الإوزة بدأ الحفل.",
+   "hinweis": "وصل · مصدر",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Nach der Ankunft der Gans begann die Feier."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-004",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "تسعى الحكومة إلى [خفض] الضرائب.",
+   "hinweis": "خفّض · مصدر",
+   "glosse": {
+    "de": "Senkung"
+   },
+   "uebersetzung": {
+    "de": "Die Regierung strebt eine Steuersenkung an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-005",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "أُجّل المؤتمر [نظرًا] لسوء الطقس.",
+   "hinweis": "… لـ · السبب",
+   "glosse": {
+    "de": "in Anbetracht"
+   },
+   "uebersetzung": {
+    "de": "Die Konferenz wurde wegen des schlechten Wetters verschoben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-006",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "من أجل [تحسين] الخدمة نرجو رأيكم.",
+   "hinweis": "حسّن · مصدر",
+   "glosse": {
+    "de": "Verbesserung"
+   },
+   "uebersetzung": {
+    "de": "Zur Verbesserung des Service bitten wir um Ihre Meinung."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-007",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "أصرت الإوزة على [حضور] الاجتماع.",
+   "hinweis": "حضر · مصدر",
+   "glosse": {
+    "de": "Anwesenheit, Teilnahme"
+   },
+   "uebersetzung": {
+    "de": "Die Gans bestand darauf, an der Sitzung teilzunehmen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-008",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-uslub-ismi",
+   "satz": "يتطلب المشروع [بذل] جهود كبيرة.",
+   "hinweis": "جهود: أعطى، قدّم",
+   "glosse": {
+    "de": "Aufwenden"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt erfordert große Anstrengungen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-009",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "الخطة جيدة [إلا] أنها مكلفة.",
+   "hinweis": "… أنّ · استدراك",
+   "glosse": {
+    "de": "jedoch (1. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist gut, jedoch teuer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-010",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "[فضلًا] عن ذلك لا يوجد وقت كافٍ.",
+   "hinweis": "… عن ذلك · إضافة",
+   "glosse": {
+    "de": "außerdem (1. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Außerdem gibt es nicht genug Zeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-011",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "تأخر التمويل ومن [ثم] توقف العمل.",
+   "hinweis": "من … · نتيجة",
+   "glosse": {
+    "de": "folglich (2. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Die Finanzierung kam spät, folglich ruhte die Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-012",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "يحب الناس الصيف في [حين] تفضل الإوزة الخريف.",
+   "hinweis": "في … · مقابلة",
+   "glosse": {
+    "de": "während hingegen"
+   },
+   "uebersetzung": {
+    "de": "Die Leute lieben den Sommer, während die Gans den Herbst bevorzugt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-013",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "لا أوافق، [بل] أرى العكس تمامًا.",
+   "hinweis": "إضراب",
+   "glosse": {
+    "de": "vielmehr"
+   },
+   "uebersetzung": {
+    "de": "Ich stimme nicht zu, vielmehr sehe ich es genau umgekehrt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-014",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "أسرع [وإلا] فاتك القطار.",
+   "hinweis": "في الحالة الأخرى",
+   "glosse": {
+    "de": "sonst"
+   },
+   "uebersetzung": {
+    "de": "Beeil dich, sonst verpasst du den Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-015",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "على [الرغم] من ذلك نجح المشروع.",
+   "hinweis": "على … من",
+   "glosse": {
+    "de": "trotz (2. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Trotzdem war das Projekt erfolgreich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-016",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rawabit",
+   "satz": "نجحت الإوزة، [لا] سيما أنها تدربت طويلًا.",
+   "hinweis": "… سيما",
+   "glosse": {
+    "de": "besonders (1. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hatte Erfolg, zumal sie lange geübt hatte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-017",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "[لقد] أثبتت الدراسة ذلك بوضوح.",
+   "hinweis": "توكيد + ماضٍ",
+   "glosse": {
+    "de": "wahrlich, tatsächlich"
+   },
+   "uebersetzung": {
+    "de": "Die Studie hat das tatsächlich deutlich bewiesen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-018",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "إن الصبر [لمفتاح] الفرج.",
+   "hinweis": "مفتاح · لام التوكيد",
+   "glosse": {
+    "de": "(wahrlich) Schlüssel"
+   },
+   "uebersetzung": {
+    "de": "Geduld ist wahrlich der Schlüssel zur Erleichterung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-019",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "[إنما] الأعمال بالنيات.",
+   "hinweis": "حصر",
+   "glosse": {
+    "de": "nur, eben"
+   },
+   "uebersetzung": {
+    "de": "Taten zählen eben nach ihren Absichten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-020",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "حضر الوزير [نفسه] الافتتاح.",
+   "hinweis": "نفس + هو · توكيد",
+   "glosse": {
+    "de": "selbst"
+   },
+   "uebersetzung": {
+    "de": "Der Minister selbst nahm an der Eröffnung teil."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-021",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "ما فاز بالجائزة [إلا] الإوزة.",
+   "hinweis": "ما … · حصر",
+   "glosse": {
+    "de": "(nur) außer"
+   },
+   "uebersetzung": {
+    "de": "Niemand als die Gans gewann den Preis."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-022",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "قرأت الكتاب [كله] في ليلة واحدة.",
+   "hinweis": "كل + هو · توكيد",
+   "glosse": {
+    "de": "ganz"
+   },
+   "uebersetzung": {
+    "de": "Ich las das ganze Buch in einer Nacht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-023",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "[إياك] أن تنسى الموعد!",
+   "hinweis": "تحذير · أنتَ",
+   "glosse": {
+    "de": "hüte dich"
+   },
+   "uebersetzung": {
+    "de": "Vergiss bloß nicht den Termin!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-024",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-takid",
+   "satz": "والله [لأكتبنّ] القصة كلها.",
+   "hinweis": "أكتب · لام ونون التوكيد",
+   "glosse": {
+    "de": "werde gewiss schreiben"
+   },
+   "uebersetzung": {
+    "de": "Bei Gott, ich werde die ganze Geschichte schreiben!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-025",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "التقيت رجلًا [طويل] القامة.",
+   "hinweis": "طويل / الطويل",
+   "glosse": {
+    "de": "hoch(gewachsen)"
+   },
+   "uebersetzung": {
+    "de": "Ich traf einen hochgewachsenen Mann."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-026",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "اجتمع [وزراء] خارجية الدول العربية.",
+   "hinweis": "وزير · جمع · مضاف",
+   "glosse": {
+    "de": "(Außen-)Minister"
+   },
+   "uebersetzung": {
+    "de": "Die Außenminister der arabischen Staaten trafen sich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-027",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "الإوزة [البيضاء] الريش فازت بالسباق.",
+   "hinweis": "أبيض · الإوزة",
+   "glosse": {
+    "de": "weiß(gefiederte)"
+   },
+   "uebersetzung": {
+    "de": "Die weiß gefiederte Gans gewann das Rennen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-028",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "وصل [مهندسو] الشركة صباحًا.",
+   "hinweis": "مهندسون · مضاف",
+   "glosse": {
+    "de": "Ingenieure (der Firma)"
+   },
+   "uebersetzung": {
+    "de": "Die Ingenieure der Firma kamen morgens an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-029",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "هذه قضية [بالغة] الأهمية.",
+   "hinweis": "بالغ · قضية",
+   "glosse": {
+    "de": "äußerst (wichtig)"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine äußerst wichtige Angelegenheit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-030",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "قابلت [معلمي] المدرسة الجدد.",
+   "hinweis": "معلمين · مضاف",
+   "glosse": {
+    "de": "Lehrer (der Schule, Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich traf die neuen Lehrer der Schule."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-031",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "كانت الإوزة [حسنة] السمعة في القرية.",
+   "hinweis": "حسن · هي",
+   "glosse": {
+    "de": "gut (beleumundet)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hatte einen guten Ruf im Dorf."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-032",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-idafa-c1",
+   "satz": "نبحث عن حلول [طويلة] الأمد.",
+   "hinweis": "طويل · حلول",
+   "glosse": {
+    "de": "lang(fristige)"
+   },
+   "uebersetzung": {
+    "de": "Wir suchen langfristige Lösungen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-033",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "[مهما] يحدثْ فسأبقى معك.",
+   "hinweis": "أيّ شيء",
+   "glosse": {
+    "de": "was auch immer"
+   },
+   "uebersetzung": {
+    "de": "Was auch immer geschieht, ich bleibe bei dir."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-034",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "[من] يزرعْ يحصدْ.",
+   "hinweis": "أيّ شخص",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer sät, der erntet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-035",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "[أينما] تذهبْ تجدْ أصدقاء.",
+   "hinweis": "أيّ مكان",
+   "glosse": {
+    "de": "wo(hin) auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wohin du auch gehst, du findest Freunde."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-036",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "مهما كان الطقس [فإن] الإوزة تسبح.",
+   "hinweis": "فـ + إنّ · جواب",
+   "glosse": {
+    "de": "so (gewiss)"
+   },
+   "uebersetzung": {
+    "de": "Wie auch immer das Wetter ist, die Gans schwimmt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-037",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "[حتى] لو خسرنا فلن نستسلم.",
+   "hinweis": "… لو",
+   "glosse": {
+    "de": "selbst (wenn)"
+   },
+   "uebersetzung": {
+    "de": "Selbst wenn wir verlieren, geben wir nicht auf."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-038",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "سنذهب [سواء] أمطرت أم لا.",
+   "hinweis": "… أم",
+   "glosse": {
+    "de": "ob (egal ob)"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen, egal ob es regnet oder nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-039",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "لن أوافق [إلا] إذا تغيّر العقد.",
+   "hinweis": "لن … إذا · شرط وحيد",
+   "glosse": {
+    "de": "nur (wenn)"
+   },
+   "uebersetzung": {
+    "de": "Ich stimme nur zu, wenn der Vertrag geändert wird."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-040",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-shart-c1",
+   "satz": "[متى] تأتِ الإوزة يبدأ الضحك.",
+   "hinweis": "أيّ وقت",
+   "glosse": {
+    "de": "wann immer"
+   },
+   "uebersetzung": {
+    "de": "Wann immer die Gans kommt, beginnt das Lachen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-041",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ka-anna",
+   "satz": "تمشي الإوزة [كأنها] ملكة.",
+   "hinweis": "كأنّ + هي",
+   "glosse": {
+    "de": "als ob sie"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht, als wäre sie eine Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-042",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ka-anna",
+   "satz": "يتكلم كما [لو] كان خبيرًا.",
+   "hinweis": "كما …",
+   "glosse": {
+    "de": "(als) ob"
+   },
+   "uebersetzung": {
+    "de": "Er spricht, als wäre er Experte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-043",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ka-anna",
+   "satz": "فعلت كل شيء [كما] طلبت مني.",
+   "hinweis": "مثلما · + فعل",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Ich tat alles so, wie du es verlangt hast."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-044",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ka-anna",
+   "satz": "نظر إليّ [كأنه] لا يعرفني.",
+   "hinweis": "كأنّ + هو",
+   "glosse": {
+    "de": "als ob er"
+   },
+   "uebersetzung": {
+    "de": "Er sah mich an, als würde er mich nicht kennen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-045",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ka-anna",
+   "satz": "تعامله الأسرة [كابن] لها.",
+   "hinweis": "ابن · كـ",
+   "glosse": {
+    "de": "wie einen Sohn"
+   },
+   "uebersetzung": {
+    "de": "Die Familie behandelt ihn wie einen Sohn."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-046",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-kada",
+   "satz": "[كادت] الإوزة تقع في البئر.",
+   "hinweis": "قارب · هي · ماضٍ",
+   "glosse": {
+    "de": "wäre beinahe"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wäre beinahe in den Brunnen gefallen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-047",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-kada",
+   "satz": "أوشك الفيلم [أن] ينتهي.",
+   "hinweis": "أوشك … + فعل",
+   "glosse": {
+    "de": "(im Begriff) zu"
+   },
+   "uebersetzung": {
+    "de": "Der Film war kurz vor dem Ende."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-048",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-kada",
+   "satz": "[أخذ] الأطفال يغنون فجأة.",
+   "hinweis": "بدأ: أ خ ذ · ماضٍ",
+   "glosse": {
+    "de": "fingen an"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder fingen plötzlich an zu singen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-049",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-kada",
+   "satz": "لا [يكاد] يسمع صوتها.",
+   "hinweis": "كاد · هو · مضارع",
+   "glosse": {
+    "de": "kaum"
+   },
+   "uebersetzung": {
+    "de": "Er hört ihre Stimme kaum."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-050",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-kada",
+   "satz": "[عسى] أن تتحسن الأحوال.",
+   "hinweis": "رجاء + أن",
+   "glosse": {
+    "de": "hoffentlich"
+   },
+   "uebersetzung": {
+    "de": "Hoffentlich bessern sich die Umstände."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-051",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taajjub",
+   "satz": "ما [أجمل] هذا المنظر!",
+   "hinweis": "جميل · تعجب",
+   "glosse": {
+    "de": "wie schön"
+   },
+   "uebersetzung": {
+    "de": "Wie schön ist dieser Anblick!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-052",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taajjub",
+   "satz": "يا [لها] من إوزة ذكية!",
+   "hinweis": "لـ + هي · تعجب",
+   "glosse": {
+    "de": "was für eine (f.)"
+   },
+   "uebersetzung": {
+    "de": "Was für eine kluge Gans!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-053",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taajjub",
+   "satz": "[نِعمَ] الصديق أنت!",
+   "hinweis": "مدح",
+   "glosse": {
+    "de": "welch guter"
+   },
+   "uebersetzung": {
+    "de": "Was bist du für ein guter Freund!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-054",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taajjub",
+   "satz": "يا له [من] يوم رائع!",
+   "hinweis": "يا له …",
+   "glosse": {
+    "de": "(was) für ein"
+   },
+   "uebersetzung": {
+    "de": "Was für ein herrlicher Tag!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-055",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taajjub",
+   "satz": "ما [أسرع] مرور الأيام!",
+   "hinweis": "سريع · تعجب",
+   "glosse": {
+    "de": "wie schnell"
+   },
+   "uebersetzung": {
+    "de": "Wie schnell die Tage vergehen!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-056",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taqdim",
+   "satz": "[أما] الإوزة فلم تقل شيئًا.",
+   "hinweis": "… فـ",
+   "glosse": {
+    "de": "was betrifft"
+   },
+   "uebersetzung": {
+    "de": "Was die Gans betrifft, sie sagte nichts."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-057",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taqdim",
+   "satz": "أما الميزانية [فستناقش] غدًا.",
+   "hinweis": "ستناقش · جواب أما",
+   "glosse": {
+    "de": "so wird sie besprochen"
+   },
+   "uebersetzung": {
+    "de": "Was das Budget betrifft, so wird es morgen besprochen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-058",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taqdim",
+   "satz": "هذه القصة [كتبتها] جدتي.",
+   "hinweis": "كتبت + القصة",
+   "glosse": {
+    "de": "hat sie geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Diese Geschichte hat meine Großmutter geschrieben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-059",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taqdim",
+   "satz": "[إياك] نقصد يا صديقي.",
+   "hinweis": "ضمير نصب · أنتَ",
+   "glosse": {
+    "de": "dich (betont)"
+   },
+   "uebersetzung": {
+    "de": "Dich meinen wir, mein Freund."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-060",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-taqdim",
+   "satz": "الإوزة [يحبها] كل الجيران.",
+   "hinweis": "يحب + الإوزة",
+   "glosse": {
+    "de": "lieben sie"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird von allen Nachbarn geliebt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-061",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istithna",
+   "satz": "وصل الضيوف إلا [واحدًا].",
+   "hinweis": "واحد · جملة مثبتة",
+   "glosse": {
+    "de": "einen (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gäste kamen an, außer einem."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-062",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istithna",
+   "satz": "لا يفهم النكتة [سوى] الإوزة.",
+   "hinweis": "لا … · إلا",
+   "glosse": {
+    "de": "außer"
+   },
+   "uebersetzung": {
+    "de": "Niemand außer der Gans versteht den Witz."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-063",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istithna",
+   "satz": "نعمل كل يوم [باستثناء] الجمعة.",
+   "hinweis": "بـ + استثنى · مصدر",
+   "glosse": {
+    "de": "mit Ausnahme"
+   },
+   "uebersetzung": {
+    "de": "Wir arbeiten jeden Tag mit Ausnahme des Freitags."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-064",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istithna",
+   "satz": "لم يبق أمامنا [غير] هذا الطريق.",
+   "hinweis": "لم … · إلا",
+   "glosse": {
+    "de": "außer"
+   },
+   "uebersetzung": {
+    "de": "Es blieb uns kein anderer Weg als dieser."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-065",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istithna",
+   "satz": "دعوت الجميع ما [عدا] المدير.",
+   "hinweis": "ما …",
+   "glosse": {
+    "de": "außer (2. Wort)"
+   },
+   "uebersetzung": {
+    "de": "Ich lud alle ein außer dem Chef."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-066",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rasmi",
+   "satz": "[يُرجى] عدم إطعام الإوز.",
+   "hinweis": "رجا · مجهول",
+   "glosse": {
+    "de": "es wird gebeten"
+   },
+   "uebersetzung": {
+    "de": "Es wird gebeten, die Gänse nicht zu füttern."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-067",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rasmi",
+   "satz": "تحية طيبة [وبعد]،",
+   "hinweis": "بداية الرسالة: تحية طيبة …",
+   "glosse": {
+    "de": "und sodann"
+   },
+   "uebersetzung": {
+    "de": "Guten Tag und Folgendes:"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-068",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rasmi",
+   "satz": "وتفضلوا بقبول فائق [الاحترام].",
+   "hinweis": "احترم · نهاية الرسالة",
+   "glosse": {
+    "de": "Hochachtung"
+   },
+   "uebersetzung": {
+    "de": "Mit vorzüglicher Hochachtung"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-069",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rasmi",
+   "satz": "هل يمكن [لحضرتك] توقيع الطلب؟",
+   "hinweis": "لـ + حضرة + أنتَ",
+   "glosse": {
+    "de": "Ihnen (m.)"
+   },
+   "uebersetzung": {
+    "de": "Könnten Sie bitte den Antrag unterschreiben?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-070",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-rasmi",
+   "satz": "[نود] إعلامكم بموعد الاجتماع.",
+   "hinweis": "ودّ · نحن",
+   "glosse": {
+    "de": "wir möchten"
+   },
+   "uebersetzung": {
+    "de": "Wir möchten Ihnen den Termin der Sitzung mitteilen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-071",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istilah",
+   "satz": "يجب أن [نتخذ] قرارًا اليوم.",
+   "hinweis": "قرار: اتخذ · نحن",
+   "glosse": {
+    "de": "treffen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen heute eine Entscheidung treffen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-072",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istilah",
+   "satz": "[تلعب] الإوزة دورًا مهمًا في القصة.",
+   "hinweis": "دور: لعب · هي",
+   "glosse": {
+    "de": "spielt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spielt eine wichtige Rolle in der Geschichte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-073",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istilah",
+   "satz": "نأخذ رأيك بعين [الاعتبار].",
+   "hinweis": "أخذ بعين … · اعتبر",
+   "glosse": {
+    "de": "Berücksichtigung"
+   },
+   "uebersetzung": {
+    "de": "Wir berücksichtigen deine Meinung."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-074",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istilah",
+   "satz": "دخل القانون [حيز] التنفيذ.",
+   "hinweis": "دخل … التنفيذ",
+   "glosse": {
+    "de": "Bereich (in Kraft)"
+   },
+   "uebersetzung": {
+    "de": "Das Gesetz trat in Kraft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-075",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-istilah",
+   "satz": "[ألقى] الأستاذ محاضرة ممتعة.",
+   "hinweis": "محاضرة: أ ل ق ى · ماضٍ",
+   "glosse": {
+    "de": "hielt"
+   },
+   "uebersetzung": {
+    "de": "Der Professor hielt einen unterhaltsamen Vortrag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-076",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ishtiqaq",
+   "satz": "يعمل عمي [خبازًا] في القرية.",
+   "hinweis": "خبز · مهنة",
+   "glosse": {
+    "de": "Bäcker (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Mein Onkel arbeitet als Bäcker im Dorf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-077",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ishtiqaq",
+   "satz": "استعرت الكتاب من [المكتبة].",
+   "hinweis": "كتب · مكان",
+   "glosse": {
+    "de": "Bibliothek"
+   },
+   "uebersetzung": {
+    "de": "Ich habe das Buch aus der Bibliothek ausgeliehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-c1-078",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ishtiqaq",
+   "satz": "تأكل الإوزة في [مطعم] فاخر.",
+   "hinweis": "طعم · مكان",
+   "glosse": {
+    "de": "Restaurant"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst in einem vornehmen Restaurant."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-079",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ishtiqaq",
+   "satz": "في الحديقة [بحيرة] صغيرة، لا بحر!",
+   "hinweis": "بحر · تصغير",
+   "glosse": {
+    "de": "See (kleines Meer)"
+   },
+   "uebersetzung": {
+    "de": "Im Park ist ein kleiner See, kein Meer!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-c1-080",
+   "ziel": "ar",
+   "niveau": "c1",
+   "thema": "ar-c1-ishtiqaq",
+   "satz": "نحتاج إلى [مصعد] جديد في المبنى.",
+   "hinweis": "صعد · آلة أو مكان",
+   "glosse": {
+    "de": "Aufzug"
+   },
+   "uebersetzung": {
+    "de": "Wir brauchen einen neuen Aufzug im Gebäude."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

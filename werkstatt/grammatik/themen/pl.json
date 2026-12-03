@@ -1,0 +1,805 @@
+{
+ "ziel": "pl",
+ "themen": [
+  {
+   "id": "pl-a1-byc",
+   "niveau": "a1",
+   "etikett": "być",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "być: jestem, jesteś, jest, jesteśmy, jesteście, są. Personalpronomen fällt meist weg: Jestem z Niemiec."
+   }
+  },
+  {
+   "id": "pl-a1-koniugacje",
+   "niveau": "a1",
+   "etikett": "Czas teraźniejszy",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Drei Muster: czytać → czytam, czytasz, czyta · pisać → piszę, piszesz · robić → robię, robisz. Plural: -my, -cie, -ją/-ą."
+   }
+  },
+  {
+   "id": "pl-a1-rodzaj",
+   "niveau": "a1",
+   "etikett": "Rodzaj i przymiotnik",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Genus meist an der Endung: Konsonant = maskulin (dom), -a = feminin (kawa), -o/-e = neutral (okno). Adjektiv: nowy, nowa, nowe."
+   }
+  },
+  {
+   "id": "pl-a1-biernik",
+   "niveau": "a1",
+   "etikett": "Biernik",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Akkusativ (wen? was?): feminin -a → -ę (kawa → kawę), belebt maskulin + -a (kot → kota), sonst wie Nominativ."
+   }
+  },
+  {
+   "id": "pl-a1-pytania",
+   "niveau": "a1",
+   "etikett": "Pytania",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: kto, co, gdzie, kiedy, jak, dlaczego, ile. Ja/Nein-Frage mit czy am Anfang: Czy masz czas?"
+   }
+  },
+  {
+   "id": "pl-a1-dopelniacz-negacja",
+   "niveau": "a1",
+   "etikett": "Nie mam + dopełniacz",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Nach Verneinung steht statt des Akkusativs der Genitiv: Mam kawę → Nie mam kawy. Mam czas → Nie mam czasu."
+   }
+  },
+  {
+   "id": "pl-a1-miec",
+   "niveau": "a1",
+   "etikett": "mieć",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "mieć: mam, masz, ma, mamy, macie, mają. Alter mit mieć: Mam 20 lat. Verneint mit Genitiv: Nie mam brata."
+   }
+  },
+  {
+   "id": "pl-a1-dzierzawcze",
+   "niveau": "a1",
+   "etikett": "mój, twój",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "mój/moja/moje (mein), twój/twoja/twoje (dein), nasz, wasz; jego, jej, ich (sein, ihr, ihr) sind unveränderlich."
+   }
+  },
+  {
+   "id": "pl-a1-liczba-mnoga",
+   "niveau": "a1",
+   "etikett": "Liczba mnoga",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Plural: -y/-i (domy, książki), -e (koty → aber: pokoje), -a bei Neutra (okna). Männer-Personen: -i/-owie (studenci, panowie)."
+   }
+  },
+  {
+   "id": "pl-a1-miejscownik",
+   "niveau": "a1",
+   "etikett": "Miejscownik (gdzie?)",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Wo? → w/na + Lokativ: w domu, w Polsce, w Krakowie, na poczcie. Endungen -e (oft mit Lautwechsel), -u, -i."
+   }
+  },
+  {
+   "id": "pl-a1-narzednik-zawod",
+   "niveau": "a1",
+   "etikett": "Jestem nauczycielem",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Nach być + Nomen (Beruf, Nationalität) steht der Instrumental: -em (m.), -ą (f.): Jestem lekarzem. Ona jest lekarką."
+   }
+  },
+  {
+   "id": "pl-a1-lubic",
+   "niveau": "a1",
+   "etikett": "lubić",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "lubić + Akkusativ oder Infinitiv: Lubię kawę. Lubię pływać. Verneint mit Genitiv: Nie lubię kawy."
+   }
+  },
+  {
+   "id": "pl-a1-godzina",
+   "niveau": "a1",
+   "etikett": "Która godzina?",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Uhrzeit mit Ordinalzahl (feminin): Jest pierwsza. Jest druga. Um: o + Lokativ: o drugiej, o ósmej."
+   }
+  },
+  {
+   "id": "pl-a1-ten-ta-to",
+   "niveau": "a1",
+   "etikett": "ten, ta, to",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Demonstrativ: ten (m.), ta (f.), to (n.); Plural ci (Männer), te (sonst). Akkusativ fem.: tę (ugs. tą)."
+   }
+  },
+  {
+   "id": "pl-a1-isc-jechac",
+   "niveau": "a1",
+   "etikett": "iść czy jechać?",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "iść = zu Fuß gehen (idę, idziesz), jechać = fahren (jadę, jedziesz). Richtung: do + Genitiv: idę do domu."
+   }
+  },
+  {
+   "id": "pl-a1-i-ale",
+   "niveau": "a1",
+   "etikett": "i, a, ale, bo",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "i (und), a (und dagegen), ale (aber), albo (oder), bo (weil, denn). Vor a und ale steht ein Komma."
+   }
+  },
+  {
+   "id": "pl-a2-przeszly",
+   "niveau": "a2",
+   "etikett": "Czas przeszły",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Vergangenheit mit Genus: -łem/-łam (ich), -łeś/-łaś (du), -ł/-ła/-ło (er/sie/es), -liśmy/-łyśmy, -li/-ły (sie)."
+   }
+  },
+  {
+   "id": "pl-a2-aspekt",
+   "niveau": "a2",
+   "etikett": "Aspekt",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Paare: unvollendet (robić, czytać) = Vorgang, Wiederholung · vollendet (zrobić, przeczytać) = einmal abgeschlossen, Ergebnis."
+   }
+  },
+  {
+   "id": "pl-a2-przyszly",
+   "niveau": "a2",
+   "etikett": "Czas przyszły",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Unvollendet: będę + Infinitiv oder l-Form (będę czytać). Vollendet: einfache Präsensform = Zukunft (przeczytam)."
+   }
+  },
+  {
+   "id": "pl-a2-dopelniacz",
+   "niveau": "a2",
+   "etikett": "Dopełniacz",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Genitiv nach do, od, z, bez, dla, u, nach Mengen (dużo, mało) und Besitz: kawa bez cukru, dom mamy, butelka wody."
+   }
+  },
+  {
+   "id": "pl-a2-celownik",
+   "niveau": "a2",
+   "etikett": "Celownik",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Dativ (wem?): -owi/-u (m.), -e/-i (f.): daję bratu, pomagam mamie. Pronomen: mi, ci, mu, jej, nam, wam, im."
+   }
+  },
+  {
+   "id": "pl-a2-narzednik",
+   "niveau": "a2",
+   "etikett": "Narzędnik",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Instrumental (mit wem? womit?): -em (m., n.), -ą (f.): z mamą, jadę autobusem, interesuję się muzyką."
+   }
+  },
+  {
+   "id": "pl-a2-stopniowanie",
+   "niveau": "a2",
+   "etikett": "Stopień wyższy",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Komparativ: -szy/-ejszy (nowszy, ładniejszy) + niż oder od + Genitiv. Unregelmäßig: dobry → lepszy, zły → gorszy, duży → większy."
+   }
+  },
+  {
+   "id": "pl-a2-najwyzszy",
+   "niveau": "a2",
+   "etikett": "Stopień najwyższy",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Superlativ: naj- + Komparativ: najnowszy, najładniejszy, najlepszy. „von allen“: ze wszystkich, w + Lokativ."
+   }
+  },
+  {
+   "id": "pl-a2-rozkazujacy",
+   "niveau": "a2",
+   "etikett": "Tryb rozkazujący",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ aus der 3. Person Präsens: czyta → czytaj!, pisze → pisz!, robi → rób! Plural -cie, wir -my: czytajcie, chodźmy."
+   }
+  },
+  {
+   "id": "pl-a2-chodzic-isc",
+   "niveau": "a2",
+   "etikett": "chodzić czy iść?",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "iść/jechać = jetzt, in eine Richtung · chodzić/jeździć = regelmäßig, hin und zurück: Codziennie chodzę na basen."
+   }
+  },
+  {
+   "id": "pl-a2-modalne",
+   "niveau": "a2",
+   "etikett": "musieć, móc, chcieć",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalverben + Infinitiv: muszę, musisz · mogę, możesz · chcę, chcesz: Muszę iść. Czy mogę wejść?"
+   }
+  },
+  {
+   "id": "pl-a2-zaimki",
+   "niveau": "a2",
+   "etikett": "go, ją, mu, jej",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Personalpronomen als Objekt: Akk. mnie, cię, go, ją, nas, was, ich · Dativ mi, ci, mu, jej, nam, wam, im."
+   }
+  },
+  {
+   "id": "pl-a2-liczebniki",
+   "niveau": "a2",
+   "etikett": "Liczebniki",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "1 + Nom. Sg. · 2–4 + Nom. Pl. (dwa koty, dwie kawy) · ab 5 + Genitiv Plural (pięć kotów, pięć kaw)."
+   }
+  },
+  {
+   "id": "pl-a2-zwrotne",
+   "niveau": "a2",
+   "etikett": "Czasowniki zwrotne",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reflexive Verben mit się (für alle Personen gleich): uczę się, myję się, nazywam się. się steht meist nach dem ersten betonten Wort."
+   }
+  },
+  {
+   "id": "pl-a2-przyslowki",
+   "niveau": "a2",
+   "etikett": "Przysłówki",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb aus Adjektiv: -o oder -e: szybki → szybko, dobry → dobrze, ładny → ładnie, zły → źle."
+   }
+  },
+  {
+   "id": "pl-a2-ktory",
+   "niveau": "a2",
+   "etikett": "który",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativpronomen który, która, które passt sich an das Nomen an (Genus, Zahl), der Fall richtet sich nach der Rolle im Nebensatz."
+   }
+  },
+  {
+   "id": "pl-a2-data",
+   "niveau": "a2",
+   "etikett": "Data i miesiące",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Datum mit Ordinalzahl im Genitiv: trzeciego maja. Im Monat: w + Lokativ (w maju, w lipcu). Heute ist: Dzisiaj jest …"
+   }
+  },
+  {
+   "id": "pl-a2-wiec-dlatego",
+   "niveau": "a2",
+   "etikett": "więc, dlatego, że",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "więc / dlatego (also, deshalb) leiten die Folge ein, że (dass) den Inhalt: Pada, więc zostaję. Myślę, że masz rację."
+   }
+  },
+  {
+   "id": "pl-b1-przypadki",
+   "niveau": "b1",
+   "etikett": "Siedem przypadków",
+   "symbol": "fall",
+   "karten": 12,
+   "regel": {
+    "de": "Präposition bestimmt den Fall: do, bez, od (Gen.) · dzięki (Dat.) · przez, na (wohin, Akk.) · z, przed (Instr.) · w, o, przy (Lok.)."
+   }
+  },
+  {
+   "id": "pl-b1-aspekt-b1",
+   "niveau": "b1",
+   "etikett": "Aspekt w praktyce",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Bitte um eine Handlung: vollendet (Zamknij okno!). Verbot: unvollendet (Nie zamykaj!). Zukunft vollendet = einmal fertig."
+   }
+  },
+  {
+   "id": "pl-b1-przedrostki-ruchu",
+   "niveau": "b1",
+   "etikett": "Czasowniki ruchu z przedrostkami",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Präfix gibt die Richtung: przy- (an), wy- (hinaus), w- (hinein), prze- (hinüber), do- (bis hin), od- (weg), po- (los)."
+   }
+  },
+  {
+   "id": "pl-b1-tryb-przypuszczajacy",
+   "niveau": "b1",
+   "etikett": "Tryb przypuszczający",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Konditional: l-Form + by + Endung: zrobiłbym, zrobiłabyś, zrobiłby; Wunsch und Höflichkeit: Chciałbym kawę. Czy mógłbyś …?"
+   }
+  },
+  {
+   "id": "pl-b1-dopelniacz-mnoga",
+   "niveau": "b1",
+   "etikett": "Dopełniacz liczby mnogiej",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Genitiv Plural: -ów (m.: kotów), Nullendung (f./n.: kaw, okien, gęsi), -i/-y (pokoi, nocy). Nach Mengen und ab 5."
+   }
+  },
+  {
+   "id": "pl-b1-meskoosobowe",
+   "niveau": "b1",
+   "etikett": "Liczebniki męskoosobowe",
+   "symbol": "zahl",
+   "karten": 8,
+   "regel": {
+    "de": "Bei Männern/gemischten Gruppen: dwóch, trzech, pięciu + Genitiv Plural: dwóch studentów; oder dwaj studenci."
+   }
+  },
+  {
+   "id": "pl-b1-wolacz",
+   "niveau": "b1",
+   "etikett": "Wołacz",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Vokativ für die Anrede: Ewa → Ewo!, Tomek → Tomku!, pan → panie!, mama → mamo! Höflich: Panie Janie, Pani Anno."
+   }
+  },
+  {
+   "id": "pl-b1-ktory-b1",
+   "niveau": "b1",
+   "etikett": "który w przypadkach",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "który im passenden Fall: którego (Gen./Akk. m.), któremu (Dat.), z którym (Instr.), o której (Lok. f.)."
+   }
+  },
+  {
+   "id": "pl-b1-imieslowy",
+   "niveau": "b1",
+   "etikett": "Imiesłowy przymiotnikowe",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Aktiv -ący (czytający = lesend), Passiv -ny/-ty (przeczytany = gelesen, zamknięty = geschlossen); Endung wie Adjektiv."
+   }
+  },
+  {
+   "id": "pl-b1-strona-bierna",
+   "niveau": "b1",
+   "etikett": "Strona bierna",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Passiv: być (Zustand/Vorgang) oder zostać (vollendet) + Partizip: Dom został zbudowany w 1900. Handelnder: przez + Akk."
+   }
+  },
+  {
+   "id": "pl-b1-mowa-zalezna",
+   "niveau": "b1",
+   "etikett": "Mowa zależna",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede ohne Zeitverschiebung: Powiedział, że jest zmęczony. Frage: Pyta, czy …, Pyta, gdzie …"
+   }
+  },
+  {
+   "id": "pl-b1-zeby",
+   "niveau": "b1",
+   "etikett": "żeby",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "żeby + Infinitiv (gleiches Subjekt: um … zu) oder żeby + l-Form (anderes Subjekt: damit): Chcę, żebyś przyszedł."
+   }
+  },
+  {
+   "id": "pl-b1-jesli-gdyby",
+   "niveau": "b1",
+   "etikett": "jeśli czy gdyby?",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "jeśli/jeżeli = reale Bedingung (Jeśli będzie ładnie, pójdziemy). gdyby + l-Form = irreal (Gdybym miał czas, przyszedłbym)."
+   }
+  },
+  {
+   "id": "pl-b1-nieokreslone",
+   "niveau": "b1",
+   "etikett": "ktoś, coś, nikt, nic",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Indefinita: ktoś, coś, gdzieś, kiedyś · Verneinung doppelt: nikt nie, nic nie, nigdy nie, nigdzie nie."
+   }
+  },
+  {
+   "id": "pl-b1-sie-bezosobowe",
+   "niveau": "b1",
+   "etikett": "się bezosobowe",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Unpersönlich mit się = man: Tu się nie pali. Jak się mówi po polsku …? Mit Plural-Nomen: Tu się sprzedaje bilety."
+   }
+  },
+  {
+   "id": "pl-b1-przyimki-czasu",
+   "niveau": "b1",
+   "etikett": "przed, po, podczas, za",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "przed + Instr. (vor), po + Lok. (nach), podczas + Gen. (während), za + Akk. (in … Zeit), przez + Akk. (lang)."
+   }
+  },
+  {
+   "id": "pl-b1-swoj",
+   "niveau": "b1",
+   "etikett": "swój czy jego?",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "swój verweist auf das Subjekt desselben Satzes: Tomek kocha swoją żonę. jego/jej = jemand anderes: Tomek zna jego żonę."
+   }
+  },
+  {
+   "id": "pl-b1-bezosobnik",
+   "niveau": "b1",
+   "etikett": "Forma na -no, -to",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Unpersönliche Vergangenheit: -no/-to statt Passiv, ohne Handelnden: Zbudowano most. Otworzono sklep. Gęś zaproszono."
+   }
+  },
+  {
+   "id": "pl-b2-imieslow-przyslowkowy",
+   "niveau": "b2",
+   "etikett": "Imiesłowy przysłówkowe",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "-ąc (unvollendet, gleichzeitig: czytając = beim Lesen), -wszy/-łszy (vollendet, vorher: przeczytawszy). Gleiches Subjekt!"
+   }
+  },
+  {
+   "id": "pl-b2-gdyby-przeszly",
+   "niveau": "b2",
+   "etikett": "Gdyby … (przeszłość)",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreale Vergangenheit: gdyby + l-Form … Konditional: Gdybym wiedział, przyszedłbym. Gleiche Form wie in der Gegenwart."
+   }
+  },
+  {
+   "id": "pl-b2-bierna-b2",
+   "niveau": "b2",
+   "etikett": "Strona bierna w czasach",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "być + Partizip = Zustand/Vorgang (jest budowany), zostać = abgeschlossen (został zbudowany, zostanie zbudowany)."
+   }
+  },
+  {
+   "id": "pl-b2-odczasownikowe",
+   "niveau": "b2",
+   "etikett": "Rzeczowniki odczasownikowe",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verbalnomen auf -nie/-cie: czytać → czytanie, pić → picie, uczyć się → uczenie się. Im Satz wie ein Nomen (Gen.: do czytania)."
+   }
+  },
+  {
+   "id": "pl-b2-przedrostki-b2",
+   "niveau": "b2",
+   "etikett": "Przedrostki: o-, z-, roz-",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "ob-/o- (herum: obejść), z-/ze- (herunter: zejść), roz- (auseinander: rozejść się), pod- (heran: podejść), na- (genug: najeść się)."
+   }
+  },
+  {
+   "id": "pl-b2-rekcja",
+   "niveau": "b2",
+   "etikett": "Rekcja czasowników",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Verben verlangen einen Fall: bać się, szukać, słuchać (Gen.) · pomagać, ufać (Dat.) · interesować się, zajmować się (Instr.)."
+   }
+  },
+  {
+   "id": "pl-b2-przyzwalajace",
+   "niveau": "b2",
+   "etikett": "chociaż, mimo że",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: chociaż / choć / mimo że + Satz, mimo + Genitiv, pomimo + Genitiv: Mimo deszczu poszliśmy."
+   }
+  },
+  {
+   "id": "pl-b2-przyczynowe",
+   "niveau": "b2",
+   "etikett": "ponieważ, z powodu",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Grund: ponieważ / gdyż (gehoben), bo (umgangssprachlich), z powodu + Gen. (negativ), dzięki + Dat. (positiv)."
+   }
+  },
+  {
+   "id": "pl-b2-celowe",
+   "niveau": "b2",
+   "etikett": "aby, w celu",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: aby / żeby + Infinitiv oder l-Form, w celu + Genitiv (formell): w celu poprawy jakości."
+   }
+  },
+  {
+   "id": "pl-b2-coraz-im",
+   "niveau": "b2",
+   "etikett": "coraz, im … tym",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "coraz + Komparativ (immer mehr): coraz cieplej. im … tym (je … desto): Im więcej ćwiczę, tym lepiej mówię."
+   }
+  },
+  {
+   "id": "pl-b2-zbiorowe",
+   "niveau": "b2",
+   "etikett": "Liczebniki zbiorowe",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Sammelzahlen für Kinder, Paare, gemischte Gruppen, Neutra auf -ę: dwoje, troje, czworo, pięcioro + Genitiv Plural."
+   }
+  },
+  {
+   "id": "pl-b2-niech",
+   "niveau": "b2",
+   "etikett": "niech",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "niech + 3. Person = Aufforderung an Dritte oder höflich: Niech pan usiądzie. Niech żyje! Niech on zadzwoni."
+   }
+  },
+  {
+   "id": "pl-b2-przyimki-zlozone",
+   "niveau": "b2",
+   "etikett": "w ciągu, na skutek",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Mehrteilige Präpositionen + Genitiv: w ciągu (innerhalb), na skutek (infolge), w czasie (während), na podstawie (aufgrund)."
+   }
+  },
+  {
+   "id": "pl-b2-partykuly",
+   "niveau": "b2",
+   "etikett": "przecież, chyba, nawet",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partikeln für den Ton: przecież (doch, ja), chyba (wohl, wahrscheinlich), nawet (sogar), właśnie (gerade, genau), aż (bis zu, ganze)."
+   }
+  },
+  {
+   "id": "pl-b2-co-czyj",
+   "niveau": "b2",
+   "etikett": "co, gdzie, czyj",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativ: co nach to, wszystko, coś (Wszystko, co mówisz …), gdzie/dokąd für Orte, czyj (wessen), kto nach ten, każdy."
+   }
+  },
+  {
+   "id": "pl-c1-styl-nominalny",
+   "niveau": "c1",
+   "etikett": "Styl nominalny",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Formeller Stil mit Nomen statt Verben: po przyjeździe (nach der Ankunft), w celu poprawy, w wyniku wzrostu cen."
+   }
+  },
+  {
+   "id": "pl-c1-imieslowy-c1",
+   "niveau": "c1",
+   "etikett": "Imiesłowy w tekstach",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Partizipialgruppen ersetzen Relativsätze: list napisany przez gęś = der Brief, den die Gans geschrieben hat; osoby mieszkające tu."
+   }
+  },
+  {
+   "id": "pl-c1-aspekt-c1",
+   "niveau": "c1",
+   "etikett": "Aspekt: niuanse",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Unvollendet fragt nach der Tatsache (Czy czytałeś tę książkę? = je gelesen?), vollendet nach dem Ergebnis (Przeczytałeś? = fertig?)."
+   }
+  },
+  {
+   "id": "pl-c1-bezosobowe",
+   "niveau": "c1",
+   "etikett": "trzeba, można, należy",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Unpersönlich + Infinitiv: trzeba (man muss), można (man kann), należy (man sollte, formell), wolno/nie wolno (man darf)."
+   }
+  },
+  {
+   "id": "pl-c1-spojniki-c1",
+   "niveau": "c1",
+   "etikett": "natomiast, zatem, jednak",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehobene Konnektoren: natomiast (dagegen), zatem (also), jednak (jedoch), otóż (nun), ponadto (außerdem), wszakże (doch)."
+   }
+  },
+  {
+   "id": "pl-c1-by-c1",
+   "niveau": "c1",
+   "etikett": "by, aby w zdaniach",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "by + l-Form nach Wunsch, Bitte, Befehl: Chcę, by przyszedł. Poprosiła, by zamknąć okno. Gehoben statt żeby."
+   }
+  },
+  {
+   "id": "pl-c1-jakby",
+   "niveau": "c1",
+   "etikett": "jakby, jak gdyby",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Irrealer Vergleich: jakby / jak gdyby + l-Form: Patrzy, jakby nic nie rozumiał. Brzmi, jakby padało."
+   }
+  },
+  {
+   "id": "pl-c1-szyk",
+   "niveau": "c1",
+   "etikett": "Szyk wyrazów",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Freie Wortstellung: Neues und Betontes steht am Ende. się nie am Satzanfang. Tę książkę napisała gęś (die Gans, nicht jemand anders)."
+   }
+  },
+  {
+   "id": "pl-c1-zaimki-c1",
+   "niveau": "c1",
+   "etikett": "ów, tenże, ten sam",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Gehobene Pronomen: ów (jener erwähnte), tenże (derselbe), ten sam (derselbe), któryś (irgendeiner), niejeden (so mancher)."
+   }
+  },
+  {
+   "id": "pl-c1-meskoosobowy",
+   "niveau": "c1",
+   "etikett": "Rodzaj męskoosobowy",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Plural von Männern/gemischten Gruppen: -i/-y/-owie mit Lautwechsel: student → studenci, Polak → Polacy, pan → panowie; Verb: byli, poszli."
+   }
+  },
+  {
+   "id": "pl-c1-grzecznosc",
+   "niveau": "c1",
+   "etikett": "Pan, Pani, Państwo",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höfliche Anrede mit Pan (Herr), Pani (Frau), Państwo (Sie, Pl.) + Verb in der 3. Person: Czy Pan wie …? Państwo pozwolą …"
+   }
+  },
+  {
+   "id": "pl-c1-wielokrotne",
+   "niveau": "c1",
+   "etikett": "bywać, miewać",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Wiederholungsverben: bywać (öfter sein), miewać (öfter haben), czytywać (ab und zu lesen): Bywam w Krakowie co miesiąc."
+   }
+  },
+  {
+   "id": "pl-c1-slowotworstwo",
+   "niveau": "c1",
+   "etikett": "Słowotwórstwo",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verkleinerung: -ek, -ka, -ko (dom → domek, kawa → kawka), Verneinung nie- (miły → niemiły), Gegner przeciw-, Wiederholung prze-."
+   }
+  }
+ ]
+}

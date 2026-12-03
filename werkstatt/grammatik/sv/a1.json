@@ -1,0 +1,1992 @@
+{
+ "ziel": "sv",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-sv-a1-001",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Jag [bor] i Göteborg.",
+   "hinweis": "bo",
+   "glosse": {
+    "de": "wohne"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne in Göteborg."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-002",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Gåsen [dricker] kaffe varje morgon.",
+   "hinweis": "dricka",
+   "glosse": {
+    "de": "trinkt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt jeden Morgen Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-003",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Vi [pratar] svenska hemma.",
+   "hinweis": "prata",
+   "glosse": {
+    "de": "sprechen"
+   },
+   "uebersetzung": {
+    "de": "Wir sprechen zu Hause Schwedisch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-004",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Mateo [läser] en serietidning.",
+   "hinweis": "läsa",
+   "glosse": {
+    "de": "liest"
+   },
+   "uebersetzung": {
+    "de": "Mateo liest einen Comic."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-005",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Barnen [leker] i parken.",
+   "hinweis": "leka",
+   "glosse": {
+    "de": "spielen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen im Park."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-006",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Gåsen [simmar] i sjön.",
+   "hinweis": "simma",
+   "glosse": {
+    "de": "schwimmt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-007",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Du [arbetar] på helgen.",
+   "hinweis": "arbeta",
+   "glosse": {
+    "de": "arbeitest"
+   },
+   "uebersetzung": {
+    "de": "Du arbeitest am Wochenende."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-008",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Ni [dansar] jättebra!",
+   "hinweis": "dansa",
+   "glosse": {
+    "de": "tanzt"
+   },
+   "uebersetzung": {
+    "de": "Ihr tanzt super!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-009",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Jag [tror] att gåsen är hungrig.",
+   "hinweis": "tro",
+   "glosse": {
+    "de": "glaube"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, die Gans hat Hunger."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-010",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-presens",
+   "satz": "Lucía [lagar] soppa i dag.",
+   "hinweis": "laga",
+   "glosse": {
+    "de": "kocht"
+   },
+   "uebersetzung": {
+    "de": "Lucía kocht heute Suppe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-011",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "I dag [åker] gåsen till Stockholm.",
+   "hinweis": "åka",
+   "glosse": {
+    "de": "fährt"
+   },
+   "uebersetzung": {
+    "de": "Heute fährt die Gans nach Stockholm."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-012",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "På måndag [går] vi på bio.",
+   "hinweis": "gå",
+   "glosse": {
+    "de": "gehen"
+   },
+   "uebersetzung": {
+    "de": "Am Montag gehen wir ins Kino."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-013",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "Varje morgon [dricker] jag te.",
+   "hinweis": "dricka",
+   "glosse": {
+    "de": "trinke"
+   },
+   "uebersetzung": {
+    "de": "Jeden Morgen trinke ich Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-014",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "På sommaren [simmar] gåsen i sjön.",
+   "hinweis": "simma",
+   "glosse": {
+    "de": "schwimmt"
+   },
+   "uebersetzung": {
+    "de": "Im Sommer schwimmt die Gans im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-015",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "I morgon [hälsar] vi på mormor.",
+   "hinweis": "hälsa på",
+   "glosse": {
+    "de": "besuchen"
+   },
+   "uebersetzung": {
+    "de": "Morgen besuchen wir Oma."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-016",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "Nu [sover] gåsen.",
+   "hinweis": "sova",
+   "glosse": {
+    "de": "schläft"
+   },
+   "uebersetzung": {
+    "de": "Jetzt schläft die Gans."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-017",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "I Stockholm [finns] det många museer.",
+   "hinweis": "finnas",
+   "glosse": {
+    "de": "gibt es"
+   },
+   "uebersetzung": {
+    "de": "In Stockholm gibt es viele Museen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-018",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "Efter jobbet [handlar] Kwame mat.",
+   "hinweis": "handla",
+   "glosse": {
+    "de": "kauft ein"
+   },
+   "uebersetzung": {
+    "de": "Nach der Arbeit kauft Kwame Essen ein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-019",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "Klockan sju [vaknar] gåsen.",
+   "hinweis": "vakna",
+   "glosse": {
+    "de": "wacht auf"
+   },
+   "uebersetzung": {
+    "de": "Um sieben wacht die Gans auf."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-020",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-v2",
+   "satz": "Ibland [dansar] gåsen i köket.",
+   "hinweis": "dansa",
+   "glosse": {
+    "de": "tanzt"
+   },
+   "uebersetzung": {
+    "de": "Manchmal tanzt die Gans in der Küche."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-021",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Gåsen köper [ett] äpple.",
+   "hinweis": "äpple, ett-ord",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kauft einen Apfel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-022",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Jag har [en] bror.",
+   "hinweis": "bror, en-ord",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Bruder."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-023",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Det är [ett] stort hus.",
+   "hinweis": "hus, ett-ord",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein großes Haus."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-024",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Har du [en] penna?",
+   "hinweis": "penna, en-ord",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Hast du einen Stift?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-025",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Gåsen bor i [en] liten by.",
+   "hinweis": "by, en-ord",
+   "glosse": {
+    "de": "einem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wohnt in einem kleinen Dorf."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-026",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Vi har [ett] problem.",
+   "hinweis": "problem, ett-ord",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Wir haben ein Problem."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-027",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Hon läser [en] bok.",
+   "hinweis": "bok, en-ord",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Sie liest ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-028",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-en-ett",
+   "satz": "Jag vill ha [ett] glas vatten.",
+   "hinweis": "glas, ett-ord",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte ein Glas Wasser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-029",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "[Bilen] är ny.",
+   "hinweis": "en bil",
+   "glosse": {
+    "de": "das Auto"
+   },
+   "uebersetzung": {
+    "de": "Das Auto ist neu."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-030",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "[Huset] ligger vid sjön.",
+   "hinweis": "ett hus",
+   "glosse": {
+    "de": "das Haus"
+   },
+   "uebersetzung": {
+    "de": "Das Haus liegt am See."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-031",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "Var är [nyckeln]?",
+   "hinweis": "en nyckel",
+   "glosse": {
+    "de": "der Schlüssel"
+   },
+   "uebersetzung": {
+    "de": "Wo ist der Schlüssel?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-032",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "[Gåsen] sover i parken.",
+   "hinweis": "en gås",
+   "glosse": {
+    "de": "die Gans"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft im Park."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-033",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "[Äpplet] är rött.",
+   "hinweis": "ett äpple",
+   "glosse": {
+    "de": "der Apfel"
+   },
+   "uebersetzung": {
+    "de": "Der Apfel ist rot."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-034",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "Kan du öppna [fönstret]?",
+   "hinweis": "ett fönster",
+   "glosse": {
+    "de": "das Fenster"
+   },
+   "uebersetzung": {
+    "de": "Kannst du das Fenster öffnen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-035",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "[Kaffet] är varmt.",
+   "hinweis": "ett kaffe",
+   "glosse": {
+    "de": "der Kaffee"
+   },
+   "uebersetzung": {
+    "de": "Der Kaffee ist heiß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-036",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-bestamd",
+   "satz": "Vi väntar på [bussen].",
+   "hinweis": "en buss",
+   "glosse": {
+    "de": "den Bus"
+   },
+   "uebersetzung": {
+    "de": "Wir warten auf den Bus."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-037",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Jag har två [flickor].",
+   "hinweis": "en flicka",
+   "glosse": {
+    "de": "Töchter"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Töchter."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-038",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Det står tre [bilar] utanför.",
+   "hinweis": "en bil",
+   "glosse": {
+    "de": "Autos"
+   },
+   "uebersetzung": {
+    "de": "Draußen stehen drei Autos."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-039",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Vi köper fem [äpplen].",
+   "hinweis": "ett äpple",
+   "glosse": {
+    "de": "Äpfel"
+   },
+   "uebersetzung": {
+    "de": "Wir kaufen fünf Äpfel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-040",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Det finns många [hus] här.",
+   "hinweis": "bostad (plural, ett-ord)",
+   "glosse": {
+    "de": "Häuser"
+   },
+   "uebersetzung": {
+    "de": "Hier gibt es viele Häuser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-041",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Gåsen har fyra [vänner].",
+   "hinweis": "en vän",
+   "glosse": {
+    "de": "Freunde"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat vier Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-042",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Sverige har många [städer].",
+   "hinweis": "en stad",
+   "glosse": {
+    "de": "Städte"
+   },
+   "uebersetzung": {
+    "de": "Schweden hat viele Städte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-043",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Jag dricker två [koppar] te.",
+   "hinweis": "en kopp",
+   "glosse": {
+    "de": "Tassen"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke zwei Tassen Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-044",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-plural",
+   "satz": "Det ligger tre [böcker] på bordet.",
+   "hinweis": "en bok",
+   "glosse": {
+    "de": "Bücher"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Tisch liegen drei Bücher."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-045",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Var] bor gåsen?",
+   "hinweis": "plats",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnt die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-046",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Vad] heter du?",
+   "hinweis": "namn",
+   "glosse": {
+    "de": "wie (was)"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt du?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-047",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[När] börjar filmen?",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann fängt der Film an?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-048",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Varför] skrattar gåsen?",
+   "hinweis": "orsak",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lacht die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-049",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Hur] mår du?",
+   "hinweis": "sätt",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie geht es dir?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-050",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Vem] är det?",
+   "hinweis": "person",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist das?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-051",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Talar] du svenska?",
+   "hinweis": "tala (ja/nej)",
+   "glosse": {
+    "de": "sprichst"
+   },
+   "uebersetzung": {
+    "de": "Sprichst du Schwedisch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-052",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-fragor",
+   "satz": "[Varifrån] kommer Kwame?",
+   "hinweis": "ursprung",
+   "glosse": {
+    "de": "woher"
+   },
+   "uebersetzung": {
+    "de": "Woher kommt Kwame?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-053",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-pronomen",
+   "satz": "Gåsen ser [mig].",
+   "hinweis": "jag (objekt)",
+   "glosse": {
+    "de": "mich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sieht mich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-054",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-pronomen",
+   "satz": "Fatma och Ali? [De] kommer från Izmir.",
+   "hinweis": "Fatma och Ali",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Fatma und Ali? Sie kommen aus Izmir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-055",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-pronomen",
+   "satz": "Jag ringer [henne] i kväll.",
+   "hinweis": "hon (objekt)",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe sie heute Abend an."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-056",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-pronomen",
+   "satz": "Känner du [honom]?",
+   "hinweis": "han (objekt)",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Kennst du ihn?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-057",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-pronomen",
+   "satz": "Kan du hjälpa [oss]?",
+   "hinweis": "vi (objekt)",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Kannst du uns helfen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-058",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-possessiv",
+   "satz": "Det här är [min] bror.",
+   "hinweis": "jag (en bror)",
+   "glosse": {
+    "de": "mein"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Bruder."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-059",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-possessiv",
+   "satz": "Var är [ditt] glas?",
+   "hinweis": "din (ett glas)",
+   "glosse": {
+    "de": "dein"
+   },
+   "uebersetzung": {
+    "de": "Wo ist dein Glas?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-060",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-possessiv",
+   "satz": "[Mina] föräldrar bor i Malmö.",
+   "hinweis": "min (plural)",
+   "glosse": {
+    "de": "meine"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern wohnen in Malmö."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-061",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-possessiv",
+   "satz": "[Vårt] hus är litet men mysigt.",
+   "hinweis": "vår (ett hus)",
+   "glosse": {
+    "de": "unser"
+   },
+   "uebersetzung": {
+    "de": "Unser Haus ist klein, aber gemütlich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-062",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-possessiv",
+   "satz": "Är det [er] hund?",
+   "hinweis": "ni (en hund)",
+   "glosse": {
+    "de": "euer"
+   },
+   "uebersetzung": {
+    "de": "Ist das euer Hund?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-063",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-inte",
+   "satz": "Gåsen dansar [inte].",
+   "hinweis": "nekande",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tanzt nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-064",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-inte",
+   "satz": "Jag kommer [inte] i dag.",
+   "hinweis": "nekande",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich komme heute nicht."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-065",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-inte",
+   "satz": "Vi har [ingen] mjölk.",
+   "hinweis": "inte + en",
+   "glosse": {
+    "de": "keine"
+   },
+   "uebersetzung": {
+    "de": "Wir haben keine Milch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-066",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-inte",
+   "satz": "Vattnet är [inte] kallt.",
+   "hinweis": "nekande",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Das Wasser ist nicht kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-067",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-inte",
+   "satz": "Det är [ingen] hund, det är en gås!",
+   "hinweis": "inte + en",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Das ist kein Hund, das ist eine Gans!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-068",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-modalverb",
+   "satz": "Gåsen [kan] laga mat.",
+   "hinweis": "kunna",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann kochen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-069",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-modalverb",
+   "satz": "Jag [vill] ha en kaffe.",
+   "hinweis": "vilja",
+   "glosse": {
+    "de": "möchte"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte einen Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-070",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-modalverb",
+   "satz": "Vi [måste] gå nu.",
+   "hinweis": "nödvändigt",
+   "glosse": {
+    "de": "müssen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen jetzt gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-071",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-modalverb",
+   "satz": "Här [får] man inte parkera.",
+   "hinweis": "tillåtet",
+   "glosse": {
+    "de": "darf"
+   },
+   "uebersetzung": {
+    "de": "Hier darf man nicht parken."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-072",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-modalverb",
+   "satz": "I kväll [ska] vi laga mat ihop.",
+   "hinweis": "plan",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Heute Abend kochen wir zusammen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-073",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-imperativ",
+   "satz": "[Kom] hit, är du snäll!",
+   "hinweis": "komma",
+   "glosse": {
+    "de": "komm"
+   },
+   "uebersetzung": {
+    "de": "Komm bitte her!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-074",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-imperativ",
+   "satz": "[Läs] texten en gång till.",
+   "hinweis": "läsa",
+   "glosse": {
+    "de": "lies"
+   },
+   "uebersetzung": {
+    "de": "Lies den Text noch einmal."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-075",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-imperativ",
+   "satz": "[Öppna] fönstret, tack.",
+   "hinweis": "öppna",
+   "glosse": {
+    "de": "mach auf"
+   },
+   "uebersetzung": {
+    "de": "Mach bitte das Fenster auf."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-076",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-imperativ",
+   "satz": "[Ge] inte gåsen bröd!",
+   "hinweis": "ge",
+   "glosse": {
+    "de": "gib"
+   },
+   "uebersetzung": {
+    "de": "Gib der Gans kein Brot!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-077",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-imperativ",
+   "satz": "[Var] tysta, barn!",
+   "hinweis": "vara",
+   "glosse": {
+    "de": "seid"
+   },
+   "uebersetzung": {
+    "de": "Seid leise, Kinder!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-078",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-prepositioner",
+   "satz": "Gåsen bor [i] Sverige.",
+   "hinweis": "land",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wohnt in Schweden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-079",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-prepositioner",
+   "satz": "Boken ligger [på] bordet.",
+   "hinweis": "ovanpå",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Das Buch liegt auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-080",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-prepositioner",
+   "satz": "Vi åker [till] Uppsala.",
+   "hinweis": "mål",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren nach Uppsala."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-081",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-prepositioner",
+   "satz": "Kwame kommer [från] Ghana.",
+   "hinweis": "ursprung",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Kwame kommt aus Ghana."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-082",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-prepositioner",
+   "satz": "Jag är [på] jobbet.",
+   "hinweis": "arbetsplats",
+   "glosse": {
+    "de": "bei der"
+   },
+   "uebersetzung": {
+    "de": "Ich bin bei der Arbeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-083",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-tid",
+   "satz": "Kursen börjar [klockan] nio.",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Der Kurs beginnt um neun."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-084",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-tid",
+   "satz": "[På] söndag sover gåsen länge.",
+   "hinweis": "veckodag",
+   "glosse": {
+    "de": "am"
+   },
+   "uebersetzung": {
+    "de": "Am Sonntag schläft die Gans lange."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-085",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-tid",
+   "satz": "Yuki fyller år [i] maj.",
+   "hinweis": "månad",
+   "glosse": {
+    "de": "im"
+   },
+   "uebersetzung": {
+    "de": "Yuki hat im Mai Geburtstag."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-086",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-tid",
+   "satz": "[På] vintern flyger gåsen söderut.",
+   "hinweis": "årstid",
+   "glosse": {
+    "de": "im"
+   },
+   "uebersetzung": {
+    "de": "Im Winter fliegt die Gans nach Süden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-087",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-tid",
+   "satz": "Jag jobbar från måndag [till] fredag.",
+   "hinweis": "slut",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Ich arbeite von Montag bis Freitag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-088",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-adjektiv",
+   "satz": "Bilen är [stor].",
+   "hinweis": "inte liten (en)",
+   "glosse": {
+    "de": "groß"
+   },
+   "uebersetzung": {
+    "de": "Das Auto ist groß."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-089",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-adjektiv",
+   "satz": "Huset är [stort].",
+   "hinweis": "stor (ett)",
+   "glosse": {
+    "de": "groß"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist groß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-090",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-adjektiv",
+   "satz": "Gässen är [glada].",
+   "hinweis": "glad (plural)",
+   "glosse": {
+    "de": "froh"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse sind froh."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-091",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-adjektiv",
+   "satz": "Det är ett [nytt] hus.",
+   "hinweis": "ny (ett)",
+   "glosse": {
+    "de": "neues"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein neues Haus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-092",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-adjektiv",
+   "satz": "Vi har [snälla] grannar.",
+   "hinweis": "snäll (plural)",
+   "glosse": {
+    "de": "nette"
+   },
+   "uebersetzung": {
+    "de": "Wir haben nette Nachbarn."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-093",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-att",
+   "satz": "Gåsen gillar [att] spela fotboll.",
+   "hinweis": "infinitivmärke",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spielt gern Fußball."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-094",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-att",
+   "satz": "Jag tycker om att [läsa].",
+   "hinweis": "titta i en bok",
+   "glosse": {
+    "de": "lesen"
+   },
+   "uebersetzung": {
+    "de": "Ich lese gern."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-095",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-att",
+   "satz": "Det är roligt att [dansa].",
+   "hinweis": "röra sig till musik",
+   "glosse": {
+    "de": "tanzen"
+   },
+   "uebersetzung": {
+    "de": "Tanzen macht Spaß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-096",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-att",
+   "satz": "Det är svårt [att] stava på svenska.",
+   "hinweis": "infinitivmärke",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Es ist schwer, auf Schwedisch richtig zu schreiben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-097",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-att",
+   "satz": "Mateo glömmer [att] äta frukost.",
+   "hinweis": "infinitivmärke",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Mateo vergisst zu frühstücken."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-098",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-och-men",
+   "satz": "Jag dricker te [och] gåsen dricker kaffe.",
+   "hinweis": "plus",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Tee und die Gans trinkt Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-099",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-och-men",
+   "satz": "Gåsen är liten, [men] hon är stark.",
+   "hinweis": "motsats",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klein, aber sie ist stark."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-a1-100",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-och-men",
+   "satz": "Vill du ha te [eller] kaffe?",
+   "hinweis": "val",
+   "glosse": {
+    "de": "oder"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-101",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-och-men",
+   "satz": "Jag tar bussen, [för] det regnar.",
+   "hinweis": "orsak",
+   "glosse": {
+    "de": "denn"
+   },
+   "uebersetzung": {
+    "de": "Ich nehme den Bus, denn es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-a1-102",
+   "ziel": "sv",
+   "niveau": "a1",
+   "thema": "sv-a1-och-men",
+   "satz": "Kenji sjunger [och] Aylin dansar.",
+   "hinweis": "plus",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Kenji singt und Aylin tanzt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  }
+ ]
+}

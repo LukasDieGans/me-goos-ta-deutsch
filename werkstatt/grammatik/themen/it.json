@@ -1,0 +1,805 @@
+{
+ "ziel": "it",
+ "themen": [
+  {
+   "id": "it-a1-essere-avere",
+   "niveau": "a1",
+   "etikett": "essere e avere",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "essere: sono, sei, è, siamo, siete, sono · avere: ho, hai, ha, abbiamo, avete, hanno. Alter mit avere: Ho 20 anni."
+   }
+  },
+  {
+   "id": "it-a1-presente",
+   "niveau": "a1",
+   "etikett": "Presente",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "-are: parlo, parli, parla, parliamo, parlate, parlano · -ere: prendo, prendi … · -ire: dormo / finisco (-isc-)."
+   }
+  },
+  {
+   "id": "it-a1-articoli",
+   "niveau": "a1",
+   "etikett": "Articoli",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "il (m.), lo (m. vor s + Kons., z, gn), l' (Vokal), la (f.); Plural i, gli, le. Unbestimmt: un, uno, una, un'."
+   }
+  },
+  {
+   "id": "it-a1-plurale",
+   "niveau": "a1",
+   "etikett": "Plurale e accordo",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "-o → -i, -a → -e, -e → -i: libro → libri, casa → case, chiave → chiavi. Adjektiv passt sich an: case rosse."
+   }
+  },
+  {
+   "id": "it-a1-domande",
+   "niveau": "a1",
+   "etikett": "Domande",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: chi, che cosa, dove, quando, come, perché, quanto. Ja/Nein-Frage nur durch Intonation: Parli italiano?"
+   }
+  },
+  {
+   "id": "it-a1-preposizioni-articolate",
+   "niveau": "a1",
+   "etikett": "nel, sul, al",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Präposition + Artikel verschmelzen: in + il = nel, su + la = sulla, a + i = ai, di + lo = dello, da + l' = dall'."
+   }
+  },
+  {
+   "id": "it-a1-negazione",
+   "niveau": "a1",
+   "etikett": "non",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "non steht direkt vor dem Verb: Non parlo francese. Doppelte Verneinung ist normal: Non vedo niente, non c'è nessuno."
+   }
+  },
+  {
+   "id": "it-a1-possessivi",
+   "niveau": "a1",
+   "etikett": "Possessivi",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessiv mit Artikel: il mio libro, la mia casa, i miei amici. Bei einzelnen Familienmitgliedern ohne Artikel: mia madre."
+   }
+  },
+  {
+   "id": "it-a1-c-e",
+   "niveau": "a1",
+   "etikett": "c'è, ci sono",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "c'è + Singular, ci sono + Plural = es gibt / da ist: C'è un bar qui? Ci sono tre oche nel parco."
+   }
+  },
+  {
+   "id": "it-a1-ora",
+   "niveau": "a1",
+   "etikett": "Che ore sono?",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Sono le tre (Plural), aber: è l'una, è mezzogiorno. Halb: e mezza, Viertel: e un quarto / meno un quarto. Um: alle tre."
+   }
+  },
+  {
+   "id": "it-a1-irregolari",
+   "niveau": "a1",
+   "etikett": "fare, andare, venire",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Unregelmäßig: fare (faccio, fai, fa, facciamo, fate, fanno), andare (vado …), venire (vengo, vieni, viene …)."
+   }
+  },
+  {
+   "id": "it-a1-riflessivi",
+   "niveau": "a1",
+   "etikett": "Verbi riflessivi",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "mi, ti, si, ci, vi, si vor dem Verb: mi alzo, ti chiami, si lava. Vor Vokal oft m', t', s'."
+   }
+  },
+  {
+   "id": "it-a1-piacere",
+   "niveau": "a1",
+   "etikett": "mi piace",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "mi piace + Singular/Infinitiv, mi piacciono + Plural; Person: mi, ti, gli/le, ci, vi, gli: Le piace il mare."
+   }
+  },
+  {
+   "id": "it-a1-dimostrativi",
+   "niveau": "a1",
+   "etikett": "questo, quello",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "questo/questa (dieser hier), quello/quella (jener dort); quello vor Nomen wie der Artikel: quel libro, quello zaino, quell'oca."
+   }
+  },
+  {
+   "id": "it-a1-modali",
+   "niveau": "a1",
+   "etikett": "potere, volere, dovere",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalverb + Infinitiv: posso, puoi, può · voglio, vuoi, vuole · devo, devi, deve: Posso entrare?"
+   }
+  },
+  {
+   "id": "it-a1-congiunzioni",
+   "niveau": "a1",
+   "etikett": "e, ma, perché",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "e (und), ma (aber), o (oder), perché (weil – und: warum?), quindi (also). Wortstellung bleibt."
+   }
+  },
+  {
+   "id": "it-a2-passato-prossimo",
+   "niveau": "a2",
+   "etikett": "Passato prossimo (avere)",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "avere + Partizip: ho mangiato, hai finito, ha venduto. -are → -ato, -ere → -uto, -ire → -ito; unregelmäßig: fatto, preso, visto, scritto."
+   }
+  },
+  {
+   "id": "it-a2-essere-ausiliare",
+   "niveau": "a2",
+   "etikett": "Passato prossimo (essere)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "essere bei Bewegung, Zustandswechsel und reflexiven Verben; Partizip angeglichen: è andata, siamo partiti, si è alzata."
+   }
+  },
+  {
+   "id": "it-a2-imperfetto",
+   "niveau": "a2",
+   "etikett": "Imperfetto",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Stamm + -avo/-evo/-ivo, -avi, -ava, -avamo, -avate, -avano: parlavo, leggevo, dormivo. essere: ero, eri, era."
+   }
+  },
+  {
+   "id": "it-a2-pp-imperfetto",
+   "niveau": "a2",
+   "etikett": "Passato prossimo o imperfetto",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "imperfetto = Hintergrund, Zustand, Gewohnheit · passato prossimo = abgeschlossenes Ereignis: Pioveva quando sono uscito."
+   }
+  },
+  {
+   "id": "it-a2-pronomi-diretti",
+   "niveau": "a2",
+   "etikett": "lo, la, li, le",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Direktes Objekt vor dem Verb: lo (m.), la (f.), li (m. Pl.), le (f. Pl.): Vedo Marco → Lo vedo. Im Perfekt: L'ho vista."
+   }
+  },
+  {
+   "id": "it-a2-pronomi-indiretti",
+   "niveau": "a2",
+   "etikett": "gli, le",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Indirektes Objekt: mi, ti, gli (ihm), le (ihr), Le (Ihnen), ci, vi, gli (ihnen): Telefono a Marco → Gli telefono."
+   }
+  },
+  {
+   "id": "it-a2-futuro",
+   "niveau": "a2",
+   "etikett": "Futuro semplice",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "-are/-ere → -erò, -ire → -irò: parlerò, prenderò, dormirò. Unregelmäßig: sarò, avrò, andrò, farò, verrò."
+   }
+  },
+  {
+   "id": "it-a2-comparativo",
+   "niveau": "a2",
+   "etikett": "Comparativo",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "più/meno + Adjektiv + di (vor Nomen/Pronomen) oder che (vor Adjektiv, Verb): più alto di me. Gut: migliore, besser: meglio."
+   }
+  },
+  {
+   "id": "it-a2-superlativo",
+   "niveau": "a2",
+   "etikett": "Superlativo",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Relativ: il più bello della città. Absolut: -issimo (bellissimo = sehr schön). Gut: il migliore, ottimo."
+   }
+  },
+  {
+   "id": "it-a2-imperativo",
+   "niveau": "a2",
+   "etikett": "Imperativo",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "tu: parla!, prendi!, senti! · voi: parlate! · noi: parliamo! Verneint mit tu: non + Infinitiv (Non parlare!)."
+   }
+  },
+  {
+   "id": "it-a2-partitivo",
+   "niveau": "a2",
+   "etikett": "del, della, dei",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Etwas/einige: di + Artikel: del pane, della frutta, dei biscotti, delle mele. In Verneinung meist weg: Non ho pane."
+   }
+  },
+  {
+   "id": "it-a2-ci-luogo",
+   "niveau": "a2",
+   "etikett": "ci (dort)",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "ci ersetzt einen Ort: Vai a Roma? – Sì, ci vado. Auch in ci vuole (man braucht) und ci penso (ich denke daran)."
+   }
+  },
+  {
+   "id": "it-a2-ne-quantita",
+   "niveau": "a2",
+   "etikett": "ne",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "ne ersetzt di + Nomen oder eine Menge: Quanti fratelli hai? – Ne ho due. Ne voglio un po'."
+   }
+  },
+  {
+   "id": "it-a2-stare-gerundio",
+   "niveau": "a2",
+   "etikett": "stare + gerundio",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Gerade dabei: stare (sto, stai, sta …) + Gerundium (-ando, -endo): Sto leggendo. L'oca sta dormendo."
+   }
+  },
+  {
+   "id": "it-a2-da-fa",
+   "niveau": "a2",
+   "etikett": "da, fa",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "da + Präsens = seit (dauert an): Studio italiano da due anni. fa = vor: Sono arrivato due ore fa."
+   }
+  },
+  {
+   "id": "it-a2-avverbi-mente",
+   "niveau": "a2",
+   "etikett": "Avverbi in -mente",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb = weibliche Form + -mente: lenta → lentamente; -le/-re ohne -e: facile → facilmente. Gut: bene, schlecht: male."
+   }
+  },
+  {
+   "id": "it-a2-pronomi-tonici",
+   "niveau": "a2",
+   "etikett": "me, te, lui",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Betonte Pronomen nach Präpositionen: me, te, lui, lei, noi, voi, loro: con me, per te, da lui (bei ihm)."
+   }
+  },
+  {
+   "id": "it-a2-relativi",
+   "niveau": "a2",
+   "etikett": "che, cui",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "che = Subjekt und direktes Objekt (la ragazza che canta, il libro che leggo); cui nach Präposition (la città in cui abito)."
+   }
+  },
+  {
+   "id": "it-b1-congiuntivo",
+   "niveau": "b1",
+   "etikett": "Congiuntivo presente",
+   "symbol": "wunsch",
+   "karten": 12,
+   "regel": {
+    "de": "Nach penso che, voglio che, spero che, bisogna che: -are → -i, -ere/-ire → -a (parli, prenda). Unregelmäßig: sia, abbia, faccia, vada."
+   }
+  },
+  {
+   "id": "it-b1-condizionale",
+   "niveau": "b1",
+   "etikett": "Condizionale presente",
+   "symbol": "wunsch",
+   "karten": 10,
+   "regel": {
+    "de": "Futur-Stamm + -ei, -esti, -ebbe, -emmo, -este, -ebbero: vorrei, potresti, sarebbe. Für Höflichkeit, Wunsch, Rat."
+   }
+  },
+  {
+   "id": "it-b1-pronomi-combinati",
+   "niveau": "b1",
+   "etikett": "me lo, glielo",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekt + direkt: mi → me, ti → te, ci → ce + lo/la/li/le/ne: me lo, te la. gli/le + lo = glielo."
+   }
+  },
+  {
+   "id": "it-b1-trapassato",
+   "niveau": "b1",
+   "etikett": "Trapassato prossimo",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vorvergangenheit: avevo/ero (Imperfetto) + Partizip: Quando sono arrivato, il film era già cominciato."
+   }
+  },
+  {
+   "id": "it-b1-periodo-ipotetico",
+   "niveau": "b1",
+   "etikett": "Periodo ipotetico",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Real: se + Präsens → Präsens/Futur. Möglich: se + Congiuntivo imperfetto → Condizionale: Se fossi ricco, viaggerei."
+   }
+  },
+  {
+   "id": "it-b1-participio-pronomi",
+   "niveau": "b1",
+   "etikett": "L'ho vista",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Mit lo, la, li, le vor avere passt sich das Partizip an: Hai visto Anna? – Sì, l'ho vista. Le mele? Le ho mangiate."
+   }
+  },
+  {
+   "id": "it-b1-ci-ne",
+   "niveau": "b1",
+   "etikett": "ci e ne",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "ci ersetzt a + Sache (ci penso = ich denke daran), ne ersetzt di + Sache (ne parlo). Fest: ce l'ho, me ne vado."
+   }
+  },
+  {
+   "id": "it-b1-relativi-b1",
+   "niveau": "b1",
+   "etikett": "il quale, chi, ciò che",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "il quale/la quale (förmlich statt che/cui), chi (wer, derjenige der), ciò che / quello che (was), il cui (dessen)."
+   }
+  },
+  {
+   "id": "it-b1-discorso-indiretto",
+   "niveau": "b1",
+   "etikett": "Discorso indiretto",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede im Präsens: dice che …, chiede se …, chiede che cosa …; Pronomen anpassen: «Sono stanca» → Dice che è stanca."
+   }
+  },
+  {
+   "id": "it-b1-gerundio",
+   "niveau": "b1",
+   "etikett": "Gerundio",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Gerundium (-ando/-endo) für Art und Weise, Zeit oder Grund: Ho imparato l'italiano guardando film. Studiando, si impara."
+   }
+  },
+  {
+   "id": "it-b1-passivo",
+   "niveau": "b1",
+   "etikett": "Passivo",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Passiv: essere + Partizip (angeglichen), Handelnder mit da: La torta è fatta dall'oca. Im Präsens auch venire: viene servito."
+   }
+  },
+  {
+   "id": "it-b1-si-impersonale",
+   "niveau": "b1",
+   "etikett": "si impersonale",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "si + Verb = man: In Italia si mangia bene. Mit Plural-Objekt Verb im Plural: Si vendono biglietti."
+   }
+  },
+  {
+   "id": "it-b1-possessivi-pronomi",
+   "niveau": "b1",
+   "etikett": "il mio, la tua",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessivpronomen mit Artikel ersetzen Possessiv + Nomen: Non è la tua penna, è la mia. Il nostro, il vostro, il loro."
+   }
+  },
+  {
+   "id": "it-b1-connettivi",
+   "niveau": "b1",
+   "etikett": "però, invece, comunque",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "però (aber), invece (dagegen), comunque (jedenfalls, trotzdem), mentre (während), dunque (also), anzi (im Gegenteil)."
+   }
+  },
+  {
+   "id": "it-b1-perche-affinche",
+   "niveau": "b1",
+   "etikett": "per, perché, affinché",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: per + Infinitiv (gleiches Subjekt), perché/affinché + Congiuntivo (anderes Subjekt): Parlo piano perché tu capisca."
+   }
+  },
+  {
+   "id": "it-b1-fare-infinito",
+   "niveau": "b1",
+   "etikett": "fare + infinito",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "fare + Infinitiv = lassen, veranlassen: Faccio riparare la bici. Reflexiv: farsi tagliare i capelli."
+   }
+  },
+  {
+   "id": "it-b1-negazione-b1",
+   "niveau": "b1",
+   "etikett": "né … né, nemmeno",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "né … né (weder … noch), nemmeno/neanche (nicht einmal, auch nicht), non … più (nicht mehr), non … ancora (noch nicht)."
+   }
+  },
+  {
+   "id": "it-b1-prima-dopo",
+   "niveau": "b1",
+   "etikett": "prima di, dopo aver",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "prima di + Infinitiv (bevor), dopo + Infinitiv Perfekt (nachdem): dopo aver mangiato, dopo essere arrivato."
+   }
+  },
+  {
+   "id": "it-b2-cong-imperfetto",
+   "niveau": "b2",
+   "etikett": "Congiuntivo imperfetto",
+   "symbol": "wunsch",
+   "karten": 10,
+   "regel": {
+    "de": "Nach Vergangenheit oder Konditional und in se-Sätzen: -assi, -essi, -issi (parlassi, prendessi, dormissi). essere: fossi, avere: avessi."
+   }
+  },
+  {
+   "id": "it-b2-periodo-irreale",
+   "niveau": "b2",
+   "etikett": "Periodo ipotetico dell'irrealtà",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreal (Vergangenheit): se + congiuntivo trapassato → condizionale passato: Se avessi saputo, sarei venuto."
+   }
+  },
+  {
+   "id": "it-b2-condizionale-passato",
+   "niveau": "b2",
+   "etikett": "Condizionale passato",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "avrei/sarei + Partizip = hätte/wäre … Auch für Zukunft in der Vergangenheit: Ha detto che sarebbe venuto."
+   }
+  },
+  {
+   "id": "it-b2-cong-passato",
+   "niveau": "b2",
+   "etikett": "Congiuntivo passato",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "abbia/sia + Partizip für Abgeschlossenes: Sono contento che tu sia venuto. Penso che abbia già mangiato."
+   }
+  },
+  {
+   "id": "it-b2-concordanza",
+   "niveau": "b2",
+   "etikett": "Concordanza dei tempi",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Hauptsatz Vergangenheit → Congiuntivo imperfetto (gleichzeitig) oder trapassato (vorzeitig): Pensavo che fosse / fosse stato …"
+   }
+  },
+  {
+   "id": "it-b2-passato-remoto",
+   "niveau": "b2",
+   "etikett": "Passato remoto",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Erzählzeit für Abgeschlossenes (Literatur, Geschichte, Süditalien): parlò, credette, partì; unregelmäßig: fu, ebbe, fece, disse, venne."
+   }
+  },
+  {
+   "id": "it-b2-futuro-anteriore",
+   "niveau": "b2",
+   "etikett": "Futuro anteriore",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "avrò/sarò + Partizip: in der Zukunft abgeschlossen (Quando arriverai, avrò finito) oder Vermutung (Sarà già partito)."
+   }
+  },
+  {
+   "id": "it-b2-indiretto-passato",
+   "niveau": "b2",
+   "etikett": "Discorso indiretto al passato",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Nach Vergangenheit: Präsens → Imperfetto, Passato prossimo → Trapassato, Futur → Condizionale passato: Disse che sarebbe venuto."
+   }
+  },
+  {
+   "id": "it-b2-si-passivante",
+   "niveau": "b2",
+   "etikett": "si passivante",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "si + Verb in der 3. Person als Passiv: Si affitta appartamento. Im Plural: Si vendono case. Im Perfekt mit essere."
+   }
+  },
+  {
+   "id": "it-b2-concessive",
+   "niveau": "b2",
+   "etikett": "benché, nonostante",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "benché/sebbene/nonostante + Congiuntivo (obwohl), anche se + Indikativ (auch wenn), malgrado + Nomen (trotz)."
+   }
+  },
+  {
+   "id": "it-b2-infinito-passato",
+   "niveau": "b2",
+   "etikett": "Infinito passato",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "avere/essere + Partizip als Infinitiv: dopo aver finito, senza essere visto, mi dispiace di aver detto …"
+   }
+  },
+  {
+   "id": "it-b2-andare-passivo",
+   "niveau": "b2",
+   "etikett": "va fatto",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "andare + Partizip = muss … werden: Il modulo va compilato (muss ausgefüllt werden). Partizip angeglichen."
+   }
+  },
+  {
+   "id": "it-b2-connettivi-b2",
+   "niveau": "b2",
+   "etikett": "tuttavia, pertanto, eppure",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gehobene Konnektoren: tuttavia (jedoch), pertanto (daher), eppure (und doch), infatti (tatsächlich), inoltre (außerdem)."
+   }
+  },
+  {
+   "id": "it-b2-verbi-preposizioni",
+   "niveau": "b2",
+   "etikett": "Verbi + a / di",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präposition vor Infinitiv: cominciare a, riuscire a, continuare a · decidere di, cercare di, finire di, smettere di."
+   }
+  },
+  {
+   "id": "it-b2-stare-per",
+   "niveau": "b2",
+   "etikett": "stare per",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "stare per + Infinitiv = gleich etwas tun, kurz davor sein: Sta per piovere. Stavo per uscire quando hai chiamato."
+   }
+  },
+  {
+   "id": "it-c1-cong-trapassato",
+   "niveau": "c1",
+   "etikett": "Congiuntivo trapassato",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "avessi/fossi + Partizip: Vorzeitigkeit nach Vergangenheit und in irrealen Wünschen: Pensavo che fosse partito. Magari l'avessi saputo!"
+   }
+  },
+  {
+   "id": "it-c1-periodo-misto",
+   "niveau": "c1",
+   "etikett": "Periodo ipotetico misto",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Gemischt: Bedingung in der Vergangenheit, Folge jetzt: Se avessi studiato, ora sarei medico. Oder umgekehrt."
+   }
+  },
+  {
+   "id": "it-c1-nominalizzazione",
+   "niveau": "c1",
+   "etikett": "Nominalizzazione",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verb → Nomen im formellen Stil: aumentare → l'aumento, partire → la partenza, scegliere → la scelta, chiudere → la chiusura."
+   }
+  },
+  {
+   "id": "it-c1-connettivi-c1",
+   "niveau": "c1",
+   "etikett": "ciononostante, purché",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehoben: ciononostante (dennoch), dal momento che (da ja), purché + Cong. (sofern), qualora + Cong. (falls), bensì (sondern)."
+   }
+  },
+  {
+   "id": "it-c1-forme-implicite",
+   "niveau": "c1",
+   "etikett": "Forme implicite",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Statt Nebensatz: Partizip (Finita la cena, …), Gerundium (Avendo finito, …), Infinitiv (Dopo aver letto …). Typisch für Schriftsprache."
+   }
+  },
+  {
+   "id": "it-c1-relativa-congiuntivo",
+   "niveau": "c1",
+   "etikett": "Relativa con congiuntivo",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Gesuchtes oder Einzigartiges im Relativsatz → Congiuntivo: Cerco qualcuno che sappia il cinese. È l'unico che mi capisca."
+   }
+  },
+  {
+   "id": "it-c1-dislocazione",
+   "niveau": "c1",
+   "etikett": "Dislocazione",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Hervorhebung durch Voranstellen + Pronomen: Il caffè lo prendo dopo. Di pane ne ho poco. A Marco gli ho scritto (umgangssprachlich)."
+   }
+  },
+  {
+   "id": "it-c1-frasi-scisse",
+   "niveau": "c1",
+   "etikett": "Frasi scisse",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Hervorhebung: È + Satzglied + che: È l'oca che ha vinto. Mit Präposition: È a te che parlo. Auch: Sono loro che …"
+   }
+  },
+  {
+   "id": "it-c1-chiunque-qualunque",
+   "niveau": "c1",
+   "etikett": "chiunque, qualunque",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verallgemeinernd + Congiuntivo: chiunque (wer auch immer), qualunque cosa (was auch immer), dovunque (wo auch immer), comunque (wie auch)."
+   }
+  },
+  {
+   "id": "it-c1-trapassato-remoto",
+   "niveau": "c1",
+   "etikett": "Trapassato remoto",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "ebbi/fui + Partizip nach dopo che, appena, quando im Erzähltext: Dopo che ebbe finito, uscì. Nur in der Schriftsprache."
+   }
+  },
+  {
+   "id": "it-c1-registro",
+   "niveau": "c1",
+   "etikett": "Lei formale",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höfliche Anrede mit Lei (3. Person Sg.): Come sta? Si accomodi! Possessiv Suo, Pronomen La/Le. Im Brief oft großgeschrieben."
+   }
+  },
+  {
+   "id": "it-c1-verbi-pronominali",
+   "niveau": "c1",
+   "etikett": "farcela, andarsene",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Pronominalverben mit fester Bedeutung: farcela (es schaffen), andarsene (weggehen), cavarsela (zurechtkommen), prendersela (übel nehmen)."
+   }
+  },
+  {
+   "id": "it-c1-comparativi-c1",
+   "niveau": "c1",
+   "etikett": "sempre più, più … più",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "sempre più (immer mehr), più … più (je … desto), tanto … quanto (sowohl … als auch), non tanto … quanto (nicht so sehr … sondern)."
+   }
+  }
+ ]
+}

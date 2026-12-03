@@ -1,0 +1,2146 @@
+{
+ "ziel": "no",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-no-a2-001",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "I går [snakket] jeg med Ingrid.",
+   "hinweis": "snakke (preteritum)",
+   "glosse": {
+    "de": "sprach"
+   },
+   "uebersetzung": {
+    "de": "Gestern sprach ich mit Ingrid."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-002",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Gåsa [leste] avisa i morges.",
+   "hinweis": "lese (preteritum)",
+   "glosse": {
+    "de": "las"
+   },
+   "uebersetzung": {
+    "de": "Die Gans las heute Morgen die Zeitung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-003",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Vi [bodde] i Bodø i tre år.",
+   "hinweis": "bo (preteritum)",
+   "glosse": {
+    "de": "wohnten"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnten drei Jahre in Bodø."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-004",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Hun [drakk] te til frokost.",
+   "hinweis": "drikke (preteritum)",
+   "glosse": {
+    "de": "trank"
+   },
+   "uebersetzung": {
+    "de": "Sie trank Tee zum Frühstück."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-005",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Kwame [skrev] et brev.",
+   "hinweis": "skrive (preteritum)",
+   "glosse": {
+    "de": "schrieb"
+   },
+   "uebersetzung": {
+    "de": "Kwame schrieb einen Brief."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-006",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Det [var] kaldt i går.",
+   "hinweis": "være (preteritum)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Gestern war es kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-007",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Vi [gikk] en tur i skogen.",
+   "hinweis": "gå (preteritum)",
+   "glosse": {
+    "de": "machten"
+   },
+   "uebersetzung": {
+    "de": "Wir machten einen Spaziergang im Wald."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-008",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Gåsa [prøvde] en ny kake.",
+   "hinweis": "prøve (preteritum)",
+   "glosse": {
+    "de": "probierte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans probierte einen neuen Kuchen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-009",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Jeg [kjøpte] en jakke.",
+   "hinweis": "kjøpe (preteritum)",
+   "glosse": {
+    "de": "kaufte"
+   },
+   "uebersetzung": {
+    "de": "Ich kaufte eine Jacke."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-010",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-preteritum",
+   "satz": "Toget [kom] for sent.",
+   "hinweis": "komme (preteritum)",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Der Zug kam zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-011",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Jeg har [lest] boka.",
+   "hinweis": "lese (perfektum partisipp)",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe das Buch gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-012",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Gåsa har [bodd] her lenge.",
+   "hinweis": "bo (perfektum partisipp)",
+   "glosse": {
+    "de": "gewohnt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat lange hier gewohnt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-013",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Har du [spist] lunsj?",
+   "hinweis": "spise (perfektum partisipp)",
+   "glosse": {
+    "de": "gegessen"
+   },
+   "uebersetzung": {
+    "de": "Hast du zu Mittag gegessen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-014",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Vi [har] snakket med læreren.",
+   "hinweis": "ha",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Wir haben mit dem Lehrer gesprochen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-015",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "De har [drukket] all kaffen.",
+   "hinweis": "drikke (perfektum partisipp)",
+   "glosse": {
+    "de": "getrunken"
+   },
+   "uebersetzung": {
+    "de": "Sie haben den ganzen Kaffee getrunken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-016",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Mateo har [skrevet] en sang.",
+   "hinweis": "skrive (perfektum partisipp)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Mateo hat ein Lied geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-017",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Jeg har aldri [vært] i Tromsø.",
+   "hinweis": "være (perfektum partisipp)",
+   "glosse": {
+    "de": "gewesen"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nie in Tromsø gewesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-018",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-perfektum",
+   "satz": "Hun [er] reist til Spania.",
+   "hinweis": "hjelpeverb (bevegelse)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Sie ist nach Spanien gereist."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-019",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Jeg [skal] besøke mormor i helgen.",
+   "hinweis": "plan",
+   "glosse": {
+    "de": "werde"
+   },
+   "uebersetzung": {
+    "de": "Ich werde am Wochenende Oma besuchen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-020",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Det [kommer] til å regne i morgen.",
+   "hinweis": "prognose",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird es regnen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-021",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Gåsa skal [lage] middag i kveld.",
+   "hinweis": "koke, tilberede (infinitiv)",
+   "glosse": {
+    "de": "kochen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird heute Abend kochen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-022",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Neste år [skal] vi flytte.",
+   "hinweis": "plan",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Nächstes Jahr werden wir umziehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-023",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Hun kommer til å [like] filmen.",
+   "hinweis": "synes om (infinitiv)",
+   "glosse": {
+    "de": "mögen"
+   },
+   "uebersetzung": {
+    "de": "Sie wird den Film mögen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-024",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "I morgen [reiser] jeg til Bergen.",
+   "hinweis": "reise (presens)",
+   "glosse": {
+    "de": "reise"
+   },
+   "uebersetzung": {
+    "de": "Morgen reise ich nach Bergen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-025",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Det [blir] sol i morgen.",
+   "hinweis": "bli",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird es sonnig."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-026",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-framtid",
+   "satz": "Hva [skal] du gjøre i sommer?",
+   "hinweis": "plan",
+   "glosse": {
+    "de": "wirst"
+   },
+   "uebersetzung": {
+    "de": "Was wirst du im Sommer machen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-027",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "[Den] store bilen er min.",
+   "hinweis": "artikkel (en)",
+   "glosse": {
+    "de": "Das"
+   },
+   "uebersetzung": {
+    "de": "Das große Auto gehört mir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-028",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "Det [røde] huset ligger ved sjøen.",
+   "hinweis": "rød (bestemt)",
+   "glosse": {
+    "de": "rote"
+   },
+   "uebersetzung": {
+    "de": "Das rote Haus liegt am Meer."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-029",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "De nye [naboene] er hyggelige.",
+   "hinweis": "nabo (bestemt flertall)",
+   "glosse": {
+    "de": "Nachbarn"
+   },
+   "uebersetzung": {
+    "de": "Die neuen Nachbarn sind nett."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-030",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "Den hvite [gåsa] synger.",
+   "hinweis": "gås (bestemt)",
+   "glosse": {
+    "de": "Gans"
+   },
+   "uebersetzung": {
+    "de": "Die weiße Gans singt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-031",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "[Det] gamle slottet er stengt.",
+   "hinweis": "artikkel (et)",
+   "glosse": {
+    "de": "Das"
+   },
+   "uebersetzung": {
+    "de": "Das alte Schloss ist geschlossen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-032",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "Jeg liker den [lille] katten.",
+   "hinweis": "liten (bestemt)",
+   "glosse": {
+    "de": "kleine"
+   },
+   "uebersetzung": {
+    "de": "Ich mag die kleine Katze."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-033",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "[De] gule blomstene er fine.",
+   "hinweis": "artikkel (flertall)",
+   "glosse": {
+    "de": "Die"
+   },
+   "uebersetzung": {
+    "de": "Die gelben Blumen sind schön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-034",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-best-adjektiv",
+   "satz": "Vi bor i det [blå] huset.",
+   "hinweis": "himmelfarge (bestemt)",
+   "glosse": {
+    "de": "blauen"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen im blauen Haus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-035",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Oslo er [større] enn Bergen.",
+   "hinweis": "stor (komparativ)",
+   "glosse": {
+    "de": "größer"
+   },
+   "uebersetzung": {
+    "de": "Oslo ist größer als Bergen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-036",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Gåsa er [eldre] enn anda.",
+   "hinweis": "gammel (komparativ)",
+   "glosse": {
+    "de": "älter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist älter als die Ente."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-037",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Denne kafeen er [best].",
+   "hinweis": "god (superlativ)",
+   "glosse": {
+    "de": "am besten"
+   },
+   "uebersetzung": {
+    "de": "Dieses Café ist am besten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-038",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Toget er raskere [enn] bussen.",
+   "hinweis": "sammenligning",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist schneller als der Bus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-039",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "I dag er det [varmere] enn i går.",
+   "hinweis": "varm (komparativ)",
+   "glosse": {
+    "de": "wärmer"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es wärmer als gestern."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-040",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Hun har [flere] bøker enn meg.",
+   "hinweis": "mange (komparativ)",
+   "glosse": {
+    "de": "mehr"
+   },
+   "uebersetzung": {
+    "de": "Sie hat mehr Bücher als ich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-041",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Det er den [billigste] jakka.",
+   "hinweis": "billig (superlativ, bestemt)",
+   "glosse": {
+    "de": "billigste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die billigste Jacke."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-042",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-komparasjon",
+   "satz": "Galdhøpiggen er det [høyeste] fjellet i Norge.",
+   "hinweis": "høy (superlativ, bestemt)",
+   "glosse": {
+    "de": "höchste"
+   },
+   "uebersetzung": {
+    "de": "Der Galdhøpiggen ist der höchste Berg Norwegens."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-043",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Jeg vet at hun [ikke] kommer.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß, dass sie nicht kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-044",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Gåsa sier [at] hun er trøtt.",
+   "hinweis": "innhold",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagt, dass sie müde ist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-045",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Vi blir hjemme [fordi] det regner.",
+   "hinweis": "grunn",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Wir bleiben zu Hause, weil es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-046",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Jeg ringer deg [når] jeg kommer hjem.",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "wenn"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich an, wenn ich nach Hause komme."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-047",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Jeg lurer på [om] butikken er åpen.",
+   "hinweis": "ja/nei",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Ich frage mich, ob der Laden offen ist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-048",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Han sier at han [aldri] drikker kaffe.",
+   "hinweis": "ikke noen gang (plass)",
+   "glosse": {
+    "de": "nie"
+   },
+   "uebersetzung": {
+    "de": "Er sagt, dass er nie Kaffee trinkt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-049",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Hun er glad fordi hun [har] fri.",
+   "hinweis": "ha",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Sie ist froh, weil sie frei hat."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-050",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-leddsetning",
+   "satz": "Vi går ut [hvis] det er fint vær.",
+   "hinweis": "betingelse",
+   "glosse": {
+    "de": "wenn"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen raus, wenn schönes Wetter ist."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-051",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-refleksiv",
+   "satz": "Jeg vasker [meg] hver morgen.",
+   "hinweis": "jeg (refleksiv)",
+   "glosse": {
+    "de": "mich"
+   },
+   "uebersetzung": {
+    "de": "Ich wasche mich jeden Morgen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-052",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-refleksiv",
+   "satz": "Gåsa setter [seg] på benken.",
+   "hinweis": "hun (refleksiv)",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans setzt sich auf die Bank."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-053",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-refleksiv",
+   "satz": "Vi gleder [oss] til ferien.",
+   "hinweis": "vi (refleksiv)",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Wir freuen uns auf die Ferien."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-054",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-refleksiv",
+   "satz": "Har du kledd på [deg]?",
+   "hinweis": "du (refleksiv)",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Hast du dich angezogen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-055",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-refleksiv",
+   "satz": "De forelsket [seg] i Paris.",
+   "hinweis": "de (refleksiv)",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Sie verliebten sich in Paris."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-056",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ingen",
+   "satz": "Jeg har [ingen] bil.",
+   "hinweis": "ikke en",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Ich habe kein Auto."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-057",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ingen",
+   "satz": "Det er [ingen] hjemme.",
+   "hinweis": "ikke noen person",
+   "glosse": {
+    "de": "niemand"
+   },
+   "uebersetzung": {
+    "de": "Es ist niemand zu Hause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-058",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ingen",
+   "satz": "Gåsa sa [ingenting].",
+   "hinweis": "ikke noe",
+   "glosse": {
+    "de": "nichts"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte nichts."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-059",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ingen",
+   "satz": "Vi har [ingen] penger.",
+   "hinweis": "ikke noen",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Wir haben kein Geld."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-060",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ingen",
+   "satz": "Det er ikke [noe] brød igjen.",
+   "hinweis": "et-ord",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Es ist kein Brot mehr da."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-061",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-tidsprep",
+   "satz": "Jeg kom hit for to år [siden].",
+   "hinweis": "fortid",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Ich bin vor zwei Jahren hergekommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-062",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-tidsprep",
+   "satz": "Toget går [om] ti minutter.",
+   "hinweis": "framtid",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt in zehn Minuten."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-063",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-tidsprep",
+   "satz": "Vi har bodd her [i] fem år.",
+   "hinweis": "varighet",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen seit fünf Jahren hier."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-064",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-tidsprep",
+   "satz": "Jeg har ikke sett henne [på] lenge.",
+   "hinweis": "nektet varighet",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Ich habe sie seit langem nicht gesehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-065",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-tidsprep",
+   "satz": "Gåsa kommer tilbake [om] en uke.",
+   "hinweis": "framtid",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kommt in einer Woche zurück."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-066",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-genitiv",
+   "satz": "[Annas] bil er rød.",
+   "hinweis": "Anna (genitiv)",
+   "glosse": {
+    "de": "Annas"
+   },
+   "uebersetzung": {
+    "de": "Annas Auto ist rot."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-067",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-genitiv",
+   "satz": "Gåsas [hus] er lite.",
+   "hinweis": "bolig (ubestemt etter genitiv)",
+   "glosse": {
+    "de": "Haus"
+   },
+   "uebersetzung": {
+    "de": "Das Haus der Gans ist klein."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-068",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-genitiv",
+   "satz": "[Norges] hovedstad er Oslo.",
+   "hinweis": "Norge (genitiv)",
+   "glosse": {
+    "de": "Norwegens"
+   },
+   "uebersetzung": {
+    "de": "Norwegens Hauptstadt ist Oslo."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-069",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-genitiv",
+   "satz": "Det er Lars [sin] sykkel.",
+   "hinweis": "eiendom (muntlig)",
+   "glosse": {
+    "de": "sein"
+   },
+   "uebersetzung": {
+    "de": "Das ist Lars' Fahrrad."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-070",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-genitiv",
+   "satz": "Barnas [rom] er rotete.",
+   "hinweis": "værelse (etter genitiv)",
+   "glosse": {
+    "de": "Zimmer"
+   },
+   "uebersetzung": {
+    "de": "Das Zimmer der Kinder ist unordentlich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-071",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-partikkelverb",
+   "satz": "Jeg står [opp] klokka seks.",
+   "hinweis": "stå …",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sechs Uhr auf."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-072",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-partikkelverb",
+   "satz": "Gåsa tar [med] kaka.",
+   "hinweis": "ta …",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Die Gans bringt den Kuchen mit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-073",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-partikkelverb",
+   "satz": "Kan du skru [av] lyset?",
+   "hinweis": "skru … (slukke)",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Kannst du das Licht ausmachen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-074",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-partikkelverb",
+   "satz": "Vi gir aldri [opp].",
+   "hinweis": "gi …",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Wir geben nie auf."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-075",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-partikkelverb",
+   "satz": "Hun holder [på] med leksene.",
+   "hinweis": "holde … (være opptatt)",
+   "glosse": {
+    "de": "dabei"
+   },
+   "uebersetzung": {
+    "de": "Sie ist gerade bei den Hausaufgaben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-076",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-man",
+   "satz": "Her snakker [man] norsk.",
+   "hinweis": "generell person",
+   "glosse": {
+    "de": "man"
+   },
+   "uebersetzung": {
+    "de": "Hier spricht man Norwegisch."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-077",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-man",
+   "satz": "[Man] må ha billett.",
+   "hinweis": "generell person",
+   "glosse": {
+    "de": "Man"
+   },
+   "uebersetzung": {
+    "de": "Man braucht eine Fahrkarte."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-078",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-man",
+   "satz": "Det gjør [en] glad.",
+   "hinweis": "man (objekt)",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Das macht einen froh."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-079",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-man",
+   "satz": "Hvordan sier [man] det på norsk?",
+   "hinweis": "generell person",
+   "glosse": {
+    "de": "man"
+   },
+   "uebersetzung": {
+    "de": "Wie sagt man das auf Norwegisch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-080",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-man",
+   "satz": "Her kan [man] bade.",
+   "hinweis": "generell person",
+   "glosse": {
+    "de": "man"
+   },
+   "uebersetzung": {
+    "de": "Hier kann man baden."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-081",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-noen",
+   "satz": "Er det [noen] her?",
+   "hinweis": "person",
+   "glosse": {
+    "de": "jemand"
+   },
+   "uebersetzung": {
+    "de": "Ist jemand hier?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-082",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-noen",
+   "satz": "Vil du ha [noe] å drikke?",
+   "hinweis": "ting",
+   "glosse": {
+    "de": "etwas"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du etwas zu trinken?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-083",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-noen",
+   "satz": "Gåsa har [noen] venner i Oslo.",
+   "hinweis": "flertall",
+   "glosse": {
+    "de": "einige"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einige Freunde in Oslo."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-084",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-noen",
+   "satz": "Har du [noen] spørsmål?",
+   "hinweis": "flertall",
+   "glosse": {
+    "de": "irgendwelche"
+   },
+   "uebersetzung": {
+    "de": "Hast du irgendwelche Fragen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-085",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-noen",
+   "satz": "Jeg hørte [noe] rart.",
+   "hinweis": "ting",
+   "glosse": {
+    "de": "etwas"
+   },
+   "uebersetzung": {
+    "de": "Ich hörte etwas Seltsames."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-086",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hoflig",
+   "satz": "Jeg vil [gjerne] ha en kaffe.",
+   "hinweis": "ønske",
+   "glosse": {
+    "de": "gern"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte gern einen Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-087",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hoflig",
+   "satz": "[Kunne] du hjelpe meg?",
+   "hinweis": "kunne (preteritum, høflig)",
+   "glosse": {
+    "de": "Könntest"
+   },
+   "uebersetzung": {
+    "de": "Könntest du mir helfen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-088",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hoflig",
+   "satz": "Tusen [takk] for maten!",
+   "hinweis": "takknemlighet",
+   "glosse": {
+    "de": "Dank"
+   },
+   "uebersetzung": {
+    "de": "Vielen Dank für das Essen!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-089",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hoflig",
+   "satz": "Vær så [god], her er kaka.",
+   "hinweis": "tilby",
+   "glosse": {
+    "de": "bitte"
+   },
+   "uebersetzung": {
+    "de": "Bitte schön, hier ist der Kuchen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-090",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hoflig",
+   "satz": "[Unnskyld], hvor er stasjonen?",
+   "hinweis": "høflig start",
+   "glosse": {
+    "de": "Entschuldigung"
+   },
+   "uebersetzung": {
+    "de": "Entschuldigung, wo ist der Bahnhof?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-091",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ordenstall",
+   "satz": "Vi bor i [tredje] etasje.",
+   "hinweis": "tre (ordenstall)",
+   "glosse": {
+    "de": "dritten"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen im dritten Stock."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-092",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ordenstall",
+   "satz": "Gåsa har bursdag den [første] juni.",
+   "hinweis": "en (ordenstall)",
+   "glosse": {
+    "de": "ersten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat am ersten Juni Geburtstag."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-093",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ordenstall",
+   "satz": "Det er min [andre] gang i Norge.",
+   "hinweis": "to (ordenstall)",
+   "glosse": {
+    "de": "zweites"
+   },
+   "uebersetzung": {
+    "de": "Es ist mein zweites Mal in Norwegen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-094",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ordenstall",
+   "satz": "Nasjonaldagen er den [syttende] mai.",
+   "hinweis": "sytten (ordenstall)",
+   "glosse": {
+    "de": "siebzehnten"
+   },
+   "uebersetzung": {
+    "de": "Der Nationalfeiertag ist am siebzehnten Mai."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-095",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-ordenstall",
+   "satz": "Han kom på [femte] plass.",
+   "hinweis": "fem (ordenstall)",
+   "glosse": {
+    "de": "fünften"
+   },
+   "uebersetzung": {
+    "de": "Er kam auf den fünften Platz."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-096",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-derfor",
+   "satz": "Det regner. [Derfor] blir jeg hjemme.",
+   "hinweis": "følge",
+   "glosse": {
+    "de": "Deshalb"
+   },
+   "uebersetzung": {
+    "de": "Es regnet. Deshalb bleibe ich zu Hause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-097",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-derfor",
+   "satz": "Hun er syk. [Likevel] går hun på jobb.",
+   "hinweis": "motsetning",
+   "glosse": {
+    "de": "Trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Sie ist krank. Trotzdem geht sie zur Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-098",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-derfor",
+   "satz": "Derfor [tar] gåsa bussen.",
+   "hinweis": "ta",
+   "glosse": {
+    "de": "nimmt"
+   },
+   "uebersetzung": {
+    "de": "Deshalb nimmt die Gans den Bus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-099",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-derfor",
+   "satz": "Først spiser vi, [så] går vi.",
+   "hinweis": "rekkefølge",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Zuerst essen wir, dann gehen wir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-100",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-derfor",
+   "satz": "Jeg var trøtt, men likevel [jobbet] jeg.",
+   "hinweis": "jobbe (preteritum)",
+   "glosse": {
+    "de": "arbeitete"
+   },
+   "uebersetzung": {
+    "de": "Ich war müde, aber trotzdem arbeitete ich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-101",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-indirekte",
+   "satz": "Vet du hvor stasjonen [ligger]?",
+   "hinweis": "ligge",
+   "glosse": {
+    "de": "liegt"
+   },
+   "uebersetzung": {
+    "de": "Weißt du, wo der Bahnhof liegt?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-102",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-indirekte",
+   "satz": "Jeg lurer på [om] gåsa kommer.",
+   "hinweis": "ja/nei",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Ich frage mich, ob die Gans kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-103",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-indirekte",
+   "satz": "Kan du si [hva] klokka er?",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "wie spät"
+   },
+   "uebersetzung": {
+    "de": "Kannst du sagen, wie spät es ist?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-104",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-indirekte",
+   "satz": "Hun spør hvorfor jeg [ikke] kom.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Sie fragt, warum ich nicht kam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-105",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-indirekte",
+   "satz": "Vi vet ikke [når] toget går.",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wir wissen nicht, wann der Zug fährt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-a2-106",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hit-dit",
+   "satz": "Kom [hit]!",
+   "hinweis": "retning",
+   "glosse": {
+    "de": "hierher"
+   },
+   "uebersetzung": {
+    "de": "Komm hierher!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-107",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hit-dit",
+   "satz": "Gåsa er [hjemme] i dag.",
+   "hinweis": "sted",
+   "glosse": {
+    "de": "zu Hause"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist heute zu Hause."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-108",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hit-dit",
+   "satz": "Vi går [hjem] nå.",
+   "hinweis": "retning",
+   "glosse": {
+    "de": "nach Hause"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen jetzt nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-109",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hit-dit",
+   "satz": "Barna leker [ute].",
+   "hinweis": "sted",
+   "glosse": {
+    "de": "draußen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen draußen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-a2-110",
+   "ziel": "no",
+   "niveau": "a2",
+   "thema": "no-a2-hit-dit",
+   "satz": "Jeg bor [her].",
+   "hinweis": "sted",
+   "glosse": {
+    "de": "hier"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne hier."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

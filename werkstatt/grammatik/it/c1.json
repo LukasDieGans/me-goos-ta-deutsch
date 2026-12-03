@@ -1,0 +1,1560 @@
+{
+ "ziel": "it",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-it-c1-001",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Pensavo che fosse già [partito].",
+   "hinweis": "partire",
+   "glosse": {
+    "de": "abgereist"
+   },
+   "uebersetzung": {
+    "de": "Ich dachte, er sei schon abgereist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-002",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Magari l'[avessi] saputo prima!",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es doch früher gewusst!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-003",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Era contenta che l'oca [fosse] tornata.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "zurückgekehrt war"
+   },
+   "uebersetzung": {
+    "de": "Sie freute sich, dass die Gans zurückgekehrt war."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-004",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Benché avessimo [studiato], l'esame fu difficile.",
+   "hinweis": "studiare",
+   "glosse": {
+    "de": "gelernt"
+   },
+   "uebersetzung": {
+    "de": "Obwohl wir gelernt hatten, war die Prüfung schwer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-005",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Non sapevo che [avessero] vinto.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "gewonnen hatten"
+   },
+   "uebersetzung": {
+    "de": "Ich wusste nicht, dass sie gewonnen hatten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-006",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Sembrava che nessuno l'[avesse] notato.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "bemerkt hätte"
+   },
+   "uebersetzung": {
+    "de": "Es schien, als hätte es niemand bemerkt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-007",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Come se non fosse [successo] niente.",
+   "hinweis": "succedere",
+   "glosse": {
+    "de": "passiert"
+   },
+   "uebersetzung": {
+    "de": "Als wäre nichts passiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-008",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-cong-trapassato",
+   "satz": "Temevo che l'oca [fosse] caduta nel lago.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Ich fürchtete, die Gans sei in den See gefallen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-009",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se avessi studiato medicina, ora [sarei] medico.",
+   "hinweis": "essere (jetzt)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich Medizin studiert, wäre ich jetzt Arzt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-010",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se fossi più paziente, non [avrei] litigato.",
+   "hinweis": "avere (damals)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich geduldiger, hätte ich nicht gestritten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-011",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se l'oca non avesse perso l'aereo, ora [sarebbe] a Roma.",
+   "hinweis": "essere (jetzt)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans den Flug nicht verpasst, wäre sie jetzt in Rom."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-012",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se [avessimo] prenotato, ora avremmo un tavolo.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hätten"
+   },
+   "uebersetzung": {
+    "de": "Hätten wir reserviert, hätten wir jetzt einen Tisch."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-013",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se tu [fossi] più attento, avresti visto l'errore.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wärst"
+   },
+   "uebersetzung": {
+    "de": "Wärst du aufmerksamer, hättest du den Fehler gesehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-014",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se non avesse piovuto, adesso [saremmo] al mare.",
+   "hinweis": "essere (jetzt)",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Hätte es nicht geregnet, wären wir jetzt am Meer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-015",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se parlassi cinese, [avrei] accettato quel lavoro.",
+   "hinweis": "avere (damals)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Spräche ich Chinesisch, hätte ich die Stelle angenommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-016",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-periodo-misto",
+   "satz": "Se l'oca fosse meno golosa, non [avrebbe] mangiato la torta.",
+   "hinweis": "avere (damals)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wäre die Gans weniger naschhaft, hätte sie nicht den Kuchen gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-017",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "L'[aumento] dei prezzi preoccupa.",
+   "hinweis": "aumentare",
+   "glosse": {
+    "de": "Anstieg"
+   },
+   "uebersetzung": {
+    "de": "Der Preisanstieg macht Sorgen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-018",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "La [partenza] è prevista alle otto.",
+   "hinweis": "partire",
+   "glosse": {
+    "de": "Abfahrt"
+   },
+   "uebersetzung": {
+    "de": "Die Abfahrt ist für acht Uhr vorgesehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-019",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "La [scelta] non è stata facile.",
+   "hinweis": "scegliere",
+   "glosse": {
+    "de": "Wahl"
+   },
+   "uebersetzung": {
+    "de": "Die Wahl war nicht leicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-020",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "La [costruzione] del ponte durò tre anni.",
+   "hinweis": "costruire",
+   "glosse": {
+    "de": "Bau"
+   },
+   "uebersetzung": {
+    "de": "Der Bau der Brücke dauerte drei Jahre."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-021",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "L'[arrivo] dell'oca fece scalpore.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Die Ankunft der Gans sorgte für Aufsehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-022",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "La [chiusura] della fabbrica è confermata.",
+   "hinweis": "chiudere",
+   "glosse": {
+    "de": "Schließung"
+   },
+   "uebersetzung": {
+    "de": "Die Schließung der Fabrik ist bestätigt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-023",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "Dopo la [firma] del contratto, festeggiarono.",
+   "hinweis": "firmare",
+   "glosse": {
+    "de": "Unterzeichnung"
+   },
+   "uebersetzung": {
+    "de": "Nach der Vertragsunterzeichnung feierten sie."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-024",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-nominalizzazione",
+   "satz": "La [riuscita] del progetto dipende da noi.",
+   "hinweis": "riuscire",
+   "glosse": {
+    "de": "Gelingen"
+   },
+   "uebersetzung": {
+    "de": "Das Gelingen des Projekts hängt von uns ab."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-025",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "Era stanca; [ciononostante] finì la gara.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "dennoch"
+   },
+   "uebersetzung": {
+    "de": "Sie war müde; dennoch beendete sie das Rennen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-026",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "[Dal] momento che sei qui, aiutami.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "da (ja)"
+   },
+   "uebersetzung": {
+    "de": "Da du schon hier bist, hilf mir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-027",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "Vengo, [purché] tu sia puntuale.",
+   "hinweis": "Bedingung",
+   "glosse": {
+    "de": "sofern"
+   },
+   "uebersetzung": {
+    "de": "Ich komme, sofern du pünktlich bist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-028",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "[Qualora] piovesse, resteremmo a casa.",
+   "hinweis": "Bedingung",
+   "glosse": {
+    "de": "falls"
+   },
+   "uebersetzung": {
+    "de": "Falls es regnen sollte, bleiben wir zu Hause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-029",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "Non è un'anatra, [bensì] un'oca.",
+   "hinweis": "Korrektur",
+   "glosse": {
+    "de": "sondern"
+   },
+   "uebersetzung": {
+    "de": "Das ist keine Ente, sondern eine Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-030",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "Il piano è rischioso, [nonché] costoso.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "sowie"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist riskant sowie teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-031",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "[Pur] essendo stanca, l'oca ballò.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie müde war, tanzte die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-032",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-connettivi-c1",
+   "satz": "[Insomma], è stata una bella serata.",
+   "hinweis": "Zusammenfassung",
+   "glosse": {
+    "de": "kurz gesagt"
+   },
+   "uebersetzung": {
+    "de": "Kurz gesagt, es war ein schöner Abend."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-033",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Finita] la cena, uscimmo.",
+   "hinweis": "finire",
+   "glosse": {
+    "de": "beendet"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Abendessen gingen wir hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-034",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Avendo] finito il lavoro, l'oca tornò a casa.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "nachdem … hatte"
+   },
+   "uebersetzung": {
+    "de": "Nachdem sie die Arbeit beendet hatte, ging die Gans heim."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-035",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Arrivati] alla stazione, chiamammo un taxi.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "angekommen"
+   },
+   "uebersetzung": {
+    "de": "Am Bahnhof angekommen, riefen wir ein Taxi."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-036",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Essendo] in ritardo, prese un taxi.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "da … war"
+   },
+   "uebersetzung": {
+    "de": "Da er spät dran war, nahm er ein Taxi."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-037",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "Dopo aver [letto] la lettera, pianse.",
+   "hinweis": "leggere",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Nachdem sie den Brief gelesen hatte, weinte sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-038",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Uscendo], chiudi la porta.",
+   "hinweis": "uscire",
+   "glosse": {
+    "de": "beim Hinausgehen"
+   },
+   "uebersetzung": {
+    "de": "Mach beim Hinausgehen die Tür zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-039",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "[Vista] la situazione, rimandiamo.",
+   "hinweis": "vedere",
+   "glosse": {
+    "de": "angesichts"
+   },
+   "uebersetzung": {
+    "de": "Angesichts der Lage verschieben wir es."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-040",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-forme-implicite",
+   "satz": "Pur [avendo] ragione, tacque.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "obwohl … hatte"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er recht hatte, schwieg er."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-041",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-relativa-congiuntivo",
+   "satz": "Cerco qualcuno che [sappia] il cinese.",
+   "hinweis": "sapere",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Ich suche jemanden, der Chinesisch kann."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-042",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-relativa-congiuntivo",
+   "satz": "È l'unica persona che mi [capisca].",
+   "hinweis": "capire",
+   "glosse": {
+    "de": "versteht"
+   },
+   "uebersetzung": {
+    "de": "Sie ist der einzige Mensch, der mich versteht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-043",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-relativa-congiuntivo",
+   "satz": "Non c'è nessuno che [canti] come l'oca.",
+   "hinweis": "cantare",
+   "glosse": {
+    "de": "singt"
+   },
+   "uebersetzung": {
+    "de": "Niemand singt wie die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-044",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-relativa-congiuntivo",
+   "satz": "Vorrei una casa che [abbia] un giardino.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte gern ein Haus mit Garten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-045",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-relativa-congiuntivo",
+   "satz": "È il libro più bello che io [conosca].",
+   "hinweis": "conoscere",
+   "glosse": {
+    "de": "kenne"
+   },
+   "uebersetzung": {
+    "de": "Das ist das schönste Buch, das ich kenne."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-046",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-dislocazione",
+   "satz": "Il caffè [lo] prendo dopo.",
+   "hinweis": "il caffè",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Den Kaffee nehme ich später."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-047",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-dislocazione",
+   "satz": "Le chiavi, [le] ho lasciate in macchina.",
+   "hinweis": "le chiavi",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Die Schlüssel habe ich im Auto gelassen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-048",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-dislocazione",
+   "satz": "Di pane, [ne] ho poco.",
+   "hinweis": "di pane",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Brot habe ich wenig."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-049",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-dislocazione",
+   "satz": "Quella torta, l'oca [l']ha mangiata tutta.",
+   "hinweis": "la torta",
+   "glosse": {
+    "de": "ihn (Kuchen)"
+   },
+   "uebersetzung": {
+    "de": "Diesen Kuchen hat die Gans ganz aufgegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-050",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-dislocazione",
+   "satz": "A Roma, [ci] vado ogni anno.",
+   "hinweis": "a Roma",
+   "glosse": {
+    "de": "dorthin"
+   },
+   "uebersetzung": {
+    "de": "Nach Rom fahre ich jedes Jahr."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-051",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-frasi-scisse",
+   "satz": "È l'oca [che] ha vinto la gara.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat das Rennen gewonnen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-052",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-frasi-scisse",
+   "satz": "È domani [che] parto.",
+   "hinweis": "Zeitangabe",
+   "glosse": {
+    "de": "(dass)"
+   },
+   "uebersetzung": {
+    "de": "Morgen reise ich ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-053",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-frasi-scisse",
+   "satz": "[Sono] i miei genitori che hanno pagato.",
+   "hinweis": "Plural",
+   "glosse": {
+    "de": "es sind"
+   },
+   "uebersetzung": {
+    "de": "Meine Eltern haben bezahlt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-054",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-frasi-scisse",
+   "satz": "È [a te] che parlo!",
+   "hinweis": "parlare a · tu",
+   "glosse": {
+    "de": "mit dir"
+   },
+   "uebersetzung": {
+    "de": "Mit dir rede ich!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-055",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-frasi-scisse",
+   "satz": "Quello [che] mi piace è la calma.",
+   "hinweis": "was",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was mir gefällt, ist die Ruhe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-056",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-chiunque-qualunque",
+   "satz": "[Chiunque] venga, è il benvenuto.",
+   "hinweis": "wer auch immer",
+   "glosse": {
+    "de": "wer auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wer auch immer kommt, ist willkommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-057",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-chiunque-qualunque",
+   "satz": "Qualunque cosa tu [faccia], ti aiuterò.",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "tust"
+   },
+   "uebersetzung": {
+    "de": "Was du auch tust, ich helfe dir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-058",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-chiunque-qualunque",
+   "satz": "[Dovunque] tu vada, l'oca ti segue.",
+   "hinweis": "wo auch immer",
+   "glosse": {
+    "de": "wohin auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wohin du auch gehst, die Gans folgt dir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-059",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-chiunque-qualunque",
+   "satz": "Comunque [vada], sarà un successo.",
+   "hinweis": "andare",
+   "glosse": {
+    "de": "läuft"
+   },
+   "uebersetzung": {
+    "de": "Wie es auch läuft, es wird ein Erfolg."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-060",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-chiunque-qualunque",
+   "satz": "[Comunque] sia andata, sono felice.",
+   "hinweis": "wie auch immer",
+   "glosse": {
+    "de": "wie auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wie es auch gelaufen ist, ich bin glücklich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-061",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-trapassato-remoto",
+   "satz": "Dopo che [ebbe] mangiato, l'oca dormì.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "gegessen hatte"
+   },
+   "uebersetzung": {
+    "de": "Nachdem die Gans gegessen hatte, schlief sie."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-062",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-trapassato-remoto",
+   "satz": "Appena fu [arrivato], chiamò la madre.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "angekommen war"
+   },
+   "uebersetzung": {
+    "de": "Sobald er angekommen war, rief er seine Mutter an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-063",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-trapassato-remoto",
+   "satz": "Quando [ebbero] finito, partirono.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "beendet hatten"
+   },
+   "uebersetzung": {
+    "de": "Als sie fertig waren, brachen sie auf."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-064",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-trapassato-remoto",
+   "satz": "Dopo che il re [fu] uscito, tutti risero.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "hinausgegangen war"
+   },
+   "uebersetzung": {
+    "de": "Nachdem der König hinausgegangen war, lachten alle."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-065",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-trapassato-remoto",
+   "satz": "Non appena ebbe [letto] la lettera, pianse.",
+   "hinweis": "leggere",
+   "glosse": {
+    "de": "gelesen hatte"
+   },
+   "uebersetzung": {
+    "de": "Kaum hatte sie den Brief gelesen, weinte sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-066",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-registro",
+   "satz": "Signora, come [sta]?",
+   "hinweis": "stare (Lei)",
+   "glosse": {
+    "de": "geht es (Ihnen)"
+   },
+   "uebersetzung": {
+    "de": "Wie geht es Ihnen, gnädige Frau?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-067",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-registro",
+   "satz": "Prego, si [accomodi]!",
+   "hinweis": "accomodarsi (Lei)",
+   "glosse": {
+    "de": "nehmen Sie Platz"
+   },
+   "uebersetzung": {
+    "de": "Bitte, nehmen Sie Platz!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-068",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-registro",
+   "satz": "[La] ringrazio per l'aiuto.",
+   "hinweis": "Lei · Objekt",
+   "glosse": {
+    "de": "Ihnen"
+   },
+   "uebersetzung": {
+    "de": "Ich danke Ihnen für die Hilfe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-069",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-registro",
+   "satz": "Mi può dare il [Suo] numero?",
+   "hinweis": "Lei · Possessiv",
+   "glosse": {
+    "de": "Ihre"
+   },
+   "uebersetzung": {
+    "de": "Können Sie mir Ihre Nummer geben?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-070",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-registro",
+   "satz": "Professore, [Le] posso fare una domanda?",
+   "hinweis": "Lei · indirekt",
+   "glosse": {
+    "de": "Ihnen"
+   },
+   "uebersetzung": {
+    "de": "Herr Professor, darf ich Ihnen eine Frage stellen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-071",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-verbi-pronominali",
+   "satz": "Ce la [faccio] da solo.",
+   "hinweis": "farcela",
+   "glosse": {
+    "de": "schaffe (es)"
+   },
+   "uebersetzung": {
+    "de": "Ich schaffe es allein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-072",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-verbi-pronominali",
+   "satz": "L'oca se ne [va] senza salutare.",
+   "hinweis": "andarsene",
+   "glosse": {
+    "de": "geht (weg)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht, ohne sich zu verabschieden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-073",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-verbi-pronominali",
+   "satz": "Non te la [prendere]!",
+   "hinweis": "prendersela",
+   "glosse": {
+    "de": "nimm (es nicht übel)"
+   },
+   "uebersetzung": {
+    "de": "Nimm es nicht persönlich!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-074",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-verbi-pronominali",
+   "satz": "Con l'inglese me la [cavo].",
+   "hinweis": "cavarsela",
+   "glosse": {
+    "de": "komme (zurecht)"
+   },
+   "uebersetzung": {
+    "de": "Mit Englisch komme ich zurecht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-075",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-verbi-pronominali",
+   "satz": "Ce l'[abbiamo] fatta!",
+   "hinweis": "farcela",
+   "glosse": {
+    "de": "haben (es geschafft)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben es geschafft!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-076",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-comparativi-c1",
+   "satz": "Fa [sempre] più caldo.",
+   "hinweis": "immer mehr",
+   "glosse": {
+    "de": "immer"
+   },
+   "uebersetzung": {
+    "de": "Es wird immer wärmer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-077",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-comparativi-c1",
+   "satz": "Più studio, [più] imparo.",
+   "hinweis": "je … desto",
+   "glosse": {
+    "de": "desto mehr"
+   },
+   "uebersetzung": {
+    "de": "Je mehr ich lerne, desto mehr weiß ich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-c1-078",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-comparativi-c1",
+   "satz": "È tanto bella [quanto] intelligente.",
+   "hinweis": "tanto …",
+   "glosse": {
+    "de": "wie (sowohl … als auch)"
+   },
+   "uebersetzung": {
+    "de": "Sie ist ebenso schön wie klug."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-079",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-comparativi-c1",
+   "satz": "Non è tanto il prezzo, [quanto] la qualità.",
+   "hinweis": "non tanto …",
+   "glosse": {
+    "de": "sondern vielmehr"
+   },
+   "uebersetzung": {
+    "de": "Es geht nicht so sehr um den Preis als um die Qualität."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-c1-080",
+   "ziel": "it",
+   "niveau": "c1",
+   "thema": "it-c1-comparativi-c1",
+   "satz": "L'oca canta [sempre] meglio.",
+   "hinweis": "immer besser",
+   "glosse": {
+    "de": "immer"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt immer besser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

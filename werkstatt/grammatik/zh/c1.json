@@ -1,0 +1,1568 @@
+{
+ "ziel": "zh",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-zh-c1-001",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "鲁迅生[于]1881年。",
+   "hinweis": "书面的“在”",
+   "glosse": {
+    "de": "in, im"
+   },
+   "uebersetzung": {
+    "de": "Lu Xun wurde im Jahr 1881 geboren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-002",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "失败是成功[之]母。",
+   "hinweis": "书面的“的”",
+   "glosse": {
+    "de": "(Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Scheitern ist die Mutter des Erfolgs."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-003",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "健康重[于]财富。",
+   "hinweis": "书面的“比”",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Gesundheit ist wichtiger als Reichtum."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-004",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "哥哥爱热闹，弟弟[则]喜欢安静。",
+   "hinweis": "书面 · 对比",
+   "glosse": {
+    "de": "hingegen"
+   },
+   "uebersetzung": {
+    "de": "Der ältere Bruder mag Trubel, der jüngere hingegen Ruhe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-005",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "这只鹅聪明[而]勇敢。",
+   "hinweis": "书面的“又”",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Diese Gans ist klug und mutig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-006",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "请各位带好护照[及]机票。",
+   "hinweis": "书面的“和”",
+   "glosse": {
+    "de": "sowie"
+   },
+   "uebersetzung": {
+    "de": "Bitte halten Sie Pass sowie Flugticket bereit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-007",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "公司公布了新产品及[其]价格。",
+   "hinweis": "书面的“它的”",
+   "glosse": {
+    "de": "dessen"
+   },
+   "uebersetzung": {
+    "de": "Die Firma gab das neue Produkt und dessen Preis bekannt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-008",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shumian",
+   "satz": "[若]有疑问，请与我们联系。",
+   "hinweis": "书面的“如果”",
+   "glosse": {
+    "de": "falls"
+   },
+   "uebersetzung": {
+    "de": "Falls Sie Fragen haben, kontaktieren Sie uns bitte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-009",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "金钱[固然]重要，但不是一切。",
+   "hinweis": "……但 · 先承认",
+   "glosse": {
+    "de": "zwar"
+   },
+   "uebersetzung": {
+    "de": "Geld ist zwar wichtig, aber nicht alles."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-010",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "[鉴于]目前的情况，会议推迟。",
+   "hinweis": "考虑到",
+   "glosse": {
+    "de": "in Anbetracht"
+   },
+   "uebersetzung": {
+    "de": "In Anbetracht der Lage wird die Sitzung verschoben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-011",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "多运动身体好，[反之]容易生病。",
+   "hinweis": "相反的情况",
+   "glosse": {
+    "de": "umgekehrt"
+   },
+   "uebersetzung": {
+    "de": "Wer sich bewegt, bleibt gesund, umgekehrt wird man leicht krank."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-012",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "他的歌在全国[乃至]全世界都很有名。",
+   "hinweis": "范围更大",
+   "glosse": {
+    "de": "ja sogar"
+   },
+   "uebersetzung": {
+    "de": "Seine Lieder sind im ganzen Land, ja weltweit bekannt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-013",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "鹅先学会了听，[进而]学会了唱。",
+   "hinweis": "再进一步",
+   "glosse": {
+    "de": "und dann weiter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lernte erst zuhören und dann auch singen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-014",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "他[非但]没道歉，反而笑了。",
+   "hinweis": "……反而 · 书面的“不但”",
+   "glosse": {
+    "de": "nicht nur"
+   },
+   "uebersetzung": {
+    "de": "Er entschuldigte sich nicht nur nicht, er lachte sogar."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-015",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "吃了药，病[反而]更重了。",
+   "hinweis": "跟希望的不一样",
+   "glosse": {
+    "de": "im Gegenteil"
+   },
+   "uebersetzung": {
+    "de": "Nach der Medizin wurde die Krankheit sogar schlimmer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-016",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-guanlian-c1",
+   "satz": "[倘若]鹅当市长，公园会更多。",
+   "hinweis": "书面的“如果”（两个字）",
+   "glosse": {
+    "de": "falls"
+   },
+   "uebersetzung": {
+    "de": "Wäre die Gans Bürgermeisterin, gäbe es mehr Parks."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-017",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "骑车上班又健康又省钱，真是一举[两]得。",
+   "hinweis": "数字：一＋一",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Radfahren ist gesund und spart Geld: zwei Fliegen mit einer Klappe."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-018",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "鹅说话开门见[山]，从不绕弯子。",
+   "hinweis": "比河高得多",
+   "glosse": {
+    "de": "Berg (direkt zur Sache)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kommt direkt zur Sache, nie auf Umwegen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-019",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "他做事总是半途而[废]。",
+   "hinweis": "停止、放弃",
+   "glosse": {
+    "de": "aufgeben (auf halbem Weg)"
+   },
+   "uebersetzung": {
+    "de": "Er gibt immer auf halbem Weg auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-020",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "世界上的事情千变[万]化。",
+   "hinweis": "一千的十倍",
+   "glosse": {
+    "de": "zehntausend (ständig anders)"
+   },
+   "uebersetzung": {
+    "de": "Die Dinge der Welt ändern sich ständig."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-021",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "学习要循[序]渐进。",
+   "hinweis": "先后排列",
+   "glosse": {
+    "de": "Reihenfolge (Schritt für Schritt)"
+   },
+   "uebersetzung": {
+    "de": "Lernen soll man Schritt für Schritt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-022",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "听了这话，鹅恍然大[悟]。",
+   "hinweis": "突然明白",
+   "glosse": {
+    "de": "begreifen (plötzlich)"
+   },
+   "uebersetzung": {
+    "de": "Als sie das hörte, ging der Gans ein Licht auf."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-023",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "我们对这里的环境已经[习]以为常。",
+   "hinweis": "做久了，成为自然",
+   "glosse": {
+    "de": "gewohnt"
+   },
+   "uebersetzung": {
+    "de": "Wir haben uns an die Umgebung hier längst gewöhnt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-024",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-chengyu",
+   "satz": "画蛇添[足]，反而不好。",
+   "hinweis": "脚（书面）",
+   "glosse": {
+    "de": "Füße (Überflüssiges)"
+   },
+   "uebersetzung": {
+    "de": "Überflüssiges hinzuzufügen macht es nur schlechter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-025",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "[正是]这本书改变了我的生活。",
+   "hinweis": "就是它，没错",
+   "glosse": {
+    "de": "genau (es ist)"
+   },
+   "uebersetzung": {
+    "de": "Genau dieses Buch hat mein Leben verändert."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-026",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "大家都到了，[唯独]鹅没来。",
+   "hinweis": "只有一个例外",
+   "glosse": {
+    "de": "einzig"
+   },
+   "uebersetzung": {
+    "de": "Alle waren da, einzig die Gans fehlte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-027",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "[就连]专家也答不出来。",
+   "hinweis": "……也 · 极端例子",
+   "glosse": {
+    "de": "selbst"
+   },
+   "uebersetzung": {
+    "de": "Selbst Experten konnten nicht antworten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-028",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "这道菜[可]不简单！",
+   "hinweis": "口语强调：一个字",
+   "glosse": {
+    "de": "wirklich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Gericht ist wirklich nicht einfach!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-029",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "这件事，我[早就]知道了。",
+   "hinweis": "很久以前",
+   "glosse": {
+    "de": "schon längst"
+   },
+   "uebersetzung": {
+    "de": "Das weiß ich schon längst."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-030",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "[再也]没有人见过那只鹅。",
+   "hinweis": "以后一直没有",
+   "glosse": {
+    "de": "nie wieder"
+   },
+   "uebersetzung": {
+    "de": "Niemand hat jene Gans je wieder gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-031",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "[终于]，雨停了，太阳出来了。",
+   "hinweis": "等了很久",
+   "glosse": {
+    "de": "endlich"
+   },
+   "uebersetzung": {
+    "de": "Endlich hörte der Regen auf, und die Sonne kam heraus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-032",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-qiangdiao",
+   "satz": "我[偏]要试一试。",
+   "hinweis": "大家反对，我还要",
+   "glosse": {
+    "de": "erst recht"
+   },
+   "uebersetzung": {
+    "de": "Ich will es erst recht versuchen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-033",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "请问您[贵]姓？",
+   "hinweis": "客气地问姓",
+   "glosse": {
+    "de": "wert (Ihr)"
+   },
+   "uebersetzung": {
+    "de": "Wie ist bitte Ihr Familienname?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-034",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "[敬请]各位来宾入座。",
+   "hinweis": "很正式的“请”",
+   "glosse": {
+    "de": "wir bitten höflich"
+   },
+   "uebersetzung": {
+    "de": "Wir bitten alle Gäste, Platz zu nehmen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-035",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "[谨]代表公司向大家表示感谢。",
+   "hinweis": "正式讲话的开头 · 郑重",
+   "glosse": {
+    "de": "ehrerbietig"
+   },
+   "uebersetzung": {
+    "de": "Im Namen der Firma möchte ich allen danken."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-036",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "[劳驾]，请让一下。",
+   "hinweis": "麻烦您（北方口语）",
+   "glosse": {
+    "de": "verzeihen Sie"
+   },
+   "uebersetzung": {
+    "de": "Verzeihung, lassen Sie mich bitte durch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-037",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "鹅女士，久仰[大名]！",
+   "hinweis": "您的名字",
+   "glosse": {
+    "de": "(Ihr großer) Name"
+   },
+   "uebersetzung": {
+    "de": "Frau Gans, ich habe schon viel von Ihnen gehört!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-038",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "恕我[直言]，这个计划不现实。",
+   "hinweis": "直接地说",
+   "glosse": {
+    "de": "offen sprechen"
+   },
+   "uebersetzung": {
+    "de": "Verzeihen Sie meine Offenheit, der Plan ist unrealistisch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-039",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "[承蒙]您的关照，不胜感激。",
+   "hinweis": "受到（客气）",
+   "glosse": {
+    "de": "dank (Ihrer Güte)"
+   },
+   "uebersetzung": {
+    "de": "Für Ihre Unterstützung sind wir sehr dankbar."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-040",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhengshi",
+   "satz": "此致[敬礼]",
+   "hinweis": "信的结尾",
+   "glosse": {
+    "de": "(Gruß)"
+   },
+   "uebersetzung": {
+    "de": "Mit freundlichen Grüßen"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-041",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-dongci-chouxiang",
+   "satz": "双方就价格[进行]了讨论。",
+   "hinweis": "过程、活动",
+   "glosse": {
+    "de": "führten durch"
+   },
+   "uebersetzung": {
+    "de": "Beide Seiten führten Gespräche über den Preis."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-042",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-dongci-chouxiang",
+   "satz": "这个问题必须[加以]解决。",
+   "hinweis": "……解决 · 处理",
+   "glosse": {
+    "de": "(einer Lösung) zuführen"
+   },
+   "uebersetzung": {
+    "de": "Dieses Problem muss gelöst werden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-043",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-dongci-chouxiang",
+   "satz": "政府[作出]了重要决定。",
+   "hinweis": "……决定",
+   "glosse": {
+    "de": "traf"
+   },
+   "uebersetzung": {
+    "de": "Die Regierung traf eine wichtige Entscheidung."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-044",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-dongci-chouxiang",
+   "satz": "鹅对邻居[给予]了很大的帮助。",
+   "hinweis": "……帮助 · 书面的“给”",
+   "glosse": {
+    "de": "gewährte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans gewährte den Nachbarn große Hilfe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-045",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-dongci-chouxiang",
+   "satz": "专家对数据[进行]了分析。",
+   "hinweis": "过程、活动",
+   "glosse": {
+    "de": "führten durch"
+   },
+   "uebersetzung": {
+    "de": "Die Experten führten eine Analyse der Daten durch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-046",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-jinyici",
+   "satz": "先住在柏林，[后来]搬到了维也纳。",
+   "hinweis": "过去的事 · 不能说将来",
+   "glosse": {
+    "de": "später (Vergangenheit)"
+   },
+   "uebersetzung": {
+    "de": "Erst wohnte ich in Berlin, später zog ich nach Wien."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-047",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-jinyici",
+   "satz": "你喝茶[还是]喝咖啡？",
+   "hinweis": "选择问句",
+   "glosse": {
+    "de": "oder (Frage)"
+   },
+   "uebersetzung": {
+    "de": "Trinkst du Tee oder Kaffee?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-048",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-jinyici",
+   "satz": "周末我看书[或者]散步。",
+   "hinweis": "陈述句的选择",
+   "glosse": {
+    "de": "oder (Aussage)"
+   },
+   "uebersetzung": {
+    "de": "Am Wochenende lese ich oder gehe spazieren."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-049",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-jinyici",
+   "satz": "鹅[往往]在春天最活泼。",
+   "hinweis": "一般规律",
+   "glosse": {
+    "de": "in der Regel"
+   },
+   "uebersetzung": {
+    "de": "Gänse sind in der Regel im Frühling am lebhaftesten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-050",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-jinyici",
+   "satz": "[关于]鹅的传说很多。",
+   "hinweis": "内容 · 放在句首",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Über Gänse gibt es viele Legenden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-051",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shuangchong",
+   "satz": "听众[无不]感动。",
+   "hinweis": "没有一个例外",
+   "glosse": {
+    "de": "ausnahmslos"
+   },
+   "uebersetzung": {
+    "de": "Die Zuhörer waren ausnahmslos gerührt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-052",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shuangchong",
+   "satz": "我[不能不]说实话。",
+   "hinweis": "必须（三个字）",
+   "glosse": {
+    "de": "kann nicht anders als"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nicht anders, als die Wahrheit zu sagen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-053",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shuangchong",
+   "satz": "贵的东西[未必]好。",
+   "hinweis": "不一定",
+   "glosse": {
+    "de": "nicht unbedingt"
+   },
+   "uebersetzung": {
+    "de": "Teure Dinge sind nicht unbedingt gut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-054",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shuangchong",
+   "satz": "没有一只鹅[不]喜欢水。",
+   "hinweis": "两次否定＝肯定",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Es gibt keine Gans, die Wasser nicht mag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-055",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-shuangchong",
+   "satz": "他的话不[无]道理。",
+   "hinweis": "书面的“没有”",
+   "glosse": {
+    "de": "ohne"
+   },
+   "uebersetzung": {
+    "de": "Seine Worte sind nicht ohne Sinn."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-056",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhuguan",
+   "satz": "[据说]这只鹅已经三十岁了。",
+   "hinweis": "听别人讲",
+   "glosse": {
+    "de": "man sagt"
+   },
+   "uebersetzung": {
+    "de": "Man sagt, diese Gans sei schon dreißig."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-057",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhuguan",
+   "satz": "[恐怕]他今天来不了了。",
+   "hinweis": "担心 · 估计",
+   "glosse": {
+    "de": "ich fürchte"
+   },
+   "uebersetzung": {
+    "de": "Ich fürchte, er kann heute nicht kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-058",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhuguan",
+   "satz": "[按理说]，火车应该到了。",
+   "hinweis": "根据一般道理",
+   "glosse": {
+    "de": "eigentlich"
+   },
+   "uebersetzung": {
+    "de": "Eigentlich müsste der Zug schon da sein."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-059",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhuguan",
+   "satz": "走了一天，鹅[想必]很累了。",
+   "hinweis": "我估计一定 · 书面",
+   "glosse": {
+    "de": "sicherlich"
+   },
+   "uebersetzung": {
+    "de": "Nach einem Tag Fußmarsch ist die Gans sicherlich müde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-060",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-zhuguan",
+   "satz": "[毫无疑问]，这是最好的办法。",
+   "hinweis": "百分之百确定",
+   "glosse": {
+    "de": "zweifellos"
+   },
+   "uebersetzung": {
+    "de": "Das ist zweifellos die beste Lösung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-061",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-bi-yu",
+   "satz": "湖面[像]镜子一样平静。",
+   "hinweis": "……一样",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Der See ist ruhig wie ein Spiegel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-062",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-bi-yu",
+   "satz": "他跑得飞[似的]。",
+   "hinweis": "放在最后 · 一样",
+   "glosse": {
+    "de": "wie (hinten)"
+   },
+   "uebersetzung": {
+    "de": "Er läuft, als würde er fliegen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-063",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-bi-yu",
+   "satz": "鹅走路的样子[仿佛]是个女王。",
+   "hinweis": "书面的“好像”",
+   "glosse": {
+    "de": "als ob"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht, als wäre sie eine Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-064",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-bi-yu",
+   "satz": "与其说他聪明，[不如说]他努力。",
+   "hinweis": "与其说……",
+   "glosse": {
+    "de": "eher"
+   },
+   "uebersetzung": {
+    "de": "Er ist eher fleißig als klug."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-065",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-bi-yu",
+   "satz": "时间[如同]流水，一去不回。",
+   "hinweis": "书面的“好像”：如……",
+   "glosse": {
+    "de": "gleich, wie"
+   },
+   "uebersetzung": {
+    "de": "Die Zeit ist wie fließendes Wasser, sie kehrt nicht zurück."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-066",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-xinwen",
+   "satz": "[据]本报报道，气温将继续上升。",
+   "hinweis": "……报道 · 消息来源",
+   "glosse": {
+    "de": "laut"
+   },
+   "uebersetzung": {
+    "de": "Laut unserem Bericht steigen die Temperaturen weiter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-067",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-xinwen",
+   "satz": "新机场[将]于明年开放。",
+   "hinweis": "书面的“会”",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Der neue Flughafen wird nächstes Jahr eröffnet."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-c1-068",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-xinwen",
+   "satz": "一只鹅闯入银行，[该]鹅已被带走。",
+   "hinweis": "书面的“这只”",
+   "glosse": {
+    "de": "besagte"
+   },
+   "uebersetzung": {
+    "de": "Eine Gans drang in eine Bank ein; sie wurde abgeführt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-069",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-xinwen",
+   "satz": "[截至]昨日，共有五百人报名。",
+   "hinweis": "到……为止",
+   "glosse": {
+    "de": "bis (Stand)"
+   },
+   "uebersetzung": {
+    "de": "Bis gestern haben sich insgesamt 500 Personen angemeldet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-070",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-xinwen",
+   "satz": "两国领导人[就]贸易问题交换了意见。",
+   "hinweis": "关于 · 一个字",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Die Staatschefs tauschten sich über Handelsfragen aus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-071",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-koutou",
+   "satz": "他[动不动]就生气。",
+   "hinweis": "……就 · 很容易",
+   "glosse": {
+    "de": "bei jeder Kleinigkeit"
+   },
+   "uebersetzung": {
+    "de": "Er ärgert sich bei jeder Kleinigkeit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-072",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-koutou",
+   "satz": "鹅说走[就]走，什么也没带。",
+   "hinweis": "马上",
+   "glosse": {
+    "de": "(dann) sofort"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ging spontan los und nahm nichts mit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-073",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-koutou",
+   "satz": "这有什么[好]笑的？",
+   "hinweis": "值得",
+   "glosse": {
+    "de": "wert (zu)"
+   },
+   "uebersetzung": {
+    "de": "Was gibt es da zu lachen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-074",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-koutou",
+   "satz": "[爱]来不来，随你的便。",
+   "hinweis": "……不…… · 没关系",
+   "glosse": {
+    "de": "(nach) Lust"
+   },
+   "uebersetzung": {
+    "de": "Komm oder komm nicht, ganz wie du willst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-075",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-koutou",
+   "satz": "看[把]鹅高兴的！",
+   "hinweis": "看……高兴的",
+   "glosse": {
+    "de": "(wie sehr)"
+   },
+   "uebersetzung": {
+    "de": "Schau, wie sich die Gans freut!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-076",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-gouci",
+   "satz": "全球[化]影响着每个人。",
+   "hinweis": "变成全球的",
+   "glosse": {
+    "de": "(-isierung)"
+   },
+   "uebersetzung": {
+    "de": "Die Globalisierung beeinflusst jeden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-077",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-gouci",
+   "satz": "这个计划的可能[性]不大。",
+   "hinweis": "抽象名词的后缀",
+   "glosse": {
+    "de": "(-heit, -keit)"
+   },
+   "uebersetzung": {
+    "de": "Die Wahrscheinlichkeit dieses Plans ist nicht groß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-078",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-gouci",
+   "satz": "鹅是一位有名的艺术[家]。",
+   "hinweis": "做艺术的人",
+   "glosse": {
+    "de": "(Fachmensch)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist eine berühmte Künstlerin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-079",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-gouci",
+   "satz": "请注意空气的湿[度]。",
+   "hinweis": "后缀：数值高低",
+   "glosse": {
+    "de": "(Grad)"
+   },
+   "uebersetzung": {
+    "de": "Bitte achten Sie auf die Luftfeuchtigkeit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-c1-080",
+   "ziel": "zh",
+   "niveau": "c1",
+   "thema": "zh-c1-gouci",
+   "satz": "[志愿]者帮助了很多老人。",
+   "hinweis": "自己愿意，不要钱",
+   "glosse": {
+    "de": "freiwillig"
+   },
+   "uebersetzung": {
+    "de": "Freiwillige halfen vielen alten Menschen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

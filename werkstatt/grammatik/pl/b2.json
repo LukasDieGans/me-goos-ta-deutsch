@@ -1,0 +1,1878 @@
+{
+ "ziel": "pl",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-pl-b2-001",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "Gęś śpiewa, [pływając].",
+   "hinweis": "pływać · gleichzeitig",
+   "glosse": {
+    "de": "beim Schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt beim Schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-002",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Czytając] gazetę, piję kawę.",
+   "hinweis": "czytać · gleichzeitig",
+   "glosse": {
+    "de": "beim Lesen"
+   },
+   "uebersetzung": {
+    "de": "Beim Zeitunglesen trinke ich Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-003",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Zjadłszy] obiad, poszliśmy na spacer.",
+   "hinweis": "zjeść · vorher",
+   "glosse": {
+    "de": "nachdem wir gegessen hatten"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Mittagessen gingen wir spazieren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-004",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "Nie rozmawiaj, [jedząc]!",
+   "hinweis": "jeść · gleichzeitig",
+   "glosse": {
+    "de": "beim Essen"
+   },
+   "uebersetzung": {
+    "de": "Sprich nicht beim Essen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-005",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Wróciwszy] do domu, zadzwoniła do siostry.",
+   "hinweis": "wrócić · vorher",
+   "glosse": {
+    "de": "nachdem sie zurück war"
+   },
+   "uebersetzung": {
+    "de": "Nach ihrer Rückkehr rief sie ihre Schwester an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-006",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Idąc] do pracy, spotkałem Ewę.",
+   "hinweis": "iść · gleichzeitig",
+   "glosse": {
+    "de": "auf dem Weg"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Weg zur Arbeit traf ich Ewa."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-007",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Słuchając] muzyki, gęś zasnęła.",
+   "hinweis": "słuchać · gleichzeitig",
+   "glosse": {
+    "de": "beim Hören"
+   },
+   "uebersetzung": {
+    "de": "Beim Musikhören schlief die Gans ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-008",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Przeczytawszy] list, rozpłakała się.",
+   "hinweis": "przeczytać · vorher",
+   "glosse": {
+    "de": "nachdem sie gelesen hatte"
+   },
+   "uebersetzung": {
+    "de": "Nachdem sie den Brief gelesen hatte, weinte sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-009",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Mając] czas, pomogę ci.",
+   "hinweis": "mieć · gleichzeitig",
+   "glosse": {
+    "de": "da ich … habe"
+   },
+   "uebersetzung": {
+    "de": "Da ich Zeit habe, helfe ich dir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-010",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-imieslow-przyslowkowy",
+   "satz": "[Będąc] w Krakowie, zwiedziłem Wawel.",
+   "hinweis": "być · gleichzeitig",
+   "glosse": {
+    "de": "als ich … war"
+   },
+   "uebersetzung": {
+    "de": "Als ich in Krakau war, besichtigte ich den Wawel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-011",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdybym wiedział, [przyszedłbym].",
+   "hinweis": "przyjść (ja, m.)",
+   "glosse": {
+    "de": "wäre gekommen"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es gewusst, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-012",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdybyś mnie [zapytała], pomogłabym ci.",
+   "hinweis": "zapytać (ty, f.)",
+   "glosse": {
+    "de": "gefragt hättest"
+   },
+   "uebersetzung": {
+    "de": "Hättest du mich gefragt, hätte ich dir geholfen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-013",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdyby gęś [wygrała], urządziłaby imprezę.",
+   "hinweis": "wygrać (ona)",
+   "glosse": {
+    "de": "gewonnen hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans gewonnen, hätte sie eine Party gegeben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-014",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "[Gdybyśmy] wyjechali wcześniej, zdążylibyśmy.",
+   "hinweis": "my",
+   "glosse": {
+    "de": "hätten wir"
+   },
+   "uebersetzung": {
+    "de": "Wären wir früher losgefahren, hätten wir es geschafft."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-015",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdyby nie padało, [poszlibyśmy] nad morze.",
+   "hinweis": "pójść (my)",
+   "glosse": {
+    "de": "wären gegangen"
+   },
+   "uebersetzung": {
+    "de": "Hätte es nicht geregnet, wären wir ans Meer gegangen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-016",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Bez ciebie nie [dałbym] rady.",
+   "hinweis": "dać radę (ja, m.)",
+   "glosse": {
+    "de": "hätte geschafft"
+   },
+   "uebersetzung": {
+    "de": "Ohne dich hätte ich es nicht geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-017",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdyby [uczył] się więcej, zdałby egzamin.",
+   "hinweis": "uczyć się (on)",
+   "glosse": {
+    "de": "gelernt hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte er mehr gelernt, hätte er die Prüfung bestanden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-018",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-gdyby-przeszly",
+   "satz": "Gdyby nie gęś, nikt by tego nie [zauważył].",
+   "hinweis": "zauważyć",
+   "glosse": {
+    "de": "bemerkt"
+   },
+   "uebersetzung": {
+    "de": "Ohne die Gans hätte das niemand bemerkt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-019",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Most [jest] właśnie budowany.",
+   "hinweis": "być (Vorgang)",
+   "glosse": {
+    "de": "wird (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wird gerade gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-020",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Most [został] zbudowany w 1990 roku.",
+   "hinweis": "zostać (Vergangenheit)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wurde 1990 gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-021",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Nowa szkoła [zostanie] otwarta w maju.",
+   "hinweis": "zostać (Zukunft)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Die neue Schule wird im Mai eröffnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-022",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Gęś została [wybrana] królową stawu.",
+   "hinweis": "wybrać",
+   "glosse": {
+    "de": "gewählt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zur Königin des Teichs gewählt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-023",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Te książki [są] czytane na całym świecie.",
+   "hinweis": "być (Vorgang)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Diese Bücher werden auf der ganzen Welt gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-024",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Obraz został [namalowany] przez Matejkę.",
+   "hinweis": "namalować",
+   "glosse": {
+    "de": "gemalt"
+   },
+   "uebersetzung": {
+    "de": "Das Bild wurde von Matejko gemalt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-025",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Sklep [był] zamknięty przez tydzień.",
+   "hinweis": "być (Zustand)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Der Laden war eine Woche lang geschlossen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-026",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-bierna-b2",
+   "satz": "Wszystkie ciastka zostały [zjedzone].",
+   "hinweis": "zjeść",
+   "glosse": {
+    "de": "gegessen"
+   },
+   "uebersetzung": {
+    "de": "Alle Kekse wurden aufgegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-027",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "[Czytanie] to moje hobby.",
+   "hinweis": "czytać",
+   "glosse": {
+    "de": "das Lesen"
+   },
+   "uebersetzung": {
+    "de": "Lesen ist mein Hobby."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-028",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "[Palenie] jest tu zabronione.",
+   "hinweis": "palić",
+   "glosse": {
+    "de": "das Rauchen"
+   },
+   "uebersetzung": {
+    "de": "Rauchen ist hier verboten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-029",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "Gęś kocha [pływanie].",
+   "hinweis": "pływać",
+   "glosse": {
+    "de": "das Schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt das Schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-030",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "Dziękuję za [zaproszenie].",
+   "hinweis": "zaprosić",
+   "glosse": {
+    "de": "die Einladung"
+   },
+   "uebersetzung": {
+    "de": "Danke für die Einladung."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-031",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "Mam dużo do [zrobienia].",
+   "hinweis": "zrobić",
+   "glosse": {
+    "de": "zu erledigen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe viel zu erledigen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-032",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "[Picie] wody jest zdrowe.",
+   "hinweis": "pić",
+   "glosse": {
+    "de": "das Trinken"
+   },
+   "uebersetzung": {
+    "de": "Wasser trinken ist gesund."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-033",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "To [rozwiązanie] jest proste.",
+   "hinweis": "rozwiązać",
+   "glosse": {
+    "de": "die Lösung"
+   },
+   "uebersetzung": {
+    "de": "Diese Lösung ist einfach."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-034",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-odczasownikowe",
+   "satz": "Po [przyjeździe] zadzwonię.",
+   "hinweis": "przyjechać",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Nach der Ankunft rufe ich an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-035",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "[Zeszłam] po schodach.",
+   "hinweis": "z- (herunter)",
+   "glosse": {
+    "de": "ging hinunter"
+   },
+   "uebersetzung": {
+    "de": "Ich ging die Treppe hinunter."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-036",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "Goście się [rozeszli] o północy.",
+   "hinweis": "roz- (auseinander)",
+   "glosse": {
+    "de": "gingen auseinander"
+   },
+   "uebersetzung": {
+    "de": "Die Gäste gingen um Mitternacht auseinander."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-037",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "Gęś [obeszła] cały park.",
+   "hinweis": "ob- (herum)",
+   "glosse": {
+    "de": "ging herum"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ging um den ganzen Park herum."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-038",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "[Podejdź] bliżej!",
+   "hinweis": "pod- (heran)",
+   "glosse": {
+    "de": "komm (näher)"
+   },
+   "uebersetzung": {
+    "de": "Komm näher!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-039",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "[Najadłem] się pierogów.",
+   "hinweis": "na- (satt)",
+   "glosse": {
+    "de": "habe mich satt gegessen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe mich an Piroggen satt gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-040",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "[Wszedł] do pokoju bez pukania.",
+   "hinweis": "w- (hinein)",
+   "glosse": {
+    "de": "kam herein"
+   },
+   "uebersetzung": {
+    "de": "Er kam ohne anzuklopfen ins Zimmer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-041",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "Samolot [odleciał] o czasie.",
+   "hinweis": "od- (weg)",
+   "glosse": {
+    "de": "flog ab"
+   },
+   "uebersetzung": {
+    "de": "Das Flugzeug ist pünktlich abgeflogen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-042",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przedrostki-b2",
+   "satz": "[Przyleciała] gęś z Kanady.",
+   "hinweis": "przy- (ankommen)",
+   "glosse": {
+    "de": "kam (geflogen)"
+   },
+   "uebersetzung": {
+    "de": "Eine Gans ist aus Kanada angeflogen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-043",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Boję się [pająków].",
+   "hinweis": "bać się · Gen.",
+   "glosse": {
+    "de": "Spinnen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Angst vor Spinnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-044",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Gęś szuka [kapelusza].",
+   "hinweis": "szukać · Gen.",
+   "glosse": {
+    "de": "den Hut"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht ihren Hut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-045",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Ufam [tobie].",
+   "hinweis": "ufać · Dat.",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Ich vertraue dir."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-046",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Ewa zajmuje się [dziećmi].",
+   "hinweis": "zajmować się · Instr.",
+   "glosse": {
+    "de": "um die Kinder"
+   },
+   "uebersetzung": {
+    "de": "Ewa kümmert sich um die Kinder."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-047",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Słucham [radia].",
+   "hinweis": "słuchać · Gen.",
+   "glosse": {
+    "de": "Radio"
+   },
+   "uebersetzung": {
+    "de": "Ich höre Radio."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-048",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Interesuję się [historią].",
+   "hinweis": "interesować się · Instr.",
+   "glosse": {
+    "de": "für Geschichte"
+   },
+   "uebersetzung": {
+    "de": "Ich interessiere mich für Geschichte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-049",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Pomagam [sąsiadce].",
+   "hinweis": "pomagać · Dat.",
+   "glosse": {
+    "de": "der Nachbarin"
+   },
+   "uebersetzung": {
+    "de": "Ich helfe der Nachbarin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-050",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-rekcja",
+   "satz": "Gęś używa [okularów] do czytania.",
+   "hinweis": "używać · Gen.",
+   "glosse": {
+    "de": "eine Brille"
+   },
+   "uebersetzung": {
+    "de": "Die Gans benutzt zum Lesen eine Brille."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-051",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyzwalajace",
+   "satz": "[Chociaż] jest zmęczona, pracuje.",
+   "hinweis": "Nebensatz",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie müde ist, arbeitet sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   },
+   "auch": [
+    "Choć"
+   ]
+  },
+  {
+   "id": "g-pl-b2-052",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyzwalajace",
+   "satz": "[Mimo] deszczu gęś się kąpie.",
+   "hinweis": "mit Genitiv",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz des Regens badet die Gans."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-053",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyzwalajace",
+   "satz": "Mimo [że] jest bogaty, żyje skromnie.",
+   "hinweis": "mimo …",
+   "glosse": {
+    "de": "dass (obwohl)"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er reich ist, lebt er bescheiden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-054",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyzwalajace",
+   "satz": "Poszliśmy, [choć] padało.",
+   "hinweis": "Nebensatz",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Wir gingen, obwohl es regnete."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   },
+   "auch": [
+    "chociaż"
+   ]
+  },
+  {
+   "id": "g-pl-b2-055",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyzwalajace",
+   "satz": "Pomimo [zmęczenia] gęś tańczyła.",
+   "hinweis": "zmęczenie · Gen.",
+   "glosse": {
+    "de": "der Müdigkeit"
+   },
+   "uebersetzung": {
+    "de": "Trotz Müdigkeit tanzte die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-056",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyczynowe",
+   "satz": "Nie przyszedł, [ponieważ] był chory.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Er kam nicht, weil er krank war."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-057",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyczynowe",
+   "satz": "Lot odwołano z [powodu] burzy.",
+   "hinweis": "wegen",
+   "glosse": {
+    "de": "(wegen des)"
+   },
+   "uebersetzung": {
+    "de": "Der Flug wurde wegen des Sturms gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-058",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyczynowe",
+   "satz": "[Dzięki] twojej pomocy zdałem.",
+   "hinweis": "positiv",
+   "glosse": {
+    "de": "dank"
+   },
+   "uebersetzung": {
+    "de": "Dank deiner Hilfe habe ich bestanden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-059",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyczynowe",
+   "satz": "Zostaliśmy w domu, [gdyż] było zimno.",
+   "hinweis": "Grund (gehoben)",
+   "glosse": {
+    "de": "da"
+   },
+   "uebersetzung": {
+    "de": "Wir blieben zu Hause, da es kalt war."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-060",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyczynowe",
+   "satz": "Gęś śpi, [bo] jest zmęczona.",
+   "hinweis": "Grund (ugs.)",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft, weil sie müde ist."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-061",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-celowe",
+   "satz": "Wstałem wcześnie, [aby] zdążyć na pociąg.",
+   "hinweis": "Zweck",
+   "glosse": {
+    "de": "um … zu"
+   },
+   "uebersetzung": {
+    "de": "Ich stand früh auf, um den Zug zu erreichen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": [
+     "koffer"
+    ]
+   },
+   "auch": [
+    "żeby"
+   ]
+  },
+  {
+   "id": "g-pl-b2-062",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-celowe",
+   "satz": "Zrobiliśmy to w [celu] oszczędności.",
+   "hinweis": "formell",
+   "glosse": {
+    "de": "zwecks"
+   },
+   "uebersetzung": {
+    "de": "Wir haben das aus Spargründen gemacht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-063",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-celowe",
+   "satz": "Gęś śpiewa, [aby] wszyscy się cieszyli.",
+   "hinweis": "Zweck",
+   "glosse": {
+    "de": "damit"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt, damit alle sich freuen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   },
+   "auch": [
+    "żeby"
+   ]
+  },
+  {
+   "id": "g-pl-b2-064",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-celowe",
+   "satz": "Mówię głośno, żeby wszyscy [słyszeli].",
+   "hinweis": "słyszeć (l-Form)",
+   "glosse": {
+    "de": "hören"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche laut, damit alle es hören."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-065",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-celowe",
+   "satz": "Przyszedłem, [żeby] ci pomóc.",
+   "hinweis": "Zweck",
+   "glosse": {
+    "de": "um … zu"
+   },
+   "uebersetzung": {
+    "de": "Ich bin gekommen, um dir zu helfen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   },
+   "auch": [
+    "aby"
+   ]
+  },
+  {
+   "id": "g-pl-b2-066",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-coraz-im",
+   "satz": "Jest [coraz] cieplej.",
+   "hinweis": "immer",
+   "glosse": {
+    "de": "immer"
+   },
+   "uebersetzung": {
+    "de": "Es wird immer wärmer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-067",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-coraz-im",
+   "satz": "Im więcej ćwiczę, [tym] lepiej mówię.",
+   "hinweis": "im …",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je mehr ich übe, desto besser spreche ich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-068",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-coraz-im",
+   "satz": "[Im] dłużej gęś śpi, tym lepszy ma humor.",
+   "hinweis": "… tym",
+   "glosse": {
+    "de": "je"
+   },
+   "uebersetzung": {
+    "de": "Je länger die Gans schläft, desto besser ihre Laune."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-069",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-coraz-im",
+   "satz": "Gęś śpiewa coraz [lepiej].",
+   "hinweis": "dobrze (Komparativ)",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt immer besser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-070",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-coraz-im",
+   "satz": "Im szybciej, tym [lepiej].",
+   "hinweis": "dobrze (Komparativ)",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Je schneller, desto besser."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-071",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-zbiorowe",
+   "satz": "Mają [dwoje] dzieci.",
+   "hinweis": "2 · dzieci",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Sie haben zwei Kinder."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-072",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-zbiorowe",
+   "satz": "Gęś ma [troje] gąsiąt.",
+   "hinweis": "3 · gąsięta",
+   "glosse": {
+    "de": "drei"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat drei Gänseküken."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-073",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-zbiorowe",
+   "satz": "Przyszło [czworo] gości.",
+   "hinweis": "4 · gemischt",
+   "glosse": {
+    "de": "vier"
+   },
+   "uebersetzung": {
+    "de": "Vier Gäste kamen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-074",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-zbiorowe",
+   "satz": "[Oboje] rodzice pracują.",
+   "hinweis": "beide · gemischt",
+   "glosse": {
+    "de": "beide"
+   },
+   "uebersetzung": {
+    "de": "Beide Eltern arbeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-075",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-zbiorowe",
+   "satz": "Pięcioro [dzieci] bawi się w parku.",
+   "hinweis": "dziecko · Gen. Pl.",
+   "glosse": {
+    "de": "Kinder"
+   },
+   "uebersetzung": {
+    "de": "Fünf Kinder spielen im Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-076",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-niech",
+   "satz": "[Niech] pan usiądzie.",
+   "hinweis": "höflich",
+   "glosse": {
+    "de": "(setzen Sie sich)"
+   },
+   "uebersetzung": {
+    "de": "Setzen Sie sich bitte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-077",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-niech",
+   "satz": "Niech gęś [zaśpiewa]!",
+   "hinweis": "zaśpiewać",
+   "glosse": {
+    "de": "soll singen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans soll singen!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-078",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-niech",
+   "satz": "[Niech] on zadzwoni jutro.",
+   "hinweis": "Aufforderung",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Er soll morgen anrufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-079",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-niech",
+   "satz": "Niech [żyje] młoda para!",
+   "hinweis": "żyć",
+   "glosse": {
+    "de": "hoch (lebe)"
+   },
+   "uebersetzung": {
+    "de": "Hoch lebe das Brautpaar!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-080",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-niech",
+   "satz": "Niech pani [wejdzie], proszę.",
+   "hinweis": "wejść",
+   "glosse": {
+    "de": "kommen Sie herein"
+   },
+   "uebersetzung": {
+    "de": "Kommen Sie bitte herein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-081",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyimki-zlozone",
+   "satz": "Proszę odpowiedzieć w [ciągu] tygodnia.",
+   "hinweis": "innerhalb",
+   "glosse": {
+    "de": "innerhalb"
+   },
+   "uebersetzung": {
+    "de": "Bitte antworten Sie innerhalb einer Woche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-082",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyimki-zlozone",
+   "satz": "Na [skutek] burzy nie było prądu.",
+   "hinweis": "infolge",
+   "glosse": {
+    "de": "infolge"
+   },
+   "uebersetzung": {
+    "de": "Infolge des Sturms gab es keinen Strom."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-083",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyimki-zlozone",
+   "satz": "W [czasie] koncertu gęś zasnęła.",
+   "hinweis": "während",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Während des Konzerts schlief die Gans ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-084",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyimki-zlozone",
+   "satz": "Na [podstawie] badań wiemy więcej.",
+   "hinweis": "aufgrund",
+   "glosse": {
+    "de": "aufgrund"
+   },
+   "uebersetzung": {
+    "de": "Aufgrund der Studien wissen wir mehr."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-085",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-przyimki-zlozone",
+   "satz": "W [przeciwieństwie] do brata lubi czytać.",
+   "hinweis": "im Gegensatz",
+   "glosse": {
+    "de": "im Gegensatz"
+   },
+   "uebersetzung": {
+    "de": "Im Gegensatz zu ihrem Bruder liest sie gern."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-086",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-partykuly",
+   "satz": "[Przecież] to wiesz!",
+   "hinweis": "bekannt",
+   "glosse": {
+    "de": "doch"
+   },
+   "uebersetzung": {
+    "de": "Das weißt du doch!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-087",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-partykuly",
+   "satz": "To [chyba] jest gęś.",
+   "hinweis": "Vermutung",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Das ist wohl eine Gans."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-088",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-partykuly",
+   "satz": "[Nawet] gęś umie to zrobić.",
+   "hinweis": "Steigerung",
+   "glosse": {
+    "de": "sogar"
+   },
+   "uebersetzung": {
+    "de": "Sogar die Gans kann das."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-089",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-partykuly",
+   "satz": "[Właśnie] o tym mówiłem!",
+   "hinweis": "genau",
+   "glosse": {
+    "de": "genau"
+   },
+   "uebersetzung": {
+    "de": "Genau davon habe ich gesprochen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-090",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-partykuly",
+   "satz": "Czekałem [aż] dwie godziny!",
+   "hinweis": "Übermaß",
+   "glosse": {
+    "de": "ganze"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ganze zwei Stunden gewartet!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-091",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-co-czyj",
+   "satz": "Wszystko, [co] mówisz, jest prawdą.",
+   "hinweis": "nach wszystko",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Alles, was du sagst, ist wahr."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-092",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-co-czyj",
+   "satz": "To miejsce, [gdzie] się poznaliśmy.",
+   "hinweis": "Ort",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Das ist der Ort, wo wir uns kennengelernt haben."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-093",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-co-czyj",
+   "satz": "Nie wiem, [czyj] to kapelusz.",
+   "hinweis": "Besitzer",
+   "glosse": {
+    "de": "wessen"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, wessen Hut das ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b2-094",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-co-czyj",
+   "satz": "Ten, [kto] pierwszy przyjdzie, wygrywa.",
+   "hinweis": "Person",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer zuerst kommt, gewinnt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b2-095",
+   "ziel": "pl",
+   "niveau": "b2",
+   "thema": "pl-b2-co-czyj",
+   "satz": "Gęś zrobiła coś, [czego] nikt się nie spodziewał.",
+   "hinweis": "coś · Gen. (spodziewać się)",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tat etwas, womit niemand gerechnet hatte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  }
+ ]
+}

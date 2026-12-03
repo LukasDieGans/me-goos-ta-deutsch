@@ -1,0 +1,805 @@
+{
+ "ziel": "nds",
+ "themen": [
+  {
+   "id": "nds-a1-presens",
+   "niveau": "a1",
+   "etikett": "Präsens",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Präsens: ik snack, du snackst, he snackt – im Plural überall -t: wi snackt, ji snackt, se snackt (Einheitsplural)."
+   }
+  },
+  {
+   "id": "nds-a1-wesen-hebben",
+   "niveau": "a1",
+   "etikett": "Wesen un hebben",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "sein: ik bün, du büst, he is, wi/ji/se sünd. haben: ik heff, du hest, he hett, wi/ji/se hebbt."
+   }
+  },
+  {
+   "id": "nds-a1-artikel",
+   "niveau": "a1",
+   "etikett": "De, dat, en",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Bestimmt: de für männlich und weiblich (de Mann, de Goos), dat für sächlich (dat Huus), Plural de. Unbestimmt immer en."
+   }
+  },
+  {
+   "id": "nds-a1-objektfall",
+   "niveau": "a1",
+   "etikett": "Objektfall",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Dativ und Akkusativ sind zu einem Objektfall verschmolzen. Nur männlich ändert sich: de Hund → den Hund. de Goos, dat Kind bleiben."
+   }
+  },
+  {
+   "id": "nds-a1-fragen",
+   "niveau": "a1",
+   "etikett": "Fragen",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: wat (was), wokeen (wer), woneem (wo), wo (wie!), wannehr (wann), worüm (warum), woveel (wie viel). Verb an Platz 2."
+   }
+  },
+  {
+   "id": "nds-a1-pronomen",
+   "niveau": "a1",
+   "etikett": "Pronomen",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Subjekt: ik, du, he, se, dat, wi, ji, se. Objekt: mi, di, em, ehr, dat, uns, ju, jem – für Dativ und Akkusativ dieselbe Form!"
+   }
+  },
+  {
+   "id": "nds-a1-possessiv",
+   "niveau": "a1",
+   "etikett": "Mien, dien, sien",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Besitz: mien (mein), dien (dein), sien (sein), ehr (ihr), uns (unser), jun (euer). Meist ohne Endung: mien Huus, uns Oma."
+   }
+  },
+  {
+   "id": "nds-a1-nich-keen",
+   "niveau": "a1",
+   "etikett": "Nich un keen",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung: nich (nicht) steht nach dem Verb, keen (kein) vor dem Nomen: Ik kaam nich. Ik heff keen Tiet."
+   }
+  },
+  {
+   "id": "nds-a1-modalverben",
+   "niveau": "a1",
+   "etikett": "Modalverben",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalverb + Infinitiv: kann (kann), will (will), mutt (muss), dröff (darf), schall (soll). Plural: köönt, wüllt, mööt, dröfft, schüllt."
+   }
+  },
+  {
+   "id": "nds-a1-imperativ",
+   "niveau": "a1",
+   "etikett": "Befehl",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Befehl: Verbstamm ohne Endung: Kumm!, Gah!, Kiek!, Töv! An mehrere Personen mit -t: Kaamt!, Kiekt! Höflich mit bidde."
+   }
+  },
+  {
+   "id": "nds-a1-praepositionen",
+   "niveau": "a1",
+   "etikett": "In, op, na, ut",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Ort und Richtung: in (in), op (auf), na (nach), ut (aus), bi (bei), mit (mit). Mit Artikel verkürzt: in'n, op'n, bi'n."
+   }
+  },
+  {
+   "id": "nds-a1-tiet",
+   "niveau": "a1",
+   "etikett": "Tiet",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: Klock (um … Uhr: Klock söss), an'n + Wochentag (an'n Maandag), in'n + Monat (in'n Mai), hüüt, güstern, morgen."
+   }
+  },
+  {
+   "id": "nds-a1-adjektiv",
+   "niveau": "a1",
+   "etikett": "Adjektiv",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Nach dem Verb ohne Endung: dat Huus is groot. Nach de/dat meist -e: de ole Mann, de lütte Deern. Nach en im Neutrum ohne: en groot Huus."
+   }
+  },
+  {
+   "id": "nds-a1-tallen",
+   "niveau": "a1",
+   "etikett": "Tallen",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zahlen: een, twee, dree, veer, fief, söss, söven, acht, negen, teihn, elven, twölf, twintig."
+   }
+  },
+  {
+   "id": "nds-a1-un-aver",
+   "niveau": "a1",
+   "etikett": "Un, aver, oder, denn",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Verbinden: un (und), aver (aber), oder (oder), denn (denn). Danach bleibt die normale Hauptsatzstellung."
+   }
+  },
+  {
+   "id": "nds-a1-satzstellung",
+   "niveau": "a1",
+   "etikett": "Satzstellung",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Wie im Hochdeutschen: das Verb steht an Platz 2. Beginnt der Satz mit Zeit oder Ort, kommt das Subjekt danach: Hüüt gah ik na Huus."
+   }
+  },
+  {
+   "id": "nds-a2-perfekt",
+   "niveau": "a2",
+   "etikett": "Perfekt",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Perfekt: hebben + Partizip – ohne ge-: ik heff maakt, köfft, eten, drunken, sehn. Das Partizip steht am Satzende."
+   }
+  },
+  {
+   "id": "nds-a2-perfekt-wesen",
+   "niveau": "a2",
+   "etikett": "Perfekt mit wesen",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Bei Bewegung und Zustandswechsel: wesen + Partizip: ik bün gahn, he is kamen, wi sünd bleven. Auch: ik bün west (gewesen)."
+   }
+  },
+  {
+   "id": "nds-a2-praeteritum",
+   "niveau": "a2",
+   "etikett": "Vergangenheit vun wesen un hebben",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vergangenheit: wesen → ik weer, wi weern; hebben → ik harr, wi harrn. Beim Erzählen sehr häufig."
+   }
+  },
+  {
+   "id": "nds-a2-plural",
+   "niveau": "a2",
+   "etikett": "Mehrtall",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural: -s (Deerns, Jungs), -en (Hunnen), mit Umlaut (Goos → Göös, Huus → Hüüs, Book → Böker), -er (Kind → Kinner)."
+   }
+  },
+  {
+   "id": "nds-a2-komparation",
+   "niveau": "a2",
+   "etikett": "Vergliek",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "Vergleich: -er + as (grötter as), Superlativ an'n …sten (an'n gröttsten). Unregelmäßig: goot – beter – best, veel – mehr – meist."
+   }
+  },
+  {
+   "id": "nds-a2-nebensatz",
+   "niveau": "a2",
+   "etikett": "Nebensatz",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nebensatz mit dat (dass), wiel (weil), wenn, as (als), of (ob): das Verb steht am Ende: Ik weet, dat se morgen kummt."
+   }
+  },
+  {
+   "id": "nds-a2-reflexiv",
+   "niveau": "a2",
+   "etikett": "Reflexiv",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reflexiv: mi, di, sik, uns, ju, sik: Ik wasch mi. De Goos sett sik. Wi freut uns."
+   }
+  },
+  {
+   "id": "nds-a2-futur",
+   "niveau": "a2",
+   "etikett": "Tokunft",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zukunft: oft Präsens + Zeitangabe (Morgen kaam ik), oder warrn + Infinitiv: Dat warrt regen. Ich werde: ik warr, wi warrt."
+   }
+  },
+  {
+   "id": "nds-a2-diminutiv",
+   "niveau": "a2",
+   "etikett": "Verkleinerung",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verkleinern meist mit lütt: en lütt Huus, de lütte Goos. Als Kosename -ing: Mudding, Vadding. Endungen wie -ken sind selten."
+   }
+  },
+  {
+   "id": "nds-a2-besitz",
+   "niveau": "a2",
+   "etikett": "Vadder sien Hoot",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Besitz ohne Genitiv: Besitzer + sien/ehr + Sache: Vadder sien Hoot (Vaters Hut), Oma ehr Huus (Omas Haus)."
+   }
+  },
+  {
+   "id": "nds-a2-trennbar",
+   "niveau": "a2",
+   "etikett": "Trennbare Verben",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Trennbare Verben: der Zusatz geht ans Satzende: opstahn → Ik stah Klock söss op. anropen → Ik roop di an."
+   }
+  },
+  {
+   "id": "nds-a2-to-infinitiv",
+   "niveau": "a2",
+   "etikett": "To + Infinitiv",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Infinitiv mit to (zu): Dat is swoor to seggen. Ik heff keen Lust, to arbeiden. Zweck: üm … to (um … zu)."
+   }
+  },
+  {
+   "id": "nds-a2-hoeflich",
+   "niveau": "a2",
+   "etikett": "Höflich snacken",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich: Moin (Hallo, den ganzen Tag), bidde (bitte), danke, Kannst du …?, Ik much geern … (Ich möchte gern …)."
+   }
+  },
+  {
+   "id": "nds-a2-ordnungszahlen",
+   "niveau": "a2",
+   "etikett": "Ordnungstallen",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Ordnungszahlen: eerste, tweete, drüdde, veerte, föffte, sösste … twintigste. Datum: de eerste Mai."
+   }
+  },
+  {
+   "id": "nds-a2-dorum",
+   "niveau": "a2",
+   "etikett": "Dorüm, liekers",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "dorüm (darum), liekers (trotzdem), denn (dann) am Satzanfang: danach kommt das Verb: Dat regent, dorüm blievt wi binnen."
+   }
+  },
+  {
+   "id": "nds-a2-indirekt",
+   "niveau": "a2",
+   "etikett": "Indirekte Fragen",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Frage: Fragewort oder of + … + Verb am Ende: Weetst du, woneem de Bahnhoff is? Ik frag mi, of he kummt."
+   }
+  },
+  {
+   "id": "nds-a2-ort",
+   "niveau": "a2",
+   "etikett": "Buten, binnen, to Huus",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Ort und Richtung: to Huus (zu Hause), na Huus (nach Hause), buten (draußen), binnen (drinnen), baven (oben), ünnen (unten)."
+   }
+  },
+  {
+   "id": "nds-a2-tiet-prep",
+   "niveau": "a2",
+   "etikett": "Vör, siet, in, bet",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: vör (vor: vör twee Johr), siet (seit: siet een Week), in (in: in een Stünn), bet (bis: bet morgen)."
+   }
+  },
+  {
+   "id": "nds-b1-starke-verben",
+   "niveau": "b1",
+   "etikett": "Starke Verben",
+   "symbol": "zeit",
+   "karten": 12,
+   "regel": {
+    "de": "Starke Verben wechseln im Präteritum den Vokal: gahn – güng, kamen – keem, sehn – seeg, drinken – drunk, seggen – sä, doon – dee."
+   }
+  },
+  {
+   "id": "nds-b1-modal-vergangenheit",
+   "niveau": "b1",
+   "etikett": "Modalverben in de Vergangenheit",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Präteritum der Modalverben: kunn (konnte), wull (wollte), muss (musste), dröff (durfte), schull (sollte). Plural mit -en: kunnen, wullen."
+   }
+  },
+  {
+   "id": "nds-b1-passiv",
+   "niveau": "b1",
+   "etikett": "Passiv mit warrn",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv: warrn + Partizip: Dat Huus warrt buut. Präteritum wöör: Dat Huus wöör 1900 buut. Perfekt: is … worrn. Täter: vun."
+   }
+  },
+  {
+   "id": "nds-b1-konjunktiv",
+   "niveau": "b1",
+   "etikett": "Möglichkeitsform",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Möglichkeit: würr + Infinitiv (würde); harr (hätte), weer (wäre), kunn (könnte): Wenn ik Tiet harr, würr ik kamen."
+   }
+  },
+  {
+   "id": "nds-b1-relativ",
+   "niveau": "b1",
+   "etikett": "Relativsätze",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Relativsatz: de (der, die), dat (das), wat (was), woneem (wo). Das Verb steht am Ende: De Goos, de hier wahnt, singt."
+   }
+  },
+  {
+   "id": "nds-b1-plusquamperfekt",
+   "niveau": "b1",
+   "etikett": "Plusquamperfekt",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vorvergangenheit: harr/weer + Partizip: Ik harr dat vergeten. Se weer al gahn. Für das, was vorher geschah."
+   }
+  },
+  {
+   "id": "nds-b1-verlaufsform",
+   "niveau": "b1",
+   "etikett": "An't + Infinitiv",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Verlaufsform: wesen + an't + Infinitiv (gerade dabei sein): Ik bün an't Arbeiden. De Goos is an't Koken."
+   }
+  },
+  {
+   "id": "nds-b1-tiet-konj",
+   "niveau": "b1",
+   "etikett": "As, wenn, bevör, bet",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Zeit im Nebensatz: as (als, einmal), wenn (immer wenn), bevör (bevor), nadem (nachdem), bet (bis), siet (seit). Verb am Ende."
+   }
+  },
+  {
+   "id": "nds-b1-uem-to",
+   "niveau": "b1",
+   "etikett": "Üm … to, dormit",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: üm … to + Infinitiv (um … zu), dormit + Nebensatz (damit): Wi spoort, üm to reisen. Snack luut, dormit all di hört."
+   }
+  },
+  {
+   "id": "nds-b1-wenn-ok",
+   "niveau": "b1",
+   "etikett": "Wenn ok, liekers",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gegensatz: wenn ok (auch wenn, obwohl) + Nebensatz; liekers (trotzdem) im Hauptsatz: Wi gaht rut, wenn dat ok regent."
+   }
+  },
+  {
+   "id": "nds-b1-indefinit",
+   "niveau": "b1",
+   "etikett": "Allens, nix, wat, een",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Unbestimmt: allens (alles), nix (nichts), wat (etwas), een (jemand), keeneen (niemand), all (alle)."
+   }
+  },
+  {
+   "id": "nds-b1-adverbien",
+   "niveau": "b1",
+   "etikett": "Jümmers, faken, nienich",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Häufigkeit: jümmers (immer), faken (oft), af un an (ab und zu), mal (einmal, manchmal), nienich (nie)."
+   }
+  },
+  {
+   "id": "nds-b1-laten",
+   "niveau": "b1",
+   "etikett": "Laten",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "laten (lassen) + Infinitiv: Laat mi helpen! Ik laat dat Fohrrad maken. Laat uns gahn! Vergangenheit: leet."
+   }
+  },
+  {
+   "id": "nds-b1-bruken",
+   "niveau": "b1",
+   "etikett": "Bruken nich to",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "nicht müssen: bruken (brauchen) + nich + to + Infinitiv: Du bruukst nich to kamen."
+   }
+  },
+  {
+   "id": "nds-b1-verb-praep",
+   "niveau": "b1",
+   "etikett": "Verben mit Präposition",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präpositionen: töven op (warten auf), denken an, snacken över (reden über), sik freuen op (sich freuen auf), Angst hebben vör."
+   }
+  },
+  {
+   "id": "nds-b1-wat-foer",
+   "niveau": "b1",
+   "etikett": "Wat för en",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "was für ein: wat för en + Nomen: Wat för en Book leest du? Im Plural ohne en: Wat för Blomen sünd dat?"
+   }
+  },
+  {
+   "id": "nds-b1-hen-her",
+   "niveau": "b1",
+   "etikett": "Hen un her",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Richtung: her (zum Sprecher), hen (weg vom Sprecher); kurz: rin (herein), rut (heraus), rop (hinauf), röver (herüber)."
+   }
+  },
+  {
+   "id": "nds-b1-dor-vun",
+   "niveau": "b1",
+   "etikett": "Dor … vun",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Pronominaladverb oft getrennt: Dor weet ik nix vun (Davon weiß ich nichts). Dor heff ik keen Tiet för. Auch zusammen: dormit."
+   }
+  },
+  {
+   "id": "nds-b2-passiv-b2",
+   "niveau": "b2",
+   "etikett": "Passiv in alle Tieden",
+   "symbol": "passiv",
+   "karten": 10,
+   "regel": {
+    "de": "Passiv: warrt/wöör + Partizip, Perfekt is … worrn, mit Modalverb: mutt maakt warrn. Zustand mit wesen: De Laden is dicht."
+   }
+  },
+  {
+   "id": "nds-b2-indirekte-rede",
+   "niveau": "b2",
+   "etikett": "Indirekte Rede",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekte Rede: mit oder ohne dat, meist mit Vergangenheitsform: He sä, he weer krank. Se sä, dat se nich kamen kunn."
+   }
+  },
+  {
+   "id": "nds-b2-irreal-vergangenheit",
+   "niveau": "b2",
+   "etikett": "Irreal in de Vergangenheit",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreal Vergangenheit: harr/weer + Partizip in beiden Teilen: Wenn ik dat wusst harr, weer ik kamen."
+   }
+  },
+  {
+   "id": "nds-b2-vermoden",
+   "niveau": "b2",
+   "etikett": "Vermoden",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Vermutung: mutt (muss), kann (kann), schall (soll angeblich), woll (wohl), seker (sicher), schient (scheint): He mutt woll krank wesen."
+   }
+  },
+  {
+   "id": "nds-b2-nominal",
+   "niveau": "b2",
+   "etikett": "Nomen ut Verben",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Nomen aus Verben: -ung (meenen → Meenung), -schop (Fründ → Fründschop) oder ohne Endung: besöken → Besöök, helpen → Hölp."
+   }
+  },
+  {
+   "id": "nds-b2-ortspraep",
+   "niveau": "b2",
+   "etikett": "Präpositionen för'n Oort",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Ort: achter (hinter), vör (vor), neven (neben), twischen (zwischen), ünner (unter), över (über), langs (entlang), bi (bei, an)."
+   }
+  },
+  {
+   "id": "nds-b2-relativ-b2",
+   "niveau": "b2",
+   "etikett": "Relativ: wat, wo … in",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Erweiterte Relativsätze: wat bezieht sich auf den ganzen Satz; die Präposition steht oft getrennt am Ende: dat Huus, wo ik in wahn."
+   }
+  },
+  {
+   "id": "nds-b2-futur-ii",
+   "niveau": "b2",
+   "etikett": "Futur II",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Vollendete Zukunft: warrn + Partizip + hebben/wesen: Bet Juni warr ik de Prööv bestahn hebben."
+   }
+  },
+  {
+   "id": "nds-b2-adj-praep",
+   "niveau": "b2",
+   "etikett": "Adjektiv mit Präposition",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präposition nach Adjektiv: stolt op (stolz auf), tofreden mit (zufrieden mit), bang vör (ängstlich vor), fründlich to, neeschierig op."
+   }
+  },
+  {
+   "id": "nds-b2-verb-praep-b2",
+   "niveau": "b2",
+   "etikett": "Verben mit Präposition B2",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präpositionen: sik kümmern üm (sich kümmern um), fragen na (fragen nach), holen vun (halten von), bidden üm (bitten um), glöven an."
+   }
+  },
+  {
+   "id": "nds-b2-sik-verben",
+   "niveau": "b2",
+   "etikett": "Verben mit sik",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Typisch reflexiv: sik verfehren (erschrecken), sik vertöörnen (sich ärgern), sik besinnen (sich erinnern), sik dummeln (sich beeilen)."
+   }
+  },
+  {
+   "id": "nds-b2-je-je",
+   "niveau": "b2",
+   "etikett": "Je … je",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "je … desto: je + Komparativ …, je (oder desto) + Komparativ: Je mehr ik öv, je beter warr ik."
+   }
+  },
+  {
+   "id": "nds-b2-dor-satz",
+   "niveau": "b2",
+   "etikett": "Dor as Subjekt",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Formales dor (es): Dor sitt en Goos op'n Dack. Dor is keen Melk mehr. Hervorhebung: Dat is de Goos, de singt."
+   }
+  },
+  {
+   "id": "nds-b2-wat-ok",
+   "niveau": "b2",
+   "etikett": "Wat … ok",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: wat … ok (was … auch), wo … ok (wie … auch), woneem … ok (wo … auch), egal wat (egal was)."
+   }
+  },
+  {
+   "id": "nds-b2-tiet-angaven",
+   "niveau": "b2",
+   "etikett": "Tietangaven",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeitangaben: vörgüstern (vorgestern), güstern, hüüt, morgen, övermorgen, verleden Week (letzte Woche), tokamen Week (nächste Woche)."
+   }
+  },
+  {
+   "id": "nds-c1-sproek",
+   "niveau": "c1",
+   "etikett": "Snacks un Spröök",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Feste Redensarten zeigen typische Grammatik: Wat mutt, dat mutt. Wokeen nich will, de hett al. Wat de Buer nich kennt, dat fritt he nich."
+   }
+  },
+  {
+   "id": "nds-c1-as-wenn",
+   "niveau": "c1",
+   "etikett": "As wenn, as of",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "Irrealer Vergleich: as wenn / as of + Verb am Ende, oft in der Vergangenheitsform: De Goos deit, as wenn se de Königin weer."
+   }
+  },
+  {
+   "id": "nds-c1-bindewoer",
+   "niveau": "c1",
+   "etikett": "Bindewöör",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Textbindung: eerst (zuerst), tolest (zuletzt), dorto (dazu), man (aber, nur), also (also), nämlich, blots (nur), övrigens (übrigens)."
+   }
+  },
+  {
+   "id": "nds-c1-lautverschiebung",
+   "niveau": "c1",
+   "etikett": "Platt un Hoochdüütsch",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Ohne hochdeutsche Lautverschiebung: p bleibt (Appel – Apfel, Peerd – Pferd), t bleibt (Water – Wasser), k bleibt (maken – machen)."
+   }
+  },
+  {
+   "id": "nds-c1-formell",
+   "niveau": "c1",
+   "etikett": "Formell snacken",
+   "symbol": "hoeflichkeit",
+   "karten": 8,
+   "regel": {
+    "de": "Höfliche Anrede mit Se (Sie) und Ehr (Ihr): Wo geiht Se dat? Hebbt Se Ehr Koort? Briefe: Leve …, Mit fründliche Gröten."
+   }
+  },
+  {
+   "id": "nds-c1-partikeln",
+   "niveau": "c1",
+   "etikett": "Modalpartikeln",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalpartikeln ändern den Ton: jo (ja), man (nur, mal), mal, woll (wohl), doch: Kumm man rin! Dat weetst du jo."
+   }
+  },
+  {
+   "id": "nds-c1-bedingung",
+   "niveau": "c1",
+   "etikett": "Bedingung ahn wenn",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Bedingung ohne wenn: Verb an Platz 1: Hest du Tiet, kumm vörbi! Schull dat regen, blievt wi binnen."
+   }
+  },
+  {
+   "id": "nds-c1-laten-sik",
+   "niveau": "c1",
+   "etikett": "Dat lett sik maken",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Möglichkeit: laten sik + Infinitiv (lett sik maken), wesen + to + Infinitiv (is to maken), Dor is nix an to maken."
+   }
+  },
+  {
+   "id": "nds-c1-wortbildung",
+   "niveau": "c1",
+   "etikett": "Wöör billen",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: un- (unklook = dumm), -lich (fründlich), -ig (bannig), -schop (Fründschop); Zusammensetzungen: Goos + Fedder = Goosfedder."
+   }
+  },
+  {
+   "id": "nds-c1-infinitiv-c1",
+   "niveau": "c1",
+   "etikett": "Ahn to, statt to",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Infinitiv mit ahn … to (ohne … zu) und statt … to (statt … zu): He güng, ahn wat to seggen. Statt to arbeiden, slöppt he."
+   }
+  },
+  {
+   "id": "nds-c1-ursaak",
+   "niveau": "c1",
+   "etikett": "Ursaak",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gründe: wiel (weil), denn (denn), dorüm (darum), wegen (wegen), dank (dank); als Ausruf: Vun wegen! (Von wegen!)"
+   }
+  },
+  {
+   "id": "nds-c1-hervorheben",
+   "niveau": "c1",
+   "etikett": "Hervorheben",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Betonung durch Voranstellen: Kaffee drink ik nie. Danach steht das Verb an Platz 2, das Subjekt folgt."
+   }
+  },
+  {
+   "id": "nds-c1-typisch",
+   "niveau": "c1",
+   "etikett": "Typisch Platt",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Typische Wörter: Schietwedder (Mistwetter), Klönsnack (Plausch), Fofftein (kurze Pause), plietsch (schlau), Kuddelmuddel (Durcheinander)."
+   }
+  }
+ ]
+}

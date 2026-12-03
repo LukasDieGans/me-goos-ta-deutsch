@@ -1,0 +1,805 @@
+{
+ "ziel": "ar",
+ "themen": [
+  {
+   "id": "ar-a1-nominalsatz",
+   "niveau": "a1",
+   "etikett": "الجملة الاسمية",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Nominalsatz ohne „sein“: Subjekt + Prädikat. Anā tālib (Ich bin Student). Das Prädikat richtet sich nach m./f.: -a für Frauen."
+   }
+  },
+  {
+   "id": "ar-a1-mudari",
+   "niveau": "a1",
+   "etikett": "الفعل المضارع",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Präsens: Präfix zeigt die Person: a- (ich), ta- (du/sie), ja- (er), na- (wir). Du (f.): ta-…-īna; sie (Pl.): ja-…-ūna."
+   }
+  },
+  {
+   "id": "ar-a1-tarif",
+   "niveau": "a1",
+   "etikett": "أل التعريف",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Bestimmt: al- vor dem Nomen (al-bait). Bei Sonnenbuchstaben wird das l angeglichen: asch-schams. Unbestimmt: Endung -un."
+   }
+  },
+  {
+   "id": "ar-a1-genus",
+   "niveau": "a1",
+   "etikett": "المذكر والمؤنث",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Feminine Nomen enden meist auf -a: mu‘allim → mu‘allima. Das Adjektiv folgt dem Nomen und passt sich in Genus und al- an."
+   }
+  },
+  {
+   "id": "ar-a1-damair",
+   "niveau": "a1",
+   "etikett": "كتابي، كتابك",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Besitz durch Endung: -ī (mein), -ka (dein, m.), -ki (dein, f.), -hu (sein), -hā (ihr), -nā (unser): kitābī, kitābuhu."
+   }
+  },
+  {
+   "id": "ar-a1-sual",
+   "niveau": "a1",
+   "etikett": "أدوات الاستفهام",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: mā (was), man (wer), aina (wo), matā (wann), kaifa (wie), limādhā (warum), kam (wie viel). Ja/Nein: hal."
+   }
+  },
+  {
+   "id": "ar-a1-hadha",
+   "niveau": "a1",
+   "etikett": "هذا وهذه",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "hādhā (m.) und hādhihi (f.): Hādhā bait (Das ist ein Haus). Mit al-: hādhā l-bait (dieses Haus). Fern: dhālika, tilka."
+   }
+  },
+  {
+   "id": "ar-a1-indi",
+   "niveau": "a1",
+   "etikett": "عندي",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Haben = ‘inda + Endung: ‘indī (ich habe), ‘indaka, ‘indaki, ‘indahu, ‘indahā, ‘indanā: ‘Indī sajjāra."
+   }
+  },
+  {
+   "id": "ar-a1-makan",
+   "niveau": "a1",
+   "etikett": "في، على، تحت",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Ort: fī (in), ‘alā (auf), tahta (unter), amāma (vor), warā’a (hinter), bi-dschānib (neben). Danach Genitiv auf -i."
+   }
+  },
+  {
+   "id": "ar-a1-la",
+   "niveau": "a1",
+   "etikett": "لا وليس",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung: lā + Präsens (lā a‘rif = ich weiß nicht). Nominalsatz: laisa (er), laisat (sie), lastu (ich), lasta (du)."
+   }
+  },
+  {
+   "id": "ar-a1-idafa",
+   "niveau": "a1",
+   "etikett": "الإضافة",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Idāfa (Besitz): zwei Nomen nebeneinander, das erste ohne al-: bābu l-bait (die Tür des Hauses). Das zweite steht im Genitiv."
+   }
+  },
+  {
+   "id": "ar-a1-uriid",
+   "niveau": "a1",
+   "etikett": "أريد أن",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Wollen: urīdu + Akkusativ (urīdu schāj) oder urīdu an + Verb auf -a: urīdu an adhhaba (ich will gehen)."
+   }
+  },
+  {
+   "id": "ar-a1-mathanna",
+   "niveau": "a1",
+   "etikett": "المثنى",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zwei = Dual mit Endung -āni (Genitiv/Akkusativ -aini): kitābāni (zwei Bücher). Das -a der Feminina wird zu -at-: sā‘atāni."
+   }
+  },
+  {
+   "id": "ar-a1-jam",
+   "niveau": "a1",
+   "etikett": "الجمع",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Plural: m. Personen -ūna (mu‘allimūna), f. -ātun (mu‘allimātun). Viele Nomen haben einen gebrochenen Plural: kitāb → kutub."
+   }
+  },
+  {
+   "id": "ar-a1-saa",
+   "niveau": "a1",
+   "etikett": "كم الساعة؟",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Uhrzeit: as-sā‘a + Ordinalzahl (f.): as-sā‘atu th-thālitha (3 Uhr). Nur 1 Uhr: al-wāhida. Halb: wa-n-nisf."
+   }
+  },
+  {
+   "id": "ar-a1-wa",
+   "niveau": "a1",
+   "etikett": "و، أو، لكن",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "wa- (und), au (oder), lākinna (aber; + Nomen im Akk. oder Endung), li-anna (weil; + Endung): li-annī, li-annahu, li-annahā."
+   }
+  },
+  {
+   "id": "ar-a2-madi",
+   "niveau": "a2",
+   "etikett": "الفعل الماضي",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Perfekt: katabtu (ich), katabta/-ti (du), kataba (er), katabat (sie), katabnā (wir), katabtum (ihr), katabū (sie, Pl.)."
+   }
+  },
+  {
+   "id": "ar-a2-an-lan",
+   "niveau": "a2",
+   "etikett": "أن، لن، لكي",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Nach an (dass, zu), lan (werde nicht) und likai (um zu) steht der Konjunktiv auf -a; -ūna wird zu -ū, -īna zu -ī."
+   }
+  },
+  {
+   "id": "ar-a2-jam-taksir",
+   "niveau": "a2",
+   "etikett": "جمع التكسير",
+   "symbol": "zahl",
+   "karten": 8,
+   "regel": {
+    "de": "Gebrochene Plurale mitlernen: bait → bujūt, walad → aulād, madīna → mudun. Dinge im Plural gelten als f. Singular."
+   }
+  },
+  {
+   "id": "ar-a2-damair-nasb",
+   "niveau": "a2",
+   "etikett": "أراه، يسمعني",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Objektpronomen am Verb: -nī (mich), -ka/-ki (dich), -hu (ihn), -hā (sie), -nā (uns), -hum (sie, Pl.): arāhu (ich sehe ihn)."
+   }
+  },
+  {
+   "id": "ar-a2-muqarana",
+   "niveau": "a2",
+   "etikett": "أكبر من، الأكبر",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "Steigerung: Muster af‘al + min: akbar min (größer als). Superlativ: al-akbar oder akbar + Nomen: akbaru madīna."
+   }
+  },
+  {
+   "id": "ar-a2-jarr",
+   "niveau": "a2",
+   "etikett": "حروف الجر",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Präpositionen + Genitiv (-i): min (aus), ilā (nach), ma‘a (mit), bi- (mit, mittels), li- (für), ‘an (über), ‘inda (bei)."
+   }
+  },
+  {
+   "id": "ar-a2-lam",
+   "niveau": "a2",
+   "etikett": "لم",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Vergangenheit verneinen: lam + Präsens im Dschussiv (ohne Endvokal): lam aktub = ich schrieb nicht. -ūna wird zu -ū."
+   }
+  },
+  {
+   "id": "ar-a2-sawfa",
+   "niveau": "a2",
+   "etikett": "سـ وسوف",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zukunft: sa- (direkt am Verb) oder saufa + Präsens: sa-aktubu, saufa aktubu (ich werde schreiben). Verneint: lan."
+   }
+  },
+  {
+   "id": "ar-a2-amr",
+   "niveau": "a2",
+   "etikett": "فعل الأمر",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ: aus dem Präsens ohne Präfix und Endvokal, oft mit Vorsatzvokal: taktubu → uktub! (m.), uktubī! (f.), uktubū! (Pl.)."
+   }
+  },
+  {
+   "id": "ar-a2-la-nahy",
+   "niveau": "a2",
+   "etikett": "لا تفعل!",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verbot: lā + Präsens der 2. Person ohne Endvokal (Dschussiv): lā taktub! (m.), lā taktubī! (f.), lā taktubū! (Pl.)."
+   }
+  },
+  {
+   "id": "ar-a2-kana",
+   "niveau": "a2",
+   "etikett": "كان",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "kāna (war): kuntu, kunta, kānat, kunnā, kānū. Das Prädikat steht im Akkusativ: kāna kabīran. kāna + Präsens = früher immer."
+   }
+  },
+  {
+   "id": "ar-a2-yajib",
+   "niveau": "a2",
+   "etikett": "يجب، يمكن",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Unpersönlich: jadschibu an (man muss), jumkinu an (man kann). Mit Person: jadschibu ‘alajja (ich muss), jumkinunī (ich kann)."
+   }
+  },
+  {
+   "id": "ar-a2-adad",
+   "niveau": "a2",
+   "etikett": "من ثلاثة إلى عشرة",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zahlen 3–10: umgekehrtes Genus, danach Genitiv Plural: thalāthatu kutubin (Buch m.), thalāthu sā‘ātin (Stunde f.)."
+   }
+  },
+  {
+   "id": "ar-a2-wazn-2",
+   "niveau": "a2",
+   "etikett": "الوزن الثاني",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "II. Stamm (fa‘‘ala): mittlerer Konsonant doppelt, oft bewirkend: darasa (lernen) → darrasa (lehren), Präsens judarrisu."
+   }
+  },
+  {
+   "id": "ar-a2-nasb",
+   "niveau": "a2",
+   "etikett": "المفعول به",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Direktes Objekt im Akkusativ: unbestimmt -an (kitāban), bestimmt -a (al-kitāba), gesunder Plural m. -īna, f. -ātin."
+   }
+  },
+  {
+   "id": "ar-a2-masdar",
+   "niveau": "a2",
+   "etikett": "المصدر",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Masdar = Verb als Nomen, oft mit al-: as-sibāha (das Schwimmen). Nach Verben wie uhibbu steht er im Akkusativ."
+   }
+  },
+  {
+   "id": "ar-a2-alladhi",
+   "niveau": "a2",
+   "etikett": "الذي والتي",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativpronomen nach bestimmtem Nomen: alladhī (m.), allatī (f.), alladhīna (Pl.). Nach unbestimmtem Nomen entfällt es."
+   }
+  },
+  {
+   "id": "ar-a2-zaman",
+   "niveau": "a2",
+   "etikett": "قبل، بعد، منذ",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: qabla (vor), ba‘da (nach), mundhu (seit), chilāla (während), hattā (bis) – danach Genitiv: ba‘da d-dars."
+   }
+  },
+  {
+   "id": "ar-b1-awzan",
+   "niveau": "b1",
+   "etikett": "أوزان الفعل",
+   "symbol": "form",
+   "karten": 12,
+   "regel": {
+    "de": "Stämme: II fa‘‘ala · III fā‘ala · IV af‘ala · V tafa‘‘ala · VI tafā‘ala · VII infa‘ala · VIII ifta‘ala · X istaf‘ala."
+   }
+  },
+  {
+   "id": "ar-b1-muatall",
+   "niveau": "b1",
+   "etikett": "الأفعال المعتلة",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Schwache Verben: qāla → qultu, jaqūlu · bā‘a → bi‘tu, jabī‘u · nasija → nasītu, jansā · wadschada → jadschidu (w fällt weg)."
+   }
+  },
+  {
+   "id": "ar-b1-majhul",
+   "niveau": "b1",
+   "etikett": "المبني للمجهول",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv durch Vokalwechsel: kataba → kutiba (wurde geschrieben), jaktubu → juktabu (wird geschrieben). Der Täter fehlt meist."
+   }
+  },
+  {
+   "id": "ar-b1-anna",
+   "niveau": "b1",
+   "etikett": "أنّ، إنّ، أنْ",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "inna (nach qāla, betont) und anna (dass) + Nomen im Akk. oder Endung; an + Verb im Konjunktiv (nach Wunsch, Möglichkeit)."
+   }
+  },
+  {
+   "id": "ar-b1-shart",
+   "niveau": "b1",
+   "etikett": "الجملة الشرطية",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Bedingung: idhā + Perfekt, Folge oft mit fa-: Wenn real/erwartet. in + Dschussiv = falls. lau + Perfekt … la- = irreal."
+   }
+  },
+  {
+   "id": "ar-b1-silah",
+   "niveau": "b1",
+   "etikett": "جملة الصلة والعائد",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Relativsatz mit Rückverweis: al-bait alladhī askunu fīhi (das Haus, in dem ich wohne). Unbestimmt ohne alladhī."
+   }
+  },
+  {
+   "id": "ar-b1-hal",
+   "niveau": "b1",
+   "etikett": "الحال",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Zustand (Hāl) im Akkusativ, unbestimmt: dschā’a dāhikan (er kam lachend). Oder wa- + Nominalsatz: wa-huwa jadhaku."
+   }
+  },
+  {
+   "id": "ar-b1-ism-fail",
+   "niveau": "b1",
+   "etikett": "اسم الفاعل والمفعول",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Partizip aktiv fā‘il (kātib = schreibend), passiv maf‘ūl (maktūb = geschrieben); ab Stamm II mit mu-: mudarris, musta‘mal."
+   }
+  },
+  {
+   "id": "ar-b1-kana-mudari",
+   "niveau": "b1",
+   "etikett": "كان يفعل، كان قد فعل",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "kāna + Präsens = tat gerade/früher; kāna qad + Perfekt = hatte getan (Vorvergangenheit). Beide Verben gebeugt."
+   }
+  },
+  {
+   "id": "ar-b1-raghm",
+   "niveau": "b1",
+   "etikett": "رغم، مع أنّ",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: raghma/bi-r-raghmi min + Genitiv (trotz), ma‘a anna (obwohl, + Akk./Endung), wa-ma‘a dhālika (trotzdem)."
+   }
+  },
+  {
+   "id": "ar-b1-hatta-kay",
+   "niveau": "b1",
+   "etikett": "لكي، حتى، كي لا",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: li-, likai, hattā + Konjunktiv (um zu, damit); verneint kai lā / li-allā: auf Zehenspitzen, kai lā jastaiqiza."
+   }
+  },
+  {
+   "id": "ar-b1-bima-anna",
+   "niveau": "b1",
+   "etikett": "لأنّ، بما أنّ، بسبب",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Grund: li-anna (weil), bimā anna … fa- (da … so), bi-sababi + Genitiv (wegen), li-dhālika (deshalb)."
+   }
+  },
+  {
+   "id": "ar-b1-kull",
+   "niveau": "b1",
+   "etikett": "كل، بعض، معظم",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "kull + Sg. unbestimmt = jeder, + bestimmt Pl. = alle, + bestimmt Sg. = ganz; ba‘d (einige), mu‘zam (die meisten) + Genitiv."
+   }
+  },
+  {
+   "id": "ar-b1-tamyiz",
+   "niveau": "b1",
+   "etikett": "العدد والتمييز",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zahlen 11–99: gezähltes Nomen im Akkusativ Singular: ‘ischrūna kitāban. 100/1000: Genitiv Singular: mi’atu kitābin."
+   }
+  },
+  {
+   "id": "ar-b1-tartib",
+   "niveau": "b1",
+   "etikett": "الأول، الثاني",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Ordinalzahlen: auwal/ūlā (1.), thānī/thānija (2.), thālith/-a (3.) … ab elf: al-hādī ‘aschar. Sie folgen dem Nomen."
+   }
+  },
+  {
+   "id": "ar-b1-nafs",
+   "niveau": "b1",
+   "etikett": "نفس، بعضهم البعض",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "nafs + Genitiv = derselbe, + Endung = selbst: nafsuhu. Gegenseitig: ba‘duhum ba‘dan oder Stamm VI (tabādala)."
+   }
+  },
+  {
+   "id": "ar-b1-ma-zala",
+   "niveau": "b1",
+   "etikett": "ما زال، أصبح",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Geschwister von kāna (Prädikat im Akk.): mā zāla (noch immer), asbaha (werden), zalla (bleiben), lam ja‘ud (nicht mehr)."
+   }
+  },
+  {
+   "id": "ar-b1-illa",
+   "niveau": "b1",
+   "etikett": "فقط، إلا، غير",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Nur/außer: faqat (nur) · mā/lā … illā (nichts als) · ghair + Genitiv = un-, nicht: ghairu mumkin (unmöglich)."
+   }
+  },
+  {
+   "id": "ar-b2-masdar-awzan",
+   "niveau": "b2",
+   "etikett": "مصادر الأوزان",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Masdar der Stämme: II taf‘īl · III mufā‘ala · IV if‘āl · V tafa‘‘ul · VI tafā‘ul · VII infi‘āl · VIII ifti‘āl · X istif‘āl."
+   }
+  },
+  {
+   "id": "ar-b2-irab",
+   "niveau": "b2",
+   "etikett": "الإعراب",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Kasus: Nominativ -u/-un, -ūna, -āni · Genitiv/Akk. Plural -īna, Dual -aini. Diptota (ohne al-) im Genitiv auf -a."
+   }
+  },
+  {
+   "id": "ar-b2-law",
+   "niveau": "b2",
+   "etikett": "لو ولولا",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreal: lau + Perfekt … la- (verneint lamā): hätte/wäre. laulā + Nominativ = ohne …, wenn nicht … gewesen wäre."
+   }
+  },
+  {
+   "id": "ar-b2-passiv-b2",
+   "niveau": "b2",
+   "etikett": "تمّ وقام بـ",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Pressestil: tamma + Masdar (wurde …), jatimmu + Masdar (wird …), qāma bi- + Masdar (führte … durch, tat)."
+   }
+  },
+  {
+   "id": "ar-b2-fi-l-mustaqbal",
+   "niveau": "b2",
+   "etikett": "سيكون قد",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vermutung und Zukunft II: qad + Präsens (vielleicht) · qad + Perfekt (schon, wirklich) · sa-jakūnu qad + Perfekt (wird … haben)."
+   }
+  },
+  {
+   "id": "ar-b2-afal-bi-harf",
+   "niveau": "b2",
+   "etikett": "أفعال بحرف جر",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Verb + feste Präposition: bahatha ‘an (suchen), i‘tamada ‘alā (sich verlassen auf), ihtamma bi- (sich interessieren für)."
+   }
+  },
+  {
+   "id": "ar-b2-mafulat",
+   "niveau": "b2",
+   "etikett": "المفعول المطلق ولأجله",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Akkusativ der Verstärkung (Masdar desselben Verbs: fariha farahan kabīran) und des Grundes (ihtirāman = aus Achtung)."
+   }
+  },
+  {
+   "id": "ar-b2-baynama",
+   "niveau": "b2",
+   "etikett": "بينما، حين، ما إن",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: bainamā (während), hīna/‘indamā (als), mā in … hattā (kaum … da), kullamā (jedes Mal wenn), tālamā (solange)."
+   }
+  },
+  {
+   "id": "ar-b2-kullama",
+   "niveau": "b2",
+   "etikett": "كلما … ازداد",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Je … desto: kullamā + Perfekt, Folge im Perfekt, oft mit izdāda/zāda (zunehmen) oder qalla (abnehmen)."
+   }
+  },
+  {
+   "id": "ar-b2-imma",
+   "niveau": "b2",
+   "etikett": "إما … أو، لا … ولا",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Paare: immā … au (entweder … oder) · lā … wa-lā (weder … noch) · laisa faqat … bal aidan (nicht nur … sondern auch)."
+   }
+  },
+  {
+   "id": "ar-b2-isti-tafdil",
+   "niveau": "b2",
+   "etikett": "الأكثر أهمية",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Steigerung bei Partizipien: akthar/aschadd/aqall + Masdar im Akk.: akthar tatauwuran (weiter entwickelt), aqall taklifatan."
+   }
+  },
+  {
+   "id": "ar-b2-qala-inna",
+   "niveau": "b2",
+   "etikett": "الكلام غير المباشر",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede ohne Zeitverschiebung: qāla inna … · sa’ala ‘ammā idhā / in (ob) · talaba min … an (bat, dass)."
+   }
+  },
+  {
+   "id": "ar-b2-sifa-mushabbaha",
+   "niveau": "b2",
+   "etikett": "نسبة وصفات",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Nisba-Adjektiv: Nomen + -ī (m.) / -ija (f.): Misr → misrī, siāsa → siāsī. Abstrakta auf -ija: insānija (Menschlichkeit)."
+   }
+  },
+  {
+   "id": "ar-b2-nafi",
+   "niveau": "b2",
+   "etikett": "صيغ النفي",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung: lā (Präsens) · lam (Vergangenheit) · lan (Zukunft) · lammā (noch nicht) · laisa (Nominalsatz) · lā + Akk. (kein)."
+   }
+  },
+  {
+   "id": "ar-b2-ma-mawsula",
+   "niveau": "b2",
+   "etikett": "ما ومن الموصولة",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Freies Relativ: mā (das, was), man (wer, derjenige der). Verschmolzen: mimmā (aus dem, was), ‘ammā, fīmā. Oft + min zur Erklärung."
+   }
+  },
+  {
+   "id": "ar-c1-uslub-ismi",
+   "niveau": "c1",
+   "etikett": "الأسلوب الاسمي",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Nominalstil: Präposition + Masdar statt Nebensatz: ba‘da wusūlihi (nach seiner Ankunft), raghma ‘adami … (trotz fehlender …)."
+   }
+  },
+  {
+   "id": "ar-c1-rawabit",
+   "niveau": "c1",
+   "etikett": "روابط النص",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Textverknüpfer: illā anna (jedoch), min thamma (folglich), fadlan ‘an (außerdem), fī hīn (während hingegen), bainamā."
+   }
+  },
+  {
+   "id": "ar-c1-takid",
+   "niveau": "c1",
+   "etikett": "أساليب التوكيد",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nachdruck: inna … la- · laqad + Perfekt · innamā (nur, vielmehr) · ajjumā … (wie sehr) · nafsuhu/‘ainuhu (selbst)."
+   }
+  },
+  {
+   "id": "ar-c1-idafa-c1",
+   "niveau": "c1",
+   "etikett": "إضافات مركّبة",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Ketten-Idāfa: nur das letzte Nomen trägt al-. Uneigentliche Idāfa: Adjektiv + Nomen mit al-: tawīlu l-qāma (hochgewachsen)."
+   }
+  },
+  {
+   "id": "ar-c1-shart-c1",
+   "niveau": "c1",
+   "etikett": "من، مهما، أينما",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Verallgemeinernd mit Dschussiv: man (wer), mahmā (was auch immer), ainamā (wo auch immer), kaifamā (wie auch immer)."
+   }
+  },
+  {
+   "id": "ar-c1-ka-anna",
+   "niveau": "c1",
+   "etikett": "كأنّ وكما لو",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Als ob: ka-anna + Akk./Endung · kamā lau + Perfekt. Vergleich: ka- (wie), mithla + Genitiv, kamā + Satz."
+   }
+  },
+  {
+   "id": "ar-c1-kada",
+   "niveau": "c1",
+   "etikett": "كاد، أوشك، أخذ",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "kāda/jakādu + Präsens (beinahe) · auschaka an (im Begriff sein) · achadha/bada’a + Präsens (anfangen zu) · ‘asā an (hoffentlich)."
+   }
+  },
+  {
+   "id": "ar-c1-taajjub",
+   "niveau": "c1",
+   "etikett": "التعجب والمدح",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Ausruf: mā + af‘ala + Akk.: mā adschmala l-bahra! (Wie schön ist das Meer!) · jā lahu min (was für ein) · ni‘ma (wie gut)."
+   }
+  },
+  {
+   "id": "ar-c1-taqdim",
+   "niveau": "c1",
+   "etikett": "التقديم والتأخير",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Wortfolge: Verb-Subjekt neutral; Vorangestelltes ist Thema und wird am Verb wieder aufgenommen. ammā … fa- = was … betrifft."
+   }
+  },
+  {
+   "id": "ar-c1-istithna",
+   "niveau": "c1",
+   "etikett": "الاستثناء",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Ausnahme: illā (+ Akk. nach bejahtem Satz), siwā/ghair + Genitiv, mā ‘adā + Akk. (außer), bi-stithnā’ + Genitiv."
+   }
+  },
+  {
+   "id": "ar-c1-rasmi",
+   "niveau": "c1",
+   "etikett": "اللغة الرسمية",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Formell: hadratuka/hadratuki (Sie), judschā + Masdar (es wird gebeten), tahijja tajjiba wa-ba‘d (Briefanfang)."
+   }
+  },
+  {
+   "id": "ar-c1-istilah",
+   "niveau": "c1",
+   "etikett": "تعابير ثابتة",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Funktionsverben: ittachadha qarāran (Entscheidung treffen), la‘iba dauran (Rolle spielen), wada‘a fī l-i‘tibār (berücksichtigen)."
+   }
+  },
+  {
+   "id": "ar-c1-ishtiqaq",
+   "niveau": "c1",
+   "etikett": "الاشتقاق",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: Ort maf‘al(a) (maktab, maktaba), Gerät mif‘āl/mif‘al (miftāh), Beruf fa‘‘āl (chabbāz), Verkleinerung fu‘ail."
+   }
+  }
+ ]
+}

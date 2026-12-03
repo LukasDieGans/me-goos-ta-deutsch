@@ -1,0 +1,1855 @@
+{
+ "ziel": "ko",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ko-b2-001",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "할머니[께서] 편지를 쓰셨습니다.",
+   "hinweis": "가 → 높임",
+   "glosse": {
+    "de": "(Subjekt, geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Großmutter hat einen Brief geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-002",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "[성함]이 어떻게 되십니까?",
+   "hinweis": "이름 → 높임",
+   "glosse": {
+    "de": "Name (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Wie ist Ihr Name?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-003",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "선생님께 선물을 [드렸습니다].",
+   "hinweis": "주다 → 높임 · 과거",
+   "glosse": {
+    "de": "gab (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Ich gab der Lehrerin ein Geschenk."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-004",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "내일 다시 [뵙겠습니다].",
+   "hinweis": "만나다 → 낮춤 · ~겠습니다",
+   "glosse": {
+    "de": "treffe (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Wir sehen uns morgen wieder."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-005",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "할아버지의 [연세]가 어떻게 되세요?",
+   "hinweis": "나이 → 높임",
+   "glosse": {
+    "de": "Alter (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Wie alt ist Ihr Großvater?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-006",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "부모님을 공항까지 [모시고] 갔어요.",
+   "hinweis": "데리고 → 높임",
+   "glosse": {
+    "de": "begleitend (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Ich brachte meine Eltern zum Flughafen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-007",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "거위 여왕님의 [말씀]을 들었습니다.",
+   "hinweis": "말 → 높임",
+   "glosse": {
+    "de": "Worte (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Wir hörten die Worte der Gänsekönigin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-008",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "교수님은 지금 [댁]에 계십니다.",
+   "hinweis": "집 → 높임",
+   "glosse": {
+    "de": "Haus (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Der Professor ist jetzt zu Hause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-009",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "한 가지 [여쭤봐도] 될까요?",
+   "hinweis": "물어봐도 → 낮춤",
+   "glosse": {
+    "de": "fragen (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Darf ich Sie etwas fragen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-010",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-nopim",
+   "satz": "사장님께서는 [편찮으십니다].",
+   "hinweis": "아프다 → 높임 · 격식",
+   "glosse": {
+    "de": "ist krank (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Die Chefin ist erkrankt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-011",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "늦게 [일어나는] 바람에 기차를 놓쳤어요.",
+   "hinweis": "일어나다 + … 바람에",
+   "glosse": {
+    "de": "(weil) aufstand"
+   },
+   "uebersetzung": {
+    "de": "Weil ich verschlief, verpasste ich den Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-012",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "[늦을까] 봐 택시를 탔어요.",
+   "hinweis": "늦다 + 걱정: … 봐",
+   "glosse": {
+    "de": "(aus Angst) zu spät"
+   },
+   "uebersetzung": {
+    "de": "Aus Angst, zu spät zu kommen, nahm ich ein Taxi."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-013",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "거위가 [춥다길래] 담요를 줬어요.",
+   "hinweis": "“추워요.” + ~길래",
+   "glosse": {
+    "de": "sagte, ihr sei kalt, da"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte, ihr sei kalt, da gab ich ihr eine Decke."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-014",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "나쁜 날씨 [탓에] 비행기가 늦었어요.",
+   "hinweis": "나쁜 이유: 한 글자 + 에",
+   "glosse": {
+    "de": "wegen (Schuld)"
+   },
+   "uebersetzung": {
+    "de": "Wegen schlechten Wetters hatte das Flugzeug Verspätung."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-015",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "거위가 큰 소리를 내는 [바람에] 모두 깼어요.",
+   "hinweis": "갑작스러운 이유: ~는 …",
+   "glosse": {
+    "de": "weil (ungeplant)"
+   },
+   "uebersetzung": {
+    "de": "Weil die Gans plötzlich laut schnatterte, wachten alle auf."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-016",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "잊어버릴까 [봐] 메모해 두었어요.",
+   "hinweis": "걱정: ~(으)ㄹ까 …",
+   "glosse": {
+    "de": "(aus Angst)"
+   },
+   "uebersetzung": {
+    "de": "Aus Angst, es zu vergessen, habe ich es notiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-017",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "싸게 [팔길래] 두 개 샀어요.",
+   "hinweis": "팔다 + 내가 보고",
+   "glosse": {
+    "de": "verkauft wurde, da"
+   },
+   "uebersetzung": {
+    "de": "Da es billig verkauft wurde, kaufte ich zwei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-018",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gihae",
+   "satz": "선생님 [덕에] 많이 배웠습니다.",
+   "hinweis": "고마운 이유: 한 글자 + 에",
+   "glosse": {
+    "de": "dank"
+   },
+   "uebersetzung": {
+    "de": "Dank des Lehrers habe ich viel gelernt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-019",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "이 식당은 [맛있을] 뿐만 아니라 싸요.",
+   "hinweis": "맛있다 + … 뿐만",
+   "glosse": {
+    "de": "(nicht nur) lecker"
+   },
+   "uebersetzung": {
+    "de": "Dieses Restaurant ist nicht nur gut, sondern auch billig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-020",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "형은 활발한 [반면에] 동생은 조용해요.",
+   "hinweis": "반대로: 두 글자 + 에",
+   "glosse": {
+    "de": "hingegen"
+   },
+   "uebersetzung": {
+    "de": "Der Ältere ist lebhaft, der Jüngere hingegen still."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-021",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "거위는 [사과하기는커녕] 웃었어요.",
+   "hinweis": "사과하다 + 그것도 안 하고",
+   "glosse": {
+    "de": "statt sich zu entschuldigen"
+   },
+   "uebersetzung": {
+    "de": "Statt sich zu entschuldigen, lachte die Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-022",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "비가 [오는] 데다가 바람도 불어요.",
+   "hinweis": "오다 + … 데다가",
+   "glosse": {
+    "de": "(dazu) kommt"
+   },
+   "uebersetzung": {
+    "de": "Es regnet, und dazu weht auch noch Wind."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-023",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "그는 배우일 뿐만 [아니라] 가수예요.",
+   "hinweis": "~(으)ㄹ 뿐만 …",
+   "glosse": {
+    "de": "(nicht nur) sondern"
+   },
+   "uebersetzung": {
+    "de": "Er ist nicht nur Schauspieler, sondern auch Sänger."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-024",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "거위는 똑똑한 [데다가] 친절해요.",
+   "hinweis": "그리고 또: ~(으)ㄴ …",
+   "glosse": {
+    "de": "und dazu noch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klug und dazu noch freundlich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-025",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "저축은커녕 생활비[도] 부족해요.",
+   "hinweis": "은커녕 … 역시",
+   "glosse": {
+    "de": "sogar"
+   },
+   "uebersetzung": {
+    "de": "Von Sparen keine Rede, es fehlt sogar Geld zum Leben."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-026",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-majin",
+   "satz": "값이 싼 [대신에] 품질이 안 좋아요.",
+   "hinweis": "좋은 점 ↔ 나쁜 점: ㄷ…",
+   "glosse": {
+    "de": "dafür"
+   },
+   "uebersetzung": {
+    "de": "Es ist billig, dafür ist die Qualität nicht gut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-027",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "일찍 [출발했더라면] 안 늦었을 거예요.",
+   "hinweis": "출발하다 · 과거의 반대",
+   "glosse": {
+    "de": "wäre losgefahren"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich früher losgefahren, wäre ich pünktlich gewesen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-028",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "내가 새[라면] 거위가 되고 싶다.",
+   "hinweis": "이다 + 가정 · 받침 ×",
+   "glosse": {
+    "de": "wenn … wäre"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich ein Vogel wäre, wäre ich gern eine Gans."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-029",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "빨리 봄이 [왔으면] 좋겠어요.",
+   "hinweis": "오다 + 희망: … 좋겠어요",
+   "glosse": {
+    "de": "käme doch"
+   },
+   "uebersetzung": {
+    "de": "Wenn doch bald Frühling wäre!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-030",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "시간이 더 있으면 [좋을] 텐데.",
+   "hinweis": "좋다 + … 텐데",
+   "glosse": {
+    "de": "(wäre) gut"
+   },
+   "uebersetzung": {
+    "de": "Es wäre schön, wenn ich mehr Zeit hätte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-031",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "다시 [태어난다면] 뭘 하고 싶어요?",
+   "hinweis": "태어나다 + 가정",
+   "glosse": {
+    "de": "angenommen … geboren"
+   },
+   "uebersetzung": {
+    "de": "Was möchtest du tun, wenn du wiedergeboren würdest?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-032",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "거위가 말을 할 수 [있다면] 재미있을 텐데.",
+   "hinweis": "있다 + 가정",
+   "glosse": {
+    "de": "(wenn) könnte"
+   },
+   "uebersetzung": {
+    "de": "Es wäre lustig, wenn die Gans sprechen könnte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-033",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "네가 없었더라면 [실패했을] 거야.",
+   "hinweis": "실패하다 · 과거 가정의 결과",
+   "glosse": {
+    "de": "wäre gescheitert"
+   },
+   "uebersetzung": {
+    "de": "Ohne dich wäre ich gescheitert."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-034",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-gajeong",
+   "satz": "지금쯤 거위는 [도착했을] 텐데.",
+   "hinweis": "도착하다 · 과거 추측",
+   "glosse": {
+    "de": "müsste angekommen sein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans müsste jetzt schon angekommen sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-035",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "거위 때문에 [넘어질] 뻔했어요.",
+   "hinweis": "넘어지다 + … 뻔했어요",
+   "glosse": {
+    "de": "(beinahe) gefallen"
+   },
+   "uebersetzung": {
+    "de": "Wegen der Gans wäre ich beinahe hingefallen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-036",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "이 책은 읽을 [만해요].",
+   "hinweis": "가치가 있어요",
+   "glosse": {
+    "de": "ist es wert"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch ist lesenswert."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-037",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "거위가 자는 [척했어요].",
+   "hinweis": "진짜가 아니에요 · 과거",
+   "glosse": {
+    "de": "tat so als ob"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tat so, als würde sie schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-038",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "사람은 [실수하기] 마련이에요.",
+   "hinweis": "실수하다 + … 마련이에요",
+   "glosse": {
+    "de": "Fehler zu machen"
+   },
+   "uebersetzung": {
+    "de": "Es ist normal, dass Menschen Fehler machen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-039",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "하마터면 기차를 놓칠 [뻔했어요].",
+   "hinweis": "거의 그랬어요 · 과거",
+   "glosse": {
+    "de": "beinahe"
+   },
+   "uebersetzung": {
+    "de": "Beinahe hätte ich den Zug verpasst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-040",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "모르는 [척하지] 마세요.",
+   "hinweis": "진짜가 아닌 행동 + ~지",
+   "glosse": {
+    "de": "so tun als ob"
+   },
+   "uebersetzung": {
+    "de": "Tun Sie nicht so, als wüssten Sie es nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-041",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "한국에서 가 [볼] 만한 곳이 어디예요?",
+   "hinweis": "보다 (시도) + … 만한",
+   "glosse": {
+    "de": "(besuchen) probieren"
+   },
+   "uebersetzung": {
+    "de": "Welche Orte in Korea sind einen Besuch wert?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-042",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-ppeon",
+   "satz": "겨울이 가면 봄이 [오기] 마련이다.",
+   "hinweis": "오다 + … 마련이다",
+   "glosse": {
+    "de": "kommt (natürlich)"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Winter kommt natürlich der Frühling."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-043",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "한국 역사에 [대해서] 발표했어요.",
+   "hinweis": "주제",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Ich hielt einen Vortrag über koreanische Geschichte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-044",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "나라에 [따라] 문화가 달라요.",
+   "hinweis": "나라가 다르면 …",
+   "glosse": {
+    "de": "je nach"
+   },
+   "uebersetzung": {
+    "de": "Je nach Land ist die Kultur anders."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-045",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "의사[로서] 말씀드립니다.",
+   "hinweis": "자격 · 받침 ×",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Ich sage Ihnen das als Arzt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-046",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "태풍으로 [인해] 피해가 컸습니다.",
+   "hinweis": "원인: 으로 …",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Durch den Taifun entstand großer Schaden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-047",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "거위는 오리에 [비해] 목이 길어요.",
+   "hinweis": "비교: 에 …",
+   "glosse": {
+    "de": "verglichen"
+   },
+   "uebersetzung": {
+    "de": "Verglichen mit der Ente hat die Gans einen langen Hals."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-048",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "이 소설은 유명한 작가에 [의해] 쓰였다.",
+   "hinweis": "피동의 행위자: 에 …",
+   "glosse": {
+    "de": "durch, von"
+   },
+   "uebersetzung": {
+    "de": "Dieser Roman wurde von einem berühmten Autor geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-049",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "거위 문제에 [관한] 회의가 열렸다.",
+   "hinweis": "주제 + 명사: 관하다",
+   "glosse": {
+    "de": "betreffend"
+   },
+   "uebersetzung": {
+    "de": "Es fand eine Sitzung zum Thema Gänse statt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-050",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-e-ttara",
+   "satz": "거위[로서는] 이해할 수 없는 일이다.",
+   "hinweis": "거위의 입장 · 받침 ×",
+   "glosse": {
+    "de": "als (für eine)"
+   },
+   "uebersetzung": {
+    "de": "Für eine Gans ist das unverständlich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-051",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-suna",
+   "satz": "버스가 없어서 [걸을] 수밖에 없었어요.",
+   "hinweis": "걷다 + … 수밖에",
+   "glosse": {
+    "de": "(nur) laufen"
+   },
+   "uebersetzung": {
+    "de": "Es gab keinen Bus, also blieb nur Laufen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-052",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-suna",
+   "satz": "거위가 거짓말할 [리가] 없어요.",
+   "hinweis": "불가능한 추측: … 없어요",
+   "glosse": {
+    "de": "(Grund) kann nicht sein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lügt bestimmt nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-053",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-suna",
+   "satz": "그 영화를 보고 [울지] 않을 수 없었다.",
+   "hinweis": "울다 + ~지",
+   "glosse": {
+    "de": "(nicht) weinen"
+   },
+   "uebersetzung": {
+    "de": "Bei dem Film musste ich einfach weinen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-054",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-suna",
+   "satz": "이제부터 일찍 [자야지].",
+   "hinweis": "자다 + 결심: ~아야…",
+   "glosse": {
+    "de": "muss (nehme mir vor)"
+   },
+   "uebersetzung": {
+    "de": "Ab jetzt will ich früh schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-055",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-suna",
+   "satz": "거위의 춤을 보면 웃을 수[밖에] 없다.",
+   "hinweis": "다른 방법이 없다",
+   "glosse": {
+    "de": "(außer)"
+   },
+   "uebersetzung": {
+    "de": "Wenn man die Gans tanzen sieht, muss man lachen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-056",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-jungida",
+   "satz": "지금 회의[하는] 중입니다.",
+   "hinweis": "하다 + … 중",
+   "glosse": {
+    "de": "(mitten) im Tun"
+   },
+   "uebersetzung": {
+    "de": "Wir sind gerade in einer Sitzung."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-057",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-jungida",
+   "satz": "어릴 때 거위와 [놀곤] 했어요.",
+   "hinweis": "놀다 + 자주: … 했어요",
+   "glosse": {
+    "de": "pflegte zu spielen"
+   },
+   "uebersetzung": {
+    "de": "Als Kind spielte ich oft mit der Gans."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-058",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-jungida",
+   "satz": "십 년 동안 이 일을 해 [왔습니다].",
+   "hinweis": "과거 → 지금: 오다 · 격식",
+   "glosse": {
+    "de": "(bis jetzt) getan"
+   },
+   "uebersetzung": {
+    "de": "Ich mache diese Arbeit seit zehn Jahren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-059",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-jungida",
+   "satz": "숙제를 거의 다 해 [가요].",
+   "hinweis": "곧 끝나요: 가다",
+   "glosse": {
+    "de": "(bald) fertig"
+   },
+   "uebersetzung": {
+    "de": "Ich bin mit den Hausaufgaben fast fertig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-060",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-jungida",
+   "satz": "해가 [질] 무렵 거위가 돌아왔다.",
+   "hinweis": "지다 + … 무렵",
+   "glosse": {
+    "de": "unterging"
+   },
+   "uebersetzung": {
+    "de": "Um Sonnenuntergang kam die Gans zurück."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-061",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eullyeoda",
+   "satz": "마침 [전화하려던] 참이었어요.",
+   "hinweis": "전화하다 + … 참",
+   "glosse": {
+    "de": "wollte (gerade) anrufen"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte dich gerade anrufen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-062",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eullyeoda",
+   "satz": "시장에 [가는] 김에 빵도 사 오세요.",
+   "hinweis": "가다 + … 김에",
+   "glosse": {
+    "de": "(wenn schon) gehst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du schon zum Markt gehst, bring Brot mit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-063",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eullyeoda",
+   "satz": "일을 끝내[고] 나서 쉬었어요.",
+   "hinweis": "끝내다 + … 나서",
+   "glosse": {
+    "de": "(nach)dem"
+   },
+   "uebersetzung": {
+    "de": "Nachdem ich die Arbeit beendet hatte, ruhte ich mich aus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-064",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eullyeoda",
+   "satz": "버스를 [타려다가] 걸어왔어요.",
+   "hinweis": "타다 + 생각이 바뀜",
+   "glosse": {
+    "de": "wollte nehmen, aber dann"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte Bus fahren, kam dann aber zu Fuß."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-065",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eullyeoda",
+   "satz": "거위는 막 [나가려던] 참이다.",
+   "hinweis": "나가다 + … 참",
+   "glosse": {
+    "de": "wollte (gerade) ausgehen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wollte gerade ausgehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-066",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daneun",
+   "satz": "거위가 이겼[다는] 소식을 들었어요.",
+   "hinweis": "“이겼다” + 소식",
+   "glosse": {
+    "de": "(die …), dass"
+   },
+   "uebersetzung": {
+    "de": "Ich hörte die Nachricht, dass die Gans gewann."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-067",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daneun",
+   "satz": "“모모”[라는] 거위를 아세요?",
+   "hinweis": "이름 · 받침 ×",
+   "glosse": {
+    "de": "namens"
+   },
+   "uebersetzung": {
+    "de": "Kennen Sie eine Gans namens Momo?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-068",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daneun",
+   "satz": "같이 [일하자는] 제안을 받았습니다.",
+   "hinweis": "“같이 일하자” + 제안",
+   "glosse": {
+    "de": "zusammenzuarbeiten"
+   },
+   "uebersetzung": {
+    "de": "Ich erhielt den Vorschlag zusammenzuarbeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-069",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daneun",
+   "satz": "조용히 [하라는] 말을 못 들었어?",
+   "hinweis": "“조용히 해라” + 말",
+   "glosse": {
+    "de": "(solle) sein"
+   },
+   "uebersetzung": {
+    "de": "Hast du nicht gehört, dass du leise sein sollst?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-070",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daneun",
+   "satz": "그가 [결혼한다는] 소문이 있어요.",
+   "hinweis": "“결혼한다” + 소문",
+   "glosse": {
+    "de": "dass … heiratet"
+   },
+   "uebersetzung": {
+    "de": "Es gibt das Gerücht, dass er heiratet."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-071",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eu-neuni",
+   "satz": "여기서 [기다리느니] 차라리 걷겠어요.",
+   "hinweis": "기다리다 + … 차라리",
+   "glosse": {
+    "de": "als … zu warten"
+   },
+   "uebersetzung": {
+    "de": "Bevor ich hier warte, gehe ich lieber zu Fuß."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-072",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eu-neuni",
+   "satz": "[차라리] 거위와 함께 가겠다.",
+   "hinweis": "~느니 … · 그것이 더 낫다",
+   "glosse": {
+    "de": "lieber"
+   },
+   "uebersetzung": {
+    "de": "Da gehe ich doch lieber mit der Gans."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-073",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eu-neuni",
+   "satz": "이제 다 끝난 [셈이에요].",
+   "hinweis": "거의 그렇다: ㅅ…",
+   "glosse": {
+    "de": "so gut wie"
+   },
+   "uebersetzung": {
+    "de": "Jetzt ist es so gut wie fertig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-074",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eu-neuni",
+   "satz": "거위는 [무섭다기보다는] 귀여워요.",
+   "hinweis": "무섭다 + 그것보다는",
+   "glosse": {
+    "de": "weniger furchterregend als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist weniger furchterregend als niedlich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-075",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eu-neuni",
+   "satz": "백 번 듣는 것이 한 번 보는 것만 [못하다].",
+   "hinweis": "만 … : 더 나쁘다",
+   "glosse": {
+    "de": "ist nicht so gut"
+   },
+   "uebersetzung": {
+    "de": "Einmal sehen ist besser als hundertmal hören."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-076",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-myeonseo",
+   "satz": "[알면서도] 모른다고 했어요.",
+   "hinweis": "알다 + 그런데도",
+   "glosse": {
+    "de": "obwohl … wusste"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er es wusste, sagte er, er wisse es nicht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-077",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-myeonseo",
+   "satz": "추위에도 [불구하고] 거위는 수영했다.",
+   "hinweis": "에도 … (격식)",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz der Kälte schwamm die Gans."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-078",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-myeonseo",
+   "satz": "[실패하더라도] 포기하지 마세요.",
+   "hinweis": "실패하다 + 가정: ~더라도",
+   "glosse": {
+    "de": "selbst wenn … scheitern"
+   },
+   "uebersetzung": {
+    "de": "Geben Sie nicht auf, selbst wenn Sie scheitern."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-079",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-myeonseo",
+   "satz": "밥을 [먹고도] 배가 고프대요.",
+   "hinweis": "먹다 + 그런데도: ~고…",
+   "glosse": {
+    "de": "obwohl … gegessen"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er gegessen hat, hat er angeblich Hunger."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-080",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-myeonseo",
+   "satz": "거위는 작[으면서도] 용감하다.",
+   "hinweis": "작다 + 그런데도: ~(으)면서…",
+   "glosse": {
+    "de": "obwohl (zugleich)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klein und doch mutig."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-081",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daseo",
+   "satz": "거위는 풀을 [먹는다].",
+   "hinweis": "먹어요 → 문어체",
+   "glosse": {
+    "de": "frisst"
+   },
+   "uebersetzung": {
+    "de": "Gänse fressen Gras."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-082",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daseo",
+   "satz": "나는 매일 학교에 [간다].",
+   "hinweis": "가요 → 문어체",
+   "glosse": {
+    "de": "gehe"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe jeden Tag zur Schule."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-083",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daseo",
+   "satz": "오늘은 날씨가 [좋다].",
+   "hinweis": "좋아요 → 문어체",
+   "glosse": {
+    "de": "ist gut"
+   },
+   "uebersetzung": {
+    "de": "Heute ist das Wetter schön."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-084",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daseo",
+   "satz": "서울은 한국의 [수도이다].",
+   "hinweis": "수도예요 → 문어체",
+   "glosse": {
+    "de": "ist Hauptstadt"
+   },
+   "uebersetzung": {
+    "de": "Seoul ist die Hauptstadt Südkoreas."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-085",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-daseo",
+   "satz": "거위는 왜 [노래하는가]?",
+   "hinweis": "노래해요? → 문어체",
+   "glosse": {
+    "de": "singt (Frage)"
+   },
+   "uebersetzung": {
+    "de": "Warum singt die Gans?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-086",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eumyeong",
+   "satz": "거위의 [웃음]이 들렸다.",
+   "hinweis": "웃다 → 명사",
+   "glosse": {
+    "de": "Lachen"
+   },
+   "uebersetzung": {
+    "de": "Man hörte das Lachen der Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-087",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eumyeong",
+   "satz": "오늘 수업 [없음].",
+   "hinweis": "없다 → 메모",
+   "glosse": {
+    "de": "(gibt es) nicht"
+   },
+   "uebersetzung": {
+    "de": "Heute kein Unterricht."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-088",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eumyeong",
+   "satz": "[믿음]이 중요합니다.",
+   "hinweis": "믿다 → 명사",
+   "glosse": {
+    "de": "Vertrauen"
+   },
+   "uebersetzung": {
+    "de": "Vertrauen ist wichtig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-089",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eumyeong",
+   "satz": "아기가 [걸음]을 배워요.",
+   "hinweis": "걷다 → 명사",
+   "glosse": {
+    "de": "Schritt, Gehen"
+   },
+   "uebersetzung": {
+    "de": "Das Baby lernt gehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-090",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-eumyeong",
+   "satz": "거위는 [춤]을 잘 춘다.",
+   "hinweis": "추다 → 명사",
+   "glosse": {
+    "de": "Tanz"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tanzt gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-091",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-busa-b2",
+   "satz": "[결코] 포기하지 않겠습니다.",
+   "hinweis": "절대로 … 않다: ㄱ…",
+   "glosse": {
+    "de": "niemals"
+   },
+   "uebersetzung": {
+    "de": "Ich werde niemals aufgeben."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-092",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-busa-b2",
+   "satz": "[비록] 작지만 마음이 넓다.",
+   "hinweis": "… ~지만",
+   "glosse": {
+    "de": "zwar"
+   },
+   "uebersetzung": {
+    "de": "Er ist zwar klein, hat aber ein großes Herz."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-b2-093",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-busa-b2",
+   "satz": "거위는 [마치] 여왕처럼 걷는다.",
+   "hinweis": "… 처럼",
+   "glosse": {
+    "de": "gleichsam (wie)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht wie eine Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-094",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-busa-b2",
+   "satz": "[만약] 비가 오면 취소됩니다.",
+   "hinweis": "… ~(으)면",
+   "glosse": {
+    "de": "falls"
+   },
+   "uebersetzung": {
+    "de": "Falls es regnet, wird es abgesagt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-b2-095",
+   "ziel": "ko",
+   "niveau": "b2",
+   "thema": "ko-b2-busa-b2",
+   "satz": "거위는 [좀처럼] 화를 내지 않는다.",
+   "hinweis": "거의 … 않다: ㅈ…",
+   "glosse": {
+    "de": "kaum, selten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird kaum jemals wütend."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  }
+ ]
+}

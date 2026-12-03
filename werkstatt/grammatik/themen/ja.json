@@ -1,0 +1,805 @@
+{
+ "ziel": "ja",
+ "themen": [
+  {
+   "id": "ja-a1-desu",
+   "niveau": "a1",
+   "etikett": "です",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "A は B です = A ist B. です steht am Satzende und ändert sich nicht nach der Person. Vergangenheit: でした."
+   }
+  },
+  {
+   "id": "ja-a1-wa-ga",
+   "niveau": "a1",
+   "etikett": "は と が",
+   "symbol": "stellung",
+   "karten": 10,
+   "regel": {
+    "de": "は markiert das Thema (worüber man spricht), が das Subjekt (neue Information, nach Fragewort, bei 好き, あります). は spricht man wa."
+   }
+  },
+  {
+   "id": "ja-a1-masu",
+   "niveau": "a1",
+   "etikett": "ます",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Höfliche Verbform: 食べます (esse), 行きます (gehe). Gleiche Form für alle Personen, auch für die Zukunft."
+   }
+  },
+  {
+   "id": "ja-a1-masen",
+   "niveau": "a1",
+   "etikett": "ません・ました",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "ません = nicht, ました = Vergangenheit, ませんでした = nicht in der Vergangenheit: 飲みません, 飲みました, 飲みませんでした."
+   }
+  },
+  {
+   "id": "ja-a1-wo",
+   "niveau": "a1",
+   "etikett": "を",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "を (gesprochen o) markiert das direkte Objekt: パンを食べます. Verb immer am Satzende."
+   }
+  },
+  {
+   "id": "ja-a1-ni-de",
+   "niveau": "a1",
+   "etikett": "に・で・へ",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "に = Ziel, Zeitpunkt, Ort des Seins; で = Ort der Handlung, Mittel; へ (e) = Richtung: 家にいます, 家で食べます."
+   }
+  },
+  {
+   "id": "ja-a1-aru-iru",
+   "niveau": "a1",
+   "etikett": "あります・います",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Es gibt: あります für Dinge und Pflanzen, います für Menschen und Tiere. Ort に + Sache が + Verb."
+   }
+  },
+  {
+   "id": "ja-a1-no",
+   "niveau": "a1",
+   "etikett": "の",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "の verbindet Nomen: 私の本 (mein Buch), 日本の車 (japanisches Auto). Besitzer oder Herkunft steht vorn."
+   }
+  },
+  {
+   "id": "ja-a1-i-keiyoushi",
+   "niveau": "a1",
+   "etikett": "い形容詞",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "い-Adjektive: 大きい犬, 大きいです. Verneint: 大きくないです. Vergangenheit: 大きかったです. Ausnahme: いい → よくない, よかった."
+   }
+  },
+  {
+   "id": "ja-a1-na-keiyoushi",
+   "niveau": "a1",
+   "etikett": "な形容詞",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "な-Adjektive: 静かな町, 静かです. Verneint: 静かじゃないです. Vergangenheit: 静かでした."
+   }
+  },
+  {
+   "id": "ja-a1-tai",
+   "niveau": "a1",
+   "etikett": "たい・ほしい",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "ます-Stamm + たいです = möchte tun: 行きたいです. Nomen + がほしいです = möchte haben. Verneint: 行きたくないです."
+   }
+  },
+  {
+   "id": "ja-a1-kazu",
+   "niveau": "a1",
+   "etikett": "数え方",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zähler nach der Zahl: 人 (Menschen: 一人, 二人), 本 (Langes), 枚 (Flaches), 冊 (Bücher), 羽 (Vögel), つ (Dinge)."
+   }
+  },
+  {
+   "id": "ja-a1-kore-sore",
+   "niveau": "a1",
+   "etikett": "これ・それ・あれ",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "これ (bei mir), それ (bei dir), あれ (weit weg von beiden). Vor Nomen: この, その, あの. Ort: ここ, そこ, あそこ. Frage: どれ."
+   }
+  },
+  {
+   "id": "ja-a1-shitsumon",
+   "niveau": "a1",
+   "etikett": "質問の言葉",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Frage: か am Satzende. Fragewörter: 何 (was), 誰 (wer), どこ (wo), いつ (wann), いくら (wie teuer), どう (wie)."
+   }
+  },
+  {
+   "id": "ja-a1-mo-to",
+   "niveau": "a1",
+   "etikett": "も・と・や",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "も = auch (ersetzt は, が, を), と = und (alles), mit; や = und (unter anderem); から = von, weil; まで = bis."
+   }
+  },
+  {
+   "id": "ja-a1-kudasai",
+   "niveau": "a1",
+   "etikett": "ください・ましょう",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Nomen + をください = bitte geben Sie. て-Form + ください = bitte tun Sie. ましょう = lass uns; ませんか = wollen wir nicht?"
+   }
+  },
+  {
+   "id": "ja-a2-te-kei",
+   "niveau": "a2",
+   "etikett": "て形",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "て-Form: 食べる→食べて; 買う, 待つ, 乗る→って; 飲む, 遊ぶ→んで; 書く→いて; 泳ぐ→いで; 話す→して; する→して; 来る→きて."
+   }
+  },
+  {
+   "id": "ja-a2-te-iru",
+   "niveau": "a2",
+   "etikett": "ています",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "て-Form + います: gerade dabei (読んでいます), Gewohnheit oder Zustand (結婚しています = ist verheiratet)."
+   }
+  },
+  {
+   "id": "ja-a2-nai-kei",
+   "niveau": "a2",
+   "etikett": "ない形",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "ない-Form: 食べる→食べない, 飲む→飲まない, 買う→買わない, する→しない, 来る→こない. ないでください = bitte nicht."
+   }
+  },
+  {
+   "id": "ja-a2-ta-kei",
+   "niveau": "a2",
+   "etikett": "た形",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "た-Form = て-Form mit た/だ: 食べた, 飲んだ. たことがあります = schon einmal; たり … たりします = mal … mal."
+   }
+  },
+  {
+   "id": "ja-a2-yori",
+   "niveau": "a2",
+   "etikett": "より・いちばん",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "A は B より大きい = A ist größer als B. A のほうが = eher A. いちばん = am meisten. 同じぐらい = etwa gleich."
+   }
+  },
+  {
+   "id": "ja-a2-koto-ga-dekiru",
+   "niveau": "a2",
+   "etikett": "ことができます",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Können: Wörterbuchform + ことができます: 泳ぐことができます. Kurz: Nomen + ができます: 日本語ができます."
+   }
+  },
+  {
+   "id": "ja-a2-te-mo-ii",
+   "niveau": "a2",
+   "etikett": "てもいい・てはいけない",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "て-Form + もいいです = dürfen; て-Form + はいけません = nicht dürfen."
+   }
+  },
+  {
+   "id": "ja-a2-kara-node",
+   "niveau": "a2",
+   "etikett": "から・ので・が",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "から / ので = weil, steht nach dem Grund: 寒いから. Nomen und な-Adjektiv: なので. が / けど = aber."
+   }
+  },
+  {
+   "id": "ja-a2-ageru",
+   "niveau": "a2",
+   "etikett": "あげる・もらう・くれる",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "あげます = geben (ich → andere), くれます = geben (andere → mir), もらいます = bekommen. Person mit に."
+   }
+  },
+  {
+   "id": "ja-a2-naru",
+   "niveau": "a2",
+   "etikett": "なります・します",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Werden: い-Adj. → く (寒くなります), な-Adj. / Nomen → に (元気になります). Mit します = machen: 小さくします."
+   }
+  },
+  {
+   "id": "ja-a2-toki",
+   "niveau": "a2",
+   "etikett": "とき・前に・後で",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "とき = wenn, als: 子どものとき, 暇なとき, 寝るとき. 前に nach Wörterbuchform, 後で nach た-Form."
+   }
+  },
+  {
+   "id": "ja-a2-to-omou",
+   "niveau": "a2",
+   "etikett": "と思います・と言いました",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "と zitiert: einfache Form + と思います (ich denke, dass), + と言いました (sagte, dass). Nomen / な-Adj. + だ + と."
+   }
+  },
+  {
+   "id": "ja-a2-tsumori",
+   "niveau": "a2",
+   "etikett": "つもり・予定",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Plan: Wörterbuchform + つもりです (habe vor), + 予定です (ist geplant). Verneint: 行かないつもりです."
+   }
+  },
+  {
+   "id": "ja-a2-ni-iku",
+   "niveau": "a2",
+   "etikett": "ます形 + に行きます",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: ます-Stamm + に + 行きます / 来ます: 食べに行きます (essen gehen). Auch Nomen: 買い物に行きます."
+   }
+  },
+  {
+   "id": "ja-a2-nagara",
+   "niveau": "a2",
+   "etikett": "ながら・て・し",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "ます-Stamm + ながら = gleichzeitig: 歩きながら. て verbindet Adjektive: 安くて, 静かで. し = und außerdem."
+   }
+  },
+  {
+   "id": "ja-a2-tara",
+   "niveau": "a2",
+   "etikett": "たら",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "た-Form + ら = wenn, falls, sobald: 雨が降ったら. い-Adj.: 安かったら; Nomen: 雨だったら."
+   }
+  },
+  {
+   "id": "ja-a2-rentai",
+   "niveau": "a2",
+   "etikett": "動詞 + 名詞",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativsatz steht in einfacher Form direkt vor dem Nomen, ohne Pronomen: 昨日買った本 = das Buch, das ich gestern kaufte."
+   }
+  },
+  {
+   "id": "ja-a2-hou-ga-ii",
+   "niveau": "a2",
+   "etikett": "ほうがいい・すぎる",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Rat: た-Form / ない-Form + ほうがいいです. ます-Stamm / Adjektiv ohne い + すぎます = zu sehr: 食べすぎます, 高すぎます."
+   }
+  },
+  {
+   "id": "ja-b1-kanou",
+   "niveau": "b1",
+   "etikett": "可能形",
+   "symbol": "wunsch",
+   "karten": 12,
+   "regel": {
+    "de": "Potential (können): 書く→書ける, 飲む→飲める, 食べる→食べられる, する→できる, 来る→来られる. Objekt meist mit が."
+   }
+  },
+  {
+   "id": "ja-b1-jouken",
+   "niveau": "b1",
+   "etikett": "ば・と・なら",
+   "symbol": "wunsch",
+   "karten": 10,
+   "regel": {
+    "de": "ば = wenn (Bedingung): 行けば, 安ければ. と = immer wenn (Naturgesetz, Weg). なら = wenn es um … geht (Rat)."
+   }
+  },
+  {
+   "id": "ja-b1-ukemi",
+   "niveau": "b1",
+   "etikett": "受身",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv: 書く→書かれる, 食べる→食べられる, する→される, 来る→来られる. Täter mit に (Fachsprache: によって)."
+   }
+  },
+  {
+   "id": "ja-b1-shieki",
+   "niveau": "b1",
+   "etikett": "使役",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Kausativ (lassen, veranlassen): 行く→行かせる, 食べる→食べさせる, する→させる, 来る→来させる. Person mit に / を."
+   }
+  },
+  {
+   "id": "ja-b1-te-kureru",
+   "niveau": "b1",
+   "etikett": "てくれる・てもらう・てあげる",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Gefallen: てくれる (jemand tut es für mich), てもらう (ich lasse mir helfen, Person mit に), てあげる (ich tue es für andere)."
+   }
+  },
+  {
+   "id": "ja-b1-sou-you",
+   "niveau": "b1",
+   "etikett": "そうだ・ようだ・らしい",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Einfache Form + そうです = ich habe gehört. Stamm + そうです = sieht aus, als. ようだ / みたいだ = anscheinend. らしい = wohl, typisch."
+   }
+  },
+  {
+   "id": "ja-b1-you-ni",
+   "niveau": "b1",
+   "etikett": "ように・ために",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "ために = um zu (Wille, gleiches Subjekt). ように = damit (Können, Verneinung). ようになる = dazu kommen; ようにする = sich bemühen."
+   }
+  },
+  {
+   "id": "ja-b1-te-shimau",
+   "niveau": "b1",
+   "etikett": "てしまう・ておく・てみる",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "てみる = probieren; ておく = im Voraus tun; てしまう = ganz / leider (kurz: ちゃう); てある = ist (absichtlich) getan."
+   }
+  },
+  {
+   "id": "ja-b1-ikou",
+   "niveau": "b1",
+   "etikett": "意向形",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Absichtsform: 行く→行こう, 食べる→食べよう, する→しよう. + と思っています = habe vor. Auch: Lass uns …!"
+   }
+  },
+  {
+   "id": "ja-b1-meirei",
+   "niveau": "b1",
+   "etikett": "命令形と禁止",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Befehl (grob): 行く→行け, 食べる→食べろ, する→しろ. Verbot: Wörterbuchform + な. Freundlicher: なさい."
+   }
+  },
+  {
+   "id": "ja-b1-noni",
+   "niveau": "b1",
+   "etikett": "のに・ても",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "のに = obwohl (Enttäuschung); Nomen / な-Adj. + なのに. ても / でも = auch wenn: 雨でも行きます."
+   }
+  },
+  {
+   "id": "ja-b1-hazu",
+   "niveau": "b1",
+   "etikett": "はず・べき・かもしれない",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "はずです = müsste (Erwartung); べきです = sollte (Pflicht); かもしれません = vielleicht; に違いない = bestimmt; でしょう = wohl."
+   }
+  },
+  {
+   "id": "ja-b1-bakari",
+   "niveau": "b1",
+   "etikett": "ばかり・ところ",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "た-Form + ばかり = gerade erst (gefühlt). Wörterbuchform / ている / た + ところ = gleich / gerade dabei / soeben."
+   }
+  },
+  {
+   "id": "ja-b1-yasui",
+   "niveau": "b1",
+   "etikett": "やすい・にくい・方",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "ます-Stamm + やすい = leicht zu, にくい = schwer zu, 方 (かた) = Art und Weise: 読みやすい, 読みにくい, 読み方."
+   }
+  },
+  {
+   "id": "ja-b1-koto-no",
+   "niveau": "b1",
+   "etikett": "こと・の",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verb → Nomen: こと oder の. Mit sehen/hören nur の: 歌うのを聞く. Mit ことがある, ことにする (sich entscheiden), ことになる nur こと."
+   }
+  },
+  {
+   "id": "ja-b1-jidoushi",
+   "niveau": "b1",
+   "etikett": "自動詞と他動詞",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Paare: 開く (geht auf, が) / 開ける (öffnen, を); 始まる / 始める; 消える / 消す; 落ちる / 落とす."
+   }
+  },
+  {
+   "id": "ja-b1-ka-douka",
+   "niveau": "b1",
+   "etikett": "か・かどうか",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Frage: Fragewort + einfache Form + か; ohne Fragewort: かどうか (ob): 来るかどうかわかりません."
+   }
+  },
+  {
+   "id": "ja-b1-keigo-b1",
+   "niveau": "b1",
+   "etikett": "敬語の基本",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich über andere: お + Stamm + になる, いらっしゃる (sein, gehen), 召し上がる (essen). Über sich: お + Stamm + する, 参る."
+   }
+  },
+  {
+   "id": "ja-b2-sonkei",
+   "niveau": "b2",
+   "etikett": "尊敬語",
+   "symbol": "hoeflichkeit",
+   "karten": 10,
+   "regel": {
+    "de": "Respekt (für andere): なさる (tun), おっしゃる (sagen), ご覧になる (sehen), くださる (geben), お + Stamm + になる, -られる."
+   }
+  },
+  {
+   "id": "ja-b2-kenjou",
+   "niveau": "b2",
+   "etikett": "謙譲語",
+   "symbol": "hoeflichkeit",
+   "karten": 8,
+   "regel": {
+    "de": "Bescheiden (über sich): いたす (tun), 伺う (besuchen, fragen), いただく (bekommen, essen), 拝見する (sehen), おる (sein)."
+   }
+  },
+  {
+   "id": "ja-b2-shieki-ukemi",
+   "niveau": "b2",
+   "etikett": "使役受身",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Kausativ-Passiv = gezwungen werden: 飲む→飲まされる, 食べる→食べさせられる, する→させられる. Person mit に."
+   }
+  },
+  {
+   "id": "ja-b2-wake",
+   "niveau": "b2",
+   "etikett": "わけ・もの・こと",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "わけだ (kein Wunder), わけではない (nicht unbedingt), わけがない (unmöglich), わけにはいかない (es geht nicht an)."
+   }
+  },
+  {
+   "id": "ja-b2-ni-yotte",
+   "niveau": "b2",
+   "etikett": "によって・に対して",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Feste Partikeln: について (über), によって (je nach, durch), に対して (gegenüber), にとって (für), として (als), において (in)."
+   }
+  },
+  {
+   "id": "ja-b2-jouken-b2",
+   "niveau": "b2",
+   "etikett": "さえ・としたら・限り",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "さえ … ば (wenn nur), としたら (angenommen), 限り (solange), ない限り (außer wenn), 次第 (sobald, hängt ab von)."
+   }
+  },
+  {
+   "id": "ja-b2-uchi-ni",
+   "niveau": "b2",
+   "etikett": "うちに・たびに・とたん",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "うちに (solange noch), たびに (jedes Mal wenn), たとたん (kaum, im selben Moment), 以来 (seit), 最中に (mitten in)."
+   }
+  },
+  {
+   "id": "ja-b2-kuse-ni",
+   "niveau": "b2",
+   "etikett": "くせに・ものの・にもかかわらず",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Obwohl: にもかかわらず (formell), ものの (zwar … aber), くせに (Vorwurf), どころか (im Gegenteil), 反面 (andererseits)."
+   }
+  },
+  {
+   "id": "ja-b2-okage",
+   "niveau": "b2",
+   "etikett": "おかげ・せい・ため",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "おかげで (dank), せいで (wegen, Schuld), ばかりに (nur weil), だけに (gerade weil), もので (Entschuldigung)."
+   }
+  },
+  {
+   "id": "ja-b2-dake-denaku",
+   "niveau": "b2",
+   "etikett": "だけでなく・はもちろん",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Nicht nur: だけでなく … も, ばかりか (sogar), はもちろん (selbstverständlich auch), に加えて (zusätzlich), と同時に."
+   }
+  },
+  {
+   "id": "ja-b2-ni-tsurete",
+   "niveau": "b2",
+   "etikett": "につれて・にしたがって",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Mit der Zeit: につれて, にしたがって (je … desto), とともに (zusammen mit), 一方だ (immer mehr), つつある (dabei sein)."
+   }
+  },
+  {
+   "id": "ja-b2-zaru-wo-enai",
+   "niveau": "b2",
+   "etikett": "ざるを得ない・しかない",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Zwang: ざるを得ない (muss wohl; する→せざるを得ない), しかない (bleibt nur), ずにはいられない (kann nicht anders)."
+   }
+  },
+  {
+   "id": "ja-b2-fukushi",
+   "niveau": "b2",
+   "etikett": "呼応の副詞",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Adverbien mit fester Ergänzung: 決して … ない, まるで … ようだ, たとえ … ても, めったに … ない, せっかく … のに."
+   }
+  },
+  {
+   "id": "ja-b2-toshitemo",
+   "niveau": "b2",
+   "etikett": "という・といった",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "という (namens, dass), といえば (apropos), といっても (zwar, aber nur), というより (eher), ということだ (es heißt)."
+   }
+  },
+  {
+   "id": "ja-b2-nuku",
+   "niveau": "b2",
+   "etikett": "複合動詞",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Zweiter Verbteil: -切る (ganz), -抜く (bis zum Ende), -出す (plötzlich anfangen), -直す (noch einmal), -合う (einander)."
+   }
+  },
+  {
+   "id": "ja-c1-keigo-c1",
+   "niveau": "c1",
+   "etikett": "ビジネス敬語",
+   "symbol": "hoeflichkeit",
+   "karten": 8,
+   "regel": {
+    "de": "Geschäftssprache: 承る (annehmen), 存じる (wissen, denken), 賜る (erhalten), ご……いただく, 弊社 (wir), 御社 / 貴社 (Sie)."
+   }
+  },
+  {
+   "id": "ja-c1-bungo",
+   "niveau": "c1",
+   "etikett": "書き言葉・文語",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Schriftsprache: である, ず / ぬ (nicht), べく (um zu), ごとき (wie), のみ (nur), および (sowie), ゆえに (daher), すなわち."
+   }
+  },
+  {
+   "id": "ja-c1-nari",
+   "niveau": "c1",
+   "etikett": "や否や・なり・そばから",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Sobald: や否や / が早いか (kaum), なり (gleich darauf, gleiches Subjekt), そばから (immer wieder gleich), てからというもの."
+   }
+  },
+  {
+   "id": "ja-c1-gyaku",
+   "niveau": "c1",
+   "etikett": "といえども・ながらも",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Obwohl, selbst: といえども (auch ein), ながらも (obwohl), とはいえ (gleichwohl), であれ (sei es), ものを (hätte doch)."
+   }
+  },
+  {
+   "id": "ja-c1-kyouchou",
+   "niveau": "c1",
+   "etikett": "すら・だに・こそ",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nachdruck: こそ (gerade), すら (sogar), たりとも … ない (nicht einmal), ならでは (nur bei), あっての (dank)."
+   }
+  },
+  {
+   "id": "ja-c1-kagiri-c1",
+   "niveau": "c1",
+   "etikett": "極まりない・限りだ",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Höchstes Gefühl: 限りだ (überaus), 極まりない (äußerst), てやまない (innig), てならない (furchtbar), の至り (höchste)."
+   }
+  },
+  {
+   "id": "ja-c1-meishika",
+   "niveau": "c1",
+   "etikett": "名詞化・漢語表現",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Nominalstil: 実施する (durchführen), 検討を行う (prüfen), 〜化 (-isierung), 〜性 (-heit), 〜的 (-lich); の statt が im Attribut."
+   }
+  },
+  {
+   "id": "ja-c1-suiryou",
+   "niveau": "c1",
+   "etikett": "まい・かねない・恐れ",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Vermutung: まい (wohl nicht, will nicht), かねない (könnte leicht, schlimm), 恐れがある (Gefahr), とみられる (gilt als)."
+   }
+  },
+  {
+   "id": "ja-c1-hikaku-c1",
+   "niveau": "c1",
+   "etikett": "ごとく・にひきかえ",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Vergleich: にひきかえ (im Gegensatz zu), ごとく (gleich, wie), に越したことはない (am besten), もさることながら, んばかり."
+   }
+  },
+  {
+   "id": "ja-c1-kanyou",
+   "niveau": "c1",
+   "etikett": "慣用句",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Redewendungen mit Körperteilen und Tieren: 顔が広い (viele kennen), 猫の手も借りたい (sehr beschäftigt), 耳が痛い."
+   }
+  },
+  {
+   "id": "ja-c1-setsuzoku",
+   "niveau": "c1",
+   "etikett": "接続表現",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Textverknüpfer: したがって (folglich), もっとも (allerdings), ちなみに (übrigens), むしろ (vielmehr), とりわけ (besonders)."
+   }
+  },
+  {
+   "id": "ja-c1-hinan",
+   "niveau": "c1",
+   "etikett": "始末だ・っぱなし",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Kritik: 始末だ (am Ende sogar), っぱなし (einfach gelassen), まみれ (voller Schmutz), ずくめ (nichts als), きらいがある."
+   }
+  },
+  {
+   "id": "ja-c1-omoi",
+   "niveau": "c1",
+   "etikett": "とあって・をもって",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Formelle Partikeln: をもって (mit, zum), とあって (da ja), にして (erst mit, zugleich), をおいて (außer), に即して (gemäß)."
+   }
+  }
+ ]
+}

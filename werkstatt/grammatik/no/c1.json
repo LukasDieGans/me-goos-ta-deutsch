@@ -1,0 +1,1550 @@
+{
+ "ziel": "no",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-no-c1-001",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "Etter [endt] utdanning flyttet hun til Lima.",
+   "hinweis": "ende (partisipp)",
+   "glosse": {
+    "de": "abgeschlossener"
+   },
+   "uebersetzung": {
+    "de": "Nach abgeschlossener Ausbildung zog sie nach Lima."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-002",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "Ved [manglende] betaling sendes en purring.",
+   "hinweis": "mangle (presens partisipp)",
+   "glosse": {
+    "de": "ausbleibender"
+   },
+   "uebersetzung": {
+    "de": "Bei ausbleibender Zahlung wird eine Mahnung geschickt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-003",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "På grunn av gåsas [forsinkelse] begynte festen senere.",
+   "hinweis": "forsinke",
+   "glosse": {
+    "de": "Verspätung"
+   },
+   "uebersetzung": {
+    "de": "Wegen der Verspätung der Gans begann das Fest später."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-004",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "Ved [brudd] på reglene ilegges bot.",
+   "hinweis": "bryte",
+   "glosse": {
+    "de": "Verstößen"
+   },
+   "uebersetzung": {
+    "de": "Bei Verstößen gegen die Regeln wird ein Bußgeld verhängt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-005",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "Etter [mottatt] betaling sender vi varene.",
+   "hinweis": "motta (partisipp)",
+   "glosse": {
+    "de": "erhaltener"
+   },
+   "uebersetzung": {
+    "de": "Nach erhaltener Zahlung versenden wir die Ware."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-006",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "Prosjektet nærmer seg sin [avslutning].",
+   "hinweis": "avslutte",
+   "glosse": {
+    "de": "Abschluss"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt nähert sich seinem Abschluss."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-007",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "For [forbedring] av lufta ble det plantet trær.",
+   "hinweis": "forbedre",
+   "glosse": {
+    "de": "Verbesserung"
+   },
+   "uebersetzung": {
+    "de": "Zur Verbesserung der Luft wurden Bäume gepflanzt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-008",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-nominalstil",
+   "satz": "[Gjennomføringen] av planen tok to år.",
+   "hinweis": "gjennomføre",
+   "glosse": {
+    "de": "Die Umsetzung"
+   },
+   "uebersetzung": {
+    "de": "Die Umsetzung des Plans dauerte zwei Jahre."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-009",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "Den av alle [beundrede] gåsa ga ingen intervjuer.",
+   "hinweis": "beundre (partisipp, bestemt)",
+   "glosse": {
+    "de": "bewunderte"
+   },
+   "uebersetzung": {
+    "de": "Die von allen bewunderte Gans gab keine Interviews."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-010",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "Det i 1900 [bygde] huset er fredet.",
+   "hinweis": "bygge (partisipp, bestemt)",
+   "glosse": {
+    "de": "erbaute"
+   },
+   "uebersetzung": {
+    "de": "Das 1900 erbaute Haus steht unter Denkmalschutz."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-011",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "De stadig [stigende] husleiene rammer mange.",
+   "hinweis": "stige (presens partisipp)",
+   "glosse": {
+    "de": "steigenden"
+   },
+   "uebersetzung": {
+    "de": "Die ständig steigenden Mieten treffen viele."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-012",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "Den i går [presenterte] planen overbeviser ikke.",
+   "hinweis": "presentere (part., bestemt)",
+   "glosse": {
+    "de": "vorgestellte"
+   },
+   "uebersetzung": {
+    "de": "Der gestern vorgestellte Plan überzeugt nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-013",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "De høylytt [snadrende] gjessene vekket bygda.",
+   "hinweis": "snadre (presens partisipp)",
+   "glosse": {
+    "de": "schnatternden"
+   },
+   "uebersetzung": {
+    "de": "Die laut schnatternden Gänse weckten das Dorf."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-014",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "Den lenge [tomme] butikken blir en kafé.",
+   "hinweis": "tom (bestemt)",
+   "glosse": {
+    "de": "leerstehende"
+   },
+   "uebersetzung": {
+    "de": "Der lange leerstehende Laden wird ein Café."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-015",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "De av gåsa [bakte] kakene forsvant straks.",
+   "hinweis": "bake (partisipp, flertall)",
+   "glosse": {
+    "de": "gebackenen"
+   },
+   "uebersetzung": {
+    "de": "Die von der Gans gebackenen Kuchen verschwanden sofort."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-016",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-attributt",
+   "satz": "Den vanskelig [tilgjengelige] toppen lokker mange.",
+   "hinweis": "tilgjengelig (bestemt)",
+   "glosse": {
+    "de": "erreichbare"
+   },
+   "uebersetzung": {
+    "de": "Der schwer erreichbare Gipfel lockt viele."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-017",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Gåsa [leve]!",
+   "hinweis": "lever → ønskeform",
+   "glosse": {
+    "de": "es lebe"
+   },
+   "uebersetzung": {
+    "de": "Es lebe die Gans!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-018",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Gud [bevare] kongen!",
+   "hinweis": "bevarer → ønskeform",
+   "glosse": {
+    "de": "schütze"
+   },
+   "uebersetzung": {
+    "de": "Gott schütze den König!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-019",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Alle er velkomne, det [være] seg store eller små.",
+   "hinweis": "er → ønskeform",
+   "glosse": {
+    "de": "seien es"
+   },
+   "uebersetzung": {
+    "de": "Alle sind willkommen, seien es Große oder Kleine."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-020",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Takk for maten! – Vel [bekomme]!",
+   "hinweis": "bekommer → ønskeform",
+   "glosse": {
+    "de": "bekomm's"
+   },
+   "uebersetzung": {
+    "de": "Danke für das Essen! – Wohl bekomm's!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-021",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Vi vinner, [koste] hva det koste vil.",
+   "hinweis": "koster → ønskeform",
+   "glosse": {
+    "de": "koste"
+   },
+   "uebersetzung": {
+    "de": "Wir gewinnen, koste es, was es wolle."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-022",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Hadde det ikke vært for deg, [hadde] jeg gitt opp.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wärst du nicht gewesen, hätte ich aufgegeben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-023",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "Hvis så [var], ville vi ha hørt det.",
+   "hinweis": "være (preteritum)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre dem so, hätten wir es gehört."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-024",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-konjunktiv",
+   "satz": "[Lenge] leve brudeparet!",
+   "hinweis": "hvor lenge",
+   "glosse": {
+    "de": "Lang"
+   },
+   "uebersetzung": {
+    "de": "Lang lebe das Brautpaar!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-025",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Gåsa ser ut [som] om hun var dronningen.",
+   "hinweis": "sammenligning",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sieht aus, als wäre sie die Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-026",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Du snakker som om du [visste] alt.",
+   "hinweis": "vite (preteritum)",
+   "glosse": {
+    "de": "wüsstest"
+   },
+   "uebersetzung": {
+    "de": "Du redest, als wüsstest du alles."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-027",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Gåsa later som om hun ikke [hadde] hørt noe.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tut so, als hätte sie nichts gehört."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-028",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Det ser ut som om det [skal] begynne å regne.",
+   "hinweis": "framtid",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Es sieht aus, als würde es gleich regnen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-029",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Gåsa lo som om hun hadde [forstått] vitsen.",
+   "hinweis": "forstå (partisipp)",
+   "glosse": {
+    "de": "verstanden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lachte, als hätte sie den Witz verstanden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-030",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Han oppførte seg som [om] han eide stedet.",
+   "hinweis": "som …",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er benahm sich, als gehöre ihm der Laden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-031",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Hun smilte, som om alt [var] i orden.",
+   "hinweis": "være (preteritum)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Sie lächelte, als wäre alles in Ordnung."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-032",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-som-om",
+   "satz": "Det føles som [om] vi alltid har kjent hverandre.",
+   "hinweis": "som …",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Es fühlt sich an, als würden wir uns schon immer kennen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-033",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Planen er god. Den er [dog] dyr.",
+   "hinweis": "motsetning",
+   "glosse": {
+    "de": "jedoch"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist gut. Er ist jedoch teuer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-034",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Anda sover lenge, gåsa [derimot] står opp klokka fem.",
+   "hinweis": "kontrast",
+   "glosse": {
+    "de": "dagegen"
+   },
+   "uebersetzung": {
+    "de": "Die Ente schläft lange, die Gans dagegen steht um fünf auf."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-035",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Gåsa ble hjemme. Det stormet [nemlig].",
+   "hinweis": "forklaring",
+   "glosse": {
+    "de": "nämlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans blieb zu Hause. Es stürmte nämlich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-036",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Forslaget er billig og [dessuten] enkelt.",
+   "hinweis": "tillegg",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Der Vorschlag ist billig und außerdem einfach."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-037",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Det regner, vi blir [altså] inne.",
+   "hinweis": "konklusjon",
+   "glosse": {
+    "de": "also"
+   },
+   "uebersetzung": {
+    "de": "Es regnet, wir bleiben also drinnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-038",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "Resultatene var [følgelig] foreløpige.",
+   "hinweis": "følge (formelt)",
+   "glosse": {
+    "de": "folglich"
+   },
+   "uebersetzung": {
+    "de": "Die Ergebnisse waren folglich vorläufig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-039",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "[Riktignok] var hotellet dyrt, men det var fint.",
+   "hinweis": "innrømmelse",
+   "glosse": {
+    "de": "zwar"
+   },
+   "uebersetzung": {
+    "de": "Das Hotel war zwar teuer, aber es war schön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-040",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-diskurs",
+   "satz": "På den ene [siden] vil jeg bli, på den andre må jeg gå.",
+   "hinweis": "to sider",
+   "glosse": {
+    "de": "einerseits"
+   },
+   "uebersetzung": {
+    "de": "Einerseits will ich bleiben, andererseits muss ich gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-041",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-partikler",
+   "satz": "Det vet du [jo] allerede.",
+   "hinweis": "kjent",
+   "glosse": {
+    "de": "ja"
+   },
+   "uebersetzung": {
+    "de": "Das weißt du ja schon."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-042",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-partikler",
+   "satz": "Du kommer [vel] i morgen?",
+   "hinweis": "håp",
+   "glosse": {
+    "de": "doch"
+   },
+   "uebersetzung": {
+    "de": "Du kommst doch morgen?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-043",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-partikler",
+   "satz": "Det går [nok] bra.",
+   "hinweis": "sannsynlig",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Das wird schon gut gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-044",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-partikler",
+   "satz": "Kom [da]!",
+   "hinweis": "oppfordring",
+   "glosse": {
+    "de": "doch"
+   },
+   "uebersetzung": {
+    "de": "Komm doch!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-045",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-partikler",
+   "satz": "Sånn er det [nå] en gang.",
+   "hinweis": "aksept",
+   "glosse": {
+    "de": "nun"
+   },
+   "uebersetzung": {
+    "de": "So ist es nun mal."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-046",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-vilkaar-c1",
+   "satz": "[Har] du tid i morgen, kom innom.",
+   "hinweis": "ha (inversjon)",
+   "glosse": {
+    "de": "Hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du morgen Zeit, komm vorbei."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-047",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-vilkaar-c1",
+   "satz": "[Skulle] det regne, blir vi inne.",
+   "hinweis": "vilkår",
+   "glosse": {
+    "de": "Sollte"
+   },
+   "uebersetzung": {
+    "de": "Sollte es regnen, bleiben wir drinnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-048",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-vilkaar-c1",
+   "satz": "[Dersom] du ser gåsa, hils fra meg.",
+   "hinweis": "hvis (formelt)",
+   "glosse": {
+    "de": "Falls"
+   },
+   "uebersetzung": {
+    "de": "Falls du die Gans siehst, grüß sie von mir."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-049",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-vilkaar-c1",
+   "satz": "[Hadde] jeg mer tid, ville jeg lære japansk.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "Hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich mehr Zeit, würde ich Japanisch lernen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-050",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-vilkaar-c1",
+   "satz": "Vi reiser i morgen, [såfremt] det ikke stormer.",
+   "hinweis": "hvis ikke",
+   "glosse": {
+    "de": "sofern"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren morgen, sofern es nicht stürmt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-051",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-la-seg",
+   "satz": "Flekken [lar] seg ikke fjerne.",
+   "hinweis": "la",
+   "glosse": {
+    "de": "lässt"
+   },
+   "uebersetzung": {
+    "de": "Der Fleck lässt sich nicht entfernen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-052",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-la-seg",
+   "satz": "Med litt tålmodighet [går] det an å klare det.",
+   "hinweis": "mulighet",
+   "glosse": {
+    "de": "lässt sich"
+   },
+   "uebersetzung": {
+    "de": "Mit etwas Geduld lässt es sich schaffen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-053",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-la-seg",
+   "satz": "Om smak [kan] man ikke diskutere.",
+   "hinweis": "kunne",
+   "glosse": {
+    "de": "lässt sich"
+   },
+   "uebersetzung": {
+    "de": "Über Geschmack lässt sich nicht streiten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-054",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-la-seg",
+   "satz": "Bruksanvisningen er lett [forståelig].",
+   "hinweis": "forstå (-lig)",
+   "glosse": {
+    "de": "verständlich"
+   },
+   "uebersetzung": {
+    "de": "Die Anleitung ist leicht verständlich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-055",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-la-seg",
+   "satz": "Planen er [gjennomførbar].",
+   "hinweis": "gjennomføre (-bar)",
+   "glosse": {
+    "de": "durchführbar"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist durchführbar."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-056",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-orddannelse",
+   "satz": "Svaret var ganske [uhøflig].",
+   "hinweis": "u + høflig",
+   "glosse": {
+    "de": "unhöflich"
+   },
+   "uebersetzung": {
+    "de": "Die Antwort war ziemlich unhöflich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-057",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-orddannelse",
+   "satz": "Det var nok en [misforståelse].",
+   "hinweis": "mis + forstå",
+   "glosse": {
+    "de": "Missverständnis"
+   },
+   "uebersetzung": {
+    "de": "Das war wohl ein Missverständnis."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-058",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-orddannelse",
+   "satz": "Gåsas [vennlighet] imponerte meg.",
+   "hinweis": "vennlig + het",
+   "glosse": {
+    "de": "Freundlichkeit"
+   },
+   "uebersetzung": {
+    "de": "Die Freundlichkeit der Gans beeindruckte mich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-059",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-orddannelse",
+   "satz": "Gåsa samler [gåsefjær] i en eske.",
+   "hinweis": "gås + fjær",
+   "glosse": {
+    "de": "Gänsefedern"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sammelt Gänsefedern in einer Kiste."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-060",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-orddannelse",
+   "satz": "Det var en lang [arbeidsdag].",
+   "hinweis": "arbeid + dag",
+   "glosse": {
+    "de": "Arbeitstag"
+   },
+   "uebersetzung": {
+    "de": "Es war ein langer Arbeitstag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-061",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-modal-perfektum",
+   "satz": "Dessverre har jeg ikke [kunnet] komme.",
+   "hinweis": "kunne (partisipp)",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Leider habe ich nicht kommen können."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-062",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-modal-perfektum",
+   "satz": "Gåsa har [måttet] jobbe sent hele uka.",
+   "hinweis": "måtte (partisipp)",
+   "glosse": {
+    "de": "müssen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat die ganze Woche lange arbeiten müssen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-063",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-modal-perfektum",
+   "satz": "Hun har aldri [villet] flytte.",
+   "hinweis": "ville (partisipp)",
+   "glosse": {
+    "de": "wollen"
+   },
+   "uebersetzung": {
+    "de": "Sie hat nie umziehen wollen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-064",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-modal-perfektum",
+   "satz": "Feilen burde vært [oppdaget] tidligere.",
+   "hinweis": "oppdage (partisipp)",
+   "glosse": {
+    "de": "entdeckt"
+   },
+   "uebersetzung": {
+    "de": "Der Fehler hätte früher entdeckt werden müssen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-065",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-modal-perfektum",
+   "satz": "Problemet kunne lett ha [blitt] løst.",
+   "hinweis": "bli (partisipp)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Das Problem hätte leicht gelöst werden können."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-066",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-aarsak",
+   "satz": "[Da] veiene er glatte, bør vi kjøre tidlig.",
+   "hinweis": "årsak (formelt)",
+   "glosse": {
+    "de": "Da"
+   },
+   "uebersetzung": {
+    "de": "Da die Straßen glatt sind, sollten wir früh fahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-067",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-aarsak",
+   "satz": "I og [med] at det stormet, ble gåsa hjemme.",
+   "hinweis": "årsak",
+   "glosse": {
+    "de": "dadurch"
+   },
+   "uebersetzung": {
+    "de": "Dadurch, dass es stürmte, blieb die Gans zu Hause."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-068",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-aarsak",
+   "satz": "[Ettersom] butikken var stengt, dro vi hjem.",
+   "hinweis": "årsak",
+   "glosse": {
+    "de": "Da"
+   },
+   "uebersetzung": {
+    "de": "Da der Laden geschlossen war, fuhren wir nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-069",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-aarsak",
+   "satz": "Med [tanke] på været blir vi inne.",
+   "hinweis": "hensyn",
+   "glosse": {
+    "de": "angesichts"
+   },
+   "uebersetzung": {
+    "de": "Angesichts des Wetters bleiben wir drinnen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-070",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-aarsak",
+   "satz": "[Takket] være hjelpen din klarte vi det.",
+   "hinweis": "positiv årsak",
+   "glosse": {
+    "de": "Dank"
+   },
+   "uebersetzung": {
+    "de": "Dank deiner Hilfe haben wir es geschafft."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-071",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-formell",
+   "satz": "[Vennligst] svar innen en uke.",
+   "hinweis": "høflig",
+   "glosse": {
+    "de": "Bitte"
+   },
+   "uebersetzung": {
+    "de": "Bitte antworten Sie innerhalb einer Woche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-072",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-formell",
+   "satz": "Søknadene skal [leveres] innen mars.",
+   "hinweis": "levere (s-passiv)",
+   "glosse": {
+    "de": "eingereicht werden"
+   },
+   "uebersetzung": {
+    "de": "Die Anträge sind bis März einzureichen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-073",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-formell",
+   "satz": "[Herved] bekreftes bestillingen.",
+   "hinweis": "formelt",
+   "glosse": {
+    "de": "Hiermit"
+   },
+   "uebersetzung": {
+    "de": "Hiermit wird die Bestellung bestätigt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-074",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-formell",
+   "satz": "Den nye loven [trer] i kraft i mai.",
+   "hinweis": "tre",
+   "glosse": {
+    "de": "tritt"
+   },
+   "uebersetzung": {
+    "de": "Das neue Gesetz tritt im Mai in Kraft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-075",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-formell",
+   "satz": "Kommunen stiller lokalet [til] disposisjon.",
+   "hinweis": "disposisjon",
+   "glosse": {
+    "de": "zur"
+   },
+   "uebersetzung": {
+    "de": "Die Gemeinde stellt den Raum zur Verfügung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-076",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-framheving",
+   "satz": "Kaffe [drikker] jeg aldri.",
+   "hinweis": "drikke",
+   "glosse": {
+    "de": "trinke"
+   },
+   "uebersetzung": {
+    "de": "Kaffee trinke ich nie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-c1-077",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-framheving",
+   "satz": "Den filmen [har] jeg sett tre ganger.",
+   "hinweis": "ha",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Diesen Film habe ich dreimal gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-078",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-framheving",
+   "satz": "Gåsa [kjenner] alle i bygda.",
+   "hinweis": "kjenne",
+   "glosse": {
+    "de": "kennt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kennt im Dorf jeder."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-079",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-framheving",
+   "satz": "Henne [glemmer] jeg aldri.",
+   "hinweis": "glemme",
+   "glosse": {
+    "de": "vergesse"
+   },
+   "uebersetzung": {
+    "de": "Sie vergesse ich nie."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-c1-080",
+   "ziel": "no",
+   "niveau": "c1",
+   "thema": "no-c1-framheving",
+   "satz": "Det [visste] jeg ikke.",
+   "hinweis": "vite (preteritum)",
+   "glosse": {
+    "de": "wusste"
+   },
+   "uebersetzung": {
+    "de": "Das wusste ich nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  }
+ ]
+}

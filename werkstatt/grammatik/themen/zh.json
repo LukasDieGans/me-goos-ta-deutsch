@@ -1,0 +1,805 @@
+{
+ "ziel": "zh",
+ "themen": [
+  {
+   "id": "zh-a1-shi",
+   "niveau": "a1",
+   "etikett": "是",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "是 verbindet zwei Nomen: 我是学生 (Ich bin Student). Keine Beugung, verneint 不是. Bei Adjektiven steht kein 是."
+   }
+  },
+  {
+   "id": "zh-a1-you",
+   "niveau": "a1",
+   "etikett": "有、没有",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "有 = haben, es gibt: 我有书. Verneint immer mit 没: 没有, nie 不有. Ort + 有 + Ding: Dort gibt es …"
+   }
+  },
+  {
+   "id": "zh-a1-bu",
+   "niveau": "a1",
+   "etikett": "不",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "不 (nicht) steht direkt vor dem Verb oder Adjektiv: 我不喝茶. Vor einem 4. Ton spricht man bú: 不是 bú shì."
+   }
+  },
+  {
+   "id": "zh-a1-ma",
+   "niveau": "a1",
+   "etikett": "吗、呢",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Ja/Nein-Frage: Aussagesatz + 吗. Die Wortstellung bleibt gleich. 呢 fragt kurz nach: 我很好，你呢？ (Und du?)"
+   }
+  },
+  {
+   "id": "zh-a1-liangci",
+   "niveau": "a1",
+   "etikett": "量词：个、本、只",
+   "symbol": "zahl",
+   "karten": 8,
+   "regel": {
+    "de": "Zahl + Messwort + Nomen: 一个人 (Mensch), 一本书 (Buch), 一只鹅 (Tier), 一杯茶 (Tasse). Zwei vor Messwort: 两."
+   }
+  },
+  {
+   "id": "zh-a1-de",
+   "niveau": "a1",
+   "etikett": "的",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "的 zeigt Besitz: 我的书 (mein Buch). Bei Familie oft ohne 的: 我妈妈. Auch Adjektiv + 的 + Nomen: 漂亮的鹅."
+   }
+  },
+  {
+   "id": "zh-a1-zai",
+   "niveau": "a1",
+   "etikett": "在",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "在 = sein (an einem Ort): 我在家. Vor dem Verb nennt 在 + Ort den Platz der Handlung: 我在家吃饭."
+   }
+  },
+  {
+   "id": "zh-a1-shuzi",
+   "niveau": "a1",
+   "etikett": "几点、几岁",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Uhrzeit: 三点 (3 Uhr), 半 (halb danach), 分 (Minute). Alter: 五岁. Frage: 几 (kleine Zahl) oder 多少."
+   }
+  },
+  {
+   "id": "zh-a1-hen",
+   "niveau": "a1",
+   "etikett": "很 + 形容词",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adjektive brauchen kein 是, sondern meist 很: 她很忙 (Sie hat viel zu tun). 太 … 了 = zu sehr, 不 = nicht."
+   }
+  },
+  {
+   "id": "zh-a1-xiang",
+   "niveau": "a1",
+   "etikett": "想、要",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "想 + Verb = gern wollen; 要 = wollen, (haben) wollen. Verneint 不想. 想 + Person = jemanden vermissen."
+   }
+  },
+  {
+   "id": "zh-a1-hui",
+   "niveau": "a1",
+   "etikett": "会、能",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "会 = etwas gelernt haben und nun beherrschen: 我会游泳. 能 = in der Lage sein, Gelegenheit haben. Beide vor dem Verb."
+   }
+  },
+  {
+   "id": "zh-a1-ye",
+   "niveau": "a1",
+   "etikett": "也、都",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "也 (auch) und 都 (alle, beide) stehen nach dem Subjekt und vor dem Verb: 我也去，我们都去. Zusammen: 也都."
+   }
+  },
+  {
+   "id": "zh-a1-yiwenci",
+   "niveau": "a1",
+   "etikett": "谁、什么、哪",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Das Fragewort steht dort, wo die Antwort steht: 他是谁？ 你吃什么？ 你是哪国人？ Kein 吗 dazu."
+   }
+  },
+  {
+   "id": "zh-a1-shijian",
+   "niveau": "a1",
+   "etikett": "时间在前",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit steht vor dem Verb, vor oder nach dem Subjekt: 我明天去 / 明天我去. Reihenfolge im Satz: Zeit, Ort, Verb."
+   }
+  },
+  {
+   "id": "zh-a1-zhe-na",
+   "niveau": "a1",
+   "etikett": "这、那",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "这 = dies (nah), 那 = das (fern). Vor Nomen mit Messwort: 这本书, 那只鹅. Hier: 这儿, dort: 那儿."
+   }
+  },
+  {
+   "id": "zh-a1-qing",
+   "niveau": "a1",
+   "etikett": "请、吧",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "请 vor dem Verb = bitte: 请坐. 吧 am Ende = Vorschlag: 我们走吧. 别 = nicht (Verbot): 别走."
+   }
+  },
+  {
+   "id": "zh-a2-le",
+   "niveau": "a2",
+   "etikett": "了",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "了 nach dem Verb: Handlung abgeschlossen (我买了书). 了 am Satzende: neue Lage (下雨了). Verneint mit 没, ohne 了."
+   }
+  },
+  {
+   "id": "zh-a2-guo",
+   "niveau": "a2",
+   "etikett": "过",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "过 nach dem Verb = Erfahrung, schon einmal: 我去过中国. Verneint 没(有) … 过, 过 bleibt stehen."
+   }
+  },
+  {
+   "id": "zh-a2-bi",
+   "niveau": "a2",
+   "etikett": "比",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "A 比 B + Adjektiv: 我比你高. Kein 很 davor! Unterschied danach: 高一点, 高得多. Gleich: A 跟 B 一样."
+   }
+  },
+  {
+   "id": "zh-a2-de-buyu",
+   "niveau": "a2",
+   "etikett": "得",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verb + 得 + Adjektiv: Wie gut? 他跑得快. Mit Objekt Verb doppeln: 他说汉语说得好. Verneint: 跑得不快."
+   }
+  },
+  {
+   "id": "zh-a2-shi-de",
+   "niveau": "a2",
+   "etikett": "是……的",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "是 … 的 betont Zeit, Ort oder Art einer bekannten vergangenen Handlung: 我是昨天来的. 是 darf fehlen, 的 nicht."
+   }
+  },
+  {
+   "id": "zh-a2-jieguo",
+   "niveau": "a2",
+   "etikett": "结果补语",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Ergebnis direkt nach dem Verb: 看见 (sehen), 听懂 (verstehen), 做完 (fertig machen), 找到 (finden). Verneint mit 没."
+   }
+  },
+  {
+   "id": "zh-a2-zhengzai",
+   "niveau": "a2",
+   "etikett": "在、正在、着",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "在 / 正在 + Verb = gerade tun (我在看书). Verb + 着 = andauernder Zustand: 门开着 (Die Tür steht offen)."
+   }
+  },
+  {
+   "id": "zh-a2-yinwei",
+   "niveau": "a2",
+   "etikett": "因为、所以、但是",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Paare: 因为 (weil) … 所以 (deshalb); 虽然 (obwohl) … 但是 (aber). Auf Deutsch reicht ein Wort, hier stehen beide."
+   }
+  },
+  {
+   "id": "zh-a2-ruguo",
+   "niveau": "a2",
+   "etikett": "如果……就",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "如果 / 要是 (wenn) … 就 (dann). 就 steht nach dem Subjekt, vor dem Verb: 如果你去，我就去."
+   }
+  },
+  {
+   "id": "zh-a2-cong-dao",
+   "niveau": "a2",
+   "etikett": "从……到",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "从 = von, 到 = bis/nach, 离 = entfernt von, 往 = in Richtung. Der Ort steht vor dem Verb: 往前走."
+   }
+  },
+  {
+   "id": "zh-a2-gen-gei",
+   "niveau": "a2",
+   "etikett": "跟、给、对",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Vor dem Verb: 跟 (mit), 给 (für, an), 对 (zu, gegenüber): 我给他打电话 (Ich rufe ihn an)."
+   }
+  },
+  {
+   "id": "zh-a2-yidianr",
+   "niveau": "a2",
+   "etikett": "一点儿、有点儿",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "有点儿 + Adjektiv = ein bisschen (zu), eher negativ: 有点儿贵. Adjektiv/Verb + 一点儿 = etwas (mehr): 便宜一点儿."
+   }
+  },
+  {
+   "id": "zh-a2-yao-le",
+   "niveau": "a2",
+   "etikett": "要……了、就、才",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "快要 / 要 … 了 = gleich, bald. 就 = schon, eher als gedacht (六点就来了), 才 = erst, recht lange danach (九点才来)."
+   }
+  },
+  {
+   "id": "zh-a2-xian-zai",
+   "niveau": "a2",
+   "etikett": "先……再",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Reihenfolge: 先 (zuerst) … 再 (dann). … 以前 (vor), … 以后 (nach), … 的时候 (als, wenn) stehen hinten."
+   }
+  },
+  {
+   "id": "zh-a2-shiliang",
+   "niveau": "a2",
+   "etikett": "时量：多长时间",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Dauer steht nach dem Verb: 我学了两年汉语. Mit zweitem 了 am Ende dauert es noch an: 学了两年了."
+   }
+  },
+  {
+   "id": "zh-a2-keyi",
+   "niveau": "a2",
+   "etikett": "可以、应该、得",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "可以 = darf, kann; 应该 = soll; 得 (dei, 3. Ton) = muss; 不用 = braucht nicht; 别 = nicht (Verbot)."
+   }
+  },
+  {
+   "id": "zh-a2-chongdie",
+   "niveau": "a2",
+   "etikett": "看看、试一下",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verdopplung = kurz, mal eben: 看看, 试试, 休息休息. Ebenso Verb + 一下: 等一下 (Warte kurz)."
+   }
+  },
+  {
+   "id": "zh-a2-dingyu",
+   "niveau": "a2",
+   "etikett": "动词 + 的 + 名词",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativsatz steht vor dem Nomen, dazwischen 的: 我买的书 = das Buch, das ich gekauft habe."
+   }
+  },
+  {
+   "id": "zh-b1-ba",
+   "niveau": "b1",
+   "etikett": "把字句",
+   "symbol": "stellung",
+   "karten": 12,
+   "regel": {
+    "de": "把 stellt ein bestimmtes Objekt vor das Verb; danach steht ein Ergebnis: 我把门关上了. 没 / 别 stehen vor 把."
+   }
+  },
+  {
+   "id": "zh-b1-bei",
+   "niveau": "b1",
+   "etikett": "被字句",
+   "symbol": "passiv",
+   "karten": 10,
+   "regel": {
+    "de": "Passiv: Subjekt erleidet etwas + 被 (+ Person) + Verb + Ergebnis: 蛋糕被鹅吃了. In der Umgangssprache auch 叫 / 让."
+   }
+  },
+  {
+   "id": "zh-b1-keneng",
+   "niveau": "b1",
+   "etikett": "可能补语",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Verb + 得 / 不 + Ergebnis = kann / kann nicht: 看得见, 看不见. Frage: 看得见看不见？"
+   }
+  },
+  {
+   "id": "zh-b1-quxiang",
+   "niveau": "b1",
+   "etikett": "趋向补语",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Richtung nach dem Verb: 来 (zum Sprecher her), 去 (weg). Mit 上, 下, 进, 出, 回, 过, 起: 走进来, 跑出去."
+   }
+  },
+  {
+   "id": "zh-b1-di",
+   "niveau": "b1",
+   "etikett": "地",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Adjektiv + 地 + Verb = wie man etwas tut: 高兴地说. Vergleiche: 的 vor Nomen, 得 nach dem Verb."
+   }
+  },
+  {
+   "id": "zh-b1-yibian",
+   "niveau": "b1",
+   "etikett": "一边、又、越",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "一边 … 一边 (gleichzeitig), 又 … 又 (sowohl … als auch), 越 … 越 (je … desto), 越来越 (immer mehr)."
+   }
+  },
+  {
+   "id": "zh-b1-budan",
+   "niveau": "b1",
+   "etikett": "不但……而且",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "不但 … 而且 (nicht nur … sondern auch), 除了 … 以外 (neben, bis auf), 不是 … 而是 (nicht … sondern)."
+   }
+  },
+  {
+   "id": "zh-b1-zhiyao",
+   "niveau": "b1",
+   "etikett": "只要、只有",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "只要 … 就 (es genügt, dass), 只有 … 才 (nur wenn), 不管 … 都 (egal ob), 除非 (es sei denn)."
+   }
+  },
+  {
+   "id": "zh-b1-rang",
+   "niveau": "b1",
+   "etikett": "让、叫、请",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "让 / 叫 / 使 + Person + Verb = veranlassen, lassen: 妈妈让我买菜. Verneint vor 让: 不让 = nicht erlauben."
+   }
+  },
+  {
+   "id": "zh-b1-cai-jiu",
+   "niveau": "b1",
+   "etikett": "才、就、再、又",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "再 = wieder (Zukunft), 又 = wieder (schon passiert), 还 = noch. 明天再来; 他昨天又来了."
+   }
+  },
+  {
+   "id": "zh-b1-yi-jiu",
+   "niveau": "b1",
+   "etikett": "一……就",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "一 … 就 = sobald: 我一到家就给你打电话. 刚 = gerade erst, 已经 = schon, 马上 = sofort."
+   }
+  },
+  {
+   "id": "zh-b1-cunxian",
+   "niveau": "b1",
+   "etikett": "存现句",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Ort + Verb + 着/了 + (unbestimmte) Sache: 门口站着一个人 = Vor der Tür steht jemand. Kein 在 am Anfang."
+   }
+  },
+  {
+   "id": "zh-b1-liangci-b1",
+   "niveau": "b1",
+   "etikett": "动量词和名量词",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Mal-Wort nach dem Verb: 次 (Mal), 遍 (ganz durch), 趟 (Weg hin und zurück), 顿 (Essen). 双 = Paar."
+   }
+  },
+  {
+   "id": "zh-b1-yiwen-renzhi",
+   "niveau": "b1",
+   "etikett": "什么都、谁也",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Fragewort + 都 / 也 = alles, jeder / nichts, niemand: 我什么都吃; 谁也不知道. Zweimal: 想吃什么就吃什么."
+   }
+  },
+  {
+   "id": "zh-b1-weile",
+   "niveau": "b1",
+   "etikett": "为了、关于、根据",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "为了 (um … zu), 关于 (über), 根据 (laut), 通过 (durch), 按照 (nach) stehen meist am Satzanfang."
+   }
+  },
+  {
+   "id": "zh-b1-fouding",
+   "niveau": "b1",
+   "etikett": "不、没、非、无",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "不 = Gewohnheit, Wille, Zukunft; 没 = nicht geschehen. 不得不 = nicht anders kann als; 非 … 不可 = unbedingt."
+   }
+  },
+  {
+   "id": "zh-b1-ne-ba-a",
+   "niveau": "b1",
+   "etikett": "语气助词",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Satzende: 吧 (wohl, Vorschlag), 呢 (gerade, noch), 啊 (Ausruf), 嘛 (doch klar), 呗 (na dann). Sie zeigen den Ton."
+   }
+  },
+  {
+   "id": "zh-b1-shuo-zhuan",
+   "niveau": "b1",
+   "etikett": "他说、问",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede: 他说 + Satz, Zeit bleibt gleich. Indirekte Frage ohne 吗, mit 是否 oder Verb-不-Verb: 他问我去不去."
+   }
+  },
+  {
+   "id": "zh-b2-jiran",
+   "niveau": "b2",
+   "etikett": "既然、尽管、即使",
+   "symbol": "verbindung",
+   "karten": 10,
+   "regel": {
+    "de": "既然 … 就 (da ja), 尽管 … 还是 (obwohl), 即使 / 就算 … 也 (selbst wenn), 哪怕 … 也, 宁可 … 也不 (lieber)."
+   }
+  },
+  {
+   "id": "zh-b2-yinci",
+   "niveau": "b2",
+   "etikett": "因此、从而、以至于",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Folge: 因此 (daher), 从而 (und dadurch), 于是 (daraufhin), 以至于 (so dass), 结果 (am Ende), 可见 (daran sieht man)."
+   }
+  },
+  {
+   "id": "zh-b2-bi-b2",
+   "niveau": "b2",
+   "etikett": "比较的说法",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "不如 (nicht so gut wie), 比起 … 来 (verglichen mit), 相比 (im Vergleich), 远远 (bei weitem), 不比 (nicht … -er als)."
+   }
+  },
+  {
+   "id": "zh-b2-buyu-yinshen",
+   "niveau": "b2",
+   "etikett": "补语的引申义",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Richtung im übertragenen Sinn: 起来 (anfangen), 下去 (weitermachen), 出来 (erkennen), 下来 (festhalten, ruhig werden)."
+   }
+  },
+  {
+   "id": "zh-b2-bei-b2",
+   "niveau": "b2",
+   "etikett": "被动和受事",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv schriftlich: 受到 (erfahren), 由 (wer es tut), 为 … 所 (wird von), 遭到 (Schlimmes). Oft ganz ohne 被."
+   }
+  },
+  {
+   "id": "zh-b2-fanwen",
+   "niveau": "b2",
+   "etikett": "反问句",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Rhetorische Fragen: 难道 … 吗 (etwa), 不是 … 吗 (doch), 哪儿 / 怎么 + Verb (wie denn) bedeuten das Gegenteil."
+   }
+  },
+  {
+   "id": "zh-b2-yi-b2",
+   "niveau": "b2",
+   "etikett": "以、以便、以免",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Schriftlich: 以便 (damit), 以免 (damit nicht), 以 … 为 (… als … nehmen), 作为 (als), 对于 (für, gegenüber)."
+   }
+  },
+  {
+   "id": "zh-b2-fuci",
+   "niveau": "b2",
+   "etikett": "语气副词",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Haltung: 竟然 (erstaunlich), 果然 (wie erwartet), 毕竟 (immerhin), 简直 (geradezu), 幸亏 (zum Glück), 反正 (ohnehin)."
+   }
+  },
+  {
+   "id": "zh-b2-zhe-b2",
+   "niveau": "b2",
+   "etikett": "V着V着、V来V去",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "V 着 V 着 (mitten im Tun), V 来 V 去 (hin und her), 边 … 边 (beim), 一时 (im Moment), 始终 (durchweg)."
+   }
+  },
+  {
+   "id": "zh-b2-suo",
+   "niveau": "b2",
+   "etikett": "所 + 动词",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "所 + Verb + 的 = das, was … : 我所知道的. 有所 + Verb = etwas, ein wenig: 有所提高. Schriftlich."
+   }
+  },
+  {
+   "id": "zh-b2-shenme-de",
+   "niveau": "b2",
+   "etikett": "列举和概括",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Liste: 什么的 (und so weiter), 等 (usw.), 比如 (zum Beispiel), 总之 (kurz gesagt), 一来 … 二来 (erstens … zweitens)."
+   }
+  },
+  {
+   "id": "zh-b2-zai-xia",
+   "niveau": "b2",
+   "etikett": "在……下、在……中",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "在 … 下 (unter, mit), 在 … 中 (mitten in), 在 … 上 (in Hinsicht auf), 在 … 看来 (nach Ansicht von)."
+   }
+  },
+  {
+   "id": "zh-b2-liandong",
+   "niveau": "b2",
+   "etikett": "兼语和连动",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Verbketten: Person ist Objekt und Subjekt: 我劝他休息. Handlungen in Reihe: 他去超市买牛奶 (Zweck hinten)."
+   }
+  },
+  {
+   "id": "zh-b2-yueshu",
+   "niveau": "b2",
+   "etikett": "约数和分数",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Rund, etwa: 左右 (danach), 大约 (davor), 两三个, 十多年 (mehr als zehn). Bruch: 三分之一; Prozent: 百分之五十."
+   }
+  },
+  {
+   "id": "zh-b2-jiashe",
+   "niveau": "b2",
+   "etikett": "要不是、假如",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Irreal: 要不是 (wenn nicht … gewesen), 假如 / 假使 (angenommen), 万一 (falls doch), 要是 … 就好了 (wenn doch …)."
+   }
+  },
+  {
+   "id": "zh-c1-shumian",
+   "niveau": "c1",
+   "etikett": "书面语虚词",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Schriftsprache: 之 (的), 于 (in, an, als), 而 (und, aber), 则 (hingegen), 其 (sein, ihr), 及 (und), 亦 (auch), 若 (wenn)."
+   }
+  },
+  {
+   "id": "zh-c1-guanlian-c1",
+   "niveau": "c1",
+   "etikett": "高级关联词",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "固然 … 但 (zwar), 何况 (geschweige), 乃至 (ja sogar), 反之 (umgekehrt), 诚然 (gewiss), 进而 (und weiter), 鉴于."
+   }
+  },
+  {
+   "id": "zh-c1-chengyu",
+   "niveau": "c1",
+   "etikett": "成语",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Viergliedrige Redewendungen stehen fest und werden wie Verb, Adjektiv oder Adverb gebraucht: 一举两得 (zwei auf einmal)."
+   }
+  },
+  {
+   "id": "zh-c1-qiangdiao",
+   "niveau": "c1",
+   "etikett": "强调和倒装",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nachdruck: 正是 (genau), 唯独 (einzig), 就连 (selbst), 可 (wirklich), 非 … 不 (nur); Thema vorn: 这本书，我看过."
+   }
+  },
+  {
+   "id": "zh-c1-zhengshi",
+   "niveau": "c1",
+   "etikett": "正式表达",
+   "symbol": "hoeflichkeit",
+   "karten": 8,
+   "regel": {
+    "de": "Sehr formell: 您, 贵 (Ihr), 敬请 (wir bitten), 恕 (verzeihen Sie), 谨 (ehrerbietig), 劳驾 (bitte), 承蒙 (dank Ihrer Güte)."
+   }
+  },
+  {
+   "id": "zh-c1-dongci-chouxiang",
+   "niveau": "c1",
+   "etikett": "进行、加以、予以",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Formverb + zweisilbiges Verb: 进行 (etwas machen), 加以 (… unterziehen), 予以 / 给予 (geben), 作出 (treffen)."
+   }
+  },
+  {
+   "id": "zh-c1-jinyici",
+   "niveau": "c1",
+   "etikett": "近义虚词辨析",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Fast gleich, aber nicht ganz: 对 / 对于 / 关于, 以后 / 后来, 常常 / 往往, 或者 / 还是, 而且 / 并且."
+   }
+  },
+  {
+   "id": "zh-c1-shuangchong",
+   "niveau": "c1",
+   "etikett": "双重否定",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Doppelte Verneinung bejaht stark: 不能不 (müssen), 没有不 (alle), 无不 (ausnahmslos), 未必 (nicht unbedingt), 不无 (nicht ohne)."
+   }
+  },
+  {
+   "id": "zh-c1-zhuguan",
+   "niveau": "c1",
+   "etikett": "看来、据说",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Haltung: 看来 (anscheinend), 据说 (man sagt), 恐怕 (ich fürchte), 想必 (sicherlich), 按理说 (eigentlich), 说不定."
+   }
+  },
+  {
+   "id": "zh-c1-bi-yu",
+   "niveau": "c1",
+   "etikett": "比喻和排比",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Bilder: 像 … 一样, 仿佛 / 好像 (als ob), 如同 (wie), 似的 (hinten), 与其说 … 不如说 (eher … als …)."
+   }
+  },
+  {
+   "id": "zh-c1-xinwen",
+   "niveau": "c1",
+   "etikett": "新闻语言",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Nachrichten: 据 … 报道 (laut Bericht), 日前 (kürzlich), 将 (wird), 该 (diese, genannte), 届时 (dann), 截至 (Stand)."
+   }
+  },
+  {
+   "id": "zh-c1-koutou",
+   "niveau": "c1",
+   "etikett": "口语句式",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Umgangssprache: 说走就走 (spontan), 爱 … 不 … (mir egal), 看把你 … 的, 有什么好 … 的, 动不动就 (dauernd)."
+   }
+  },
+  {
+   "id": "zh-c1-gouci",
+   "niveau": "c1",
+   "etikett": "构词：化、性、度",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: -化 (-isierung), -性 (Eigenschaft), -度 (Grad), -者 (Person), -家 (Fachmensch), 可- (-bar), 超- (super-)."
+   }
+  }
+ ]
+}

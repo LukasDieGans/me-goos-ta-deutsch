@@ -1,0 +1,1556 @@
+{
+ "ziel": "ko",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ko-c1-001",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "궁금한 점은 [문의하시기] 바랍니다.",
+   "hinweis": "문의하다 · 높임 + … 바랍니다",
+   "glosse": {
+    "de": "(dass Sie) nachfragen"
+   },
+   "uebersetzung": {
+    "de": "Bei Fragen wenden Sie sich bitte an uns."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-002",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "[귀사]의 제품에 관심이 있습니다.",
+   "hinweis": "상대방의 회사",
+   "glosse": {
+    "de": "Ihre Firma"
+   },
+   "uebersetzung": {
+    "de": "Wir interessieren uns für die Produkte Ihrer Firma."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-003",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "회의 일정을 [알려] 드리고자 합니다.",
+   "hinweis": "알리다 + ~어",
+   "glosse": {
+    "de": "mitteilen"
+   },
+   "uebersetzung": {
+    "de": "Wir möchten Ihnen den Sitzungstermin mitteilen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-004",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "거위 [올림]",
+   "hinweis": "편지 끝 · 윗사람에게: 올리다",
+   "glosse": {
+    "de": "(ergebenst) von"
+   },
+   "uebersetzung": {
+    "de": "Ergebenst, Ihre Gans"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-005",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "[당사]의 거위가 안내해 드리겠습니다.",
+   "hinweis": "우리 회사 (격식)",
+   "glosse": {
+    "de": "unsere Firma"
+   },
+   "uebersetzung": {
+    "de": "Die Gans unserer Firma wird Sie führen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-006",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "많은 협조 [부탁드립니다].",
+   "hinweis": "부탁하다 → 낮춤 · 격식",
+   "glosse": {
+    "de": "bitten (wir)"
+   },
+   "uebersetzung": {
+    "de": "Wir bitten um Ihre Mitarbeit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-007",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "바쁘신 [와중에도] 와 주셔서 감사합니다.",
+   "hinweis": "바쁜 가운데: ㅇ… + 에도",
+   "glosse": {
+    "de": "selbst mitten in"
+   },
+   "uebersetzung": {
+    "de": "Danke, dass Sie trotz aller Arbeit gekommen sind."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-008",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gyeoksik",
+   "satz": "관계자 외 출입을 [금합니다].",
+   "hinweis": "금지하다: 짧게 · 격식",
+   "glosse": {
+    "de": "verbieten"
+   },
+   "uebersetzung": {
+    "de": "Zutritt nur für Befugte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-009",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "그는 작가[이며] 화가이다.",
+   "hinweis": "~이고 → 문어체",
+   "glosse": {
+    "de": "ist und"
+   },
+   "uebersetzung": {
+    "de": "Er ist Schriftsteller und Maler."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-010",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "위험[하므로] 들어가지 마시오.",
+   "hinweis": "~하기 때문에 → 문어체",
+   "glosse": {
+    "de": "da"
+   },
+   "uebersetzung": {
+    "de": "Nicht betreten, da es gefährlich ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-011",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "노력했[으나] 성공하지 못했다.",
+   "hinweis": "~지만 → 문어체",
+   "glosse": {
+    "de": "aber, jedoch"
+   },
+   "uebersetzung": {
+    "de": "Er bemühte sich, hatte jedoch keinen Erfolg."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-012",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "거위는 똑똑하[거니와] 용감하다.",
+   "hinweis": "그리고 게다가 → 문어체: ~거…",
+   "glosse": {
+    "de": "und zudem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klug und zudem mutig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-013",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "조사한 [바] 사실이 아니었다.",
+   "hinweis": "조사하니까 → 문어체: 한 글자",
+   "glosse": {
+    "de": "wie (festgestellt)"
+   },
+   "uebersetzung": {
+    "de": "Die Untersuchung ergab, dass es nicht stimmte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-014",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "[그러므로] 거위의 주장은 옳다.",
+   "hinweis": "그렇기 때문에 → 문어체",
+   "glosse": {
+    "de": "folglich"
+   },
+   "uebersetzung": {
+    "de": "Folglich hat die Gans mit ihrer Behauptung recht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-015",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "사과 [및] 배를 수입한다.",
+   "hinweis": "와, 그리고 → 문어체: 한 글자",
+   "glosse": {
+    "de": "sowie"
+   },
+   "uebersetzung": {
+    "de": "Man importiert Äpfel sowie Birnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-016",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-muneo",
+   "satz": "[또한] 비용도 줄일 수 있다.",
+   "hinweis": "그리고 → 문어체: 두 글자",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Außerdem lassen sich Kosten senken."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-017",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "거위[야말로] 진정한 친구다.",
+   "hinweis": "특별히 강조 · 받침 ×",
+   "glosse": {
+    "de": "gerade, wahrlich"
+   },
+   "uebersetzung": {
+    "de": "Gerade die Gans ist eine wahre Freundin."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-018",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "이름[조차] 기억나지 않는다.",
+   "hinweis": "가장 쉬운 것도: ㅈ…",
+   "glosse": {
+    "de": "nicht einmal"
+   },
+   "uebersetzung": {
+    "de": "Ich erinnere mich nicht einmal an den Namen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-019",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "믿었던 친구[마저] 떠났다.",
+   "hinweis": "마지막 하나까지: ㅁ…",
+   "glosse": {
+    "de": "sogar (der letzte)"
+   },
+   "uebersetzung": {
+    "de": "Sogar der Freund, dem ich vertraute, ging fort."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-020",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "[바로] 이 거위가 범인이다.",
+   "hinweis": "다른 것이 아니라: ㅂ…",
+   "glosse": {
+    "de": "genau"
+   },
+   "uebersetzung": {
+    "de": "Genau diese Gans ist die Täterin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-021",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "슬프기 [이를] 데 없다.",
+   "hinweis": "~기 … 데 없다",
+   "glosse": {
+    "de": "(nicht) zu sagen"
+   },
+   "uebersetzung": {
+    "de": "Es ist unbeschreiblich traurig."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-022",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "거위는 노래는 [물론이고] 춤도 잘 춘다.",
+   "hinweis": "말할 필요도 없이: ㅁ…",
+   "glosse": {
+    "de": "selbstverständlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt gut und tanzt natürlich auch gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-023",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "이번[에야말로] 꼭 성공하겠다.",
+   "hinweis": "이번에 + 강조",
+   "glosse": {
+    "de": "diesmal wirklich"
+   },
+   "uebersetzung": {
+    "de": "Diesmal werde ich es wirklich schaffen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-024",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gangjo",
+   "satz": "단 한 번[도] 늦은 적이 없다.",
+   "hinweis": "한 번 + … 없다",
+   "glosse": {
+    "de": "(nicht) einmal"
+   },
+   "uebersetzung": {
+    "de": "Er kam kein einziges Mal zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-025",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "수업이 [끝나기가] 무섭게 나갔다.",
+   "hinweis": "끝나다 + … 무섭게",
+   "glosse": {
+    "de": "(kaum) endete"
+   },
+   "uebersetzung": {
+    "de": "Kaum war der Unterricht zu Ende, ging er hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-026",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "거위는 신발을 신은 [채] 잤다.",
+   "hinweis": "그 상태로: 한 글자",
+   "glosse": {
+    "de": "(im Zustand)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief mit Schuhen an den Füßen ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-027",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "그는 약속을 [잊기] 일쑤다.",
+   "hinweis": "잊다 + … 일쑤",
+   "glosse": {
+    "de": "vergisst (dauernd)"
+   },
+   "uebersetzung": {
+    "de": "Er vergisst dauernd Verabredungen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-028",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "그저 감사할 [따름입니다].",
+   "hinweis": "그것뿐 · 격식: ㄸ…",
+   "glosse": {
+    "de": "(nur) bleibt"
+   },
+   "uebersetzung": {
+    "de": "Ich kann Ihnen nur danken."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-029",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "거위는 빵을 보는 [족족] 먹는다.",
+   "hinweis": "볼 때마다 다: 두 글자",
+   "glosse": {
+    "de": "jedes Mal gleich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst jedes Brot, das sie sieht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-030",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "문을 [열어] 놓은 채 나갔다.",
+   "hinweis": "열다 + ~어",
+   "glosse": {
+    "de": "öffnen"
+   },
+   "uebersetzung": {
+    "de": "Er ging hinaus und ließ die Tür offen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-031",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "장마철에는 우산을 잃어버리기 [십상이다].",
+   "hinweis": "그렇게 되기 쉽다: ㅅ…",
+   "glosse": {
+    "de": "passiert leicht"
+   },
+   "uebersetzung": {
+    "de": "In der Regenzeit verliert man leicht den Schirm."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-032",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeukgak",
+   "satz": "그 말을 [듣는] 순간 웃음이 났다.",
+   "hinweis": "듣다 + … 순간",
+   "glosse": {
+    "de": "hörte"
+   },
+   "uebersetzung": {
+    "de": "In dem Moment, als ich das hörte, musste ich lachen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-033",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "굶을[지언정] 훔치지는 않겠다.",
+   "hinweis": "~더라도 차라리: ~(으)ㄹ지…",
+   "glosse": {
+    "de": "eher (selbst wenn)"
+   },
+   "uebersetzung": {
+    "de": "Eher hungere ich, als dass ich stehle."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-034",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "비록 [작을지라도] 거위는 강하다.",
+   "hinweis": "작다 + ~(으)ㄹ지라도",
+   "glosse": {
+    "de": "selbst wenn … klein"
+   },
+   "uebersetzung": {
+    "de": "Mag sie auch klein sein, die Gans ist stark."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-035",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "열심히 [했건만] 결과가 나쁘다.",
+   "hinweis": "했다 + 그런데: ~건만",
+   "glosse": {
+    "de": "tat … und doch"
+   },
+   "uebersetzung": {
+    "de": "Ich gab mir Mühe, und doch ist das Ergebnis schlecht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-036",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "잠시[나마] 즐거웠습니다.",
+   "hinweis": "부족하지만: 받침 ×",
+   "glosse": {
+    "de": "wenigstens"
+   },
+   "uebersetzung": {
+    "de": "Es war schön, wenn auch nur kurz."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-037",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "도와주지는 [못할망정] 방해하지 마라.",
+   "hinweis": "못하다 + ~(으)ㄹ망정",
+   "glosse": {
+    "de": "wenn schon nicht"
+   },
+   "uebersetzung": {
+    "de": "Wenn du schon nicht hilfst, dann störe nicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-038",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "아무리 거위[라도] 그건 못 먹는다.",
+   "hinweis": "이다 + 양보 · 받침 ×",
+   "glosse": {
+    "de": "auch wenn … ist"
+   },
+   "uebersetzung": {
+    "de": "Das frisst nicht einmal eine Gans."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-039",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "무슨 일이 [있든] 거위는 웃는다.",
+   "hinweis": "있다 + 상관없이: ~든",
+   "glosse": {
+    "de": "geschehen mag"
+   },
+   "uebersetzung": {
+    "de": "Was auch geschieht, die Gans lacht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-040",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-yangbo",
+   "satz": "좋든 [싫든] 해야 한다.",
+   "hinweis": "싫다 + 상관없이: ~든",
+   "glosse": {
+    "de": "ungern"
+   },
+   "uebersetzung": {
+    "de": "Ob gern oder ungern, es muss getan werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-041",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sokdam",
+   "satz": "그는 [발]이 넓어서 아는 사람이 많다.",
+   "hinweis": "신발을 신는 곳",
+   "glosse": {
+    "de": "Fuß (kennt viele)"
+   },
+   "uebersetzung": {
+    "de": "Er kennt Gott und die Welt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-042",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sokdam",
+   "satz": "시작이 [반]이다.",
+   "hinweis": "1/2: 한 글자",
+   "glosse": {
+    "de": "Hälfte"
+   },
+   "uebersetzung": {
+    "de": "Der Anfang ist die halbe Arbeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-043",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sokdam",
+   "satz": "거위는 [눈]이 높아서 아무 빵이나 안 먹는다.",
+   "hinweis": "보는 데 쓰는 것",
+   "glosse": {
+    "de": "Auge (anspruchsvoll)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist wählerisch und frisst nicht jedes Brot."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-044",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sokdam",
+   "satz": "원숭이도 [나무]에서 떨어진다.",
+   "hinweis": "숲에 많이 있는 것",
+   "glosse": {
+    "de": "Baum"
+   },
+   "uebersetzung": {
+    "de": "Auch Affen fallen vom Baum."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-045",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sokdam",
+   "satz": "가는 말이 고와야 오는 [말]이 곱다.",
+   "hinweis": "입으로 하는 것",
+   "glosse": {
+    "de": "Wort"
+   },
+   "uebersetzung": {
+    "de": "Wie man in den Wald hineinruft, so schallt es heraus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-046",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-hanja",
+   "satz": "세계[화] 시대에 살고 있다.",
+   "hinweis": "세계적으로 되는 것: 접미사",
+   "glosse": {
+    "de": "(-isierung)"
+   },
+   "uebersetzung": {
+    "de": "Wir leben im Zeitalter der Globalisierung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-047",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-hanja",
+   "satz": "거위의 생각은 [비]현실적이다.",
+   "hinweis": "현실적이 아니다: 접두사",
+   "glosse": {
+    "de": "un-"
+   },
+   "uebersetzung": {
+    "de": "Die Idee der Gans ist unrealistisch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-048",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-hanja",
+   "satz": "안전[성]을 검사했다.",
+   "hinweis": "접미사: 어떤 특징",
+   "glosse": {
+    "de": "(-heit)"
+   },
+   "uebersetzung": {
+    "de": "Man prüfte die Sicherheit."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-049",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-hanja",
+   "satz": "경제[적]인 도움이 필요하다.",
+   "hinweis": "경제에 관계된: 접미사",
+   "glosse": {
+    "de": "(-lich)"
+   },
+   "uebersetzung": {
+    "de": "Es braucht wirtschaftliche Hilfe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-050",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-hanja",
+   "satz": "거위가 [재]시험을 봤다.",
+   "hinweis": "다시: 접두사",
+   "glosse": {
+    "de": "wieder-"
+   },
+   "uebersetzung": {
+    "de": "Die Gans machte die Prüfung noch einmal."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-051",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-inyong-c1",
+   "satz": "보도에 [따르면] 거위가 은행에 들어갔다.",
+   "hinweis": "정보의 출처: 에 …",
+   "glosse": {
+    "de": "laut"
+   },
+   "uebersetzung": {
+    "de": "Laut Bericht ging eine Gans in die Bank."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-052",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-inyong-c1",
+   "satz": "곧 비가 [올] 듯하다.",
+   "hinweis": "오다 + … 듯하다",
+   "glosse": {
+    "de": "(wird) kommen"
+   },
+   "uebersetzung": {
+    "de": "Es scheint gleich zu regnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-053",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-inyong-c1",
+   "satz": "그럴 [법한] 이야기다.",
+   "hinweis": "가능성이 있다: ㅂ… + 이야기",
+   "glosse": {
+    "de": "denkbare"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine durchaus denkbare Geschichte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-054",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-inyong-c1",
+   "satz": "그 거위는 천재라 [불린다].",
+   "hinweis": "부르다 → 피동 · 문어체",
+   "glosse": {
+    "de": "wird genannt"
+   },
+   "uebersetzung": {
+    "de": "Diese Gans wird ein Genie genannt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-055",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-inyong-c1",
+   "satz": "범인은 거위로 [추정된다].",
+   "hinweis": "추정하다 → 피동 · 문어체",
+   "glosse": {
+    "de": "wird vermutet"
+   },
+   "uebersetzung": {
+    "de": "Als Täterin wird eine Gans vermutet."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-056",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sinmun",
+   "satz": "내일 전국에 눈이 내릴 [전망이다].",
+   "hinweis": "미래 예상: ㅈ… · 뉴스",
+   "glosse": {
+    "de": "wird voraussichtlich"
+   },
+   "uebersetzung": {
+    "de": "Morgen schneit es voraussichtlich im ganzen Land."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-057",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sinmun",
+   "satz": "거위는 무사한 것으로 [알려졌다].",
+   "hinweis": "알리다 + ~어지다 · 과거",
+   "glosse": {
+    "de": "wurde bekannt"
+   },
+   "uebersetzung": {
+    "de": "Es wurde bekannt, dass die Gans wohlauf ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-058",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sinmun",
+   "satz": "정부가 대책 마련에 [나섰다].",
+   "hinweis": "시작하다: 나서다 · 과거",
+   "glosse": {
+    "de": "begann (aktiv)"
+   },
+   "uebersetzung": {
+    "de": "Die Regierung begann, Maßnahmen zu erarbeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-059",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sinmun",
+   "satz": "물가가 크게 [올랐다].",
+   "hinweis": "내렸다 ↔",
+   "glosse": {
+    "de": "stieg"
+   },
+   "uebersetzung": {
+    "de": "Die Preise sind stark gestiegen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-060",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-sinmun",
+   "satz": "경찰은 사고 원인을 [조사하고] 있다.",
+   "hinweis": "조사하다 + ~고",
+   "glosse": {
+    "de": "untersucht"
+   },
+   "uebersetzung": {
+    "de": "Die Polizei untersucht die Unfallursache."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-061",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-ui-mun",
+   "satz": "거위가 거짓말할 리가 [있겠는가]?",
+   "hinweis": "있다 + ~겠는가",
+   "glosse": {
+    "de": "sollte es geben"
+   },
+   "uebersetzung": {
+    "de": "Sollte die Gans etwa lügen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-062",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-ui-mun",
+   "satz": "얼마나 아름다[운가]!",
+   "hinweis": "아름답다 + 감탄 (문어체): ~(으)ㄴ가",
+   "glosse": {
+    "de": "wie (schön)"
+   },
+   "uebersetzung": {
+    "de": "Wie schön das ist!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-063",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-ui-mun",
+   "satz": "거위도 친구가 [아닌가]?",
+   "hinweis": "아니다 + 질문 (문어체)",
+   "glosse": {
+    "de": "ist nicht"
+   },
+   "uebersetzung": {
+    "de": "Ist nicht auch die Gans eine Freundin?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-064",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-ui-mun",
+   "satz": "누가 미래를 [알겠는가]?",
+   "hinweis": "알다 + ~겠는가",
+   "glosse": {
+    "de": "sollte wissen"
+   },
+   "uebersetzung": {
+    "de": "Wer sollte die Zukunft kennen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-065",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-ui-mun",
+   "satz": "[어찌] 잊을 수 있겠는가?",
+   "hinweis": "어떻게 → 문어체",
+   "glosse": {
+    "de": "wie (denn)"
+   },
+   "uebersetzung": {
+    "de": "Wie könnte ich das vergessen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-066",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeongdo",
+   "satz": "눈물이 [날] 정도로 웃었다.",
+   "hinweis": "나다 + … 정도로",
+   "glosse": {
+    "de": "(so dass) kamen"
+   },
+   "uebersetzung": {
+    "de": "Ich lachte, bis mir die Tränen kamen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-067",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeongdo",
+   "satz": "아시[다시피] 거위는 바쁩니다.",
+   "hinweis": "아는 것처럼: ~다…",
+   "glosse": {
+    "de": "wie (Sie wissen)"
+   },
+   "uebersetzung": {
+    "de": "Wie Sie wissen, ist die Gans beschäftigt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-068",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeongdo",
+   "satz": "노력한 [만큼] 결과가 나온다.",
+   "hinweis": "같은 정도로: ㅁ…",
+   "glosse": {
+    "de": "so viel wie"
+   },
+   "uebersetzung": {
+    "de": "Das Ergebnis entspricht der Mühe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-069",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeongdo",
+   "satz": "거위는 물에서 [살다시피] 한다.",
+   "hinweis": "살다 + 거의: ~다시피",
+   "glosse": {
+    "de": "wohnt fast"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wohnt fast im Wasser."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-070",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-jeongdo",
+   "satz": "두말할 [나위]도 없다.",
+   "hinweis": "필요, 여지: … 없다 (ㄴ…)",
+   "glosse": {
+    "de": "(keine) Notwendigkeit"
+   },
+   "uebersetzung": {
+    "de": "Das steht völlig außer Frage."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-071",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-eul-ppun",
+   "satz": "[포기할] 바에야 시작하지 마라.",
+   "hinweis": "포기하다 + … 바에야",
+   "glosse": {
+    "de": "(wenn schon) aufgeben"
+   },
+   "uebersetzung": {
+    "de": "Wenn du aufgeben willst, fang lieber nicht an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-072",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-eul-ppun",
+   "satz": "약속한 [이상] 지켜야 한다.",
+   "hinweis": "그렇게 했기 때문에: 두 글자",
+   "glosse": {
+    "de": "da nun einmal"
+   },
+   "uebersetzung": {
+    "de": "Da man es nun versprochen hat, muss man es halten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-073",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-eul-ppun",
+   "satz": "거위가 있는 [한] 심심하지 않다.",
+   "hinweis": "조건이 계속되면: ㅎ…",
+   "glosse": {
+    "de": "solange"
+   },
+   "uebersetzung": {
+    "de": "Solange die Gans da ist, wird es nicht langweilig."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-074",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-eul-ppun",
+   "satz": "행복은 [생각하기] 나름이다.",
+   "hinweis": "생각하다 + … 나름",
+   "glosse": {
+    "de": "(je nach) Denken"
+   },
+   "uebersetzung": {
+    "de": "Glück ist eine Frage der Einstellung."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-075",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-eul-ppun",
+   "satz": "[웬만하면] 거위를 깨우지 마세요.",
+   "hinweis": "가능하면: ㅇ…",
+   "glosse": {
+    "de": "wenn möglich"
+   },
+   "uebersetzung": {
+    "de": "Wecken Sie die Gans möglichst nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-076",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gubyeol",
+   "satz": "대화[로써] 문제를 해결했다.",
+   "hinweis": "수단, 방법 (로서? 로써?)",
+   "glosse": {
+    "de": "mittels"
+   },
+   "uebersetzung": {
+    "de": "Man löste das Problem durch Gespräche."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-077",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gubyeol",
+   "satz": "거위가 정답을 [맞혔다].",
+   "hinweis": "맞추다? 맞히다? · 과거",
+   "glosse": {
+    "de": "erriet richtig"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat die Antwort richtig erraten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-078",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gubyeol",
+   "satz": "그러면 안 [돼요].",
+   "hinweis": "되요? 돼요?",
+   "glosse": {
+    "de": "geht (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Das darf man nicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ko-c1-079",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gubyeol",
+   "satz": "거위가 부리로 길을 [가리켰다].",
+   "hinweis": "가르치다? 가리키다? · 과거",
+   "glosse": {
+    "de": "zeigte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans zeigte mit dem Schnabel den Weg."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ko-c1-080",
+   "ziel": "ko",
+   "niveau": "c1",
+   "thema": "ko-c1-gubyeol",
+   "satz": "무엇을 [하든지] 최선을 다하자.",
+   "hinweis": "하던지? 하든지?",
+   "glosse": {
+    "de": "was auch tun"
+   },
+   "uebersetzung": {
+    "de": "Was wir auch tun, geben wir unser Bestes."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

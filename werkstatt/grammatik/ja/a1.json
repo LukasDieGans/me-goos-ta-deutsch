@@ -1,0 +1,2106 @@
+{
+ "ziel": "ja",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ja-a1-001",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "私は学生[です]。",
+   "hinweis": "学生（がくせい）· 今",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Student."
+   },
+   "umschrift": "Watashi wa gakusei desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-002",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "アミナさんは医者[です]。",
+   "hinweis": "医者（いしゃ）· 今",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Amina ist Ärztin."
+   },
+   "umschrift": "Amina-san wa isha desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-003",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "これはガチョウ[です]。",
+   "hinweis": "名前を言う · 今",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine Gans."
+   },
+   "umschrift": "Kore wa gachō desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-004",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "昨日は休み[でした]。",
+   "hinweis": "昨日（きのう）· 過去",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Gestern war frei."
+   },
+   "umschrift": "Kinō wa yasumi deshita.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-005",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "田中さんは先生[です]か。",
+   "hinweis": "先生（せんせい）· 今 · 質問",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ist Herr Tanaka Lehrer?"
+   },
+   "umschrift": "Tanaka-san wa sensei desu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-006",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "私の名前はマテオ[です]。",
+   "hinweis": "名前（なまえ）· 今",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Mein Name ist Mateo."
+   },
+   "umschrift": "Watashi no namae wa Mateo desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-007",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "子どものとき、ガチョウは黄色[でした]。",
+   "hinweis": "過去（かこ）",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Als Küken war die Gans gelb."
+   },
+   "umschrift": "Kodomo no toki, gachō wa kiiro deshita.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-008",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "今日は月曜日[です]。",
+   "hinweis": "今日（きょう）· 今",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Heute ist Montag."
+   },
+   "umschrift": "Kyō wa getsuyōbi desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-009",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "ここは東京[です]。",
+   "hinweis": "場所（ばしょ）· 今",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Hier ist Tokio."
+   },
+   "umschrift": "Koko wa Tōkyō desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-010",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-desu",
+   "satz": "ケンジさんは日本[人]です。",
+   "hinweis": "国の名前の後：じん",
+   "glosse": {
+    "de": "Mensch (-er)"
+   },
+   "uebersetzung": {
+    "de": "Kenji ist Japaner."
+   },
+   "umschrift": "Kenji-san wa Nihonjin desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-011",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "私[は]ドイツ人です。",
+   "hinweis": "トピック：私",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Deutscher."
+   },
+   "umschrift": "Watashi wa Doitsujin desu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-012",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "誰[が]来ますか。",
+   "hinweis": "誰（だれ）：質問の言葉の後",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Wer kommt?"
+   },
+   "umschrift": "Dare ga kimasu ka.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-013",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "ガチョウ[が]好きです。",
+   "hinweis": "好き（すき）な物",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Gänse."
+   },
+   "umschrift": "Gachō ga suki desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-014",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "今日[は]寒いです。",
+   "hinweis": "トピック：今日（きょう）",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es kalt."
+   },
+   "umschrift": "Kyō wa samui desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-015",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "庭にガチョウ[が]います。",
+   "hinweis": "います：新しい話",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Im Garten ist eine Gans."
+   },
+   "umschrift": "Niwa ni gachō ga imasu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-016",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "これ[は]何ですか。",
+   "hinweis": "トピック：これ",
+   "glosse": {
+    "de": "(Thema)"
+   },
+   "uebersetzung": {
+    "de": "Was ist das?"
+   },
+   "umschrift": "Kore wa nan desu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-017",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "私は猫[が]好きです。",
+   "hinweis": "好き（すき）な動物",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Katzen."
+   },
+   "umschrift": "Watashi wa neko ga suki desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-018",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "どれ[が]あなたの傘ですか。",
+   "hinweis": "どれ：質問の言葉の後",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Welcher ist dein Regenschirm?"
+   },
+   "umschrift": "Dore ga anata no kasa desu ka.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-019",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "私も[ガチョウ]が好きです。",
+   "hinweis": "白い大きい鳥（とり）",
+   "glosse": {
+    "de": "Gans"
+   },
+   "uebersetzung": {
+    "de": "Ich mag auch Gänse."
+   },
+   "umschrift": "Watashi mo gachō ga suki desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-020",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wa-ga",
+   "satz": "ラビさんは日本語[が]わかります。",
+   "hinweis": "わかります：何（なに）？",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Ravi versteht Japanisch."
+   },
+   "umschrift": "Rabi-san wa Nihongo ga wakarimasu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-021",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "毎日、水を[飲みます]。",
+   "hinweis": "飲む（のむ）",
+   "glosse": {
+    "de": "trinke"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke jeden Tag Wasser."
+   },
+   "umschrift": "Mainichi, mizu o nomimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-022",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "ガチョウは草を[食べます]。",
+   "hinweis": "食べる（たべる）",
+   "glosse": {
+    "de": "frisst"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst Gras."
+   },
+   "umschrift": "Gachō wa kusa o tabemasu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-023",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "明日、学校へ[行きます]。",
+   "hinweis": "行く（いく）",
+   "glosse": {
+    "de": "gehe"
+   },
+   "uebersetzung": {
+    "de": "Morgen gehe ich zur Schule."
+   },
+   "umschrift": "Ashita, gakkō e ikimasu.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-024",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "七時に[起きます]。",
+   "hinweis": "起きる（おきる）",
+   "glosse": {
+    "de": "stehe auf"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sieben Uhr auf."
+   },
+   "umschrift": "Shichi-ji ni okimasu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-025",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "毎晩、本を[読みます]。",
+   "hinweis": "読む（よむ）",
+   "glosse": {
+    "de": "lese"
+   },
+   "uebersetzung": {
+    "de": "Ich lese jeden Abend ein Buch."
+   },
+   "umschrift": "Maiban, hon o yomimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-026",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "兄は銀行で[働きます]。",
+   "hinweis": "働く（はたらく）",
+   "glosse": {
+    "de": "arbeitet"
+   },
+   "uebersetzung": {
+    "de": "Mein großer Bruder arbeitet in einer Bank."
+   },
+   "umschrift": "Ani wa ginkō de hatarakimasu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-027",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "ガチョウは湖で[泳ぎます]。",
+   "hinweis": "泳ぐ（およぐ）",
+   "glosse": {
+    "de": "schwimmt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im See."
+   },
+   "umschrift": "Gachō wa mizuumi de oyogimasu.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-028",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masu",
+   "satz": "日本語を[勉強します]。",
+   "hinweis": "勉強（べんきょう）する",
+   "glosse": {
+    "de": "lerne"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne Japanisch."
+   },
+   "umschrift": "Nihongo o benkyō shimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-029",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "私はコーヒーを[飲みません]。",
+   "hinweis": "飲みます → いいえ",
+   "glosse": {
+    "de": "trinke nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke keinen Kaffee."
+   },
+   "umschrift": "Watashi wa kōhī o nomimasen.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-030",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "昨日、映画を[見ました]。",
+   "hinweis": "見ます（みます）· 過去",
+   "glosse": {
+    "de": "habe gesehen"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich einen Film gesehen."
+   },
+   "umschrift": "Kinō, eiga o mimashita.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-031",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "ガチョウは肉を[食べません]。",
+   "hinweis": "食べます → いいえ",
+   "glosse": {
+    "de": "frisst nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst kein Fleisch."
+   },
+   "umschrift": "Gachō wa niku o tabemasen.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-032",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "昨日は学校へ[行きませんでした]。",
+   "hinweis": "行きます · 過去 → いいえ",
+   "glosse": {
+    "de": "ging nicht"
+   },
+   "uebersetzung": {
+    "de": "Gestern ging ich nicht zur Schule."
+   },
+   "umschrift": "Kinō wa gakkō e ikimasen deshita.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-033",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "先週、本を三冊[読みました]。",
+   "hinweis": "読みます（よみます）· 過去",
+   "glosse": {
+    "de": "habe gelesen"
+   },
+   "uebersetzung": {
+    "de": "Letzte Woche habe ich drei Bücher gelesen."
+   },
+   "umschrift": "Senshū, hon o san-satsu yomimashita.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-034",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "ガチョウは昨日、よく[寝ました]。",
+   "hinweis": "寝ます（ねます）· 過去",
+   "glosse": {
+    "de": "schlief"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief gestern gut."
+   },
+   "umschrift": "Gachō wa kinō, yoku nemashita.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-035",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "英語が[わかりません]。",
+   "hinweis": "わかります → いいえ",
+   "glosse": {
+    "de": "verstehe nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich verstehe kein Englisch."
+   },
+   "umschrift": "Eigo ga wakarimasen.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-036",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-masen",
+   "satz": "朝ご飯を食べ[ませんでした]。",
+   "hinweis": "過去（かこ）→ いいえ",
+   "glosse": {
+    "de": "(habe) nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich habe nicht gefrühstückt."
+   },
+   "umschrift": "Asagohan o tabemasen deshita.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-037",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "パン[を]食べます。",
+   "hinweis": "食べます：何（なに）？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich esse Brot."
+   },
+   "umschrift": "Pan o tabemasu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-038",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "ガチョウは歌[を]歌います。",
+   "hinweis": "歌います（うたいます）：何？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt ein Lied."
+   },
+   "umschrift": "Gachō wa uta o utaimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-039",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "何[を]飲みますか。",
+   "hinweis": "飲みます：質問",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Was trinkst du?"
+   },
+   "umschrift": "Nani o nomimasu ka.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-040",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "音楽[を]聞きます。",
+   "hinweis": "聞きます（ききます）：何？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ich höre Musik."
+   },
+   "umschrift": "Ongaku o kikimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-041",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "毎朝、新聞を[読みます]。",
+   "hinweis": "新聞（しんぶん）：見て、わかる",
+   "glosse": {
+    "de": "lese"
+   },
+   "uebersetzung": {
+    "de": "Ich lese jeden Morgen Zeitung."
+   },
+   "umschrift": "Maiasa, shinbun o yomimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-042",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "アンナさんは手紙[を]書きます。",
+   "hinweis": "書きます（かきます）：何？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Anna schreibt einen Brief."
+   },
+   "umschrift": "Anna-san wa tegami o kakimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-043",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "ガチョウは靴[を]買いました。",
+   "hinweis": "買いました（かいました）：何？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat Schuhe gekauft."
+   },
+   "umschrift": "Gachō wa kutsu o kaimashita.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-044",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-wo",
+   "satz": "写真[を]撮りましょう。",
+   "hinweis": "撮る（とる）：何？",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Lass uns ein Foto machen."
+   },
+   "umschrift": "Shashin o torimashō.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-045",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "図書館[で]勉強します。",
+   "hinweis": "勉強する場所（ばしょ）",
+   "glosse": {
+    "de": "in (Handlung)"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne in der Bibliothek."
+   },
+   "umschrift": "Toshokan de benkyō shimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-046",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "六時[に]起きます。",
+   "hinweis": "時間（じかん）",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sechs Uhr auf."
+   },
+   "umschrift": "Roku-ji ni okimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-047",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "バス[で]行きます。",
+   "hinweis": "バスを使う",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich fahre mit dem Bus."
+   },
+   "umschrift": "Basu de ikimasu.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-048",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "ガチョウは水の中[に]います。",
+   "hinweis": "いる場所（ばしょ）",
+   "glosse": {
+    "de": "in (Sein)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist im Wasser."
+   },
+   "umschrift": "Gachō wa mizu no naka ni imasu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-049",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "公園[で]ガチョウと遊びます。",
+   "hinweis": "遊ぶ（あそぶ）場所",
+   "glosse": {
+    "de": "in (Handlung)"
+   },
+   "uebersetzung": {
+    "de": "Ich spiele im Park mit der Gans."
+   },
+   "umschrift": "Kōen de gachō to asobimasu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-050",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "箸[で]食べます。",
+   "hinweis": "箸（はし）を使う",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich esse mit Stäbchen."
+   },
+   "umschrift": "Hashi de tabemasu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-051",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "机の上[に]本があります。",
+   "hinweis": "ある場所（ばしょ）",
+   "glosse": {
+    "de": "auf (Sein)"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Tisch liegt ein Buch."
+   },
+   "umschrift": "Tsukue no ue ni hon ga arimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-052",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-ni-de",
+   "satz": "日曜日[に]会いましょう。",
+   "hinweis": "いつ？",
+   "glosse": {
+    "de": "am"
+   },
+   "uebersetzung": {
+    "de": "Treffen wir uns am Sonntag."
+   },
+   "umschrift": "Nichiyōbi ni aimashō.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-053",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-aru-iru",
+   "satz": "公園にガチョウが[います]。",
+   "hinweis": "動物（どうぶつ）· 今",
+   "glosse": {
+    "de": "es gibt (Tier)"
+   },
+   "uebersetzung": {
+    "de": "Im Park gibt es Gänse."
+   },
+   "umschrift": "Kōen ni gachō ga imasu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-054",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-aru-iru",
+   "satz": "部屋にテレビが[あります]。",
+   "hinweis": "物（もの）· 今",
+   "glosse": {
+    "de": "es gibt (Ding)"
+   },
+   "uebersetzung": {
+    "de": "Im Zimmer ist ein Fernseher."
+   },
+   "umschrift": "Heya ni terebi ga arimasu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-055",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-aru-iru",
+   "satz": "兄弟が二人[います]。",
+   "hinweis": "人（ひと）· 今",
+   "glosse": {
+    "de": "habe (Personen)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Geschwister."
+   },
+   "umschrift": "Kyōdai ga futari imasu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-056",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-aru-iru",
+   "satz": "お金が[ありません]。",
+   "hinweis": "物（もの）→ いいえ",
+   "glosse": {
+    "de": "habe nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich habe kein Geld."
+   },
+   "umschrift": "Okane ga arimasen.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-057",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-aru-iru",
+   "satz": "トイレはどこに[あります]か。",
+   "hinweis": "場所の質問 · 物",
+   "glosse": {
+    "de": "ist (Ding)"
+   },
+   "uebersetzung": {
+    "de": "Wo ist die Toilette?"
+   },
+   "umschrift": "Toire wa doko ni arimasu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-058",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-no",
+   "satz": "これは私[の]本です。",
+   "hinweis": "私 → 本（ほん）",
+   "glosse": {
+    "de": "(Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Buch."
+   },
+   "umschrift": "Kore wa watashi no hon desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-059",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-no",
+   "satz": "ガチョウ[の]名前はモモです。",
+   "hinweis": "ガチョウ → 名前（なまえ）",
+   "glosse": {
+    "de": "(Besitz)"
+   },
+   "uebersetzung": {
+    "de": "Der Name der Gans ist Momo."
+   },
+   "umschrift": "Gachō no namae wa Momo desu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-060",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-no",
+   "satz": "これは[誰]の傘ですか。",
+   "hinweis": "人の質問（しつもん）",
+   "glosse": {
+    "de": "wer(s), wessen"
+   },
+   "uebersetzung": {
+    "de": "Wessen Regenschirm ist das?"
+   },
+   "umschrift": "Kore wa dare no kasa desu ka.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-061",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-no",
+   "satz": "ドイツ[の]パンはおいしいです。",
+   "hinweis": "ドイツ → パン",
+   "glosse": {
+    "de": "(aus)"
+   },
+   "uebersetzung": {
+    "de": "Deutsches Brot ist lecker."
+   },
+   "umschrift": "Doitsu no pan wa oishii desu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-062",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-no",
+   "satz": "駅[の]前で会いましょう。",
+   "hinweis": "駅（えき）→ 前（まえ）",
+   "glosse": {
+    "de": "(vor dem)"
+   },
+   "uebersetzung": {
+    "de": "Treffen wir uns vor dem Bahnhof."
+   },
+   "umschrift": "Eki no mae de aimashō.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-063",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-i-keiyoushi",
+   "satz": "この犬は[大きい]です。",
+   "hinweis": "小さくない（おおきい）",
+   "glosse": {
+    "de": "groß"
+   },
+   "uebersetzung": {
+    "de": "Dieser Hund ist groß."
+   },
+   "umschrift": "Kono inu wa ōkii desu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-064",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-i-keiyoushi",
+   "satz": "今日は[寒くない]です。",
+   "hinweis": "寒い（さむい）→ いいえ",
+   "glosse": {
+    "de": "nicht kalt"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es nicht kalt."
+   },
+   "umschrift": "Kyō wa samukunai desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-065",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-i-keiyoushi",
+   "satz": "昨日のパーティーは[楽しかった]です。",
+   "hinweis": "楽しい（たのしい）· 過去",
+   "glosse": {
+    "de": "war lustig"
+   },
+   "uebersetzung": {
+    "de": "Die Party gestern war lustig."
+   },
+   "umschrift": "Kinō no pātī wa tanoshikatta desu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-066",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-i-keiyoushi",
+   "satz": "[白い]ガチョウが飛びます。",
+   "hinweis": "白（しろ）＋ガチョウ",
+   "glosse": {
+    "de": "weiße"
+   },
+   "uebersetzung": {
+    "de": "Eine weiße Gans fliegt."
+   },
+   "umschrift": "Shiroi gachō ga tobimasu.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-067",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-i-keiyoushi",
+   "satz": "天気は[よくない]です。",
+   "hinweis": "いい → いいえ",
+   "glosse": {
+    "de": "nicht gut"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter ist nicht gut."
+   },
+   "umschrift": "Tenki wa yokunai desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-068",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-na-keiyoushi",
+   "satz": "ここは静か[な]町です。",
+   "hinweis": "静か（しずか）＋町（まち）",
+   "glosse": {
+    "de": "(vor Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Das hier ist eine ruhige Stadt."
+   },
+   "umschrift": "Koko wa shizuka na machi desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-069",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-na-keiyoushi",
+   "satz": "ガチョウはとても[元気]です。",
+   "hinweis": "病気（びょうき）じゃない",
+   "glosse": {
+    "de": "gesund, munter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr munter."
+   },
+   "umschrift": "Gachō wa totemo genki desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-070",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-na-keiyoushi",
+   "satz": "これは有名[な]お寺です。",
+   "hinweis": "有名（ゆうめい）＋お寺",
+   "glosse": {
+    "de": "(vor Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein berühmter Tempel."
+   },
+   "umschrift": "Kore wa yūmei na otera desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-071",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-na-keiyoushi",
+   "satz": "昨日は[暇でした]。",
+   "hinweis": "暇（ひま）· 過去",
+   "glosse": {
+    "de": "hatte frei, war frei"
+   },
+   "uebersetzung": {
+    "de": "Gestern hatte ich Zeit."
+   },
+   "umschrift": "Kinō wa hima deshita.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-072",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-na-keiyoushi",
+   "satz": "この部屋はきれい[じゃない]です。",
+   "hinweis": "いいえ · きれい",
+   "glosse": {
+    "de": "(ist) nicht"
+   },
+   "uebersetzung": {
+    "de": "Dieses Zimmer ist nicht sauber."
+   },
+   "umschrift": "Kono heya wa kirei ja nai desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-073",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-tai",
+   "satz": "日本へ[行きたい]です。",
+   "hinweis": "行きます＋希望（きぼう）",
+   "glosse": {
+    "de": "möchte gehen"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte nach Japan."
+   },
+   "umschrift": "Nihon e ikitai desu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-074",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-tai",
+   "satz": "新しい靴が[ほしい]です。",
+   "hinweis": "買いたい物：……が",
+   "glosse": {
+    "de": "möchte haben"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte neue Schuhe haben."
+   },
+   "umschrift": "Atarashii kutsu ga hoshii desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-075",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-tai",
+   "satz": "ガチョウはパンが[食べたい]です。",
+   "hinweis": "食べます＋希望（きぼう）",
+   "glosse": {
+    "de": "möchte fressen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans möchte Brot fressen."
+   },
+   "umschrift": "Gachō wa pan ga tabetai desu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-076",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-tai",
+   "satz": "今日は何も[したくない]です。",
+   "hinweis": "します＋希望 → いいえ",
+   "glosse": {
+    "de": "möchte nicht tun"
+   },
+   "uebersetzung": {
+    "de": "Heute möchte ich nichts tun."
+   },
+   "umschrift": "Kyō wa nani mo shitakunai desu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-077",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-tai",
+   "satz": "何が[飲みたい]ですか。",
+   "hinweis": "飲みます＋希望（きぼう）",
+   "glosse": {
+    "de": "möchtest trinken"
+   },
+   "uebersetzung": {
+    "de": "Was möchtest du trinken?"
+   },
+   "umschrift": "Nani ga nomitai desu ka.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-078",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kazu",
+   "satz": "湖にガチョウが三[羽]います。",
+   "hinweis": "鳥（とり）：わ",
+   "glosse": {
+    "de": "(Zähler für Vögel)"
+   },
+   "uebersetzung": {
+    "de": "Auf dem See sind drei Gänse."
+   },
+   "umschrift": "Mizuumi ni gachō ga san-wa imasu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-079",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kazu",
+   "satz": "切符を二[枚]ください。",
+   "hinweis": "切符（きっぷ）：まい",
+   "glosse": {
+    "de": "(Zähler für Flaches)"
+   },
+   "uebersetzung": {
+    "de": "Bitte zwei Fahrkarten."
+   },
+   "umschrift": "Kippu o ni-mai kudasai.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-080",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kazu",
+   "satz": "家族は四[人]です。",
+   "hinweis": "家族（かぞく）：にん",
+   "glosse": {
+    "de": "Personen"
+   },
+   "uebersetzung": {
+    "de": "Wir sind vier in der Familie."
+   },
+   "umschrift": "Kazoku wa yo-nin desu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-081",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kazu",
+   "satz": "りんごを[三つ]買いました。",
+   "hinweis": "3：みっつ",
+   "glosse": {
+    "de": "drei (Stück)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe drei Äpfel gekauft."
+   },
+   "umschrift": "Ringo o mittsu kaimashita.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-082",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kazu",
+   "satz": "本が五[冊]あります。",
+   "hinweis": "本（ほん）：さつ",
+   "glosse": {
+    "de": "(Zähler für Bücher)"
+   },
+   "uebersetzung": {
+    "de": "Es gibt fünf Bücher."
+   },
+   "umschrift": "Hon ga go-satsu arimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-083",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kore-sore",
+   "satz": "[これ]は私の手です。",
+   "hinweis": "私の近く（ちかく）· 物",
+   "glosse": {
+    "de": "das (hier)"
+   },
+   "uebersetzung": {
+    "de": "Das hier ist meine Hand."
+   },
+   "umschrift": "Kore wa watashi no te desu.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-084",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kore-sore",
+   "satz": "遠くの[あの]ガチョウは白いです。",
+   "hinweis": "とても遠い（とおい）＋名詞",
+   "glosse": {
+    "de": "jene (dort drüben)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans dort drüben ist weiß."
+   },
+   "umschrift": "Tōku no ano gachō wa shiroi desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-085",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kore-sore",
+   "satz": "あなたの[その]帽子はいいですね。",
+   "hinweis": "あなたの近く＋名詞",
+   "glosse": {
+    "de": "der (bei dir)"
+   },
+   "uebersetzung": {
+    "de": "Dein Hut da ist schön."
+   },
+   "umschrift": "Anata no sono bōshi wa ii desu ne.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-086",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kore-sore",
+   "satz": "私は今、[ここ]にいます。",
+   "hinweis": "私の場所（ばしょ）",
+   "glosse": {
+    "de": "hier"
+   },
+   "uebersetzung": {
+    "de": "Ich bin jetzt hier."
+   },
+   "umschrift": "Watashi wa ima, koko ni imasu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-087",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kore-sore",
+   "satz": "あなたの傘は[どれ]ですか。",
+   "hinweis": "三つ以上の質問（しつもん）",
+   "glosse": {
+    "de": "welcher"
+   },
+   "uebersetzung": {
+    "de": "Welcher ist dein Regenschirm?"
+   },
+   "umschrift": "Anata no kasa wa dore desu ka.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-088",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-shitsumon",
+   "satz": "駅は[どこ]ですか。",
+   "hinweis": "場所（ばしょ）",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo ist der Bahnhof?"
+   },
+   "umschrift": "Eki wa doko desu ka.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-089",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-shitsumon",
+   "satz": "誕生日は[いつ]ですか。",
+   "hinweis": "日（ひ）",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann hast du Geburtstag?"
+   },
+   "umschrift": "Tanjōbi wa itsu desu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-090",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-shitsumon",
+   "satz": "これは[いくら]ですか。",
+   "hinweis": "お金（おかね）",
+   "glosse": {
+    "de": "wie teuer"
+   },
+   "uebersetzung": {
+    "de": "Wie viel kostet das?"
+   },
+   "umschrift": "Kore wa ikura desu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-091",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-shitsumon",
+   "satz": "ガチョウは[何]を食べますか。",
+   "hinweis": "物（もの）：なに",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was frisst die Gans?"
+   },
+   "umschrift": "Gachō wa nani o tabemasu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-092",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-shitsumon",
+   "satz": "あの人は[誰]ですか。",
+   "hinweis": "人（ひと）：だれ",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist die Person dort?"
+   },
+   "umschrift": "Ano hito wa dare desu ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-093",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-mo-to",
+   "satz": "私[も]学生です。",
+   "hinweis": "あなたは学生、私……",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Ich bin auch Student."
+   },
+   "umschrift": "Watashi mo gakusei desu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-094",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-mo-to",
+   "satz": "友だち[と]映画を見ます。",
+   "hinweis": "一緒に（いっしょに）",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich sehe mit Freunden einen Film."
+   },
+   "umschrift": "Tomodachi to eiga o mimasu.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-095",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-mo-to",
+   "satz": "ガチョウ[も]お茶を飲みます。",
+   "hinweis": "私は飲む、ガチョウ……",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt auch Tee."
+   },
+   "umschrift": "Gachō mo ocha o nomimasu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-096",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-mo-to",
+   "satz": "九時から五時[まで]働きます。",
+   "hinweis": "終わり（おわり）の時間",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Ich arbeite von neun bis fünf Uhr."
+   },
+   "umschrift": "Ku-ji kara go-ji made hatarakimasu.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-097",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-mo-to",
+   "satz": "パン[と]牛乳を買いました。",
+   "hinweis": "二つだけ（ふたつだけ）",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Brot und Milch gekauft."
+   },
+   "umschrift": "Pan to gyūnyū o kaimashita.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-098",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kudasai",
+   "satz": "お茶を[ください]。",
+   "hinweis": "お願い（おねがい）：物",
+   "glosse": {
+    "de": "bitte (geben Sie)"
+   },
+   "uebersetzung": {
+    "de": "Einen Tee bitte."
+   },
+   "umschrift": "Ocha o kudasai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-099",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kudasai",
+   "satz": "一緒に[帰りましょう]。",
+   "hinweis": "帰ります（かえります）· 誘う",
+   "glosse": {
+    "de": "lass uns heimgehen"
+   },
+   "uebersetzung": {
+    "de": "Lass uns zusammen heimgehen."
+   },
+   "umschrift": "Issho ni kaerimashō.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-100",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kudasai",
+   "satz": "ガチョウと写真を[撮りません]か。",
+   "hinweis": "撮る（とる）· 誘う：……か",
+   "glosse": {
+    "de": "wollen wir nicht machen"
+   },
+   "uebersetzung": {
+    "de": "Wollen wir nicht ein Foto mit der Gans machen?"
+   },
+   "umschrift": "Gachō to shashin o torimasen ka.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-a1-101",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kudasai",
+   "satz": "ちょっと[待って]ください。",
+   "hinweis": "待つ（まつ）· て形",
+   "glosse": {
+    "de": "warten Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte warten Sie kurz."
+   },
+   "umschrift": "Chotto matte kudasai.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-a1-102",
+   "ziel": "ja",
+   "niveau": "a1",
+   "thema": "ja-a1-kudasai",
+   "satz": "ここに名前を[書いて]ください。",
+   "hinweis": "書く（かく）· て形",
+   "glosse": {
+    "de": "schreiben Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte schreiben Sie hier Ihren Namen."
+   },
+   "umschrift": "Koko ni namae o kaite kudasai.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,1990 @@
+{
+ "ziel": "tr",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-tr-a1-001",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Ben [öğretmenim].",
+   "hinweis": "öğretmen + ben",
+   "glosse": {
+    "de": "bin (Lehrerin)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin Lehrerin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-002",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Sen çok [yorgunsun].",
+   "hinweis": "yorgun + sen",
+   "glosse": {
+    "de": "bist müde"
+   },
+   "uebersetzung": {
+    "de": "Du bist sehr müde."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-003",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Biz [Almanız].",
+   "hinweis": "Alman + biz",
+   "glosse": {
+    "de": "sind Deutsche"
+   },
+   "uebersetzung": {
+    "de": "Wir sind Deutsche."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-004",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Kaz çok [mutlu].",
+   "hinweis": "mutlu (o)",
+   "glosse": {
+    "de": "(ist) glücklich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr glücklich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-005",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Siz [öğrenci misiniz]?",
+   "hinweis": "öğrenci + siz (Frage)",
+   "glosse": {
+    "de": "seid ihr Studenten"
+   },
+   "uebersetzung": {
+    "de": "Seid ihr Studenten?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-006",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Ben [İstanbulluyum].",
+   "hinweis": "İstanbullu + ben",
+   "glosse": {
+    "de": "bin aus Istanbul"
+   },
+   "uebersetzung": {
+    "de": "Ich bin aus Istanbul."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-007",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Onlar [doktor].",
+   "hinweis": "doktor (onlar)",
+   "glosse": {
+    "de": "(sind) Ärzte"
+   },
+   "uebersetzung": {
+    "de": "Sie sind Ärzte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-008",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Kenji ve Mei [Japon].",
+   "hinweis": "Japon (onlar)",
+   "glosse": {
+    "de": "(sind) Japaner"
+   },
+   "uebersetzung": {
+    "de": "Kenji und Mei sind Japaner."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-009",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Sen [hasta mısın]?",
+   "hinweis": "hasta + sen (Frage)",
+   "glosse": {
+    "de": "bist krank"
+   },
+   "uebersetzung": {
+    "de": "Bist du krank?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-010",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ek-fiil",
+   "satz": "Biz çok [açız].",
+   "hinweis": "aç + biz",
+   "glosse": {
+    "de": "sind hungrig"
+   },
+   "uebersetzung": {
+    "de": "Wir sind sehr hungrig."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-011",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Ben Türkçe [öğreniyorum].",
+   "hinweis": "öğrenmek (ben)",
+   "glosse": {
+    "de": "lerne"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne Türkisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-012",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Kaz gölde [yüzüyor].",
+   "hinweis": "yüzmek (o)",
+   "glosse": {
+    "de": "schwimmt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-013",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Sen nerede [oturuyorsun]?",
+   "hinweis": "oturmak (sen)",
+   "glosse": {
+    "de": "wohnst"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnst du?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-014",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Biz kahve [içiyoruz].",
+   "hinweis": "içmek (biz)",
+   "glosse": {
+    "de": "trinken"
+   },
+   "uebersetzung": {
+    "de": "Wir trinken Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-015",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Çocuklar parkta [oynuyorlar].",
+   "hinweis": "oynamak (onlar)",
+   "glosse": {
+    "de": "spielen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen im Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-016",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Amira hastanede [çalışıyor].",
+   "hinweis": "çalışmak (o)",
+   "glosse": {
+    "de": "arbeitet"
+   },
+   "uebersetzung": {
+    "de": "Amira arbeitet im Krankenhaus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-017",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Siz ne [yapıyorsunuz]?",
+   "hinweis": "yapmak (siz)",
+   "glosse": {
+    "de": "macht"
+   },
+   "uebersetzung": {
+    "de": "Was macht ihr?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-018",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Kaz şarkı [söylüyor].",
+   "hinweis": "söylemek (o)",
+   "glosse": {
+    "de": "singt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt ein Lied."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-019",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Ben seni [anlamıyorum].",
+   "hinweis": "anlamak (ben, verneint)",
+   "glosse": {
+    "de": "verstehe nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich verstehe dich nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-020",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-simdiki",
+   "satz": "Dışarıda yağmur [yağıyor].",
+   "hinweis": "yağmak (o)",
+   "glosse": {
+    "de": "regnet"
+   },
+   "uebersetzung": {
+    "de": "Draußen regnet es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-021",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "Bahçede iki [kedi] var.",
+   "hinweis": "kedi · nach Zahl",
+   "glosse": {
+    "de": "Katzen (Singular!)"
+   },
+   "uebersetzung": {
+    "de": "Im Garten sind zwei Katzen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-022",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "[Kitaplar] masada.",
+   "hinweis": "kitap",
+   "glosse": {
+    "de": "Bücher"
+   },
+   "uebersetzung": {
+    "de": "Die Bücher liegen auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-023",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "[Evler] çok güzel.",
+   "hinweis": "ev",
+   "glosse": {
+    "de": "Häuser"
+   },
+   "uebersetzung": {
+    "de": "Die Häuser sind sehr schön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-024",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "[Çocuklar] okulda.",
+   "hinweis": "çocuk",
+   "glosse": {
+    "de": "Kinder"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sind in der Schule."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-025",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "Bu [kediler] kimin?",
+   "hinweis": "kedi",
+   "glosse": {
+    "de": "Katzen"
+   },
+   "uebersetzung": {
+    "de": "Wem gehören diese Katzen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-026",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "Üç [elma] aldım.",
+   "hinweis": "elma · nach Zahl",
+   "glosse": {
+    "de": "Äpfel (Singular!)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe drei Äpfel gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-027",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "[Arkadaşlar] geliyor.",
+   "hinweis": "arkadaş",
+   "glosse": {
+    "de": "Freunde"
+   },
+   "uebersetzung": {
+    "de": "Die Freunde kommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-028",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-cogul",
+   "satz": "[Gözlükler] nerede?",
+   "hinweis": "gözlük",
+   "glosse": {
+    "de": "Brillen"
+   },
+   "uebersetzung": {
+    "de": "Wo sind die Brillen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-029",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Ben [evdeyim].",
+   "hinweis": "ev · ben",
+   "glosse": {
+    "de": "bin zu Hause"
+   },
+   "uebersetzung": {
+    "de": "Ich bin zu Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-030",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Kaz [gölde].",
+   "hinweis": "göl",
+   "glosse": {
+    "de": "im See"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-031",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Kitap [masada].",
+   "hinweis": "masa",
+   "glosse": {
+    "de": "auf dem Tisch"
+   },
+   "uebersetzung": {
+    "de": "Das Buch liegt auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-032",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Çocuklar [parkta].",
+   "hinweis": "park",
+   "glosse": {
+    "de": "im Park"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sind im Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-033",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Annem [mutfakta].",
+   "hinweis": "mutfak",
+   "glosse": {
+    "de": "in der Küche"
+   },
+   "uebersetzung": {
+    "de": "Meine Mutter ist in der Küche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-034",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Biz [İzmir'de] oturuyoruz.",
+   "hinweis": "İzmir",
+   "glosse": {
+    "de": "in Izmir"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in Izmir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-035",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Anahtar [çantada].",
+   "hinweis": "çanta",
+   "glosse": {
+    "de": "in der Tasche"
+   },
+   "uebersetzung": {
+    "de": "Der Schlüssel ist in der Tasche."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-036",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bulunma",
+   "satz": "Kenji şu an [otobüste].",
+   "hinweis": "otobüs",
+   "glosse": {
+    "de": "im Bus"
+   },
+   "uebersetzung": {
+    "de": "Kenji ist gerade im Bus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-037",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Burada bir kafe [var].",
+   "hinweis": "es gibt",
+   "glosse": {
+    "de": "gibt es"
+   },
+   "uebersetzung": {
+    "de": "Hier gibt es ein Café."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-038",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Buzdolabında süt [yok].",
+   "hinweis": "es gibt nicht",
+   "glosse": {
+    "de": "gibt es nicht"
+   },
+   "uebersetzung": {
+    "de": "Im Kühlschrank ist keine Milch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-039",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Kazın bir şapkası [var].",
+   "hinweis": "haben",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einen Hut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-040",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "[Kardeşin] var mı?",
+   "hinweis": "kardeş · sen",
+   "glosse": {
+    "de": "dein Geschwister"
+   },
+   "uebersetzung": {
+    "de": "Hast du Geschwister?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-041",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Benim [arabam] yok.",
+   "hinweis": "araba · ben",
+   "glosse": {
+    "de": "mein Auto"
+   },
+   "uebersetzung": {
+    "de": "Ich habe kein Auto."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-042",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Bugün [vaktim] var.",
+   "hinweis": "vakit · ben",
+   "glosse": {
+    "de": "meine Zeit"
+   },
+   "uebersetzung": {
+    "de": "Heute habe ich Zeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-043",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Parkta kaz [var mı]?",
+   "hinweis": "Frage",
+   "glosse": {
+    "de": "gibt es"
+   },
+   "uebersetzung": {
+    "de": "Gibt es Gänse im Park?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-044",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-var-yok",
+   "satz": "Hiç [param] yok!",
+   "hinweis": "para · ben",
+   "glosse": {
+    "de": "mein Geld"
+   },
+   "uebersetzung": {
+    "de": "Ich habe überhaupt kein Geld!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-045",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "Adın [ne]?",
+   "hinweis": "Name",
+   "glosse": {
+    "de": "was (wie)"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt du?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-046",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "Kaz [nerede] oturuyor?",
+   "hinweis": "Ort",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnt die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-047",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "Film [ne zaman] başlıyor?",
+   "hinweis": "Zeit",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann fängt der Film an?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-048",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "[Neden] gülüyorsun?",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lachst du?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-049",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "O [kim]?",
+   "hinweis": "Person",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist das?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-050",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "Çay ister [misin]?",
+   "hinweis": "Frage · sen",
+   "glosse": {
+    "de": "(Fragepartikel)"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Tee?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-051",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "Bilet [kaç] lira?",
+   "hinweis": "Preis",
+   "glosse": {
+    "de": "wie viel"
+   },
+   "uebersetzung": {
+    "de": "Wie viel Lira kostet das Ticket?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-052",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-sorular",
+   "satz": "[Nasılsın]?",
+   "hinweis": "Befinden",
+   "glosse": {
+    "de": "wie geht es dir"
+   },
+   "uebersetzung": {
+    "de": "Wie geht es dir?"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-053",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-iyelik",
+   "satz": "Bu benim [evim].",
+   "hinweis": "ev · ben",
+   "glosse": {
+    "de": "mein Haus"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Haus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-054",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-iyelik",
+   "satz": "Senin [kedin] çok tatlı.",
+   "hinweis": "kedi · sen",
+   "glosse": {
+    "de": "deine Katze"
+   },
+   "uebersetzung": {
+    "de": "Deine Katze ist sehr süß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-055",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-iyelik",
+   "satz": "Kaz [yuvasını] seviyor.",
+   "hinweis": "yuva · o (+ Akk.)",
+   "glosse": {
+    "de": "ihr Nest"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt ihr Nest."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-056",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-iyelik",
+   "satz": "Bizim [okulumuz] büyük.",
+   "hinweis": "okul · biz",
+   "glosse": {
+    "de": "unsere Schule"
+   },
+   "uebersetzung": {
+    "de": "Unsere Schule ist groß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-057",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-iyelik",
+   "satz": "[Annem] öğretmen.",
+   "hinweis": "anne · ben",
+   "glosse": {
+    "de": "meine Mutter"
+   },
+   "uebersetzung": {
+    "de": "Meine Mutter ist Lehrerin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-058",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-olumsuz",
+   "satz": "Ben yorgun [değilim].",
+   "hinweis": "Verneinung · ben",
+   "glosse": {
+    "de": "bin nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nicht müde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-059",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-olumsuz",
+   "satz": "Kaz kahve [içmiyor].",
+   "hinweis": "içmek · verneint",
+   "glosse": {
+    "de": "trinkt nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt keinen Kaffee."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-060",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-olumsuz",
+   "satz": "Bu benim çantam [değil].",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Das ist nicht meine Tasche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-061",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-olumsuz",
+   "satz": "Bugün [çalışmıyorum].",
+   "hinweis": "çalışmak · verneint",
+   "glosse": {
+    "de": "arbeite nicht"
+   },
+   "uebersetzung": {
+    "de": "Heute arbeite ich nicht."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-062",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-olumsuz",
+   "satz": "Hava soğuk [değil].",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Es ist nicht kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-063",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-yonelme",
+   "satz": "Akşam [eve] gidiyorum.",
+   "hinweis": "ev",
+   "glosse": {
+    "de": "nach Hause"
+   },
+   "uebersetzung": {
+    "de": "Abends gehe ich nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-064",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-yonelme",
+   "satz": "Kaz [göle] gidiyor.",
+   "hinweis": "göl",
+   "glosse": {
+    "de": "zum See"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht zum See."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-065",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-yonelme",
+   "satz": "Yarın [Ankara'ya] gidiyoruz.",
+   "hinweis": "Ankara",
+   "glosse": {
+    "de": "nach Ankara"
+   },
+   "uebersetzung": {
+    "de": "Morgen fahren wir nach Ankara."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-066",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-yonelme",
+   "satz": "[Kaza] su ver!",
+   "hinweis": "kaz",
+   "glosse": {
+    "de": "der Gans"
+   },
+   "uebersetzung": {
+    "de": "Gib der Gans Wasser!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-067",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-yonelme",
+   "satz": "[Anneme] telefon ediyorum.",
+   "hinweis": "anne · ben",
+   "glosse": {
+    "de": "meiner Mutter"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe meine Mutter an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-068",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ayrilma",
+   "satz": "Ben [Almanya'dan] geliyorum.",
+   "hinweis": "Almanya",
+   "glosse": {
+    "de": "aus Deutschland"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-069",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ayrilma",
+   "satz": "Kaz [gölden] çıkıyor.",
+   "hinweis": "göl",
+   "glosse": {
+    "de": "aus dem See"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kommt aus dem See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-070",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ayrilma",
+   "satz": "Saat beşte [işten] çıkıyorum.",
+   "hinweis": "iş",
+   "glosse": {
+    "de": "von der Arbeit"
+   },
+   "uebersetzung": {
+    "de": "Um fünf gehe ich von der Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-071",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ayrilma",
+   "satz": "Bu mektup [Kenji'den].",
+   "hinweis": "Kenji",
+   "glosse": {
+    "de": "von Kenji"
+   },
+   "uebersetzung": {
+    "de": "Dieser Brief ist von Kenji."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-072",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ayrilma",
+   "satz": "Otobüs [parktan] geçiyor.",
+   "hinweis": "park",
+   "glosse": {
+    "de": "durch den Park"
+   },
+   "uebersetzung": {
+    "de": "Der Bus fährt durch den Park."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-073",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-belirtme",
+   "satz": "Bu [kitabı] okuyorum.",
+   "hinweis": "kitap · bestimmt",
+   "glosse": {
+    "de": "das Buch"
+   },
+   "uebersetzung": {
+    "de": "Ich lese dieses Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-074",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-belirtme",
+   "satz": "Kaz [anahtarı] arıyor.",
+   "hinweis": "anahtar · bestimmt",
+   "glosse": {
+    "de": "den Schlüssel"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht den Schlüssel."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-075",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-belirtme",
+   "satz": "[Seni] seviyorum.",
+   "hinweis": "sen",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Ich liebe dich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-076",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-belirtme",
+   "satz": "[Filmi] izledin mi?",
+   "hinweis": "film · bestimmt",
+   "glosse": {
+    "de": "den Film"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Film gesehen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-077",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-belirtme",
+   "satz": "[Kahveyi] masaya koy.",
+   "hinweis": "kahve · bestimmt",
+   "glosse": {
+    "de": "den Kaffee"
+   },
+   "uebersetzung": {
+    "de": "Stell den Kaffee auf den Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-078",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-saat",
+   "satz": "Saat [sekiz].",
+   "hinweis": "8",
+   "glosse": {
+    "de": "acht (Uhr)"
+   },
+   "uebersetzung": {
+    "de": "Es ist acht Uhr."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-079",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-saat",
+   "satz": "Ders saat [dokuzda] başlıyor.",
+   "hinweis": "9 · um",
+   "glosse": {
+    "de": "um neun"
+   },
+   "uebersetzung": {
+    "de": "Der Unterricht beginnt um neun."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-080",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-saat",
+   "satz": "Saat üç [buçuk].",
+   "hinweis": "halb",
+   "glosse": {
+    "de": "halb (vier)"
+   },
+   "uebersetzung": {
+    "de": "Es ist halb vier."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-081",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-saat",
+   "satz": "Saat [kaç]?",
+   "hinweis": "Frage",
+   "glosse": {
+    "de": "wie viel (Uhr)"
+   },
+   "uebersetzung": {
+    "de": "Wie spät ist es?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-082",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-saat",
+   "satz": "Kaz saat [altıda] kalkıyor.",
+   "hinweis": "6 · um",
+   "glosse": {
+    "de": "um sechs"
+   },
+   "uebersetzung": {
+    "de": "Die Gans steht um sechs auf."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-083",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bu-su-o",
+   "satz": "[Bu] şapka çok güzel.",
+   "hinweis": "nah",
+   "glosse": {
+    "de": "dieser"
+   },
+   "uebersetzung": {
+    "de": "Dieser Hut ist sehr schön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-084",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bu-su-o",
+   "satz": "[Şu] kaz kimin?",
+   "hinweis": "zeigend",
+   "glosse": {
+    "de": "die da"
+   },
+   "uebersetzung": {
+    "de": "Wem gehört die Gans da?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-085",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bu-su-o",
+   "satz": "[O] adam kim?",
+   "hinweis": "fern",
+   "glosse": {
+    "de": "jener"
+   },
+   "uebersetzung": {
+    "de": "Wer ist jener Mann?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-086",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bu-su-o",
+   "satz": "[Burada] sigara içilmez.",
+   "hinweis": "hier",
+   "glosse": {
+    "de": "hier"
+   },
+   "uebersetzung": {
+    "de": "Hier darf nicht geraucht werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-087",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-bu-su-o",
+   "satz": "[Bunu] bilmiyorum.",
+   "hinweis": "bu · Akk.",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das weiß ich nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-088",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-emir",
+   "satz": "Buraya [gel]!",
+   "hinweis": "gelmek (sen)",
+   "glosse": {
+    "de": "komm"
+   },
+   "uebersetzung": {
+    "de": "Komm her!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-089",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-emir",
+   "satz": "Lütfen [oturun].",
+   "hinweis": "oturmak (siz)",
+   "glosse": {
+    "de": "setzen Sie sich"
+   },
+   "uebersetzung": {
+    "de": "Bitte setzen Sie sich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-090",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-emir",
+   "satz": "Kaza ekmek [verme]!",
+   "hinweis": "vermek (sen, verneint)",
+   "glosse": {
+    "de": "gib (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Gib der Gans kein Brot!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-091",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-emir",
+   "satz": "Kapıyı [kapat], lütfen.",
+   "hinweis": "kapatmak (sen)",
+   "glosse": {
+    "de": "mach zu"
+   },
+   "uebersetzung": {
+    "de": "Mach bitte die Tür zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-092",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-emir",
+   "satz": "Çocuklar, sessiz [olun]!",
+   "hinweis": "olmak (siz)",
+   "glosse": {
+    "de": "seid"
+   },
+   "uebersetzung": {
+    "de": "Kinder, seid leise!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-093",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ile",
+   "satz": "İşe [otobüsle] gidiyorum.",
+   "hinweis": "otobüs",
+   "glosse": {
+    "de": "mit dem Bus"
+   },
+   "uebersetzung": {
+    "de": "Ich fahre mit dem Bus zur Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-094",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ile",
+   "satz": "Kaz [ördekle] konuşuyor.",
+   "hinweis": "ördek",
+   "glosse": {
+    "de": "mit der Ente"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spricht mit der Ente."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-095",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ile",
+   "satz": "[Kalemle] yaz, lütfen.",
+   "hinweis": "kalem",
+   "glosse": {
+    "de": "mit dem Stift"
+   },
+   "uebersetzung": {
+    "de": "Schreib bitte mit dem Stift."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-096",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ile",
+   "satz": "Sinemaya [arkadaşımla] gidiyorum.",
+   "hinweis": "arkadaş · ben",
+   "glosse": {
+    "de": "mit meinem Freund"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe mit meinem Freund ins Kino."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-097",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ile",
+   "satz": "Çayı [şekerle] içerim.",
+   "hinweis": "şeker",
+   "glosse": {
+    "de": "mit Zucker"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke den Tee mit Zucker."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-098",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ve-ama",
+   "satz": "Çay [ve] kahve seviyorum.",
+   "hinweis": "plus",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Tee und Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-099",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ve-ama",
+   "satz": "Kaz küçük [ama] güçlü.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist klein, aber stark."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-100",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ve-ama",
+   "satz": "Evde kalıyorum, [çünkü] yağmur yağıyor.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Ich bleibe zu Hause, weil es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-a1-101",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ve-ama",
+   "satz": "Çay [mı] kahve mi istersin?",
+   "hinweis": "Wahl (Frage)",
+   "glosse": {
+    "de": "(oder)"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-a1-102",
+   "ziel": "tr",
+   "niveau": "a1",
+   "thema": "tr-a1-ve-ama",
+   "satz": "Yorgunum [ama] mutluyum.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Ich bin müde, aber glücklich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

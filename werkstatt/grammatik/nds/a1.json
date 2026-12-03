@@ -1,0 +1,1994 @@
+{
+ "ziel": "nds",
+ "niveau": "a1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-nds-a1-001",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Ik [snack] Platt.",
+   "hinweis": "snacken",
+   "glosse": {
+    "de": "spreche"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche Plattdeutsch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-002",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "De Goos [drinkt] jeden Morgen Kaffee.",
+   "hinweis": "drinken",
+   "glosse": {
+    "de": "trinkt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt jeden Morgen Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-003",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Wi [wahnt] in Hamborg.",
+   "hinweis": "wahnen (wi)",
+   "glosse": {
+    "de": "wohnen"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in Hamburg."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-004",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Du [leest] en Book.",
+   "hinweis": "lesen (du)",
+   "glosse": {
+    "de": "liest"
+   },
+   "uebersetzung": {
+    "de": "Du liest ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-005",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Se [kaamt] ut Kiel.",
+   "hinweis": "kamen (se, Mehrtall)",
+   "glosse": {
+    "de": "kommen"
+   },
+   "uebersetzung": {
+    "de": "Sie kommen aus Kiel."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-006",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Mateo [arbeidt] in'n Haven.",
+   "hinweis": "arbeiden",
+   "glosse": {
+    "de": "arbeitet"
+   },
+   "uebersetzung": {
+    "de": "Mateo arbeitet im Hafen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-007",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Ji [snackt] to luut.",
+   "hinweis": "snacken (ji)",
+   "glosse": {
+    "de": "sprecht"
+   },
+   "uebersetzung": {
+    "de": "Ihr sprecht zu laut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-008",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "De Kinner [speelt] buten.",
+   "hinweis": "spelen (Mehrtall)",
+   "glosse": {
+    "de": "spielen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen draußen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-009",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "Wo [heet] de Goos?",
+   "hinweis": "heten",
+   "glosse": {
+    "de": "heißt"
+   },
+   "uebersetzung": {
+    "de": "Wie heißt die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-010",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-presens",
+   "satz": "He [kummt] morgen.",
+   "hinweis": "kamen (he)",
+   "glosse": {
+    "de": "kommt"
+   },
+   "uebersetzung": {
+    "de": "Er kommt morgen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-011",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Ik [bün] mööd.",
+   "hinweis": "wesen (ik)",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich bin müde."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-012",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "De Goos [hett] en root Fohrrad.",
+   "hinweis": "hebben (se)",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein rotes Fahrrad."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-013",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Wi [sünd] in Bremen.",
+   "hinweis": "wesen (wi)",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Wir sind in Bremen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-014",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "[Büst] du ok mööd?",
+   "hinweis": "wesen (du)",
+   "glosse": {
+    "de": "Bist"
+   },
+   "uebersetzung": {
+    "de": "Bist du auch müde?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-015",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Ik [heff] keen Tiet.",
+   "hinweis": "hebben (ik)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Ich habe keine Zeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-016",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Dat Weer [is] schöön.",
+   "hinweis": "wesen (dat)",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter ist schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-017",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "[Hest] du Hunger?",
+   "hinweis": "hebben (du)",
+   "glosse": {
+    "de": "Hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du Hunger?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-018",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Se [hebbt] twee Kinner.",
+   "hinweis": "hebben (Mehrtall)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Sie haben zwei Kinder."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-019",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Ji [sünd] laat.",
+   "hinweis": "wesen (ji)",
+   "glosse": {
+    "de": "seid"
+   },
+   "uebersetzung": {
+    "de": "Ihr seid spät dran."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-020",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-wesen-hebben",
+   "satz": "Wi [hebbt] en lütt Huus.",
+   "hinweis": "hebben (wi)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Wir haben ein kleines Haus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-021",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "[De] Goos slöppt.",
+   "hinweis": "weiblich",
+   "glosse": {
+    "de": "Die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-022",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "[Dat] Huus is groot.",
+   "hinweis": "sächlich",
+   "glosse": {
+    "de": "Das"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist groß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-023",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "[De] Mann leest de Zeitung.",
+   "hinweis": "männlich",
+   "glosse": {
+    "de": "Der"
+   },
+   "uebersetzung": {
+    "de": "Der Mann liest die Zeitung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-024",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "Ik heff [en] Hund.",
+   "hinweis": "unbestimmt",
+   "glosse": {
+    "de": "einen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Hund."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-025",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "[De] Kinner speelt.",
+   "hinweis": "Mehrtall",
+   "glosse": {
+    "de": "Die"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-026",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "Dat is [en] Goos.",
+   "hinweis": "unbestimmt",
+   "glosse": {
+    "de": "eine"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-027",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "[Dat] Water is kold.",
+   "hinweis": "sächlich",
+   "glosse": {
+    "de": "Das"
+   },
+   "uebersetzung": {
+    "de": "Das Wasser ist kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-028",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-artikel",
+   "satz": "Wi koopt [en] Book.",
+   "hinweis": "unbestimmt",
+   "glosse": {
+    "de": "ein"
+   },
+   "uebersetzung": {
+    "de": "Wir kaufen ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-029",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Ik seh [den] Hund.",
+   "hinweis": "de (Objekt, männlich)",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Ich sehe den Hund."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-030",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "De Goos gifft [den] Mann en Appel.",
+   "hinweis": "de (Objekt, männlich)",
+   "glosse": {
+    "de": "dem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans gibt dem Mann einen Apfel."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-031",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Wi helpt [de] Goos.",
+   "hinweis": "Artikel (Objekt, weiblich)",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Wir helfen der Gans."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-032",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Ik geev [dat] Kind en Book.",
+   "hinweis": "Artikel (Objekt, sächlich)",
+   "glosse": {
+    "de": "dem"
+   },
+   "uebersetzung": {
+    "de": "Ich gebe dem Kind ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-033",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Se kennt [den] Lehrer.",
+   "hinweis": "de (Objekt, männlich)",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Sie kennt den Lehrer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-034",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "He snackt mit [den] Kaptein.",
+   "hinweis": "de (Objekt, männlich)",
+   "glosse": {
+    "de": "dem"
+   },
+   "uebersetzung": {
+    "de": "Er spricht mit dem Kapitän."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-035",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Ik bring [de] Deern na Huus.",
+   "hinweis": "Artikel (Objekt, weiblich)",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Ich bringe das Mädchen nach Hause."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-036",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-objektfall",
+   "satz": "Wi töövt op [den] Bus.",
+   "hinweis": "de (Objekt, männlich)",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Wir warten auf den Bus."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-037",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Woneem] wahnst du?",
+   "hinweis": "Oort",
+   "glosse": {
+    "de": "Wo"
+   },
+   "uebersetzung": {
+    "de": "Wo wohnst du?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-038",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Wo] geiht di dat?",
+   "hinweis": "Aart un Wies",
+   "glosse": {
+    "de": "Wie"
+   },
+   "uebersetzung": {
+    "de": "Wie geht es dir?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-039",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Wokeen] is dat?",
+   "hinweis": "Person",
+   "glosse": {
+    "de": "Wer"
+   },
+   "uebersetzung": {
+    "de": "Wer ist das?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-040",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Wat] maakst du dor?",
+   "hinweis": "Saak",
+   "glosse": {
+    "de": "Was"
+   },
+   "uebersetzung": {
+    "de": "Was machst du da?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-041",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Wannehr] kummt de Tog?",
+   "hinweis": "Tiet",
+   "glosse": {
+    "de": "Wann"
+   },
+   "uebersetzung": {
+    "de": "Wann kommt der Zug?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-042",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Worüm] lachst du?",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "Warum"
+   },
+   "uebersetzung": {
+    "de": "Warum lachst du?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-043",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Woveel] kost dat?",
+   "hinweis": "Pries",
+   "glosse": {
+    "de": "Wie viel"
+   },
+   "uebersetzung": {
+    "de": "Wie viel kostet das?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-044",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-fragen",
+   "satz": "[Snackst] du Platt?",
+   "hinweis": "snacken (du)",
+   "glosse": {
+    "de": "Sprichst"
+   },
+   "uebersetzung": {
+    "de": "Sprichst du Plattdeutsch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-045",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "De Goos süht [mi].",
+   "hinweis": "ik (Objekt)",
+   "glosse": {
+    "de": "mich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sieht mich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-046",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "Ik help [di].",
+   "hinweis": "du (Objekt)",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Ich helfe dir."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-047",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "Kennst du [em]?",
+   "hinweis": "he (Objekt)",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Kennst du ihn?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-048",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "Ik geev [ehr] dat Book.",
+   "hinweis": "se (Objekt, Eentall)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ich gebe ihr das Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-049",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "De Kinner helpt [uns].",
+   "hinweis": "wi (Objekt)",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder helfen uns."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-050",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "[Wi] wahnt in Kiel.",
+   "hinweis": "1. Person Mehrtall",
+   "glosse": {
+    "de": "Wir"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in Kiel."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-051",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "[Ji] sünd mien Frünnen.",
+   "hinweis": "2. Person Mehrtall",
+   "glosse": {
+    "de": "Ihr"
+   },
+   "uebersetzung": {
+    "de": "Ihr seid meine Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-052",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-pronomen",
+   "satz": "Ik roop [di] morgen an.",
+   "hinweis": "du (Objekt)",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich morgen an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-053",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-possessiv",
+   "satz": "Dat is [mien] Huus.",
+   "hinweis": "ik",
+   "glosse": {
+    "de": "mein"
+   },
+   "uebersetzung": {
+    "de": "Das ist mein Haus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-054",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-possessiv",
+   "satz": "Woneem is [dien] Hoot?",
+   "hinweis": "du",
+   "glosse": {
+    "de": "dein"
+   },
+   "uebersetzung": {
+    "de": "Wo ist dein Hut?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-055",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-possessiv",
+   "satz": "He söcht [sien] Slötel.",
+   "hinweis": "he",
+   "glosse": {
+    "de": "seinen"
+   },
+   "uebersetzung": {
+    "de": "Er sucht seinen Schlüssel."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-056",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-possessiv",
+   "satz": "De Goos leest [ehr] Book.",
+   "hinweis": "se (Eentall)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liest ihr Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-057",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-possessiv",
+   "satz": "[Uns] Oma is achtig.",
+   "hinweis": "wi",
+   "glosse": {
+    "de": "Unsere"
+   },
+   "uebersetzung": {
+    "de": "Unsere Oma ist achtzig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-058",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-nich-keen",
+   "satz": "Ik drink [keen] Melk.",
+   "hinweis": "vör en Nomen",
+   "glosse": {
+    "de": "keine"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke keine Milch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-059",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-nich-keen",
+   "satz": "De Goos kann hüüt [nich] swemmen.",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann heute nicht schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-060",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-nich-keen",
+   "satz": "Dat is [nich] kold.",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Es ist nicht kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-061",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-nich-keen",
+   "satz": "Wi hebbt [keen] Auto.",
+   "hinweis": "vör en Nomen",
+   "glosse": {
+    "de": "kein"
+   },
+   "uebersetzung": {
+    "de": "Wir haben kein Auto."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-062",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-nich-keen",
+   "satz": "Hüüt arbeid ik [nich].",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Heute arbeite ich nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-063",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-modalverben",
+   "satz": "Ik [kann] swemmen.",
+   "hinweis": "könen (ik)",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Ich kann schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-064",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-modalverben",
+   "satz": "De Goos [will] na Bremen.",
+   "hinweis": "wullen (se)",
+   "glosse": {
+    "de": "will"
+   },
+   "uebersetzung": {
+    "de": "Die Gans will nach Bremen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-065",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-modalverben",
+   "satz": "Du [musst] fröh opstahn.",
+   "hinweis": "möten (du)",
+   "glosse": {
+    "de": "musst"
+   },
+   "uebersetzung": {
+    "de": "Du musst früh aufstehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-066",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-modalverben",
+   "satz": "De Kinner [dröfft] buten spelen.",
+   "hinweis": "dörven (Mehrtall)",
+   "glosse": {
+    "de": "dürfen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder dürfen draußen spielen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-067",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-modalverben",
+   "satz": "Wi [mööt] nu gahn.",
+   "hinweis": "möten (wi)",
+   "glosse": {
+    "de": "müssen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen jetzt gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-068",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-imperativ",
+   "satz": "[Kumm] rin!",
+   "hinweis": "kamen (Befehl)",
+   "glosse": {
+    "de": "Komm"
+   },
+   "uebersetzung": {
+    "de": "Komm herein!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-069",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-imperativ",
+   "satz": "[Kiek] mal!",
+   "hinweis": "kieken (Befehl)",
+   "glosse": {
+    "de": "Schau"
+   },
+   "uebersetzung": {
+    "de": "Schau mal!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-070",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-imperativ",
+   "satz": "[Töv] hier!",
+   "hinweis": "töven (Befehl)",
+   "glosse": {
+    "de": "Warte"
+   },
+   "uebersetzung": {
+    "de": "Warte hier!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-071",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-imperativ",
+   "satz": "[Gah] na Huus!",
+   "hinweis": "gahn (Befehl)",
+   "glosse": {
+    "de": "Geh"
+   },
+   "uebersetzung": {
+    "de": "Geh nach Hause!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-072",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-imperativ",
+   "satz": "[Kaamt] rin, Kinner!",
+   "hinweis": "kamen (Befehl, Mehrtall)",
+   "glosse": {
+    "de": "Kommt"
+   },
+   "uebersetzung": {
+    "de": "Kommt herein, Kinder!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-073",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-praepositionen",
+   "satz": "Wi wahnt [in] Lübeck.",
+   "hinweis": "Oort",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in Lübeck."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-074",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-praepositionen",
+   "satz": "Dat Book liggt [op] den Disch.",
+   "hinweis": "baven drop",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Das Buch liegt auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-075",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-praepositionen",
+   "satz": "Ik reis [na] Hamborg.",
+   "hinweis": "Richt",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Ich reise nach Hamburg."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-076",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-praepositionen",
+   "satz": "De Goos kummt [ut] Holland.",
+   "hinweis": "Herkunft",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kommt aus Holland."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-077",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-praepositionen",
+   "satz": "He wahnt [bi] sien Oma.",
+   "hinweis": "Neegde",
+   "glosse": {
+    "de": "bei"
+   },
+   "uebersetzung": {
+    "de": "Er wohnt bei seiner Oma."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-078",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tiet",
+   "satz": "De Tog geiht [Klock] teihn.",
+   "hinweis": "Tietpunkt",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt um zehn Uhr."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-079",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tiet",
+   "satz": "Wi seht uns an'n [Maandag].",
+   "hinweis": "eerste Dag vun de Week",
+   "glosse": {
+    "de": "Montag"
+   },
+   "uebersetzung": {
+    "de": "Wir sehen uns am Montag."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-080",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tiet",
+   "satz": "De Goos hett [in'n] Mai Geboortsdag.",
+   "hinweis": "Maand",
+   "glosse": {
+    "de": "im"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat im Mai Geburtstag."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-081",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tiet",
+   "satz": "[Güstern] weer dat kold.",
+   "hinweis": "de Dag vörher",
+   "glosse": {
+    "de": "Gestern"
+   },
+   "uebersetzung": {
+    "de": "Gestern war es kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-082",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tiet",
+   "satz": "[Hüüt] is Sünndag.",
+   "hinweis": "düssen Dag",
+   "glosse": {
+    "de": "Heute"
+   },
+   "uebersetzung": {
+    "de": "Heute ist Sonntag."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-083",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-adjektiv",
+   "satz": "Dat Huus is [groot].",
+   "hinweis": "nich lütt",
+   "glosse": {
+    "de": "groß"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist groß."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-084",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-adjektiv",
+   "satz": "De [lütte] Deern lacht.",
+   "hinweis": "nich groot (na de)",
+   "glosse": {
+    "de": "kleine"
+   },
+   "uebersetzung": {
+    "de": "Das kleine Mädchen lacht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-085",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-adjektiv",
+   "satz": "Dat Weer is hüüt [schöön].",
+   "hinweis": "fein, moi",
+   "glosse": {
+    "de": "schön"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter ist heute schön."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-086",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-adjektiv",
+   "satz": "De [ole] Mann wahnt alleen.",
+   "hinweis": "oold (na de)",
+   "glosse": {
+    "de": "alte"
+   },
+   "uebersetzung": {
+    "de": "Der alte Mann wohnt allein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-087",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-adjektiv",
+   "satz": "Wi hebbt en [groot] Huus.",
+   "hinweis": "nich lütt (na en, sächlich)",
+   "glosse": {
+    "de": "großes"
+   },
+   "uebersetzung": {
+    "de": "Wir haben ein großes Haus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-088",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tallen",
+   "satz": "Ik heff [twee] Katten.",
+   "hinweis": "2",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Katzen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-089",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tallen",
+   "satz": "De Goos is [dree] Johr oolt.",
+   "hinweis": "3",
+   "glosse": {
+    "de": "drei"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist drei Jahre alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-090",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tallen",
+   "satz": "Wi sünd [fief] Lüüd.",
+   "hinweis": "5",
+   "glosse": {
+    "de": "fünf"
+   },
+   "uebersetzung": {
+    "de": "Wir sind fünf Leute."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-091",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tallen",
+   "satz": "Dat kost [teihn] Euro.",
+   "hinweis": "10",
+   "glosse": {
+    "de": "zehn"
+   },
+   "uebersetzung": {
+    "de": "Das kostet zehn Euro."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-092",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-tallen",
+   "satz": "Ik stah Klock [söss] op.",
+   "hinweis": "6",
+   "glosse": {
+    "de": "sechs"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sechs Uhr auf."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-093",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-un-aver",
+   "satz": "Ik drink Tee [un] de Goos drinkt Kaffee.",
+   "hinweis": "tosamen",
+   "glosse": {
+    "de": "und"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke Tee und die Gans trinkt Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-094",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-un-aver",
+   "satz": "Dat Huus is lütt, [aver] schöön.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist klein, aber schön."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-095",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-un-aver",
+   "satz": "Wullt du Tee [oder] Kaffee?",
+   "hinweis": "Wahl",
+   "glosse": {
+    "de": "oder"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Tee oder Kaffee?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-096",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-un-aver",
+   "satz": "Wi blievt binnen, [denn] dat regent.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "denn"
+   },
+   "uebersetzung": {
+    "de": "Wir bleiben drinnen, denn es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-097",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-un-aver",
+   "satz": "He is mööd, [aver] he arbeidt.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Er ist müde, aber er arbeitet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-098",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-satzstellung",
+   "satz": "Hüüt [gah] ik na Huus.",
+   "hinweis": "gahn (ik)",
+   "glosse": {
+    "de": "gehe"
+   },
+   "uebersetzung": {
+    "de": "Heute gehe ich nach Hause."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-099",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-satzstellung",
+   "satz": "Morgen [kummt] de Goos to Besöök.",
+   "hinweis": "kamen (se)",
+   "glosse": {
+    "de": "kommt"
+   },
+   "uebersetzung": {
+    "de": "Morgen kommt die Gans zu Besuch."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-100",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-satzstellung",
+   "satz": "In'n Winter [is] dat kold.",
+   "hinweis": "wesen",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Im Winter ist es kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-a1-101",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-satzstellung",
+   "satz": "Nu [eet] wi.",
+   "hinweis": "eten (wi)",
+   "glosse": {
+    "de": "essen"
+   },
+   "uebersetzung": {
+    "de": "Jetzt essen wir."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-a1-102",
+   "ziel": "nds",
+   "niveau": "a1",
+   "thema": "nds-a1-satzstellung",
+   "satz": "Dor [wahnt] mien Oma.",
+   "hinweis": "wahnen (se)",
+   "glosse": {
+    "de": "wohnt"
+   },
+   "uebersetzung": {
+    "de": "Dort wohnt meine Oma."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

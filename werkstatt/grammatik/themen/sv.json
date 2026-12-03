@@ -1,0 +1,805 @@
+{
+ "ziel": "sv",
+ "themen": [
+  {
+   "id": "sv-a1-presens",
+   "niveau": "a1",
+   "etikett": "Presens",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Präsens: eine Form für alle Personen: -ar (jag pratar), -er (du läser), -r (hon bor). Keine Endung je Person!"
+   }
+  },
+  {
+   "id": "sv-a1-v2",
+   "niveau": "a1",
+   "etikett": "Verbet på plats 2",
+   "symbol": "stellung",
+   "karten": 10,
+   "regel": {
+    "de": "V2: Das Verb steht im Hauptsatz an Platz 2. Beginnt der Satz mit Zeit oder Ort, folgt das Subjekt nach dem Verb: I dag åker jag."
+   }
+  },
+  {
+   "id": "sv-a1-en-ett",
+   "niveau": "a1",
+   "etikett": "En eller ett",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Zwei Genera: en-Wörter (en bil, en gås) und ett-Wörter (ett hus, ett äpple). Das Genus lernt man mit dem Wort."
+   }
+  },
+  {
+   "id": "sv-a1-bestamd",
+   "niveau": "a1",
+   "etikett": "Bestämd form",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Bestimmte Form als Endung: en bil → bilen, ett hus → huset; auf Vokal nur -n/-t: en gås → gåsen, ett äpple → äpplet."
+   }
+  },
+  {
+   "id": "sv-a1-plural",
+   "niveau": "a1",
+   "etikett": "Plural",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural: -or (flicka → flickor), -ar (bil → bilar), -er (stad → städer), -n (äpple → äpplen), ohne Endung (hus → hus)."
+   }
+  },
+  {
+   "id": "sv-a1-fragor",
+   "niveau": "a1",
+   "etikett": "Frågor",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Frageworte + Verb + Subjekt: Var bor du? Ja/Nein-Frage: Verb zuerst: Bor du här? Fragewörter: vad, var, vem, när, hur, varför."
+   }
+  },
+  {
+   "id": "sv-a1-pronomen",
+   "niveau": "a1",
+   "etikett": "Pronomen",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Subjekt: jag, du, han, hon, den/det, vi, ni, de. Objekt: mig, dig, honom, henne, oss, er, dem (gesprochen „dom“)."
+   }
+  },
+  {
+   "id": "sv-a1-possessiv",
+   "niveau": "a1",
+   "etikett": "Min, mitt, mina",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessiv nach dem Genus: min bil (en), mitt hus (ett), mina vänner (Plural). Ebenso din/ditt/dina, vår/vårt/våra."
+   }
+  },
+  {
+   "id": "sv-a1-inte",
+   "niveau": "a1",
+   "etikett": "Inte",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung inte steht im Hauptsatz direkt nach dem Verb: Jag dricker inte kaffe. Bei Modalverb: Jag kan inte komma."
+   }
+  },
+  {
+   "id": "sv-a1-modalverb",
+   "niveau": "a1",
+   "etikett": "Modala hjälpverb",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalverb + Infinitiv ohne att: kan (kann), vill (will), måste (muss), ska (wird/soll), får (darf)."
+   }
+  },
+  {
+   "id": "sv-a1-imperativ",
+   "niveau": "a1",
+   "etikett": "Imperativ",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ = Verbstamm: prata → prata!, läsa → läs!, köra → kör! Höflich mit tack oder är du snäll."
+   }
+  },
+  {
+   "id": "sv-a1-prepositioner",
+   "niveau": "a1",
+   "etikett": "I, på, till, från",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Ort: i (in: i Sverige), på (auf, bei: på bordet, på jobbet), till (nach/zu), från (aus/von)."
+   }
+  },
+  {
+   "id": "sv-a1-tid",
+   "niveau": "a1",
+   "etikett": "Tidsuttryck",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: klockan (um … Uhr), på + Wochentag (på måndag), i + Monat (i maj), på + Jahreszeit (på vintern)."
+   }
+  },
+  {
+   "id": "sv-a1-adjektiv",
+   "niveau": "a1",
+   "etikett": "Adjektiv",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adjektiv nach dem Nomen: en stor bil, ett stort hus (+t), stora hus (+a, Plural)."
+   }
+  },
+  {
+   "id": "sv-a1-att",
+   "niveau": "a1",
+   "etikett": "Att + infinitiv",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Infinitiv mit att nach vielen Verben: Jag tycker om att läsa. Gåsen gillar att simma. (Nicht nach Modalverben.)"
+   }
+  },
+  {
+   "id": "sv-a1-och-men",
+   "niveau": "a1",
+   "etikett": "Och, men, eller, för",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Verbinden: och (und), men (aber), eller (oder), för (denn). Die Wortstellung bleibt wie im Hauptsatz."
+   }
+  },
+  {
+   "id": "sv-a2-preteritum",
+   "niveau": "a2",
+   "etikett": "Preteritum",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Präteritum: -ade (pratade), -de/-te (stängde, läste), -dde (bodde), stark mit Vokalwechsel (drack, skrev, gick, var)."
+   }
+  },
+  {
+   "id": "sv-a2-perfekt",
+   "niveau": "a2",
+   "etikett": "Perfekt",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Perfekt: har + Supinum: jag har pratat, läst, bott, druckit. Immer har – auch bei Bewegung (har åkt)."
+   }
+  },
+  {
+   "id": "sv-a2-futurum",
+   "niveau": "a2",
+   "etikett": "Futurum",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Zukunft: ska + Infinitiv (Plan, Absicht) oder kommer att + Infinitiv (Vorhersage). Oft auch Präsens + Zeitangabe."
+   }
+  },
+  {
+   "id": "sv-a2-best-adjektiv",
+   "niveau": "a2",
+   "etikett": "Bestämd form med adjektiv",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Doppelte Bestimmtheit: den/det/de + Adjektiv mit -a + Nomen mit Endung: den stora bilen, det röda huset, de nya grannarna."
+   }
+  },
+  {
+   "id": "sv-a2-komparation",
+   "niveau": "a2",
+   "etikett": "Komparation",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "Vergleich: -are + än (större än), Superlativ -ast (störst). Unregelmäßig: bra → bättre → bäst, stor → större → störst."
+   }
+  },
+  {
+   "id": "sv-a2-bisats",
+   "niveau": "a2",
+   "etikett": "Bisats",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nebensatz (att, eftersom, när, om): Subjekt + inte + Verb – inte steht VOR dem Verb: Jag vet att hon inte kommer."
+   }
+  },
+  {
+   "id": "sv-a2-reflexiv",
+   "niveau": "a2",
+   "etikett": "Reflexiva verb",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reflexivpronomen: mig, dig, sig, oss, er, sig: Jag tvättar mig. Gåsen sätter sig. Vi ses!"
+   }
+  },
+  {
+   "id": "sv-a2-ingen",
+   "niveau": "a2",
+   "etikett": "Ingen, inget, inga",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "kein/keine: ingen (en-Wort), inget (ett-Wort), inga (Plural). Auch ingen = niemand, inget/ingenting = nichts."
+   }
+  },
+  {
+   "id": "sv-a2-tidsprep",
+   "niveau": "a2",
+   "etikett": "För … sedan, i, om",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeit: för … sedan (vor), i + Dauer (seit/lang: i två år), om + Zukunft (in: om en timme), på + verneint (seit)."
+   }
+  },
+  {
+   "id": "sv-a2-genitiv",
+   "niveau": "a2",
+   "etikett": "Genitiv -s",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Genitiv: -s ohne Apostroph vor dem Besitz, der Besitz ohne Endung: Annas bil, gåsens bo, Sveriges kung."
+   }
+  },
+  {
+   "id": "sv-a2-partikelverb",
+   "niveau": "a2",
+   "etikett": "Partikelverb",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partikelverben: die betonte Partikel steht direkt nach dem Verb: tycka om (mögen), ringa upp (anrufen), stiga upp (aufstehen)."
+   }
+  },
+  {
+   "id": "sv-a2-man",
+   "niveau": "a2",
+   "etikett": "Man",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "man = man/jemand allgemein: Här talar man svenska. Objektform: en (Det gör en glad = Das macht einen froh)."
+   }
+  },
+  {
+   "id": "sv-a2-nagon",
+   "niveau": "a2",
+   "etikett": "Någon, något, några",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "irgendein/etwas: någon (en-Wort, jemand), något (ett-Wort, etwas), några (Plural, einige)."
+   }
+  },
+  {
+   "id": "sv-a2-artig",
+   "niveau": "a2",
+   "etikett": "Artiga fraser",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich: Jag skulle vilja … (ich hätte gern), Kan du …? / Skulle du kunna …? (könntest du), tack (bitte/danke)."
+   }
+  },
+  {
+   "id": "sv-a2-ordningstal",
+   "niveau": "a2",
+   "etikett": "Ordningstal",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Ordnungszahlen: första, andra, tredje, fjärde, femte … tjugonde. Datum: den första maj."
+   }
+  },
+  {
+   "id": "sv-a2-darfor",
+   "niveau": "a2",
+   "etikett": "Därför, ändå",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "därför (deshalb), ändå (trotzdem), sedan (dann) am Satzanfang: danach kommt das Verb (V2): Därför stannar jag hemma."
+   }
+  },
+  {
+   "id": "sv-a2-indirekt",
+   "niveau": "a2",
+   "etikett": "Indirekta frågor",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Frage: Fragewort oder om + Subjekt + (inte) + Verb: Vet du var stationen ligger? Jag undrar om han kommer."
+   }
+  },
+  {
+   "id": "sv-a2-hit-dit",
+   "niveau": "a2",
+   "etikett": "Hit, här, hem, hemma",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Richtung oder Ort: hit/här (hierher/hier), dit/där (dorthin/dort), hem/hemma (nach Hause/zu Hause)."
+   }
+  },
+  {
+   "id": "sv-b1-starka",
+   "niveau": "b1",
+   "etikett": "Starka verb",
+   "symbol": "zeit",
+   "karten": 12,
+   "regel": {
+    "de": "Starke Verben wechseln den Vokal: dricka – drack – druckit, skriva – skrev – skrivit, flyga – flög – flugit, se – såg – sett."
+   }
+  },
+  {
+   "id": "sv-b1-sin-hans",
+   "niveau": "b1",
+   "etikett": "Sin eller hans",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "sin/sitt/sina, wenn der Besitzer das Subjekt desselben Satzes ist; sonst hans/hennes/deras: Kwame ringer sin mamma. Hans mamma ringer."
+   }
+  },
+  {
+   "id": "sv-b1-s-passiv",
+   "niveau": "b1",
+   "etikett": "S-passiv",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv mit -s: Präsens -s (byggs, säljs), Präteritum -des/-tes (byggdes), Supinum -ts (har byggts). Täter: av."
+   }
+  },
+  {
+   "id": "sv-b1-pluskvamperfekt",
+   "niveau": "b1",
+   "etikett": "Pluskvamperfekt",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Plusquamperfekt: hade + Supinum: Tåget hade redan gått. Für das, was vor einem anderen Ereignis in der Vergangenheit geschah."
+   }
+  },
+  {
+   "id": "sv-b1-som",
+   "niveau": "b1",
+   "etikett": "Relativsatser",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Relativsatz: som (der/die/das, unveränderlich), vars (dessen), där (wo). Als Objekt kann som fehlen: boken (som) jag läser."
+   }
+  },
+  {
+   "id": "sv-b1-konditional",
+   "niveau": "b1",
+   "etikett": "Skulle och vore",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Konditional: skulle + Infinitiv (würde). Irreale Bedingung: om + Präteritum: Om jag hade tid, skulle jag komma. vara → vore/var."
+   }
+  },
+  {
+   "id": "sv-b1-bisatsadverb",
+   "niveau": "b1",
+   "etikett": "Bisatsadverb",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Im Nebensatz stehen inte, aldrig, alltid, ofta, redan VOR dem Verb: ..., eftersom han aldrig kommer i tid."
+   }
+  },
+  {
+   "id": "sv-b1-adjektiv-oreg",
+   "niveau": "b1",
+   "etikett": "Oregelbundna adjektiv",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Unregelmäßig: liten – litet – lilla – små, gammal – gammalt – gamla, annan – annat – andra; auf -t: vit → vitt."
+   }
+  },
+  {
+   "id": "sv-b1-for-att",
+   "niveau": "b1",
+   "etikett": "För att, så att",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: för att + Infinitiv (um … zu); så att + Nebensatz (damit, sodass)."
+   }
+  },
+  {
+   "id": "sv-b1-trots-att",
+   "niveau": "b1",
+   "etikett": "Trots att, fast",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gegensatz: trots att / fast (obwohl) + Nebensatz; trots + Nomen (trotz); ändå (trotzdem) im Hauptsatz."
+   }
+  },
+  {
+   "id": "sv-b1-nar-da",
+   "niveau": "b1",
+   "etikett": "När, då, medan",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "när (als/wenn) für Vergangenheit und Gegenwart, då (damals/dann), medan (während): Medan jag lagar mat dukar Mateo."
+   }
+  },
+  {
+   "id": "sv-b1-innan-efter",
+   "niveau": "b1",
+   "etikett": "Innan, efter att, tills",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeitkonjunktionen: innan (bevor), efter att (nachdem), sedan (seit), tills (bis): Vänta tills regnet slutar!"
+   }
+  },
+  {
+   "id": "sv-b1-bli",
+   "niveau": "b1",
+   "etikett": "Bli",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "bli = werden: bli + Adjektiv (bli trött) oder Partizip als Passiv (blev vald = wurde gewählt). Präteritum blev, Supinum blivit."
+   }
+  },
+  {
+   "id": "sv-b1-lata",
+   "niveau": "b1",
+   "etikett": "Låta",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "låta + Infinitiv ohne att: jemanden etwas tun lassen oder etwas machen lassen: Jag låter laga cykeln. Låt mig göra det!"
+   }
+  },
+  {
+   "id": "sv-b1-behova",
+   "niveau": "b1",
+   "etikett": "Behöver inte, slipper",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "nicht müssen: behöver inte + Infinitiv oder slippa (etwas Unangenehmes nicht tun müssen): Du slipper diska i dag."
+   }
+  },
+  {
+   "id": "sv-b1-bade-och",
+   "niveau": "b1",
+   "etikett": "Både … och",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweiteilig: både … och (sowohl … als auch), varken … eller (weder … noch), antingen … eller (entweder … oder)."
+   }
+  },
+  {
+   "id": "sv-b1-ande",
+   "niveau": "b1",
+   "etikett": "Presens particip",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partizip Präsens auf -ande/-ende: en sovande gås, ett skrattande barn; auch als Nomen: en studerande."
+   }
+  },
+  {
+   "id": "sv-b1-sjalv",
+   "niveau": "b1",
+   "etikett": "Själv, varandra",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "själv/självt/själva (selbst) richtet sich nach dem Bezugswort; varandra = einander: De hjälper varandra."
+   }
+  },
+  {
+   "id": "sv-b2-passiv-b2",
+   "niveau": "b2",
+   "etikett": "Passiv i alla tider",
+   "symbol": "passiv",
+   "karten": 10,
+   "regel": {
+    "de": "Passiv: s-Passiv (byggs, byggdes, har byggts), bli + Partizip (blev byggd) oder vara + Partizip (Zustand). Modal: måste byggas."
+   }
+  },
+  {
+   "id": "sv-b2-particip",
+   "niveau": "b2",
+   "etikett": "Perfekt particip",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Perfektpartizip als Adjektiv mit Kongruenz: en stulen cykel, ett stulet kort, stulna cyklar; -d/-t/-de: målad – målat – målade."
+   }
+  },
+  {
+   "id": "sv-b2-indirekt-tal",
+   "niveau": "b2",
+   "etikett": "Indirekt tal",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekte Rede: att-Satz mit Zeitverschiebung (säger → sa att hon var), Nebensatzstellung: Hon sa att hon inte kunde komma."
+   }
+  },
+  {
+   "id": "sv-b2-modal-anta",
+   "niveau": "b2",
+   "etikett": "Modalverb för antagande",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Vermutung: måste (muss), torde/lär (dürfte/soll angeblich), kan (kann), verkar (scheint), nog (wohl)."
+   }
+  },
+  {
+   "id": "sv-b2-irreal",
+   "niveau": "b2",
+   "etikett": "Irreal dåtid",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreale Vergangenheit: om + hade + Supinum, … skulle ha + Supinum oder hade + Supinum: Om jag hade vetat det, hade jag kommit."
+   }
+  },
+  {
+   "id": "sv-b2-nominalisering",
+   "niveau": "b2",
+   "etikett": "Nominalisering",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Nominalisierung: Verb → Nomen mit -ning, -else, -ande, -an: besluta → beslut, ankomma → ankomst, förklara → förklaring."
+   }
+  },
+  {
+   "id": "sv-b2-som-b2",
+   "niveau": "b2",
+   "etikett": "Relativ: vilket, vad, vars",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Erweiterte Relativsätze: vilket (was – auf den ganzen Satz), vad (was – alles vad), vars (dessen); Präposition am Ende: som jag bor i."
+   }
+  },
+  {
+   "id": "sv-b2-genom-att",
+   "niveau": "b2",
+   "etikett": "Genom att, så att",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Art und Weise und Folge: genom att + Infinitiv (indem), så att (sodass), förutsatt att (vorausgesetzt)."
+   }
+  },
+  {
+   "id": "sv-b2-prep-b2",
+   "niveau": "b2",
+   "etikett": "Prepositioner B2",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präpositionen: på grund av (wegen), trots (trotz), under (während), inom (innerhalb), i stället för (anstatt)."
+   }
+  },
+  {
+   "id": "sv-b2-futurum-perfekt",
+   "niveau": "b2",
+   "etikett": "Futurum exaktum",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Vollendete Zukunft: kommer att ha + Supinum oder ska ha + Supinum: Till juni kommer jag att ha klarat provet."
+   }
+  },
+  {
+   "id": "sv-b2-adj-prep",
+   "niveau": "b2",
+   "etikett": "Adjektiv med preposition",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präposition nach Adjektiv: stolt över, nöjd med, intresserad av, beroende av, rädd för."
+   }
+  },
+  {
+   "id": "sv-b2-uttryck",
+   "niveau": "b2",
+   "etikett": "Fasta uttryck",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Verbindungen: fatta ett beslut, ställa en fråga, ta hänsyn till, komma på fråga, sätta i gång."
+   }
+  },
+  {
+   "id": "sv-b2-hur-an",
+   "niveau": "b2",
+   "etikett": "Hur … än",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: hur … än (wie … auch), vad … än (was … auch), även om (auch wenn), oavsett (unabhängig von)."
+   }
+  },
+  {
+   "id": "sv-b2-ju-desto",
+   "niveau": "b2",
+   "etikett": "Ju … desto",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "je … desto: ju + Komparativ …, desto + Komparativ: Ju mer jag övar, desto bättre talar jag. (Auch: ju … ju.)"
+   }
+  },
+  {
+   "id": "sv-b2-det-satser",
+   "niveau": "b2",
+   "etikett": "Presentering med det",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Formales Subjekt det: Det sitter en gås på taket (Es sitzt …). Auch: Det är … som (Hervorhebung): Det är gåsen som sjunger."
+   }
+  },
+  {
+   "id": "sv-c1-nominalstil",
+   "niveau": "c1",
+   "etikett": "Nominalstil",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Formeller Nominalstil: Handlung als Nomen: efter avslutade studier, vid utebliven betalning, i syfte att undvika köer."
+   }
+  },
+  {
+   "id": "sv-c1-attribut",
+   "niveau": "c1",
+   "etikett": "Utbyggda attribut",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Lange Attribute vor dem Nomen: den av alla beundrade gåsen, den sedan länge tomma butiken, det år 1900 byggda huset."
+   }
+  },
+  {
+   "id": "sv-c1-konjunktiv",
+   "niveau": "c1",
+   "etikett": "Konjunktiv",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Konjunktiv nur in festen Wendungen: Leve kungen!, Gud bevare oss, vore det inte för …, om så vore, det vore bra."
+   }
+  },
+  {
+   "id": "sv-c1-som-om",
+   "niveau": "c1",
+   "etikett": "Som om",
+   "symbol": "vergleich",
+   "karten": 8,
+   "regel": {
+    "de": "Irrealer Vergleich: som om + Präteritum/Plusquamperfekt: Gåsen ser ut som om hon vore drottningen."
+   }
+  },
+  {
+   "id": "sv-c1-diskurs",
+   "niveau": "c1",
+   "etikett": "Sambandsord",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Textbindung: dock (jedoch), däremot (dagegen), således (folglich), nämligen (nämlich), dessutom (außerdem), alltså (also)."
+   }
+  },
+  {
+   "id": "sv-c1-partiklar",
+   "niveau": "c1",
+   "etikett": "Modalpartiklar",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Modalpartikeln ändern den Ton: ju (ja, bekanntlich), väl (wohl, doch), nog (wohl), då (denn), ändå (doch)."
+   }
+  },
+  {
+   "id": "sv-c1-villkor-c1",
+   "niveau": "c1",
+   "etikett": "Villkor utan om",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Bedingung ohne om: Verb an Platz 1: Har du tid, kom förbi! Skulle det regna, stannar vi inne. Auch: ifall, såvida (nicht)."
+   }
+  },
+  {
+   "id": "sv-c1-lata-sig",
+   "niveau": "c1",
+   "etikett": "Låta sig, gå att",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Möglichkeit: låta sig + Infinitiv, gå att + Infinitiv, -bar: Fläcken låter sig inte tas bort. Det går att lösa."
+   }
+  },
+  {
+   "id": "sv-c1-ordbildning",
+   "niveau": "c1",
+   "etikett": "Ordbildning",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: Präfixe o- (un-), miss- (miss-), Suffixe -het, -else, -bar, -lig; Komposita mit Fugen-s: gås + fjäder = gåsfjäder."
+   }
+  },
+  {
+   "id": "sv-c1-hjalpverb-perfekt",
+   "niveau": "c1",
+   "etikett": "Hjälpverb i perfekt",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Modalverb im Perfekt: har kunnat, har fått, har behövt + Infinitiv: Jag har inte kunnat komma. Passiv: borde ha upptäckts."
+   }
+  },
+  {
+   "id": "sv-c1-kausal",
+   "niveau": "c1",
+   "etikett": "Orsak i formell stil",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gründe formell: då (da), i och med att (dadurch dass), eftersom (weil), med tanke på (angesichts), tack vare (dank)."
+   }
+  },
+  {
+   "id": "sv-c1-formell",
+   "niveau": "c1",
+   "etikett": "Formell stil",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Formell schriftlich: vänligen (bitte), Ni (Sie, nur sehr formell), torde, emellertid, härmed, ska + Passiv."
+   }
+  },
+  {
+   "id": "sv-c1-framhavning",
+   "niveau": "c1",
+   "etikett": "Framhävning",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Betonung durch Voranstellen (Topikalisierung): Kaffe dricker jag aldrig. Danach gilt V2: das Verb bleibt an Platz 2."
+   }
+  }
+ ]
+}

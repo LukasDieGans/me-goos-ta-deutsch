@@ -1,0 +1,2342 @@
+{
+ "ziel": "zh",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-zh-b1-001",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "请[把]门关上。",
+   "hinweis": "门提前",
+   "glosse": {
+    "de": "(Objekt davor)"
+   },
+   "uebersetzung": {
+    "de": "Bitte mach die Tür zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-002",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "鹅[把]面包吃完了。",
+   "hinweis": "面包提前",
+   "glosse": {
+    "de": "(Objekt davor)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat das Brot aufgefressen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-003",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "我把钥匙忘[在]家里了。",
+   "hinweis": "地点：家里",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Ich habe den Schlüssel zu Hause vergessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-004",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "他把书放[到]桌子上。",
+   "hinweis": "移动的终点",
+   "glosse": {
+    "de": "auf (Ziel)"
+   },
+   "uebersetzung": {
+    "de": "Er legt das Buch auf den Tisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-005",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "请把这封信交[给]经理。",
+   "hinweis": "接收的人",
+   "glosse": {
+    "de": "an"
+   },
+   "uebersetzung": {
+    "de": "Bitte gib diesen Brief dem Chef."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-006",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "阿米娜把房间打扫[干净]了。",
+   "hinweis": "不脏",
+   "glosse": {
+    "de": "sauber"
+   },
+   "uebersetzung": {
+    "de": "Amina hat das Zimmer sauber gemacht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-007",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "我[没]把雨伞带来。",
+   "hinweis": "否定 · 过去",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich habe den Regenschirm nicht mitgebracht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-008",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "[别]把鹅吵醒！",
+   "hinweis": "不要",
+   "glosse": {
+    "de": "nicht (Verbot)"
+   },
+   "uebersetzung": {
+    "de": "Weck die Gans nicht auf!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-009",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "你能[把]音乐声音关小一点儿吗？",
+   "hinweis": "声音提前",
+   "glosse": {
+    "de": "(Objekt davor)"
+   },
+   "uebersetzung": {
+    "de": "Kannst du die Musik etwas leiser stellen?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-010",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "鹅把帽子[戴]上了。",
+   "hinweis": "帽子、眼镜：动词",
+   "glosse": {
+    "de": "setzte auf"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat den Hut aufgesetzt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-011",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "他们把客厅变[成]了舞厅。",
+   "hinweis": "结果：新的样子",
+   "glosse": {
+    "de": "zu (werden)"
+   },
+   "uebersetzung": {
+    "de": "Sie haben das Wohnzimmer in einen Tanzsaal verwandelt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-012",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ba",
+   "satz": "请把这个句子翻译成[德语]。",
+   "hinweis": "德国的语言",
+   "glosse": {
+    "de": "Deutsch"
+   },
+   "uebersetzung": {
+    "de": "Bitte übersetze diesen Satz ins Deutsche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-013",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "蛋糕[被]鹅吃了。",
+   "hinweis": "蛋糕受到动作",
+   "glosse": {
+    "de": "von (Passiv)"
+   },
+   "uebersetzung": {
+    "de": "Der Kuchen wurde von der Gans gefressen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-014",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "我的自行车[被]偷走了。",
+   "hinweis": "自行车受到动作",
+   "glosse": {
+    "de": "wurde (Passiv)"
+   },
+   "uebersetzung": {
+    "de": "Mein Fahrrad wurde gestohlen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-015",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "他被公司[派]到上海去工作。",
+   "hinweis": "公司让他去",
+   "glosse": {
+    "de": "geschickt"
+   },
+   "uebersetzung": {
+    "de": "Er wurde von der Firma nach Shanghai geschickt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-016",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "窗户被风吹[开]了。",
+   "hinweis": "不再关着",
+   "glosse": {
+    "de": "auf, offen"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster wurde vom Wind aufgeweht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-017",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "鹅被音乐吵[醒]了。",
+   "hinweis": "不再睡",
+   "glosse": {
+    "de": "wach"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde von der Musik geweckt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-018",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "小偷被警察抓[住]了。",
+   "hinweis": "跑不了",
+   "glosse": {
+    "de": "fest"
+   },
+   "uebersetzung": {
+    "de": "Der Dieb wurde von der Polizei gefasst."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-019",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "这个秘密[没有]被发现。",
+   "hinweis": "否定 · 过去",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geheimnis wurde nicht entdeckt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-020",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "信被雨淋[湿]了。",
+   "hinweis": "有水，不干",
+   "glosse": {
+    "de": "nass"
+   },
+   "uebersetzung": {
+    "de": "Der Brief wurde vom Regen nass."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-021",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "马特奥[被]大家选为班长。",
+   "hinweis": "大家选他",
+   "glosse": {
+    "de": "von (Passiv)"
+   },
+   "uebersetzung": {
+    "de": "Mateo wurde von allen zum Klassensprecher gewählt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-022",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-bei",
+   "satz": "鹅的照片[被]登在报纸上了。",
+   "hinweis": "照片受到动作",
+   "glosse": {
+    "de": "wurde (Passiv)"
+   },
+   "uebersetzung": {
+    "de": "Das Foto der Gans wurde in der Zeitung gedruckt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-023",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "黑板上的字我看不[清楚]。",
+   "hinweis": "很明白的样子",
+   "glosse": {
+    "de": "deutlich"
+   },
+   "uebersetzung": {
+    "de": "Ich kann die Schrift an der Tafel nicht deutlich sehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-024",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "他说得太快，我听[不]懂。",
+   "hinweis": "没有可能",
+   "glosse": {
+    "de": "nicht (können)"
+   },
+   "uebersetzung": {
+    "de": "Er spricht zu schnell, ich verstehe es nicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-025",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "这么多菜，你吃[得]完吗？",
+   "hinweis": "有可能",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "So viel Essen, kannst du das aufessen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-026",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "箱子太重，鹅拿不[动]。",
+   "hinweis": "能让箱子离开原地",
+   "glosse": {
+    "de": "(bewegen)"
+   },
+   "uebersetzung": {
+    "de": "Der Koffer ist zu schwer, die Gans kann ihn nicht heben."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-027",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "我买[不]起这套房子。",
+   "hinweis": "没有足够的钱",
+   "glosse": {
+    "de": "nicht (können)"
+   },
+   "uebersetzung": {
+    "de": "Ich kann mir diese Wohnung nicht leisten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-028",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "今天的票还买得[到]吗？",
+   "hinweis": "有结果",
+   "glosse": {
+    "de": "(bekommen)"
+   },
+   "uebersetzung": {
+    "de": "Kann man noch Karten für heute bekommen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-029",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "别担心，鹅找[得]到回家的路。",
+   "hinweis": "有可能",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Keine Sorge, die Gans findet den Weg nach Hause."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-030",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-keneng",
+   "satz": "我怎么也想不[起来]他的名字。",
+   "hinweis": "回到记忆里",
+   "glosse": {
+    "de": "(sich) erinnern"
+   },
+   "uebersetzung": {
+    "de": "Ich kann mich einfach nicht an seinen Namen erinnern."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-031",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "外面很冷，快进[来]吧！",
+   "hinweis": "我在里面",
+   "glosse": {
+    "de": "her"
+   },
+   "uebersetzung": {
+    "de": "Draußen ist es kalt, komm schnell herein!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-032",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "他跑出[去]了，我还在屋里。",
+   "hinweis": "离开我",
+   "glosse": {
+    "de": "hin, weg"
+   },
+   "uebersetzung": {
+    "de": "Er ist hinausgelaufen, ich bin noch im Zimmer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-033",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "鹅从楼上走[下]来了。",
+   "hinweis": "高 → 低",
+   "glosse": {
+    "de": "herunter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam die Treppe herunter."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-034",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "请站[起]来。",
+   "hinweis": "坐 → 站",
+   "glosse": {
+    "de": "auf, hoch"
+   },
+   "uebersetzung": {
+    "de": "Bitte steh auf."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-035",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "你什么时候[回]国？",
+   "hinweis": "再到原来的地方",
+   "glosse": {
+    "de": "zurück"
+   },
+   "uebersetzung": {
+    "de": "Wann kehrst du in dein Land zurück?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-036",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "鹅飞[过]去了，飞到了对面。",
+   "hinweis": "从这边到那边",
+   "glosse": {
+    "de": "hinüber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist hinübergeflogen, auf die andere Seite."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-037",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "他从包里拿[出]来一本书。",
+   "hinweis": "里 → 外",
+   "glosse": {
+    "de": "heraus"
+   },
+   "uebersetzung": {
+    "de": "Er holte ein Buch aus der Tasche heraus."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-038",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-quxiang",
+   "satz": "我们爬[上]去看看吧，山顶很美。",
+   "hinweis": "低 → 高",
+   "glosse": {
+    "de": "hinauf"
+   },
+   "uebersetzung": {
+    "de": "Lass uns hinaufklettern, der Gipfel ist schön."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-039",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "鹅高兴[地]唱歌。",
+   "hinweis": "高兴＋唱歌",
+   "glosse": {
+    "de": "(Adverb)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt fröhlich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-040",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "他慢慢[地]走进教室。",
+   "hinweis": "慢慢＋走",
+   "glosse": {
+    "de": "(Adverb)"
+   },
+   "uebersetzung": {
+    "de": "Er ging langsam ins Klassenzimmer."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-041",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "孩子们安静[地]坐着。",
+   "hinweis": "安静＋坐",
+   "glosse": {
+    "de": "(Adverb)"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sitzen ruhig da."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-042",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "她高兴[得]跳了起来。",
+   "hinweis": "高兴＋程度",
+   "glosse": {
+    "de": "so, dass"
+   },
+   "uebersetzung": {
+    "de": "Sie freute sich so, dass sie aufsprang."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-043",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "这是一个重要[的]问题。",
+   "hinweis": "重要＋问题",
+   "glosse": {
+    "de": "(vor Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Das ist eine wichtige Frage."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-044",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "鹅认真[地]看着地图。",
+   "hinweis": "认真＋看",
+   "glosse": {
+    "de": "(Adverb)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schaut aufmerksam auf die Karte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-045",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "他汉字写[得]非常漂亮。",
+   "hinweis": "写＋怎么样",
+   "glosse": {
+    "de": "(nach dem Verb)"
+   },
+   "uebersetzung": {
+    "de": "Er schreibt sehr schöne Schriftzeichen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-046",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-di",
+   "satz": "请仔细[地]检查一遍。",
+   "hinweis": "仔细＋检查",
+   "glosse": {
+    "de": "(Adverb)"
+   },
+   "uebersetzung": {
+    "de": "Bitte prüfe es sorgfältig einmal durch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-047",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "鹅一边散步，[一边]听音乐。",
+   "hinweis": "同时",
+   "glosse": {
+    "de": "gleichzeitig"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht spazieren und hört dabei Musik."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-048",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "这个菜[又]便宜又好吃。",
+   "hinweis": "……又",
+   "glosse": {
+    "de": "sowohl"
+   },
+   "uebersetzung": {
+    "de": "Dieses Gericht ist billig und lecker zugleich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-049",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "天气[越来越]暖和了。",
+   "hinweis": "一天比一天",
+   "glosse": {
+    "de": "immer mehr"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter wird immer wärmer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-050",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "雨越下[越]大。",
+   "hinweis": "越……",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Der Regen wird immer stärker."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-051",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "这只鹅又聪明[又]可爱。",
+   "hinweis": "又……",
+   "glosse": {
+    "de": "als auch"
+   },
+   "uebersetzung": {
+    "de": "Diese Gans ist klug und niedlich zugleich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-052",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "[越]练习，说得越流利。",
+   "hinweis": "……越",
+   "glosse": {
+    "de": "je"
+   },
+   "uebersetzung": {
+    "de": "Je mehr man übt, desto flüssiger spricht man."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-053",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "他[一边]工作，一边上大学。",
+   "hinweis": "同时",
+   "glosse": {
+    "de": "gleichzeitig"
+   },
+   "uebersetzung": {
+    "de": "Er arbeitet und studiert gleichzeitig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-054",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yibian",
+   "satz": "我[越来越]喜欢这座城市。",
+   "hinweis": "一天比一天",
+   "glosse": {
+    "de": "immer mehr"
+   },
+   "uebersetzung": {
+    "de": "Ich mag diese Stadt immer mehr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-055",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "她[不但]会唱歌，而且会跳舞。",
+   "hinweis": "……而且",
+   "glosse": {
+    "de": "nicht nur"
+   },
+   "uebersetzung": {
+    "de": "Sie kann nicht nur singen, sondern auch tanzen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-056",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "鹅不但会游泳，[而且]会飞。",
+   "hinweis": "不但……",
+   "glosse": {
+    "de": "sondern auch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann nicht nur schwimmen, sondern auch fliegen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-057",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "[除了]星期天以外，我每天上班。",
+   "hinweis": "……以外",
+   "glosse": {
+    "de": "außer"
+   },
+   "uebersetzung": {
+    "de": "Außer sonntags arbeite ich jeden Tag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-058",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "这不是鸭子，[而是]一只鹅。",
+   "hinweis": "不是……",
+   "glosse": {
+    "de": "sondern"
+   },
+   "uebersetzung": {
+    "de": "Das ist keine Ente, sondern eine Gans."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-059",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "除了汉语，他[还]会说日语。",
+   "hinweis": "另外加上",
+   "glosse": {
+    "de": "noch, auch"
+   },
+   "uebersetzung": {
+    "de": "Neben Chinesisch spricht er auch Japanisch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-060",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "除了我，大家[都]知道这件事。",
+   "hinweis": "没有别的例外",
+   "glosse": {
+    "de": "alle"
+   },
+   "uebersetzung": {
+    "de": "Außer mir wissen alle davon."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-061",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "[连]鹅都会用这个手机。",
+   "hinweis": "……都 · 强调",
+   "glosse": {
+    "de": "sogar"
+   },
+   "uebersetzung": {
+    "de": "Sogar die Gans kann dieses Handy bedienen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-062",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-budan",
+   "satz": "他忙得连饭[也]没吃。",
+   "hinweis": "连…… · 不是“都”",
+   "glosse": {
+    "de": "nicht einmal"
+   },
+   "uebersetzung": {
+    "de": "Er war so beschäftigt, dass er nicht einmal aß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-063",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "[只要]努力，就会成功。",
+   "hinweis": "……就 · 足够的条件",
+   "glosse": {
+    "de": "wenn nur"
+   },
+   "uebersetzung": {
+    "de": "Wenn man sich nur anstrengt, hat man Erfolg."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-064",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "[只有]多练习，才能学好。",
+   "hinweis": "……才 · 唯一的条件",
+   "glosse": {
+    "de": "nur wenn"
+   },
+   "uebersetzung": {
+    "de": "Nur wenn man viel übt, lernt man es gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-065",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "[不管]天气怎么样，鹅都去游泳。",
+   "hinweis": "……都 · 没有影响",
+   "glosse": {
+    "de": "egal"
+   },
+   "uebersetzung": {
+    "de": "Egal wie das Wetter ist, die Gans geht schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-066",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "只要有面包，鹅[就]很开心。",
+   "hinweis": "只要……",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Solange es Brot gibt, ist die Gans glücklich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-067",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "只有你说话，他[才]听。",
+   "hinweis": "只有……",
+   "glosse": {
+    "de": "erst dann"
+   },
+   "uebersetzung": {
+    "de": "Nur wenn du sprichst, hört er zu."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-068",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "不管多忙，我[都]给妈妈打电话。",
+   "hinweis": "不管……",
+   "glosse": {
+    "de": "immer"
+   },
+   "uebersetzung": {
+    "de": "Egal wie beschäftigt ich bin, ich rufe Mama an."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-069",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "[除非]你道歉，否则他不会来。",
+   "hinweis": "……否则",
+   "glosse": {
+    "de": "es sei denn"
+   },
+   "uebersetzung": {
+    "de": "Er kommt nicht, es sei denn, du entschuldigst dich."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-070",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-zhiyao",
+   "satz": "快走吧，[不然]就迟到了。",
+   "hinweis": "如果不这样",
+   "glosse": {
+    "de": "sonst"
+   },
+   "uebersetzung": {
+    "de": "Geh schnell, sonst kommst du zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-071",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-rang",
+   "satz": "妈妈[让]我早点儿睡觉。",
+   "hinweis": "妈妈说：早点儿睡！",
+   "glosse": {
+    "de": "lassen"
+   },
+   "uebersetzung": {
+    "de": "Mama möchte, dass ich früher schlafe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-072",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-rang",
+   "satz": "这个消息[让]鹅很高兴。",
+   "hinweis": "原因 → 高兴",
+   "glosse": {
+    "de": "machen"
+   },
+   "uebersetzung": {
+    "de": "Diese Nachricht macht die Gans glücklich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-073",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-rang",
+   "satz": "医生不[让]他喝酒。",
+   "hinweis": "允许",
+   "glosse": {
+    "de": "erlauben"
+   },
+   "uebersetzung": {
+    "de": "Der Arzt erlaubt ihm keinen Alkohol."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-074",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-rang",
+   "satz": "我想[请]你们吃饭。",
+   "hinweis": "我付钱",
+   "glosse": {
+    "de": "einladen"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte euch zum Essen einladen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-075",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-rang",
+   "satz": "对不起，[让]你久等了。",
+   "hinweis": "因为我，你等了",
+   "glosse": {
+    "de": "lassen"
+   },
+   "uebersetzung": {
+    "de": "Entschuldige, dass ich dich warten ließ."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-076",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cai-jiu",
+   "satz": "欢迎你们明年[再]来！",
+   "hinweis": "重复 · 将来",
+   "glosse": {
+    "de": "wieder (Zukunft)"
+   },
+   "uebersetzung": {
+    "de": "Kommt nächstes Jahr wieder!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-077",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cai-jiu",
+   "satz": "鹅昨天[又]迟到了。",
+   "hinweis": "重复 · 过去",
+   "glosse": {
+    "de": "wieder (schon passiert)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam gestern wieder zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-078",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cai-jiu",
+   "satz": "他[还]没起床呢。",
+   "hinweis": "没有变化",
+   "glosse": {
+    "de": "noch"
+   },
+   "uebersetzung": {
+    "de": "Er ist noch nicht aufgestanden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-079",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cai-jiu",
+   "satz": "请[再]说一遍。",
+   "hinweis": "重复 · 将来",
+   "glosse": {
+    "de": "noch einmal"
+   },
+   "uebersetzung": {
+    "de": "Bitte sag es noch einmal."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-080",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cai-jiu",
+   "satz": "今天[又]下雨了，真讨厌。",
+   "hinweis": "重复 · 已经发生",
+   "glosse": {
+    "de": "wieder (schon passiert)"
+   },
+   "uebersetzung": {
+    "de": "Heute regnet es schon wieder, wie lästig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-081",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yi-jiu",
+   "satz": "我[一]到家就给你打电话。",
+   "hinweis": "……就 · 马上",
+   "glosse": {
+    "de": "sobald"
+   },
+   "uebersetzung": {
+    "de": "Sobald ich zu Hause bin, rufe ich dich an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-082",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yi-jiu",
+   "satz": "鹅一看见水[就]跳下去。",
+   "hinweis": "一…… · 马上",
+   "glosse": {
+    "de": "(dann) gleich"
+   },
+   "uebersetzung": {
+    "de": "Sobald die Gans Wasser sieht, springt sie hinein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-083",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yi-jiu",
+   "satz": "他[刚]走，你没看见他吗？",
+   "hinweis": "不久以前",
+   "glosse": {
+    "de": "gerade erst"
+   },
+   "uebersetzung": {
+    "de": "Er ist gerade gegangen, hast du ihn nicht gesehen?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-084",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yi-jiu",
+   "satz": "我们[已经]吃过晚饭了。",
+   "hinweis": "……了 · 以前完成",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Wir haben schon zu Abend gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-085",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yi-jiu",
+   "satz": "别急，我[马上]就来。",
+   "hinweis": "很快，不等",
+   "glosse": {
+    "de": "sofort"
+   },
+   "uebersetzung": {
+    "de": "Keine Eile, ich komme sofort."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-086",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cunxian",
+   "satz": "门口站[着]一只鹅。",
+   "hinweis": "状态",
+   "glosse": {
+    "de": "(Zustand)"
+   },
+   "uebersetzung": {
+    "de": "Vor der Tür steht eine Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-087",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cunxian",
+   "satz": "桌子上[放]着几本杂志。",
+   "hinweis": "我把书……在桌上",
+   "glosse": {
+    "de": "liegen"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Tisch liegen ein paar Zeitschriften."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-088",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cunxian",
+   "satz": "昨天我们家来[了]三位客人。",
+   "hinweis": "发生 · 昨天",
+   "glosse": {
+    "de": "(geschehen)"
+   },
+   "uebersetzung": {
+    "de": "Gestern kamen drei Gäste zu uns."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-089",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cunxian",
+   "satz": "墙上[挂]着一张鹅的照片。",
+   "hinweis": "画、衣服、地图在墙上：动词",
+   "glosse": {
+    "de": "hängt"
+   },
+   "uebersetzung": {
+    "de": "An der Wand hängt ein Foto der Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-090",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-cunxian",
+   "satz": "前面开过[来]一辆公共汽车。",
+   "hinweis": "方向：到我这里",
+   "glosse": {
+    "de": "her"
+   },
+   "uebersetzung": {
+    "de": "Vorne kommt ein Bus angefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-091",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-liangci-b1",
+   "satz": "这个故事我听了三[遍]。",
+   "hinweis": "从头到尾",
+   "glosse": {
+    "de": "mal (ganz durch)"
+   },
+   "uebersetzung": {
+    "de": "Diese Geschichte habe ich dreimal ganz gehört."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-092",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-liangci-b1",
+   "satz": "我昨天去了一[趟]银行。",
+   "hinweis": "去＋回",
+   "glosse": {
+    "de": "mal (hin und zurück)"
+   },
+   "uebersetzung": {
+    "de": "Ich war gestern einmal bei der Bank."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-093",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-liangci-b1",
+   "satz": "鹅买了一[双]红鞋。",
+   "hinweis": "两只",
+   "glosse": {
+    "de": "Paar"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein Paar rote Schuhe gekauft."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-094",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-liangci-b1",
+   "satz": "他请我们吃了一[顿]饭。",
+   "hinweis": "量词：饭",
+   "glosse": {
+    "de": "(Messwort für Mahlzeiten)"
+   },
+   "uebersetzung": {
+    "de": "Er hat uns zu einem Essen eingeladen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-095",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-liangci-b1",
+   "satz": "学校门口停着一[辆]车。",
+   "hinweis": "量词：车",
+   "glosse": {
+    "de": "(Messwort für Fahrzeuge)"
+   },
+   "uebersetzung": {
+    "de": "Vor der Schule parkt ein Auto."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-096",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yiwen-renzhi",
+   "satz": "鹅什么[都]想知道。",
+   "hinweis": "没有例外 · 肯定",
+   "glosse": {
+    "de": "alles"
+   },
+   "uebersetzung": {
+    "de": "Die Gans will alles wissen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-097",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yiwen-renzhi",
+   "satz": "[谁]也不知道答案。",
+   "hinweis": "没有一个人",
+   "glosse": {
+    "de": "(niemand) wer"
+   },
+   "uebersetzung": {
+    "de": "Niemand weiß die Antwort."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-098",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yiwen-renzhi",
+   "satz": "你想去哪儿就去[哪儿]。",
+   "hinweis": "任何地方",
+   "glosse": {
+    "de": "wohin"
+   },
+   "uebersetzung": {
+    "de": "Geh, wohin du willst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-099",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yiwen-renzhi",
+   "satz": "我今天[哪儿]也不想去。",
+   "hinweis": "没有一个地方",
+   "glosse": {
+    "de": "(nirgends) wohin"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte heute nirgendwohin gehen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-100",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-yiwen-renzhi",
+   "satz": "你想吃什么就吃[什么]。",
+   "hinweis": "任何东西",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Iss, was du möchtest."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-101",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-weile",
+   "satz": "[为了]学好汉语，他去了北京。",
+   "hinweis": "目的",
+   "glosse": {
+    "de": "um … zu"
+   },
+   "uebersetzung": {
+    "de": "Um gut Chinesisch zu lernen, ging er nach Peking."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-102",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-weile",
+   "satz": "这是一本[关于]鹅的书。",
+   "hinweis": "内容、题目",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein Buch über Gänse."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-103",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-weile",
+   "satz": "[根据]天气预报，明天有雪。",
+   "hinweis": "消息从哪儿来",
+   "glosse": {
+    "de": "laut"
+   },
+   "uebersetzung": {
+    "de": "Laut Wetterbericht schneit es morgen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-104",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-weile",
+   "satz": "我们是[通过]朋友认识的。",
+   "hinweis": "方式：有人帮助",
+   "glosse": {
+    "de": "durch"
+   },
+   "uebersetzung": {
+    "de": "Wir haben uns durch Freunde kennengelernt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-105",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-weile",
+   "satz": "[为了]健康，鹅每天跑步。",
+   "hinweis": "目的",
+   "glosse": {
+    "de": "für, wegen"
+   },
+   "uebersetzung": {
+    "de": "Für die Gesundheit joggt die Gans jeden Tag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-106",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-fouding",
+   "satz": "我[不得不]重新开始。",
+   "hinweis": "没有别的办法",
+   "glosse": {
+    "de": "musste wohl oder übel"
+   },
+   "uebersetzung": {
+    "de": "Ich musste wohl oder übel neu anfangen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-107",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-fouding",
+   "satz": "他从来[不]迟到。",
+   "hinweis": "习惯",
+   "glosse": {
+    "de": "nicht (Gewohnheit)"
+   },
+   "uebersetzung": {
+    "de": "Er kommt nie zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-108",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-fouding",
+   "satz": "鹅非去[不可]。",
+   "hinweis": "非…… · 一定要",
+   "glosse": {
+    "de": "unbedingt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans muss unbedingt hingehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-109",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-fouding",
+   "satz": "我从来[没]见过他。",
+   "hinweis": "经历",
+   "glosse": {
+    "de": "nicht (bisher)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ihn noch nie gesehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-110",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-fouding",
+   "satz": "[并]不是每个人都喜欢咖啡。",
+   "hinweis": "加强“不”",
+   "glosse": {
+    "de": "keineswegs"
+   },
+   "uebersetzung": {
+    "de": "Keineswegs jeder mag Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-b1-111",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ne-ba-a",
+   "satz": "你是新来的学生[吧]？",
+   "hinweis": "猜测",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Du bist wohl der neue Schüler?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-112",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ne-ba-a",
+   "satz": "多漂亮的鹅[啊]！",
+   "hinweis": "感叹",
+   "glosse": {
+    "de": "(Ausruf)"
+   },
+   "uebersetzung": {
+    "de": "Was für eine schöne Gans!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-113",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ne-ba-a",
+   "satz": "别急，他还在吃饭[呢]。",
+   "hinweis": "还在进行",
+   "glosse": {
+    "de": "noch (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Keine Eile, er isst noch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-114",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ne-ba-a",
+   "satz": "他是孩子[嘛]，别生气。",
+   "hinweis": "道理很明显",
+   "glosse": {
+    "de": "doch"
+   },
+   "uebersetzung": {
+    "de": "Er ist doch ein Kind, sei nicht böse."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-115",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-ne-ba-a",
+   "satz": "没有公共汽车，那就走路[呗]。",
+   "hinweis": "没关系，就这样",
+   "glosse": {
+    "de": "na dann"
+   },
+   "uebersetzung": {
+    "de": "Kein Bus? Na, dann gehen wir eben zu Fuß."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-116",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-shuo-zhuan",
+   "satz": "他问我明天[来]不来。",
+   "hinweis": "不……",
+   "glosse": {
+    "de": "komme"
+   },
+   "uebersetzung": {
+    "de": "Er fragt mich, ob ich morgen komme."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-117",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-shuo-zhuan",
+   "satz": "鹅[说]它不想回家。",
+   "hinweis": "用嘴：动词",
+   "glosse": {
+    "de": "sagt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagt, sie will nicht nach Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-118",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-shuo-zhuan",
+   "satz": "老师[问]我们懂不懂。",
+   "hinweis": "想知道答案",
+   "glosse": {
+    "de": "fragt"
+   },
+   "uebersetzung": {
+    "de": "Die Lehrerin fragt uns, ob wir es verstehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-119",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-shuo-zhuan",
+   "satz": "我不知道他是[否]同意。",
+   "hinweis": "是不是（书面）",
+   "glosse": {
+    "de": "(ob) oder nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, ob er zustimmt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-b1-120",
+   "ziel": "zh",
+   "niveau": "b1",
+   "thema": "zh-b1-shuo-zhuan",
+   "satz": "请[告诉]我你的地址。",
+   "hinweis": "说给我听",
+   "glosse": {
+    "de": "sag, teile mit"
+   },
+   "uebersetzung": {
+    "de": "Bitte teil mir deine Adresse mit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

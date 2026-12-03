@@ -1,0 +1,2352 @@
+{
+ "ziel": "ru",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ru-b1-001",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Я получил письмо от [бабушки].",
+   "hinweis": "ба́бушка · от",
+   "glosse": {
+    "de": "von Oma (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Brief von Oma bekommen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-002",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Гусыня гуляет по [парку].",
+   "hinweis": "парк · по",
+   "glosse": {
+    "de": "durch den Park (Dat.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spaziert durch den Park."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-003",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Мы едем на [работу].",
+   "hinweis": "рабо́та · на (куда?)",
+   "glosse": {
+    "de": "zur Arbeit (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren zur Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-004",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Встретимся перед [театром]!",
+   "hinweis": "теа́тр · перед",
+   "glosse": {
+    "de": "vor dem Theater (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Treffen wir uns vor dem Theater!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-005",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Мы говорим о [фильме].",
+   "hinweis": "фильм · о",
+   "glosse": {
+    "de": "über den Film (Präp.)"
+   },
+   "uebersetzung": {
+    "de": "Wir sprechen über den Film."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-006",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Гусыня живёт у [озера].",
+   "hinweis": "о́зеро · у",
+   "glosse": {
+    "de": "am See (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wohnt am See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-007",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Мы идём через [лес].",
+   "hinweis": "лес · через",
+   "glosse": {
+    "de": "durch den Wald (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen durch den Wald."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-008",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Я иду в гости к [подруге].",
+   "hinweis": "подру́га · к",
+   "glosse": {
+    "de": "zu einer Freundin (Dat.)"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe eine Freundin besuchen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-009",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Книга лежит на [столе].",
+   "hinweis": "стол · на (где?)",
+   "glosse": {
+    "de": "auf dem Tisch (Präp.)"
+   },
+   "uebersetzung": {
+    "de": "Das Buch liegt auf dem Tisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-010",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Над [городом] летит гусыня.",
+   "hinweis": "го́род · над",
+   "glosse": {
+    "de": "über der Stadt (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Über der Stadt fliegt eine Gans."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-011",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "До [вокзала] десять минут пешком.",
+   "hinweis": "вокза́л · до",
+   "glosse": {
+    "de": "bis zum Bahnhof (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Bis zum Bahnhof sind es zehn Minuten zu Fuß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-012",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-padezhi",
+   "satz": "Я думаю о [тебе].",
+   "hinweis": "ты · о",
+   "glosse": {
+    "de": "an dich (Präp.)"
+   },
+   "uebersetzung": {
+    "de": "Ich denke an dich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-013",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "[Закрой] окно, мне холодно.",
+   "hinweis": "закрыва́ть / закры́ть (ты)",
+   "glosse": {
+    "de": "mach zu"
+   },
+   "uebersetzung": {
+    "de": "Mach das Fenster zu, mir ist kalt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-014",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Не [закрывай] дверь, я иду!",
+   "hinweis": "закрыва́ть / закры́ть (ты)",
+   "glosse": {
+    "de": "mach (nicht) zu"
+   },
+   "uebersetzung": {
+    "de": "Mach die Tür nicht zu, ich komme!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-015",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Гусыня начала [петь] в пять утра.",
+   "hinweis": "петь / спеть",
+   "glosse": {
+    "de": "singen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fing um fünf Uhr morgens an zu singen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-016",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Я забыл [купить] хлеб.",
+   "hinweis": "покупа́ть / купи́ть",
+   "glosse": {
+    "de": "kaufen (einmal)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vergessen, Brot zu kaufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-017",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Он перестал [курить].",
+   "hinweis": "кури́ть / покури́ть",
+   "glosse": {
+    "de": "rauchen"
+   },
+   "uebersetzung": {
+    "de": "Er hat aufgehört zu rauchen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-018",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Наконец гусыня [решила] задачу.",
+   "hinweis": "реша́ть / реши́ть",
+   "glosse": {
+    "de": "löste (fertig)"
+   },
+   "uebersetzung": {
+    "de": "Endlich löste die Gans die Aufgabe."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-019",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "В детстве мы часто [ездили] на море.",
+   "hinweis": "е́здить / съе́здить",
+   "glosse": {
+    "de": "fuhren (oft)"
+   },
+   "uebersetzung": {
+    "de": "In der Kindheit fuhren wir oft ans Meer."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-020",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Вдруг кто-то [постучал] в дверь.",
+   "hinweis": "стуча́ть / постуча́ть",
+   "glosse": {
+    "de": "klopfte (plötzlich)"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich klopfte jemand an die Tür."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-021",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Не надо [спешить], у нас есть время.",
+   "hinweis": "спеши́ть / поспеши́ть",
+   "glosse": {
+    "de": "sich beeilen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen uns nicht beeilen, wir haben Zeit."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-022",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-vid-b1",
+   "satz": "Ты уже [прочитала] письмо? Тогда отдай его мне.",
+   "hinweis": "чита́ть / прочита́ть (f.)",
+   "glosse": {
+    "de": "hast gelesen (fertig)"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Brief schon gelesen? Dann gib ihn mir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-023",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Гусыня [пришла] на праздник в шляпе.",
+   "hinweis": "при- · идти́",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam mit Hut zum Fest."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-024",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Его нет дома, он уже [ушёл].",
+   "hinweis": "у- · идти́",
+   "glosse": {
+    "de": "ist weggegangen"
+   },
+   "uebersetzung": {
+    "de": "Er ist nicht zu Hause, er ist schon weggegangen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-025",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Можно [войти]?",
+   "hinweis": "в- · идти́",
+   "glosse": {
+    "de": "hereinkommen"
+   },
+   "uebersetzung": {
+    "de": "Darf ich hereinkommen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-026",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Осторожно [переходите] улицу!",
+   "hinweis": "пере- · ходи́ть (вы)",
+   "glosse": {
+    "de": "überquert"
+   },
+   "uebersetzung": {
+    "de": "Überqueren Sie die Straße vorsichtig!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-027",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Мы [доехали] до Казани за день.",
+   "hinweis": "до- · е́хать",
+   "glosse": {
+    "de": "kamen an (bis)"
+   },
+   "uebersetzung": {
+    "de": "Wir kamen in einem Tag bis nach Kasan."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-028",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Гуси [улетели] на юг.",
+   "hinweis": "у- · лете́ть",
+   "glosse": {
+    "de": "sind weggeflogen"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse sind nach Süden geflogen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-029",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Я [вышел] из дома в семь.",
+   "hinweis": "вы- · идти́ (я, m.)",
+   "glosse": {
+    "de": "ging hinaus"
+   },
+   "uebersetzung": {
+    "de": "Ich ging um sieben aus dem Haus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-030",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-pristavki",
+   "satz": "Гусыня [подошла] к окну.",
+   "hinweis": "под- · идти́",
+   "glosse": {
+    "de": "trat heran"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trat ans Fenster."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-031",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Я хотел [бы] чашку кофе.",
+   "hinweis": "Wunsch",
+   "glosse": {
+    "de": "(hätte gern)"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte gern eine Tasse Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-032",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Не [могли] бы вы мне помочь?",
+   "hinweis": "мочь (вы)",
+   "glosse": {
+    "de": "könnten"
+   },
+   "uebersetzung": {
+    "de": "Könnten Sie mir helfen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-033",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Гусыня с радостью [поехала] бы в Париж.",
+   "hinweis": "пое́хать (она)",
+   "glosse": {
+    "de": "würde fahren"
+   },
+   "uebersetzung": {
+    "de": "Die Gans würde mit Freude nach Paris fahren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-034",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "На твоём месте я [пошёл] бы спать.",
+   "hinweis": "пойти́ (я, m.)",
+   "glosse": {
+    "de": "würde gehen"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle würde ich schlafen gehen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-035",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Это [было] бы здорово!",
+   "hinweis": "быть (это)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Das wäre toll!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-036",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Что бы ты [сделала] на моём месте?",
+   "hinweis": "сде́лать (ты, f.)",
+   "glosse": {
+    "de": "würdest tun"
+   },
+   "uebersetzung": {
+    "de": "Was würdest du an meiner Stelle tun?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-037",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Мы [хотели] бы заказать столик.",
+   "hinweis": "хоте́ть (мы)",
+   "glosse": {
+    "de": "würden gern"
+   },
+   "uebersetzung": {
+    "de": "Wir würden gern einen Tisch reservieren."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-038",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-by",
+   "satz": "Мне [хотелось] бы больше спать.",
+   "hinweis": "хоте́ться (мне)",
+   "glosse": {
+    "de": "würde gern"
+   },
+   "uebersetzung": {
+    "de": "Ich würde gern mehr schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-039",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "У меня много [друзей].",
+   "hinweis": "друг · мно́го",
+   "glosse": {
+    "de": "Freunde"
+   },
+   "uebersetzung": {
+    "de": "Ich habe viele Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-040",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "В городе пять [музеев].",
+   "hinweis": "музе́й · пять",
+   "glosse": {
+    "de": "Museen"
+   },
+   "uebersetzung": {
+    "de": "In der Stadt gibt es fünf Museen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-041",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "Сколько [книг] ты прочитал?",
+   "hinweis": "кни́га · ско́лько",
+   "glosse": {
+    "de": "Bücher"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Bücher hast du gelesen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-042",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "Гусыня ждала десять [минут].",
+   "hinweis": "мину́та · де́сять",
+   "glosse": {
+    "de": "Minuten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wartete zehn Minuten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-043",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "Сегодня у нас нет [гостей].",
+   "hinweis": "го́сти · нет",
+   "glosse": {
+    "de": "Gäste"
+   },
+   "uebersetzung": {
+    "de": "Heute haben wir keine Gäste."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-044",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "Здесь много красивых [озёр].",
+   "hinweis": "о́зеро · мно́го",
+   "glosse": {
+    "de": "Seen"
+   },
+   "uebersetzung": {
+    "de": "Hier gibt es viele schöne Seen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-045",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "В группе двенадцать [студентов].",
+   "hinweis": "студе́нт · двена́дцать",
+   "glosse": {
+    "de": "Studenten"
+   },
+   "uebersetzung": {
+    "de": "In der Gruppe sind zwölf Studenten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-046",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-roditelnyj-mn",
+   "satz": "На площади много [людей].",
+   "hinweis": "лю́ди · мно́го",
+   "glosse": {
+    "de": "Menschen"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Platz sind viele Menschen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-047",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Я купила [новую] сумку.",
+   "hinweis": "но́вый · Akk. f.",
+   "glosse": {
+    "de": "neue"
+   },
+   "uebersetzung": {
+    "de": "Ich habe eine neue Tasche gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-048",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Мы живём в [старом] доме.",
+   "hinweis": "ста́рый · Präp. m.",
+   "glosse": {
+    "de": "alten"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in einem alten Haus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-049",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Гусыня танцует с [красивым] лебедем.",
+   "hinweis": "краси́вый · Instr. m.",
+   "glosse": {
+    "de": "schönen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tanzt mit einem schönen Schwan."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-050",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "У меня нет [чёрного] костюма.",
+   "hinweis": "чёрный · Gen. m.",
+   "glosse": {
+    "de": "schwarzen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe keinen schwarzen Anzug."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-051",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Я помогаю [младшей] сестре.",
+   "hinweis": "мла́дший · Dat. f.",
+   "glosse": {
+    "de": "jüngeren"
+   },
+   "uebersetzung": {
+    "de": "Ich helfe meiner jüngeren Schwester."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-052",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Он рассказал о [новых] планах.",
+   "hinweis": "но́вый · Präp. Pl.",
+   "glosse": {
+    "de": "neuen"
+   },
+   "uebersetzung": {
+    "de": "Er erzählte von den neuen Plänen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-053",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Вокруг [большого] озера растут деревья.",
+   "hinweis": "большо́й · Gen. n.",
+   "glosse": {
+    "de": "großen"
+   },
+   "uebersetzung": {
+    "de": "Um den großen See herum wachsen Bäume."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-054",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-prilagatelnye",
+   "satz": "Гусыня дружит с [добрыми] соседями.",
+   "hinweis": "до́брый · Instr. Pl.",
+   "glosse": {
+    "de": "netten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist mit den netten Nachbarn befreundet."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-055",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Это коллега, [которому] я помогаю.",
+   "hinweis": "Dativ m.",
+   "glosse": {
+    "de": "dem"
+   },
+   "uebersetzung": {
+    "de": "Das ist der Kollege, dem ich helfe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-056",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Девушка, с [которой] я танцевал, живёт рядом.",
+   "hinweis": "Instrumental f.",
+   "glosse": {
+    "de": "mit der"
+   },
+   "uebersetzung": {
+    "de": "Das Mädchen, mit dem ich getanzt habe, wohnt nebenan."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-057",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Фильм, о [котором] ты говоришь, отличный.",
+   "hinweis": "Präpositiv m.",
+   "glosse": {
+    "de": "über den"
+   },
+   "uebersetzung": {
+    "de": "Der Film, über den du sprichst, ist toll."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-058",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Это певец, [которого] все знают.",
+   "hinweis": "Akkusativ m.",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein Sänger, den alle kennen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-059",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Гусыня, [которую] ты ищешь, в парке.",
+   "hinweis": "Akkusativ f.",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die du suchst, ist im Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-060",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Люди, [которые] здесь живут, очень добрые.",
+   "hinweis": "Nominativ Pl.",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Leute, die hier wohnen, sind sehr nett."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-061",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Друзья, с [которыми] я учился, живут в Москве.",
+   "hinweis": "Instrumental Pl.",
+   "glosse": {
+    "de": "mit denen"
+   },
+   "uebersetzung": {
+    "de": "Die Freunde, mit denen ich studiert habe, leben in Moskau."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-062",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kotoryj-b1",
+   "satz": "Подруга, у [которой] есть гусыня, пишет книгу.",
+   "hinweis": "Genitiv f. · у",
+   "glosse": {
+    "de": "die (bei der)"
+   },
+   "uebersetzung": {
+    "de": "Die Freundin, die eine Gans hat, schreibt ein Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-063",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Я учусь, [чтобы] сдать экзамен.",
+   "hinweis": "Ziel",
+   "glosse": {
+    "de": "um … zu"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne, um die Prüfung zu bestehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-064",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Я хочу, чтобы ты [пришёл].",
+   "hinweis": "прийти́ (ты, m.)",
+   "glosse": {
+    "de": "kommst"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte, dass du kommst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-065",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Говорю медленно, чтобы вы всё [поняли].",
+   "hinweis": "поня́ть (вы)",
+   "glosse": {
+    "de": "versteht"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche langsam, damit ihr alles versteht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-066",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Гусыня поёт, чтобы все [танцевали].",
+   "hinweis": "танцева́ть (все)",
+   "glosse": {
+    "de": "tanzen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt, damit alle tanzen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-067",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Мама хочет, [чтобы] я больше спал.",
+   "hinweis": "Wunsch",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Mama möchte, dass ich mehr schlafe."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-068",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Попроси его, чтобы он [позвонил].",
+   "hinweis": "позвони́ть (он)",
+   "glosse": {
+    "de": "anruft"
+   },
+   "uebersetzung": {
+    "de": "Bitte ihn, dass er anruft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-069",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Гусыня надела очки, чтобы [прочитать] меню.",
+   "hinweis": "прочита́ть (gleiches Subjekt)",
+   "glosse": {
+    "de": "lesen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans setzte die Brille auf, um die Speisekarte zu lesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-070",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-chtoby",
+   "satz": "Важно, чтобы билеты [были] у тебя.",
+   "hinweis": "быть (они)",
+   "glosse": {
+    "de": "sind (Wunsch)"
+   },
+   "uebersetzung": {
+    "de": "Es ist wichtig, dass du die Fahrkarten hast."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-071",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kratkie",
+   "satz": "Магазин уже [закрыт].",
+   "hinweis": "закры́ть (m.)",
+   "glosse": {
+    "de": "geschlossen"
+   },
+   "uebersetzung": {
+    "de": "Der Laden ist schon geschlossen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-072",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kratkie",
+   "satz": "Книга [написана] гусыней.",
+   "hinweis": "написа́ть (f.)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Das Buch ist von der Gans geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-073",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kratkie",
+   "satz": "Все билеты [проданы].",
+   "hinweis": "прода́ть (Pl.)",
+   "glosse": {
+    "de": "verkauft"
+   },
+   "uebersetzung": {
+    "de": "Alle Karten sind verkauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-074",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kratkie",
+   "satz": "Письмо [написано] по-русски.",
+   "hinweis": "написа́ть (n.)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Der Brief ist auf Russisch geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-075",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kratkie",
+   "satz": "Дверь была [открыта].",
+   "hinweis": "откры́ть (f.)",
+   "glosse": {
+    "de": "offen"
+   },
+   "uebersetzung": {
+    "de": "Die Tür war offen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-076",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kosvennaja",
+   "satz": "Аня говорит, [что] она устала.",
+   "hinweis": "Aussage",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Anja sagt, dass sie müde ist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-077",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kosvennaja",
+   "satz": "Он спросил, приду [ли] я.",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er fragte, ob ich komme."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-078",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kosvennaja",
+   "satz": "Гусыня спрашивает, [что] у нас на обед.",
+   "hinweis": "Was …?",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fragt, was es bei uns zum Mittagessen gibt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-079",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kosvennaja",
+   "satz": "Я не знаю, [где] он живёт.",
+   "hinweis": "Wo …?",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, wo er wohnt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-080",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-kosvennaja",
+   "satz": "Она спросила, есть [ли] у меня время.",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Sie fragte, ob ich Zeit habe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-081",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-esli",
+   "satz": "Если [будет] тепло, мы пойдём на пляж.",
+   "hinweis": "быть (Zukunft)",
+   "glosse": {
+    "de": "ist (wird)"
+   },
+   "uebersetzung": {
+    "de": "Wenn es warm ist, gehen wir an den Strand."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-082",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-esli",
+   "satz": "Если [бы] я был богат, я купил бы остров.",
+   "hinweis": "irreal",
+   "glosse": {
+    "de": "(wäre)"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich reich wäre, würde ich eine Insel kaufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-083",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-esli",
+   "satz": "Если бы у гусыни было время, она [поехала] бы на море.",
+   "hinweis": "пое́хать (она)",
+   "glosse": {
+    "de": "würde fahren"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans Zeit, würde sie ans Meer fahren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-084",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-esli",
+   "satz": "Если [придёшь], принеси хлеб.",
+   "hinweis": "прийти́ (ты, Zukunft)",
+   "glosse": {
+    "de": "kommst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du kommst, bring Brot mit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-085",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-esli",
+   "satz": "Если бы у нас [была] машина, было бы легче.",
+   "hinweis": "быть (маши́на)",
+   "glosse": {
+    "de": "wäre (hätten)"
+   },
+   "uebersetzung": {
+    "de": "Hätten wir ein Auto, wäre es leichter."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-086",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nibud",
+   "satz": "[Кто-то] стучит в дверь. Открой!",
+   "hinweis": "Person · Tatsache",
+   "glosse": {
+    "de": "jemand"
+   },
+   "uebersetzung": {
+    "de": "Jemand klopft an die Tür. Mach auf!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-087",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nibud",
+   "satz": "Мне [кто-нибудь] звонил?",
+   "hinweis": "Person · Frage",
+   "glosse": {
+    "de": "(irgend)jemand"
+   },
+   "uebersetzung": {
+    "de": "Hat mich jemand angerufen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-088",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nibud",
+   "satz": "Гусыня [что-то] спрятала под кроватью.",
+   "hinweis": "Sache · Tatsache",
+   "glosse": {
+    "de": "etwas"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat etwas unter dem Bett versteckt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-089",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nibud",
+   "satz": "Расскажи [что-нибудь] интересное!",
+   "hinweis": "Sache · Bitte",
+   "glosse": {
+    "de": "(irgend)etwas"
+   },
+   "uebersetzung": {
+    "de": "Erzähl etwas Interessantes!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-090",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nibud",
+   "satz": "Давай поедем [куда-нибудь] летом!",
+   "hinweis": "куда́ · Vorschlag",
+   "glosse": {
+    "de": "irgendwohin"
+   },
+   "uebersetzung": {
+    "de": "Lass uns im Sommer irgendwohin fahren!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-091",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nikto",
+   "satz": "[Никто] не знает, где ключ.",
+   "hinweis": "Person · Nom.",
+   "glosse": {
+    "de": "niemand"
+   },
+   "uebersetzung": {
+    "de": "Niemand weiß, wo der Schlüssel ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-092",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nikto",
+   "satz": "Гусыня сегодня ничего [не] ела.",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "(nichts)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat heute nichts gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-093",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nikto",
+   "satz": "Я [никогда] не был в Японии.",
+   "hinweis": "Zeit",
+   "glosse": {
+    "de": "nie"
+   },
+   "uebersetzung": {
+    "de": "Ich war nie in Japan."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-094",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nikto",
+   "satz": "Он ни с [кем] не разговаривает.",
+   "hinweis": "никто́ · с",
+   "glosse": {
+    "de": "(mit) niemandem"
+   },
+   "uebersetzung": {
+    "de": "Er spricht mit niemandem."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-095",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-nikto",
+   "satz": "Я [нигде] не могу найти очки.",
+   "hinweis": "Ort · где?",
+   "glosse": {
+    "de": "nirgends"
+   },
+   "uebersetzung": {
+    "de": "Ich kann meine Brille nirgends finden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-096",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-svoj",
+   "satz": "Гусыня ищет [свою] шляпу.",
+   "hinweis": "eigener (Subjekt) · f.",
+   "glosse": {
+    "de": "ihren (eigenen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht ihren Hut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-097",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-svoj",
+   "satz": "Иван потерял [свой] паспорт.",
+   "hinweis": "eigener (Subjekt) · m.",
+   "glosse": {
+    "de": "seinen (eigenen)"
+   },
+   "uebersetzung": {
+    "de": "Iwan hat seinen Pass verloren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-098",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-svoj",
+   "satz": "Я знаю Павла и [его] сестру.",
+   "hinweis": "Па́вел (nicht Subjekt)",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne Pawel und seine Schwester."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-099",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-svoj",
+   "satz": "Дети играют со [своими] игрушками.",
+   "hinweis": "eigene (Subjekt) · Instr.",
+   "glosse": {
+    "de": "ihren (eigenen)"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen mit ihren Spielsachen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-100",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-svoj",
+   "satz": "Оля говорит, что [её] брат — врач.",
+   "hinweis": "О́ля (anderer Satz)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Olja sagt, dass ihr Bruder Arzt ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-101",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-predlogi-vremeni",
+   "satz": "Поезд отходит [через] пять минут.",
+   "hinweis": "in … Zeit",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt in fünf Minuten ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-102",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-predlogi-vremeni",
+   "satz": "Мы познакомились год [назад].",
+   "hinweis": "vor … Zeit",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Wir haben uns vor einem Jahr kennengelernt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-103",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-predlogi-vremeni",
+   "satz": "Гусыня заснула [во время] концерта.",
+   "hinweis": "während",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief während des Konzerts ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-104",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-predlogi-vremeni",
+   "satz": "Я мою руки перед [едой].",
+   "hinweis": "еда́ · Instr.",
+   "glosse": {
+    "de": "dem Essen"
+   },
+   "uebersetzung": {
+    "de": "Ich wasche mir vor dem Essen die Hände."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-105",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-predlogi-vremeni",
+   "satz": "Она прочитала книгу [за] два дня.",
+   "hinweis": "innerhalb von",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Sie hat das Buch in zwei Tagen durchgelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-106",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-sebja",
+   "satz": "Гусыня купила [себе] торт.",
+   "hinweis": "себя́ · Dat.",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat sich eine Torte gekauft."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-107",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-sebja",
+   "satz": "Возьми с [собой] зонт!",
+   "hinweis": "себя́ · Instr.",
+   "glosse": {
+    "de": "(mit) dir"
+   },
+   "uebersetzung": {
+    "de": "Nimm einen Schirm mit!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-108",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-sebja",
+   "satz": "Он думает только о [себе].",
+   "hinweis": "себя́ · Präp.",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Er denkt nur an sich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-109",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-sebja",
+   "satz": "Мы давно знаем друг [друга].",
+   "hinweis": "gegenseitig · Akk.",
+   "glosse": {
+    "de": "einander"
+   },
+   "uebersetzung": {
+    "de": "Wir kennen einander schon lange."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-110",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-sebja",
+   "satz": "Соседи помогают друг [другу].",
+   "hinweis": "gegenseitig · Dat.",
+   "glosse": {
+    "de": "einander"
+   },
+   "uebersetzung": {
+    "de": "Die Nachbarn helfen einander."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-111",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-god-goda-let",
+   "satz": "Мне двадцать один [год].",
+   "hinweis": "21",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Ich bin einundzwanzig Jahre alt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-112",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-god-goda-let",
+   "satz": "Сыну три [года].",
+   "hinweis": "3",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Der Sohn ist drei Jahre alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-113",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-god-goda-let",
+   "satz": "Гусыне всего семь [лет].",
+   "hinweis": "7",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist erst sieben Jahre alt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-114",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-god-goda-let",
+   "satz": "Бабушке восемьдесят четыре [года].",
+   "hinweis": "84",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Oma ist vierundachtzig Jahre alt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-115",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-god-goda-let",
+   "satz": "Этому дому сто [лет].",
+   "hinweis": "100",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Dieses Haus ist hundert Jahre alt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-116",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-govorjat",
+   "satz": "[Говорят], что зима будет тёплой.",
+   "hinweis": "говори́ть",
+   "glosse": {
+    "de": "man sagt"
+   },
+   "uebersetzung": {
+    "de": "Man sagt, dass der Winter mild wird."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-117",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-govorjat",
+   "satz": "Здесь не [курят]!",
+   "hinweis": "кури́ть",
+   "glosse": {
+    "de": "raucht man (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Hier wird nicht geraucht!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-118",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-govorjat",
+   "satz": "Гусыню [пригласили] на бал.",
+   "hinweis": "пригласи́ть",
+   "glosse": {
+    "de": "hat man eingeladen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zum Ball eingeladen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-b1-119",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-govorjat",
+   "satz": "Как это [называют] по-русски?",
+   "hinweis": "называ́ть",
+   "glosse": {
+    "de": "nennt man"
+   },
+   "uebersetzung": {
+    "de": "Wie nennt man das auf Russisch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-b1-120",
+   "ziel": "ru",
+   "niveau": "b1",
+   "thema": "ru-b1-govorjat",
+   "satz": "Мне [сказали], что поезд опаздывает.",
+   "hinweis": "сказа́ть",
+   "glosse": {
+    "de": "man hat gesagt"
+   },
+   "uebersetzung": {
+    "de": "Man hat mir gesagt, dass der Zug Verspätung hat."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  }
+ ]
+}

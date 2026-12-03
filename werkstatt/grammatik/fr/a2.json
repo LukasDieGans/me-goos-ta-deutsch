@@ -1,0 +1,2144 @@
+{
+ "ziel": "fr",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-fr-a2-001",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Hier, j'[ai] mangé une crêpe.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich einen Crêpe gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-002",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "L'oie a [chanté] toute la nuit.",
+   "hinweis": "chanter",
+   "glosse": {
+    "de": "gesungen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat die ganze Nacht gesungen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-003",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Nous avons [fini] le travail.",
+   "hinweis": "finir",
+   "glosse": {
+    "de": "beendet"
+   },
+   "uebersetzung": {
+    "de": "Wir haben die Arbeit beendet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-004",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Tu [as] vu le film ?",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Film gesehen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-005",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Ils ont [vendu] leur voiture.",
+   "hinweis": "vendre",
+   "glosse": {
+    "de": "verkauft"
+   },
+   "uebersetzung": {
+    "de": "Sie haben ihr Auto verkauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-006",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Qu'est-ce que vous avez [fait] samedi ?",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "gemacht"
+   },
+   "uebersetzung": {
+    "de": "Was habt ihr am Samstag gemacht?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-007",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Amira a [pris] le bus.",
+   "hinweis": "prendre",
+   "glosse": {
+    "de": "genommen"
+   },
+   "uebersetzung": {
+    "de": "Amira hat den Bus genommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-008",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "J'ai [eu] de la chance.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "gehabt"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Glück gehabt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-009",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "L'oie a [écrit] une lettre à la reine.",
+   "hinweis": "écrire",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat der Königin einen Brief geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-010",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-passe-compose",
+   "satz": "Nous [avons] bu trop de café.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Wir haben zu viel Kaffee getrunken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-011",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Je [suis] allé à Nice.",
+   "hinweis": "être / avoir ?",
+   "glosse": {
+    "de": "bin (gefahren)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nach Nizza gefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-012",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "L'oie est [arrivée] en retard.",
+   "hinweis": "arriver",
+   "glosse": {
+    "de": "angekommen (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist zu spät angekommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-013",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Nous [sommes] partis à midi.",
+   "hinweis": "être / avoir ?",
+   "glosse": {
+    "de": "sind (losgefahren)"
+   },
+   "uebersetzung": {
+    "de": "Wir sind um zwölf losgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-014",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Elles sont [venues] avec nous.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "gekommen (f. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Sie sind mit uns gekommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-015",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Tu [es] né à Dakar ?",
+   "hinweis": "être / avoir ?",
+   "glosse": {
+    "de": "bist (geboren)"
+   },
+   "uebersetzung": {
+    "de": "Bist du in Dakar geboren?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-016",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Mei s'est [levée] tôt.",
+   "hinweis": "se lever",
+   "glosse": {
+    "de": "aufgestanden (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Mei ist früh aufgestanden."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-017",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "L'oie est [tombée] dans le lac.",
+   "hinweis": "tomber",
+   "glosse": {
+    "de": "gefallen (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist in den See gefallen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-018",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-etre-auxiliaire",
+   "satz": "Ils sont [restés] à la maison.",
+   "hinweis": "rester",
+   "glosse": {
+    "de": "geblieben (m. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Sie sind zu Hause geblieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-019",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Quand j'étais petit, je [jouais] au foot.",
+   "hinweis": "jouer",
+   "glosse": {
+    "de": "spielte"
+   },
+   "uebersetzung": {
+    "de": "Als ich klein war, spielte ich Fußball."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-020",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Avant, l'oie [habitait] en Bretagne.",
+   "hinweis": "habiter",
+   "glosse": {
+    "de": "wohnte"
+   },
+   "uebersetzung": {
+    "de": "Früher wohnte die Gans in der Bretagne."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-021",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Il [faisait] beau ce jour-là.",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "war (Wetter)"
+   },
+   "uebersetzung": {
+    "de": "An dem Tag war schönes Wetter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-022",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Nous [avions] un petit chien.",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "hatten"
+   },
+   "uebersetzung": {
+    "de": "Wir hatten einen kleinen Hund."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-023",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Tu [étais] où hier soir ?",
+   "hinweis": "être",
+   "glosse": {
+    "de": "warst"
+   },
+   "uebersetzung": {
+    "de": "Wo warst du gestern Abend?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-024",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Les enfants [dormaient] déjà.",
+   "hinweis": "dormir",
+   "glosse": {
+    "de": "schliefen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder schliefen schon."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-025",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "L'oie [portait] toujours un chapeau.",
+   "hinweis": "porter",
+   "glosse": {
+    "de": "trug"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trug immer einen Hut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-026",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imparfait",
+   "satz": "Vous [preniez] le train tous les jours ?",
+   "hinweis": "prendre",
+   "glosse": {
+    "de": "nahmt"
+   },
+   "uebersetzung": {
+    "de": "Nahmt ihr jeden Tag den Zug?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-027",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "Il [pleuvait] quand je suis sorti.",
+   "hinweis": "pleuvoir · Hintergrund",
+   "glosse": {
+    "de": "regnete"
+   },
+   "uebersetzung": {
+    "de": "Es regnete, als ich hinausging."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-028",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "Je lisais quand le téléphone [a sonné].",
+   "hinweis": "sonner · Ereignis",
+   "glosse": {
+    "de": "klingelte"
+   },
+   "uebersetzung": {
+    "de": "Ich las, als das Telefon klingelte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-029",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "Chaque été, nous [allions] à la mer.",
+   "hinweis": "aller · Gewohnheit",
+   "glosse": {
+    "de": "fuhren"
+   },
+   "uebersetzung": {
+    "de": "Jeden Sommer fuhren wir ans Meer."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-030",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "Soudain, l'oie [a crié].",
+   "hinweis": "crier · Ereignis",
+   "glosse": {
+    "de": "schrie"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich schrie die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-031",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "La maison [était] grande et calme.",
+   "hinweis": "être · Beschreibung",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Das Haus war groß und ruhig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-032",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "Hier, j'[ai rencontré] Ravi au marché.",
+   "hinweis": "rencontrer · Ereignis",
+   "glosse": {
+    "de": "traf"
+   },
+   "uebersetzung": {
+    "de": "Gestern traf ich Ravi auf dem Markt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-033",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "L'oie [dormait] quand le facteur est arrivé.",
+   "hinweis": "dormir · Hintergrund",
+   "glosse": {
+    "de": "schlief"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief, als der Briefträger kam."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-034",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pc-imparfait",
+   "satz": "En 2020, Lucía [a déménagé] à Lyon.",
+   "hinweis": "déménager · Ereignis",
+   "glosse": {
+    "de": "zog um"
+   },
+   "uebersetzung": {
+    "de": "2020 zog Lucía nach Lyon."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-035",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Le gâteau ? L'oie [le] mange.",
+   "hinweis": "le gâteau",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Der Kuchen? Die Gans isst ihn."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-036",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Tu connais Lucía ? Oui, je [la] connais.",
+   "hinweis": "Lucía",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Kennst du Lucía? Ja, ich kenne sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-037",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Les clés ? Je [les] cherche.",
+   "hinweis": "les clés",
+   "glosse": {
+    "de": "sie (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Die Schlüssel? Ich suche sie."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-038",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Ce film ? Je [l']adore !",
+   "hinweis": "le film · Vokal",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Dieser Film? Ich liebe ihn!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-039",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "La radio ? Nous [l']écoutons le soir.",
+   "hinweis": "la radio · Vokal",
+   "glosse": {
+    "de": "es (Radio)"
+   },
+   "uebersetzung": {
+    "de": "Das Radio? Wir hören es abends."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-040",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Les oies ? Je [les] vois au parc.",
+   "hinweis": "les oies",
+   "glosse": {
+    "de": "sie (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse? Ich sehe sie im Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-041",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Ta valise ? Je ne [la] trouve pas.",
+   "hinweis": "ta valise",
+   "glosse": {
+    "de": "ihn (Koffer)"
+   },
+   "uebersetzung": {
+    "de": "Dein Koffer? Ich finde ihn nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-042",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-cod",
+   "satz": "Le journal ? L'oie [le] lit chaque matin.",
+   "hinweis": "le journal",
+   "glosse": {
+    "de": "sie (Zeitung)"
+   },
+   "uebersetzung": {
+    "de": "Die Zeitung? Die Gans liest sie jeden Morgen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-043",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Je téléphone à ma mère. Je [lui] téléphone.",
+   "hinweis": "à ma mère",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe meine Mutter an. Ich rufe sie an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-044",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Tu écris aux enfants ? Oui, je [leur] écris.",
+   "hinweis": "aux enfants",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Schreibst du den Kindern? Ja, ich schreibe ihnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-045",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "L'oie [lui] donne une plume.",
+   "hinweis": "à Kenji",
+   "glosse": {
+    "de": "ihm"
+   },
+   "uebersetzung": {
+    "de": "Die Gans gibt ihm eine Feder."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-046",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Tu [me] prêtes ton vélo ?",
+   "hinweis": "à moi",
+   "glosse": {
+    "de": "mir"
+   },
+   "uebersetzung": {
+    "de": "Leihst du mir dein Fahrrad?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-047",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Je [vous] montre la ville.",
+   "hinweis": "à vous",
+   "glosse": {
+    "de": "euch / Ihnen"
+   },
+   "uebersetzung": {
+    "de": "Ich zeige Ihnen die Stadt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-048",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Nous [leur] disons bonjour.",
+   "hinweis": "aux voisins",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Wir sagen ihnen Hallo."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-049",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Le prof [nous] explique la règle.",
+   "hinweis": "à nous",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Der Lehrer erklärt uns die Regel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-050",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-coi",
+   "satz": "Ce chapeau [te] plaît ?",
+   "hinweis": "à toi",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Gefällt dir dieser Hut?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-051",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-comparatif",
+   "satz": "L'oie est [plus] grande que le canard.",
+   "hinweis": "mehr",
+   "glosse": {
+    "de": "größer (mehr)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-052",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-comparatif",
+   "satz": "Paris est plus grand [que] Lyon.",
+   "hinweis": "Vergleich",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Paris ist größer als Lyon."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-053",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-comparatif",
+   "satz": "Le thé est [aussi] bon que le café.",
+   "hinweis": "gleich",
+   "glosse": {
+    "de": "genauso"
+   },
+   "uebersetzung": {
+    "de": "Tee ist genauso gut wie Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-054",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-comparatif",
+   "satz": "Ce gâteau est [meilleur] que l'autre.",
+   "hinweis": "bon",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Dieser Kuchen ist besser als der andere."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-055",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-comparatif",
+   "satz": "Le bus est [moins] rapide que le train.",
+   "hinweis": "weniger",
+   "glosse": {
+    "de": "weniger"
+   },
+   "uebersetzung": {
+    "de": "Der Bus ist langsamer als der Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-056",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-superlatif",
+   "satz": "C'est la [plus] belle ville du monde.",
+   "hinweis": "mehr",
+   "glosse": {
+    "de": "schönste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die schönste Stadt der Welt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-057",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-superlatif",
+   "satz": "L'oie est la plus rapide [de] la classe.",
+   "hinweis": "Vergleichsgruppe",
+   "glosse": {
+    "de": "(von)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist die Schnellste der Klasse."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-058",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-superlatif",
+   "satz": "C'est le [meilleur] restaurant de Lyon.",
+   "hinweis": "bon",
+   "glosse": {
+    "de": "beste"
+   },
+   "uebersetzung": {
+    "de": "Das ist das beste Restaurant in Lyon."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-059",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-superlatif",
+   "satz": "Le Nil est [le] plus long fleuve d'Afrique.",
+   "hinweis": "Artikel",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Der Nil ist der längste Fluss Afrikas."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-060",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-superlatif",
+   "satz": "C'est la journée la [plus] chaude de l'année.",
+   "hinweis": "mehr",
+   "glosse": {
+    "de": "heißeste"
+   },
+   "uebersetzung": {
+    "de": "Das ist der heißeste Tag des Jahres."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-061",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-futur-simple",
+   "satz": "Demain, il [fera] beau.",
+   "hinweis": "faire",
+   "glosse": {
+    "de": "wird sein (Wetter)"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird schönes Wetter sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-062",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-futur-simple",
+   "satz": "L'oie [sera] célèbre un jour.",
+   "hinweis": "être",
+   "glosse": {
+    "de": "wird sein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird eines Tages berühmt sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-063",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-futur-simple",
+   "satz": "Nous [partirons] en juillet.",
+   "hinweis": "partir",
+   "glosse": {
+    "de": "werden abreisen"
+   },
+   "uebersetzung": {
+    "de": "Wir werden im Juli abreisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-064",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-futur-simple",
+   "satz": "Tu [auras] le temps ce soir ?",
+   "hinweis": "avoir",
+   "glosse": {
+    "de": "wirst haben"
+   },
+   "uebersetzung": {
+    "de": "Wirst du heute Abend Zeit haben?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-065",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-futur-simple",
+   "satz": "J'[irai] à Montréal l'année prochaine.",
+   "hinweis": "aller",
+   "glosse": {
+    "de": "werde fahren"
+   },
+   "uebersetzung": {
+    "de": "Nächstes Jahr fahre ich nach Montreal."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-066",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imperatif",
+   "satz": "[Mange] ta soupe !",
+   "hinweis": "manger (tu)",
+   "glosse": {
+    "de": "iss"
+   },
+   "uebersetzung": {
+    "de": "Iss deine Suppe!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-067",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imperatif",
+   "satz": "[Écoutez] bien, s'il vous plaît.",
+   "hinweis": "écouter (vous)",
+   "glosse": {
+    "de": "hört / hören Sie"
+   },
+   "uebersetzung": {
+    "de": "Hören Sie bitte gut zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-068",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imperatif",
+   "satz": "[Allons] au parc !",
+   "hinweis": "aller (nous)",
+   "glosse": {
+    "de": "lass uns gehen"
+   },
+   "uebersetzung": {
+    "de": "Lasst uns in den Park gehen!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-069",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imperatif",
+   "satz": "[Sois] gentil avec l'oie !",
+   "hinweis": "être (tu)",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Sei nett zur Gans!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-070",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-imperatif",
+   "satz": "Ne [donne] pas de pain aux oies !",
+   "hinweis": "donner (tu)",
+   "glosse": {
+    "de": "gib (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Gib den Gänsen kein Brot!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-071",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-partitif",
+   "satz": "Je bois [du] café le matin.",
+   "hinweis": "café · m.",
+   "glosse": {
+    "de": "(etwas) Kaffee"
+   },
+   "uebersetzung": {
+    "de": "Morgens trinke ich Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-072",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-partitif",
+   "satz": "L'oie mange [de la] salade.",
+   "hinweis": "salade · f.",
+   "glosse": {
+    "de": "(etwas) Salat"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst Salat."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-073",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-partitif",
+   "satz": "Tu veux [de l']eau ?",
+   "hinweis": "eau · f., Vokal",
+   "glosse": {
+    "de": "(etwas) Wasser"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Wasser?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-074",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-partitif",
+   "satz": "J'achète un kilo [de] pommes.",
+   "hinweis": "Menge",
+   "glosse": {
+    "de": "(ein Kilo) Äpfel"
+   },
+   "uebersetzung": {
+    "de": "Ich kaufe ein Kilo Äpfel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-075",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-partitif",
+   "satz": "Il y a beaucoup [de] monde ici.",
+   "hinweis": "Menge",
+   "glosse": {
+    "de": "viele (Leute)"
+   },
+   "uebersetzung": {
+    "de": "Hier sind viele Leute."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-076",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-y-lieu",
+   "satz": "Tu vas à Rome ? – Oui, j'[y] vais demain.",
+   "hinweis": "à Rome",
+   "glosse": {
+    "de": "dorthin"
+   },
+   "uebersetzung": {
+    "de": "Fährst du nach Rom? – Ja, ich fahre morgen hin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-077",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-y-lieu",
+   "satz": "L'oie aime le lac. Elle [y] nage tous les jours.",
+   "hinweis": "dans le lac",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt den See. Sie schwimmt jeden Tag dort."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-078",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-y-lieu",
+   "satz": "Nous habitons à Lille. Nous [y] sommes bien.",
+   "hinweis": "à Lille",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in Lille. Es geht uns dort gut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-079",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-y-lieu",
+   "satz": "Tu es allé chez Omar ? – Non, je n'[y] suis pas allé.",
+   "hinweis": "chez Omar",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Warst du bei Omar? – Nein, ich war nicht dort."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-080",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-y-lieu",
+   "satz": "On va au marché ? – Oui, allons-[y] !",
+   "hinweis": "au marché",
+   "glosse": {
+    "de": "hin"
+   },
+   "uebersetzung": {
+    "de": "Gehen wir auf den Markt? – Ja, gehen wir hin!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-081",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-negation-plus",
+   "satz": "Je ne fume [plus].",
+   "hinweis": "nicht mehr",
+   "glosse": {
+    "de": "nicht mehr"
+   },
+   "uebersetzung": {
+    "de": "Ich rauche nicht mehr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-082",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-negation-plus",
+   "satz": "L'oie ne vole [jamais] la nuit.",
+   "hinweis": "nie",
+   "glosse": {
+    "de": "nie"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fliegt nie nachts."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-083",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-negation-plus",
+   "satz": "Il n'y a [rien] dans le frigo.",
+   "hinweis": "nichts",
+   "glosse": {
+    "de": "nichts"
+   },
+   "uebersetzung": {
+    "de": "Im Kühlschrank ist nichts."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-084",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-negation-plus",
+   "satz": "Je ne connais [personne] ici.",
+   "hinweis": "niemand",
+   "glosse": {
+    "de": "niemand(en)"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne hier niemanden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-085",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-negation-plus",
+   "satz": "Tu ne manges [plus] de viande ?",
+   "hinweis": "nicht mehr",
+   "glosse": {
+    "de": "kein … mehr"
+   },
+   "uebersetzung": {
+    "de": "Isst du kein Fleisch mehr?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-086",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-depuis-il-y-a",
+   "satz": "J'apprends le français [depuis] deux ans.",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne seit zwei Jahren Französisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-087",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-depuis-il-y-a",
+   "satz": "L'oie est arrivée [il y a] une heure.",
+   "hinweis": "vor",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist vor einer Stunde angekommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-088",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-depuis-il-y-a",
+   "satz": "Nous habitons ici [depuis] mars.",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen seit März hier."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-089",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-depuis-il-y-a",
+   "satz": "J'ai vu Mateo [il y a] trois jours.",
+   "hinweis": "vor",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Mateo vor drei Tagen gesehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-090",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-depuis-il-y-a",
+   "satz": "Tu attends [depuis] longtemps ?",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Wartest du schon lange?"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-091",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-adverbes-ment",
+   "satz": "L'oie marche [lentement].",
+   "hinweis": "lent",
+   "glosse": {
+    "de": "langsam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht langsam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-092",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-adverbes-ment",
+   "satz": "Elle parle [couramment] espagnol.",
+   "hinweis": "courant",
+   "glosse": {
+    "de": "fließend"
+   },
+   "uebersetzung": {
+    "de": "Sie spricht fließend Spanisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-093",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-adverbes-ment",
+   "satz": "Nous avons [vraiment] faim.",
+   "hinweis": "vrai",
+   "glosse": {
+    "de": "wirklich"
+   },
+   "uebersetzung": {
+    "de": "Wir haben wirklich Hunger."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-094",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-adverbes-ment",
+   "satz": "Parle [doucement], le bébé dort.",
+   "hinweis": "doux",
+   "glosse": {
+    "de": "leise"
+   },
+   "uebersetzung": {
+    "de": "Sprich leise, das Baby schläft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-095",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-adverbes-ment",
+   "satz": "L'oie répond [poliment] à la reine.",
+   "hinweis": "poli",
+   "glosse": {
+    "de": "höflich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans antwortet der Königin höflich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-096",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-venir-de",
+   "satz": "Je [viens] de rentrer.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "bin gerade"
+   },
+   "uebersetzung": {
+    "de": "Ich bin gerade nach Hause gekommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-097",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-venir-de",
+   "satz": "L'oie vient [de] pondre un œuf.",
+   "hinweis": "… + Infinitiv",
+   "glosse": {
+    "de": "gerade (eben)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat gerade ein Ei gelegt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-098",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-venir-de",
+   "satz": "Nous [venons] d'arriver.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "sind gerade"
+   },
+   "uebersetzung": {
+    "de": "Wir sind gerade angekommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-099",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-venir-de",
+   "satz": "Le train vient [de] partir !",
+   "hinweis": "… + Infinitiv",
+   "glosse": {
+    "de": "gerade"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist gerade abgefahren!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-100",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-venir-de",
+   "satz": "Ils [viennent] d'acheter une maison.",
+   "hinweis": "venir",
+   "glosse": {
+    "de": "haben gerade"
+   },
+   "uebersetzung": {
+    "de": "Sie haben gerade ein Haus gekauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-101",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pronoms-toniques",
+   "satz": "Tu viens avec [moi] ?",
+   "hinweis": "je",
+   "glosse": {
+    "de": "mir (mit mir)"
+   },
+   "uebersetzung": {
+    "de": "Kommst du mit mir?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-102",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pronoms-toniques",
+   "satz": "Ce cadeau est pour [toi].",
+   "hinweis": "tu",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für dich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-103",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pronoms-toniques",
+   "satz": "[Moi], j'adore les oies !",
+   "hinweis": "je · betont",
+   "glosse": {
+    "de": "ich"
+   },
+   "uebersetzung": {
+    "de": "Ich liebe Gänse!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-104",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pronoms-toniques",
+   "satz": "Nous dînons chez [eux] ce soir.",
+   "hinweis": "ils",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Wir essen heute Abend bei ihnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-105",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-pronoms-toniques",
+   "satz": "L'oie travaille avec [elle].",
+   "hinweis": "elle",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Gans arbeitet mit ihr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-106",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-qui-que",
+   "satz": "C'est l'oie [qui] chante le mieux.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Das ist die Gans, die am besten singt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-107",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-qui-que",
+   "satz": "Le livre [que] je lis est drôle.",
+   "hinweis": "Objekt",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das Buch, das ich lese, ist lustig."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-fr-a2-108",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-qui-que",
+   "satz": "J'ai un ami [qui] habite à Québec.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Freund, der in Québec wohnt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-109",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-qui-que",
+   "satz": "La robe [qu']elle porte est belle.",
+   "hinweis": "Objekt · Vokal",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das Kleid, das sie trägt, ist schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-fr-a2-110",
+   "ziel": "fr",
+   "niveau": "a2",
+   "thema": "fr-a2-qui-que",
+   "satz": "Voici le gâteau [que] l'oie a fait.",
+   "hinweis": "Objekt",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Hier ist der Kuchen, den die Gans gebacken hat."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

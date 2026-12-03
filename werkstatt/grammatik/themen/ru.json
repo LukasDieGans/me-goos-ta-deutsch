@@ -1,0 +1,805 @@
+{
+ "ziel": "ru",
+ "themen": [
+  {
+   "id": "ru-a1-praesens-1",
+   "niveau": "a1",
+   "etikett": "Настоящее время (-ать)",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "1. Konjugation (-ать/-ять): чита́ю, чита́ешь, чита́ет, чита́ем, чита́ете, чита́ют. Präsens ohne „sein“: Я студент."
+   }
+  },
+  {
+   "id": "ru-a1-praesens-2",
+   "niveau": "a1",
+   "etikett": "Настоящее время (-ить)",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "2. Konjugation (-ить/-еть): говорю́, говори́шь, говори́т, говори́м, говори́те, говоря́т. Lautwechsel: люби́ть → люблю́."
+   }
+  },
+  {
+   "id": "ru-a1-rod",
+   "niveau": "a1",
+   "etikett": "Род",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Genus an der Endung: Konsonant/-й = maskulin (дом), -а/-я = feminin (мама), -о/-е = neutral (окно). он, она, оно."
+   }
+  },
+  {
+   "id": "ru-a1-plural",
+   "niveau": "a1",
+   "etikett": "Множественное число",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural: -ы nach harten Konsonanten (столы, мамы), -и nach г, к, х, ж, ш, ч, щ und weichen (книги, дети), Neutra -а/-я (окна)."
+   }
+  },
+  {
+   "id": "ru-a1-predlozhnyj",
+   "niveau": "a1",
+   "etikett": "Предложный падеж",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Wo? → в/на + Präpositiv, Endung meist -е: в Москве, в парке, на работе; -ия → -ии: в России. Über: о + Präp."
+   }
+  },
+  {
+   "id": "ru-a1-voprosy",
+   "niveau": "a1",
+   "etikett": "Вопросы",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: кто, что, где, куда, когда, как, почему, сколько. Ja/Nein-Frage nur durch Intonation: Ты студент?"
+   }
+  },
+  {
+   "id": "ru-a1-u-menja-est",
+   "niveau": "a1",
+   "etikett": "У меня есть",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Besitz: у + Genitiv + есть + Nominativ: У меня есть кошка. Pronomen: у меня, у тебя, у него, у неё, у нас, у вас, у них."
+   }
+  },
+  {
+   "id": "ru-a1-vinitelnyj",
+   "niveau": "a1",
+   "etikett": "Винительный падеж",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Akkusativ (wen? was?): feminin -а → -у, -я → -ю (книгу, Таню); maskulin unbelebt und Neutra wie Nominativ."
+   }
+  },
+  {
+   "id": "ru-a1-net",
+   "niveau": "a1",
+   "etikett": "Нет + родительный",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Fehlen: нет + Genitiv: У меня нет времени. Здесь нет кафе. Endungen: -а/-я (m., n.), -ы/-и (f.)."
+   }
+  },
+  {
+   "id": "ru-a1-prilagatelnye",
+   "niveau": "a1",
+   "etikett": "Прилагательные",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adjektiv passt sich an: новый (m.), новая (f.), новое (n.), новые (Pl.). Nach г, к, х, ж, ш: -ий (русский, хороший)."
+   }
+  },
+  {
+   "id": "ru-a1-mestoimenija",
+   "niveau": "a1",
+   "etikett": "Мой, твой, наш",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessiv passt sich an: мой/моя/моё/мои, твой, наш, ваш; его, её, их unveränderlich. Eigenes: свой."
+   }
+  },
+  {
+   "id": "ru-a1-chas",
+   "niveau": "a1",
+   "etikett": "Который час?",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Uhrzeit: 1 час, 2–4 часа́, 5–20 часо́в. Um: в + Akk.: в два часа. Halb: полови́на."
+   }
+  },
+  {
+   "id": "ru-a1-etot",
+   "niveau": "a1",
+   "etikett": "Этот, эта, это",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Demonstrativ: этот (m.), эта (f.), это (n.), эти (Pl.). Achtung: Это … = Das ist … (unveränderlich)."
+   }
+  },
+  {
+   "id": "ru-a1-ljubit-hotet",
+   "niveau": "a1",
+   "etikett": "Любить, хотеть",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "люби́ть: люблю, любишь, любят. хоте́ть (unregelmäßig): хочу, хочешь, хочет, хотим, хотите, хотят."
+   }
+  },
+  {
+   "id": "ru-a1-idti-ehat",
+   "niveau": "a1",
+   "etikett": "Идти или ехать?",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "идти́ = zu Fuß gehen (иду, идёшь), е́хать = fahren (еду, едешь). Wohin: в/на + Akk.: в парк, на работу."
+   }
+  },
+  {
+   "id": "ru-a1-i-a-no",
+   "niveau": "a1",
+   "etikett": "И, а, но",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "и (und), а (und dagegen, Kontrast), но (aber), или (oder), потому что (weil). Vor а, но steht ein Komma."
+   }
+  },
+  {
+   "id": "ru-a2-proshedshee",
+   "niveau": "a2",
+   "etikett": "Прошедшее время",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Vergangenheit: Stamm + -л (m.), -ла (f.), -ло (n.), -ли (Pl.): он читал, она читала, они читали. Person zeigt das Pronomen."
+   }
+  },
+  {
+   "id": "ru-a2-vid",
+   "niveau": "a2",
+   "etikett": "Вид глагола",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Aspekt-Paare: unvollendet (делать, читать) = Vorgang, Wiederholung · vollendet (сделать, прочитать) = einmal, Ergebnis."
+   }
+  },
+  {
+   "id": "ru-a2-buduschee",
+   "niveau": "a2",
+   "etikett": "Будущее время",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Unvollendet: буду, будешь, будет … + Infinitiv (буду читать). Vollendet: einfache Präsensform = Zukunft (прочитаю)."
+   }
+  },
+  {
+   "id": "ru-a2-roditelnyj",
+   "niveau": "a2",
+   "etikett": "Родительный падеж",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Genitiv nach у, из, от, до, без, для, после, nach Mengen (много, мало) und Besitz: дом мамы, стакан воды."
+   }
+  },
+  {
+   "id": "ru-a2-datelnyj",
+   "niveau": "a2",
+   "etikett": "Дательный падеж",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Dativ (wem?): -у/-ю (m., n.), -е (f.): брату, маме. Pronomen: мне, тебе, ему, ей, нам, вам, им. Auch: мне нравится, мне холодно."
+   }
+  },
+  {
+   "id": "ru-a2-tvoritelnyj",
+   "niveau": "a2",
+   "etikett": "Творительный падеж",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Instrumental (mit wem? womit? als was?): -ом/-ем (m., n.), -ой/-ей (f.): с мамой, ручкой; работать врачом, интересоваться музыкой."
+   }
+  },
+  {
+   "id": "ru-a2-sravnitelnaja",
+   "niveau": "a2",
+   "etikett": "Сравнительная степень",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Komparativ: -ее (быстрее, интереснее) + чем oder Genitiv. Unregelmäßig: хороший → лучше, плохой → хуже, большой → больше."
+   }
+  },
+  {
+   "id": "ru-a2-samyj",
+   "niveau": "a2",
+   "etikett": "Самый",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Superlativ: са́мый + Adjektiv (самый красивый, самая длинная). „von allen“: из всех, в + Präp."
+   }
+  },
+  {
+   "id": "ru-a2-imperativ",
+   "niveau": "a2",
+   "etikett": "Повелительное наклонение",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ: Präsensstamm + -й (читай!), -и (говори!), -ь (будь!); Plural/höflich + -те: читайте, говорите."
+   }
+  },
+  {
+   "id": "ru-a2-hodit-idti",
+   "niveau": "a2",
+   "etikett": "Ходить или идти?",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "идти́/е́хать = jetzt, in eine Richtung · ходи́ть/е́здить = regelmäßig, hin und zurück: Каждый день я хожу в бассейн."
+   }
+  },
+  {
+   "id": "ru-a2-modalnye",
+   "niveau": "a2",
+   "etikett": "Мочь, надо, можно",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "мочь (могу, можешь, могут), на́до / ну́жно (man muss), мо́жно (man darf), нельзя́ (man darf nicht) + Dativ: Мне надо идти."
+   }
+  },
+  {
+   "id": "ru-a2-lichnye",
+   "niveau": "a2",
+   "etikett": "Его, её, ему",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Personalpronomen als Objekt: Akk. меня, тебя, его, её, нас, вас, их · Dativ мне, тебе, ему, ей, нам, вам, им."
+   }
+  },
+  {
+   "id": "ru-a2-chisla",
+   "niveau": "a2",
+   "etikett": "Числа и падежи",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "1 + Nom. Sg. (один кот) · 2–4 + Gen. Sg. (два кота, две книги) · ab 5 + Gen. Pl. (пять котов). два (m., n.), две (f.)."
+   }
+  },
+  {
+   "id": "ru-a2-vozvratnye",
+   "niveau": "a2",
+   "etikett": "Возвратные глаголы",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reflexive Verben auf -ся (nach Konsonant) / -сь (nach Vokal): учусь, учишься, учится; одеваться, заниматься."
+   }
+  },
+  {
+   "id": "ru-a2-narechija",
+   "niveau": "a2",
+   "etikett": "Наречия",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb aus Adjektiv: -о (быстро, хорошо, медленно), Sprachen: по-русски, по-немецки. Zustand: Мне весело."
+   }
+  },
+  {
+   "id": "ru-a2-kotoryj",
+   "niveau": "a2",
+   "etikett": "Который",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativpronomen кото́рый, кото́рая, кото́рое, кото́рые: Genus/Zahl vom Nomen, Fall von der Rolle im Nebensatz."
+   }
+  },
+  {
+   "id": "ru-a2-data",
+   "niveau": "a2",
+   "etikett": "Какое сегодня число?",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Datum: Ordinalzahl (n.) + Monat im Genitiv: Сегодня третье мая. Am: третьего мая. Im Monat: в мае, в июле."
+   }
+  },
+  {
+   "id": "ru-a2-poetomu",
+   "niveau": "a2",
+   "etikett": "Поэтому, что",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "поэ́тому (deshalb) leitet die Folge ein, что (dass) den Inhalt, потому́ что (weil) den Grund: Я думаю, что ты прав."
+   }
+  },
+  {
+   "id": "ru-b1-padezhi",
+   "niveau": "b1",
+   "etikett": "Шесть падежей",
+   "symbol": "fall",
+   "karten": 12,
+   "regel": {
+    "de": "Präposition bestimmt den Fall: без, от, до (Gen.) · к, по (Dat.) · через, в, на (wohin, Akk.) · с, перед (Instr.) · о, при (Präp.)."
+   }
+  },
+  {
+   "id": "ru-b1-vid-b1",
+   "niveau": "b1",
+   "etikett": "Вид на практике",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Einmalige Bitte: vollendet (Закрой окно!). Verbot: unvollendet (Не закрывай!). Nach начать, кончить, перестать: unvollendet."
+   }
+  },
+  {
+   "id": "ru-b1-pristavki",
+   "niveau": "b1",
+   "etikett": "Движение с приставками",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Präfix zeigt die Richtung: при- (an), у- (weg), в- (hinein), вы- (hinaus), пере- (hinüber), до- (bis hin), под- (heran)."
+   }
+  },
+  {
+   "id": "ru-b1-by",
+   "niveau": "b1",
+   "etikett": "Сослагательное наклонение",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Konjunktiv: Vergangenheitsform + бы: я пошёл бы, она пошла бы. Höflich: Я хотел бы … Не могли бы вы …?"
+   }
+  },
+  {
+   "id": "ru-b1-roditelnyj-mn",
+   "niveau": "b1",
+   "etikett": "Родительный мн. числа",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Genitiv Plural: -ов/-ев (столов, музеев), -ей (гостей, ночей), Nullendung (книг, озёр, минут). Nach много, сколько, нет, ab 5."
+   }
+  },
+  {
+   "id": "ru-b1-prilagatelnye",
+   "niveau": "b1",
+   "etikett": "Прилагательные в падежах",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Adjektiv im Fall: m./n. -ого, -ому, -ым, -ом · f. -ой (Akk. -ую) · Pl. -ых, -ым, -ыми: с новым другом, в старой школе."
+   }
+  },
+  {
+   "id": "ru-b1-kotoryj-b1",
+   "niveau": "b1",
+   "etikett": "Который в падежах",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "кото́рый im Fall seiner Rolle: которого (Gen./Akk.), которому (Dat.), с которым (Instr.), о котором (Präp.), f. которой."
+   }
+  },
+  {
+   "id": "ru-b1-chtoby",
+   "niveau": "b1",
+   "etikett": "Чтобы",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "что́бы + Infinitiv (um … zu, gleiches Subjekt) · что́бы + Vergangenheitsform (damit/dass, anderes Subjekt): Я хочу, чтобы ты пришёл."
+   }
+  },
+  {
+   "id": "ru-b1-kratkie",
+   "niveau": "b1",
+   "etikett": "Открыт, закрыта",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Kurzes Passivpartizip: -н/-т, f. -на/-та, n. -но/-то, Pl. -ны/-ты: Магазин открыт. Дверь закрыта. Окна закрыты."
+   }
+  },
+  {
+   "id": "ru-b1-kosvennaja",
+   "niveau": "b1",
+   "etikett": "Косвенная речь",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede mit что, ohne Zeitverschiebung: Он сказал, что болен. Ob-Frage: Verb + ли: Он спросил, приду ли я."
+   }
+  },
+  {
+   "id": "ru-b1-esli",
+   "niveau": "b1",
+   "etikett": "Если и если бы",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "е́сли + Zukunft = real (Если будет тепло, пойдём гулять). е́сли бы + Vergangenheitsform … бы = irreal."
+   }
+  },
+  {
+   "id": "ru-b1-nibud",
+   "niveau": "b1",
+   "etikett": "Кто-то, кто-нибудь",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "-то = bestimmt, aber unbekannt (Кто-то звонил). -нибудь = irgendein beliebiger: Frage, Bitte, Zukunft (Кто-нибудь звонил?)."
+   }
+  },
+  {
+   "id": "ru-b1-nikto",
+   "niveau": "b1",
+   "etikett": "Никто не, ничего не",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Doppelte Verneinung: никто́ не, ничего́ не, никогда́ не, нигде́ не. Präposition dazwischen: ни с кем, ни о чём."
+   }
+  },
+  {
+   "id": "ru-b1-svoj",
+   "niveau": "b1",
+   "etikett": "Свой или его?",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "свой verweist auf das Subjekt desselben Satzes: Иван любит свою жену. его́/её = jemand anderes: Я знаю его жену."
+   }
+  },
+  {
+   "id": "ru-b1-predlogi-vremeni",
+   "niveau": "b1",
+   "etikett": "Через, назад, во время",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "че́рез + Akk. (in … Zeit) · … наза́д (vor) · во вре́мя + Gen. (während) · за + Akk. (innerhalb von) · пе́ред + Instr. (kurz vor)."
+   }
+  },
+  {
+   "id": "ru-b1-sebja",
+   "niveau": "b1",
+   "etikett": "Себя, друг друга",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "себя́ (sich selbst): Gen./Akk. себя, Dat./Präp. себе, Instr. собой. друг дру́га (einander): друг другу, друг с другом."
+   }
+  },
+  {
+   "id": "ru-b1-god-goda-let",
+   "niveau": "b1",
+   "etikett": "Год, года, лет",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "1 год, 21 год · 2–4 го́да, 22 го́да · 5–20 лет, 25 лет. Die Person steht im Dativ: Мне двадцать один год."
+   }
+  },
+  {
+   "id": "ru-b1-govorjat",
+   "niveau": "b1",
+   "etikett": "Говорят, что …",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Man-Sätze ohne Subjekt: Verb in der 3. Person Plural: Говорят, что … · Здесь не курят. · Vergangenheit: Мне сказали, что …"
+   }
+  },
+  {
+   "id": "ru-b2-deeprichastija",
+   "niveau": "b2",
+   "etikett": "Деепричастия",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Adverbialpartizip: unvollendet -я/-а (читая = beim Lesen), vollendet -в, -вшись (прочитав = nachdem gelesen). Gleiches Subjekt!"
+   }
+  },
+  {
+   "id": "ru-b2-prichastija-akt",
+   "niveau": "b2",
+   "etikett": "Активные причастия",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Aktivpartizip: Präsens -ущ/-ющ, -ащ/-ящ (читающий = lesend), Vergangenheit -вш/-ш (читавший, пришедший). Endung wie Adjektiv."
+   }
+  },
+  {
+   "id": "ru-b2-prichastija-pass",
+   "niveau": "b2",
+   "etikett": "Пассивные причастия",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Langes Passivpartizip: -нн- (написанный), -енн- (купленный), -т- (открытый); Endung wie Adjektiv: в купленной книге."
+   }
+  },
+  {
+   "id": "ru-b2-passiv-b2",
+   "niveau": "b2",
+   "etikett": "Пассив во времени",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Unvollendet: -ся (Дом строится). Vollendet: был / бу́дет + Kurzpartizip (Дом был построен). Handelnder im Instrumental."
+   }
+  },
+  {
+   "id": "ru-b2-pristavki-b2",
+   "niveau": "b2",
+   "etikett": "Приставки: об-, раз-, с-",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "об(о)- (herum), раз(о)-…-ся (auseinander), с-…-ся (zusammen), с(о)- (herunter), за- (kurz vorbeischauen), про- (vorbei, hindurch)."
+   }
+  },
+  {
+   "id": "ru-b2-upravlenie",
+   "niveau": "b2",
+   "etikett": "Управление глаголов",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Verben verlangen einen Fall: бояться, достичь (Gen.) · доверять, радоваться (Dat.) · заниматься, гордиться, пользоваться (Instr.)."
+   }
+  },
+  {
+   "id": "ru-b2-hotja",
+   "niveau": "b2",
+   "etikett": "Хотя, несмотря на",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: хотя́ + Satz · несмотря́ на + Akkusativ · всё-таки, всё равно́ (trotzdem): Несмотря на дождь, мы гуляли."
+   }
+  },
+  {
+   "id": "ru-b2-iz-za",
+   "niveau": "b2",
+   "etikett": "Из-за, благодаря",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Grund: из-за + Gen. (negativ), благодаря́ + Dat. (positiv), от + Gen. (Gefühl, Körper: от радости), так как (da, weil)."
+   }
+  },
+  {
+   "id": "ru-b2-chem-tem",
+   "niveau": "b2",
+   "etikett": "Чем … тем",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "чем … тем + Komparativ (je … desto): Чем больше, тем лучше. всё + Komparativ (immer mehr): всё теплее."
+   }
+  },
+  {
+   "id": "ru-b2-sobiratelnye",
+   "niveau": "b2",
+   "etikett": "Двое, трое, оба",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Sammelzahlen für Männer, Kinder, Paarwörter + Gen. Pl.: двое детей, трое друзей, двое суток. о́ба (m./n.), о́бе (f.) + Gen. Sg."
+   }
+  },
+  {
+   "id": "ru-b2-pust",
+   "niveau": "b2",
+   "etikett": "Пусть, давай(те)",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "пусть + 3. Person = Aufforderung an Dritte: Пусть он позвонит. дава́й(те) = lass(t) uns: Давайте начнём! Давай играть!"
+   }
+  },
+  {
+   "id": "ru-b2-v-techenie",
+   "niveau": "b2",
+   "etikett": "В течение, в отличие от",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Präpositionen + Genitiv: в тече́ние (im Laufe) · в отли́чие от (im Unterschied zu) · вме́сто (statt) · кро́ме (außer)."
+   }
+  },
+  {
+   "id": "ru-b2-chasticy",
+   "niveau": "b2",
+   "etikett": "Ведь, даже, разве",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partikeln für den Ton: ведь (doch, ja), да́же (sogar), ра́зве (denn wirklich?), же (doch, nachdrücklich), лишь (nur)."
+   }
+  },
+  {
+   "id": "ru-b2-to-chto",
+   "niveau": "b2",
+   "etikett": "То, что; всё, что",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "то, что (das, was) · всё, что (alles, was) · тот, кто (derjenige, der) · там, где (dort, wo): Я верю тому, что вижу."
+   }
+  },
+  {
+   "id": "ru-b2-esli-by-b2",
+   "niveau": "b2",
+   "etikett": "Если бы в прошлом",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Irreal auch für die Vergangenheit: е́сли бы + Vergangenheitsform, … бы. Ohne если: Imperativform: Знай я это, я бы пришёл."
+   }
+  },
+  {
+   "id": "ru-c1-nominalnyj",
+   "niveau": "c1",
+   "etikett": "Именной стиль",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Formeller Stil mit Nomen statt Verben: по прибытии (nach der Ankunft), в целях улучшения, в результате роста цен."
+   }
+  },
+  {
+   "id": "ru-c1-prichastnyj",
+   "niveau": "c1",
+   "etikett": "Причастный оборот",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Partizipialgruppe statt который-Satz: Kongruenz mit dem Nomen, nachgestellt in Kommas: письмо, написанное гусыней, …"
+   }
+  },
+  {
+   "id": "ru-c1-vid-c1",
+   "niveau": "c1",
+   "etikett": "Вид: оттенки",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Unvollendet: bloße Tatsache, Vorgang oder rückgängig (Кто открывал окно?). Vollendet: Ergebnis gilt noch (Кто открыл окно?)."
+   }
+  },
+  {
+   "id": "ru-c1-bezlichnye",
+   "niveau": "c1",
+   "etikett": "Следует, приходится",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Unpersönlich + Dativ + Infinitiv: сле́дует (sollte), прихо́дится (muss notgedrungen), удало́сь (gelang), сто́ит (lohnt sich)."
+   }
+  },
+  {
+   "id": "ru-c1-sojuzy-c1",
+   "niveau": "c1",
+   "etikett": "Однако, следовательно",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehobene Konnektoren: одна́ко (jedoch), сле́довательно (folglich), зато́ (dafür), к тому́ же (außerdem), ина́че (sonst), причём (wobei)."
+   }
+  },
+  {
+   "id": "ru-c1-kak-by",
+   "niveau": "c1",
+   "etikett": "Как бы ни, что бы ни",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumend: Fragewort + бы ни + Vergangenheitsform (wie/was/wo auch immer): Что бы ни случилось, я с тобой."
+   }
+  },
+  {
+   "id": "ru-c1-budto",
+   "niveau": "c1",
+   "etikett": "Будто, словно",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Vergleich: как бу́дто / сло́вно (als ob, wie): Он говорит, словно всё знает. бу́дто бы nach говорить = angeblich."
+   }
+  },
+  {
+   "id": "ru-c1-porjadok",
+   "niveau": "c1",
+   "etikett": "Порядок слов",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Bekanntes steht vorn, Neues am Ende: Книгу написала гусыня (= die Gans war es). Frage mit ли: betontes Wort zuerst."
+   }
+  },
+  {
+   "id": "ru-c1-kratkie-c1",
+   "niveau": "c1",
+   "etikett": "Краткие прилагательные",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Kurzform für Zustand oder formell: он готов, она права́, они согласны. Langform = Eigenschaft: занятой человек, он занят."
+   }
+  },
+  {
+   "id": "ru-c1-chisla-c1",
+   "niveau": "c1",
+   "etikett": "Числа в падежах",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Auch Zahlen beugen sich: двух, трёх, пяти (Gen.) · двумя, тремя, пятью (Instr.): с пятью друзьями, около ста человек."
+   }
+  },
+  {
+   "id": "ru-c1-vezhlivost",
+   "niveau": "c1",
+   "etikett": "Вежливость и стиль",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich und formell: Не могли бы вы …, Бу́дьте добры́, Разреши́те + Infinitiv, Прошу́ + Infinitiv, С уваже́нием (Briefschluss)."
+   }
+  },
+  {
+   "id": "ru-c1-byvalo",
+   "niveau": "c1",
+   "etikett": "Бывало, чуть не",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "быва́ло (pflegte oft) · бы́ло (wollte gerade, aber) · чуть не / едва́ не (beinahe) · вот-вот (jeden Moment) + Verb."
+   }
+  },
+  {
+   "id": "ru-c1-slovoobrazovanie",
+   "niveau": "c1",
+   "etikett": "Словообразование",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verkleinerung -ик, -ок, -очка (дом → домик), Person -тель, -ник, Eigenschaft -ость (смелый → смелость), Gegenteil не-, без-."
+   }
+  }
+ ]
+}

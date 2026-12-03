@@ -1,0 +1,2270 @@
+{
+ "ziel": "hi",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-hi-a2-001",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "कल मैं बाज़ार [गया]।",
+   "hinweis": "जाना (मैं, पुरुष)",
+   "glosse": {
+    "de": "ging"
+   },
+   "uebersetzung": {
+    "de": "Gestern ging ich auf den Markt."
+   },
+   "umschrift": "Kal main bāzār gayā.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-002",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "प्रिया देर से [आई]।",
+   "hinweis": "आना (प्रिया)",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Priya kam spät."
+   },
+   "umschrift": "Priyā der se āī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-003",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "बच्चे जल्दी [सोए]।",
+   "hinweis": "सोना (बच्चे)",
+   "glosse": {
+    "de": "schliefen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder schliefen früh."
+   },
+   "umschrift": "Bachche jaldī soe.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-004",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "हंस झील में [कूदा]।",
+   "hinweis": "कूदना (हंस)",
+   "glosse": {
+    "de": "sprang"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sprang in den See."
+   },
+   "umschrift": "Hans jhīl men kūdā.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-005",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "हम स्टेशन पर [रुके]।",
+   "hinweis": "रुकना (हम)",
+   "glosse": {
+    "de": "hielten an"
+   },
+   "uebersetzung": {
+    "de": "Wir hielten am Bahnhof."
+   },
+   "umschrift": "Ham steshan par ruke.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-006",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "अमीरा मुंबई [पहुँची]।",
+   "hinweis": "पहुँचना (अमीरा)",
+   "glosse": {
+    "de": "kam an"
+   },
+   "uebersetzung": {
+    "de": "Amira kam in Mumbai an."
+   },
+   "umschrift": "Amīrā Mumbaī pahunchī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-007",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "तुम कब [उठे]?",
+   "hinweis": "उठना (तुम, पुरुष)",
+   "glosse": {
+    "de": "bist aufgestanden"
+   },
+   "uebersetzung": {
+    "de": "Wann bist du aufgestanden?"
+   },
+   "umschrift": "Tum kab uthe?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-008",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "हंस फ़िल्म देखकर [हँसा]।",
+   "hinweis": "हँसना (हंस)",
+   "glosse": {
+    "de": "lachte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lachte über den Film."
+   },
+   "umschrift": "Hans film dekhkar hansā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-009",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "लड़कियाँ पार्क में [दौड़ीं]।",
+   "hinweis": "दौड़ना (लड़कियाँ)",
+   "glosse": {
+    "de": "rannten"
+   },
+   "uebersetzung": {
+    "de": "Die Mädchen rannten im Park."
+   },
+   "umschrift": "Larkiyān pārk men daurīn.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-010",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhoot",
+   "satz": "ट्रेन समय पर [चली]।",
+   "hinweis": "चलना (ट्रेन, f)",
+   "glosse": {
+    "de": "fuhr ab"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fuhr pünktlich ab."
+   },
+   "umschrift": "Tren samay par chalī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-011",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "रवि [ने] खाना खाया।",
+   "hinweis": "कर्ता + ?",
+   "glosse": {
+    "de": "(Subjekt)"
+   },
+   "uebersetzung": {
+    "de": "Ravi hat gegessen."
+   },
+   "umschrift": "Ravi ne khānā khāyā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-012",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "[मैंने] एक किताब पढ़ी।",
+   "hinweis": "मैं + ने",
+   "glosse": {
+    "de": "ich"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein Buch gelesen."
+   },
+   "umschrift": "Mainne ek kitāb parhī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-013",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "प्रिया ने चिट्ठी [लिखी]।",
+   "hinweis": "लिखना (चिट्ठी, f)",
+   "glosse": {
+    "de": "schrieb"
+   },
+   "uebersetzung": {
+    "de": "Priya schrieb einen Brief."
+   },
+   "umschrift": "Priyā ne chitthī likhī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-014",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "हंस ने रोटी [खाई]।",
+   "hinweis": "खाना (रोटी, f)",
+   "glosse": {
+    "de": "aß"
+   },
+   "uebersetzung": {
+    "de": "Die Gans aß Brot."
+   },
+   "umschrift": "Hans ne rotī khāī.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-015",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "हमने फ़िल्म [देखी]।",
+   "hinweis": "देखना (फ़िल्म, f)",
+   "glosse": {
+    "de": "sahen"
+   },
+   "uebersetzung": {
+    "de": "Wir haben einen Film gesehen."
+   },
+   "umschrift": "Hamne film dekhī.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-016",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "[आपने] क्या कहा?",
+   "hinweis": "आप + ने",
+   "glosse": {
+    "de": "Sie"
+   },
+   "uebersetzung": {
+    "de": "Was haben Sie gesagt?"
+   },
+   "umschrift": "Āpne kyā kahā?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-017",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "बच्चों ने गाने [गाए]।",
+   "hinweis": "गाना (गाने, m Pl.)",
+   "glosse": {
+    "de": "sangen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sangen Lieder."
+   },
+   "umschrift": "Bachchon ne gāne gāe.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-018",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ne",
+   "satz": "[उसने] दरवाज़ा खोला।",
+   "hinweis": "वह + ने",
+   "glosse": {
+    "de": "er"
+   },
+   "uebersetzung": {
+    "de": "Er hat die Tür geöffnet."
+   },
+   "umschrift": "Usne darvāzā kholā.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-019",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "कल मैं दिल्ली [जाऊँगा]।",
+   "hinweis": "जाना (मैं, पुरुष)",
+   "glosse": {
+    "de": "werde fahren"
+   },
+   "uebersetzung": {
+    "de": "Morgen fahre ich nach Delhi."
+   },
+   "umschrift": "Kal main Dillī jāūngā.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-020",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "प्रिया शाम को [आएगी]।",
+   "hinweis": "आना (प्रिया)",
+   "glosse": {
+    "de": "wird kommen"
+   },
+   "uebersetzung": {
+    "de": "Priya kommt am Abend."
+   },
+   "umschrift": "Priyā shām ko āegī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-021",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "हम क्रिकेट [खेलेंगे]।",
+   "hinweis": "खेलना (हम)",
+   "glosse": {
+    "de": "werden spielen"
+   },
+   "uebersetzung": {
+    "de": "Wir werden Cricket spielen."
+   },
+   "umschrift": "Ham kriket khelenge.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-022",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "हंस सर्दियों में दक्षिण [उड़ेगा]।",
+   "hinweis": "उड़ना (हंस)",
+   "glosse": {
+    "de": "wird fliegen"
+   },
+   "uebersetzung": {
+    "de": "Im Winter fliegt die Gans nach Süden."
+   },
+   "umschrift": "Hans sardiyon men dakshin uregā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-023",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "क्या तुम मेरी मदद [करोगे]?",
+   "hinweis": "करना (तुम)",
+   "glosse": {
+    "de": "wirst helfen"
+   },
+   "uebersetzung": {
+    "de": "Wirst du mir helfen?"
+   },
+   "umschrift": "Kyā tum merī madad karoge?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-024",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "कल बारिश [होगी]।",
+   "hinweis": "होना (बारिश, f)",
+   "glosse": {
+    "de": "wird sein"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird es regnen."
+   },
+   "umschrift": "Kal bārish hogī.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-025",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "मैं तुम्हें फ़ोन [करूँगी]।",
+   "hinweis": "करना (मैं, स्त्री)",
+   "glosse": {
+    "de": "werde anrufen"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich an."
+   },
+   "umschrift": "Main tumhen fon karūngī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-026",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhavishya",
+   "satz": "आप कब [लौटेंगे]?",
+   "hinweis": "लौटना (आप)",
+   "glosse": {
+    "de": "werden zurückkommen"
+   },
+   "uebersetzung": {
+    "de": "Wann kommen Sie zurück?"
+   },
+   "umschrift": "Āp kab lautenge?",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-027",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "हंस [कमरे] में है।",
+   "hinweis": "कमरा + में",
+   "glosse": {
+    "de": "Zimmer"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist im Zimmer."
+   },
+   "umschrift": "Hans kamre men hai.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-028",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "मैंने [लड़के] को किताब दी।",
+   "hinweis": "लड़का + को",
+   "glosse": {
+    "de": "Jungen"
+   },
+   "uebersetzung": {
+    "de": "Ich gab dem Jungen ein Buch."
+   },
+   "umschrift": "Mainne larke ko kitāb dī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-029",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "[बच्चों] के लिए दूध लाओ।",
+   "hinweis": "बच्चे + के लिए",
+   "glosse": {
+    "de": "Kinder"
+   },
+   "uebersetzung": {
+    "de": "Bring Milch für die Kinder."
+   },
+   "umschrift": "Bachchon ke lie dūdh lāo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-030",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "[किताबों] में बहुत कहानियाँ हैं।",
+   "hinweis": "किताबें + में",
+   "glosse": {
+    "de": "Büchern"
+   },
+   "uebersetzung": {
+    "de": "In den Büchern sind viele Geschichten."
+   },
+   "umschrift": "Kitābon men bahut kahāniyān hain.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-031",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "[उस] घर में कौन रहता है?",
+   "hinweis": "वह + में",
+   "glosse": {
+    "de": "jenem"
+   },
+   "uebersetzung": {
+    "de": "Wer wohnt in jenem Haus?"
+   },
+   "umschrift": "Us ghar men kaun rahtā hai?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-032",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "हंस [दरवाज़े] पर खड़ा है।",
+   "hinweis": "दरवाज़ा + पर",
+   "glosse": {
+    "de": "Tür"
+   },
+   "uebersetzung": {
+    "de": "Die Gans steht an der Tür."
+   },
+   "umschrift": "Hans darvāze par kharā hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-033",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "[लड़कियों] ने गाना गाया।",
+   "hinweis": "लड़कियाँ + ने",
+   "glosse": {
+    "de": "Mädchen"
+   },
+   "uebersetzung": {
+    "de": "Die Mädchen sangen ein Lied."
+   },
+   "umschrift": "Larkiyon ne gānā gāyā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-034",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-oblique",
+   "satz": "[इस] शहर में बहुत पेड़ हैं।",
+   "hinweis": "यह + में",
+   "glosse": {
+    "de": "dieser"
+   },
+   "uebersetzung": {
+    "de": "In dieser Stadt gibt es viele Bäume."
+   },
+   "umschrift": "Is shahar men bahut per hain.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-035",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "[मुझे] भूख लगी है।",
+   "hinweis": "मैं + को",
+   "glosse": {
+    "de": "ich (habe)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Hunger."
+   },
+   "umschrift": "Mujhe bhūkh lagī hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-036",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "प्रिया [को] बुलाओ।",
+   "hinweis": "व्यक्ति (कर्म)",
+   "glosse": {
+    "de": "(Objekt)"
+   },
+   "uebersetzung": {
+    "de": "Ruf Priya."
+   },
+   "umschrift": "Priyā ko bulāo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-037",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "[उसे] बुख़ार है।",
+   "hinweis": "वह + को",
+   "glosse": {
+    "de": "er (hat)"
+   },
+   "uebersetzung": {
+    "de": "Er hat Fieber."
+   },
+   "umschrift": "Use bukhār hai.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-038",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "हंस को ठंड [लग] रही है।",
+   "hinweis": "ठंड लगना",
+   "glosse": {
+    "de": "friert"
+   },
+   "uebersetzung": {
+    "de": "Die Gans friert."
+   },
+   "umschrift": "Hans ko thand lag rahī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-039",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "[हमें] देर हो गई।",
+   "hinweis": "हम + को",
+   "glosse": {
+    "de": "wir (sind spät)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben uns verspätet."
+   },
+   "umschrift": "Hamen der ho gaī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-040",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "माँ ने बच्चे [को] दूध दिया।",
+   "hinweis": "पाने वाला",
+   "glosse": {
+    "de": "(dem Kind)"
+   },
+   "uebersetzung": {
+    "de": "Die Mutter gab dem Kind Milch."
+   },
+   "umschrift": "Mān ne bachche ko dūdh diyā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-041",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "[तुम्हें] कौन-सा रंग पसंद है?",
+   "hinweis": "तुम + को",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Welche Farbe magst du?"
+   },
+   "umschrift": "Tumhen kaun-sā rang pasand hai?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-042",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ko",
+   "satz": "क्या [आपको] हिंदी आती है?",
+   "hinweis": "आप + को",
+   "glosse": {
+    "de": "Sie (können)"
+   },
+   "uebersetzung": {
+    "de": "Können Sie Hindi?"
+   },
+   "umschrift": "Kyā āpko Hindī ātī hai?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-043",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "कल मैं बीमार [था]।",
+   "hinweis": "होना (मैं, पुरुष)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Gestern war ich krank."
+   },
+   "umschrift": "Kal main bīmār thā.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-044",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "दुकान बंद [थी]।",
+   "hinweis": "होना (दुकान, f)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Der Laden war geschlossen."
+   },
+   "umschrift": "Dukān band thī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-045",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "हम बहुत थके [थे]।",
+   "hinweis": "होना (हम)",
+   "glosse": {
+    "de": "waren"
+   },
+   "uebersetzung": {
+    "de": "Wir waren sehr müde."
+   },
+   "umschrift": "Ham bahut thake the.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-046",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "बचपन में हंस बहुत गाता [था]।",
+   "hinweis": "होना (हंस)",
+   "glosse": {
+    "de": "(pflegte)"
+   },
+   "uebersetzung": {
+    "de": "Als Kind sang die Gans viel."
+   },
+   "umschrift": "Bachpan men hans bahut gātā thā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-047",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "लड़कियाँ स्कूल में [थीं]।",
+   "hinweis": "होना (लड़कियाँ)",
+   "glosse": {
+    "de": "waren"
+   },
+   "uebersetzung": {
+    "de": "Die Mädchen waren in der Schule."
+   },
+   "umschrift": "Larkiyān skūl men thīn.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-048",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "पहले यहाँ एक झील [थी]।",
+   "hinweis": "होना (झील, f)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Früher war hier ein See."
+   },
+   "umschrift": "Pahle yahān ek jhīl thī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-049",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "आप कहाँ [थे]?",
+   "hinweis": "होना (आप)",
+   "glosse": {
+    "de": "waren"
+   },
+   "uebersetzung": {
+    "de": "Wo waren Sie?"
+   },
+   "umschrift": "Āp kahān the?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-050",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tha",
+   "satz": "मौसम बहुत अच्छा [था]।",
+   "hinweis": "होना (मौसम, m)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter war sehr schön."
+   },
+   "umschrift": "Mausam bahut achchhā thā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-051",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-sakna",
+   "satz": "हंस तेज़ तैर [सकता] है।",
+   "hinweis": "सकना (हंस)",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann schnell schwimmen."
+   },
+   "umschrift": "Hans tez tair saktā hai.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-052",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-sakna",
+   "satz": "क्या मैं अंदर आ [सकती] हूँ?",
+   "hinweis": "सकना (मैं, स्त्री)",
+   "glosse": {
+    "de": "darf"
+   },
+   "uebersetzung": {
+    "de": "Darf ich hereinkommen?"
+   },
+   "umschrift": "Kyā main andar ā saktī hūn?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-053",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-sakna",
+   "satz": "हम कल नहीं आ [सकते]।",
+   "hinweis": "सकना (हम)",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Wir können morgen nicht kommen."
+   },
+   "umschrift": "Ham kal nahīn ā sakte.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-054",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-sakna",
+   "satz": "क्या आप धीरे बोल [सकते] हैं?",
+   "hinweis": "सकना (आप)",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Können Sie langsam sprechen?"
+   },
+   "umschrift": "Kyā āp dhīre bol sakte hain?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-055",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-sakna",
+   "satz": "प्रिया तीन भाषाएँ बोल [सकती] है।",
+   "hinweis": "सकना (प्रिया)",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Priya kann drei Sprachen sprechen."
+   },
+   "umschrift": "Priyā tīn bhāshāen bol saktī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-056",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tulna",
+   "satz": "हंस बत्तख [से] बड़ा है।",
+   "hinweis": "तुलना",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "umschrift": "Hans battakh se barā hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-057",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tulna",
+   "satz": "यह [सबसे] अच्छी किताब है।",
+   "hinweis": "सब में",
+   "glosse": {
+    "de": "(am)"
+   },
+   "uebersetzung": {
+    "de": "Das ist das beste Buch."
+   },
+   "umschrift": "Yah sabse achchhī kitāb hai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-058",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tulna",
+   "satz": "दिल्ली मुंबई से [ज़्यादा] ठंडी है।",
+   "hinweis": "अधिक",
+   "glosse": {
+    "de": "(kälter)"
+   },
+   "uebersetzung": {
+    "de": "Delhi ist kälter als Mumbai."
+   },
+   "umschrift": "Dillī Mumbaī se zyādā thandī hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-059",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tulna",
+   "satz": "रवि मुझसे [छोटा] है।",
+   "hinweis": "छोटा (रवि)",
+   "glosse": {
+    "de": "jünger"
+   },
+   "uebersetzung": {
+    "de": "Ravi ist jünger als ich."
+   },
+   "umschrift": "Ravi mujhse chhotā hai.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-060",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-tulna",
+   "satz": "जुलाई में [सबसे] ज़्यादा बारिश होती है।",
+   "hinweis": "सब में",
+   "glosse": {
+    "de": "am meisten"
+   },
+   "uebersetzung": {
+    "de": "Im Juli regnet es am meisten."
+   },
+   "umschrift": "Julāī men sabse zyādā bārish hotī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-061",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chahna",
+   "satz": "मैं हिंदी सीखना [चाहता] हूँ।",
+   "hinweis": "चाहना (मैं, पुरुष)",
+   "glosse": {
+    "de": "will"
+   },
+   "uebersetzung": {
+    "de": "Ich will Hindi lernen."
+   },
+   "umschrift": "Main Hindī sīkhnā chāhtā hūn.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-062",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chahna",
+   "satz": "हंस आज आराम करना [चाहता] है।",
+   "hinweis": "चाहना (हंस)",
+   "glosse": {
+    "de": "will"
+   },
+   "uebersetzung": {
+    "de": "Die Gans will sich heute ausruhen."
+   },
+   "umschrift": "Hans āj ārām karnā chāhtā hai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-063",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chahna",
+   "satz": "वह डॉक्टर [बनना] चाहती है।",
+   "hinweis": "बनना",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Sie will Ärztin werden."
+   },
+   "umschrift": "Vah doktar bannā chāhtī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-064",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chahna",
+   "satz": "हम समुद्र देखना [चाहते] हैं।",
+   "hinweis": "चाहना (हम)",
+   "glosse": {
+    "de": "wollen"
+   },
+   "uebersetzung": {
+    "de": "Wir wollen das Meer sehen."
+   },
+   "umschrift": "Ham samudr dekhnā chāhte hain.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-065",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chahna",
+   "satz": "आप क्या [पीना] चाहेंगे?",
+   "hinweis": "पीना",
+   "glosse": {
+    "de": "trinken"
+   },
+   "uebersetzung": {
+    "de": "Was möchten Sie trinken?"
+   },
+   "umschrift": "Āp kyā pīnā chāhenge?",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-066",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-lagna",
+   "satz": "मुझे यह शहर अच्छा [लगता] है।",
+   "hinweis": "लगना (शहर, m)",
+   "glosse": {
+    "de": "gefällt"
+   },
+   "uebersetzung": {
+    "de": "Mir gefällt diese Stadt."
+   },
+   "umschrift": "Mujhe yah shahar achchhā lagtā hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-067",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-lagna",
+   "satz": "हंस को पानी ठंडा [लगा]।",
+   "hinweis": "लगना (भूत)",
+   "glosse": {
+    "de": "fand"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fand das Wasser kalt."
+   },
+   "umschrift": "Hans ko pānī thandā lagā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-068",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-lagna",
+   "satz": "बच्चों को अँधेरे से डर [लगता] है।",
+   "hinweis": "लगना (डर)",
+   "glosse": {
+    "de": "haben Angst"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder haben Angst vor der Dunkelheit."
+   },
+   "umschrift": "Bachchon ko andhere se dar lagtā hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-069",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-lagna",
+   "satz": "मुझे यह फ़िल्म अच्छी [लगी]।",
+   "hinweis": "लगना (फ़िल्म, f, भूत)",
+   "glosse": {
+    "de": "gefiel"
+   },
+   "uebersetzung": {
+    "de": "Der Film hat mir gefallen."
+   },
+   "umschrift": "Mujhe yah film achchhī lagī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-070",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-lagna",
+   "satz": "तुम्हें कैसा [लग] रहा है?",
+   "hinweis": "लगना",
+   "glosse": {
+    "de": "fühlst dich"
+   },
+   "uebersetzung": {
+    "de": "Wie fühlst du dich?"
+   },
+   "umschrift": "Tumhen kaisā lag rahā hai?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-071",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-apna",
+   "satz": "हंस [अपने] घोंसले में सोता है।",
+   "hinweis": "अपना (घोंसला)",
+   "glosse": {
+    "de": "seinem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft in ihrem Nest."
+   },
+   "umschrift": "Hans apne ghonsle men sotā hai.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-072",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-apna",
+   "satz": "प्रिया [अपनी] माँ से बात करती है।",
+   "hinweis": "अपना (माँ)",
+   "glosse": {
+    "de": "ihrer"
+   },
+   "uebersetzung": {
+    "de": "Priya spricht mit ihrer Mutter."
+   },
+   "umschrift": "Priyā apnī mān se bāt kartī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-073",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-apna",
+   "satz": "मैं [अपना] काम करता हूँ।",
+   "hinweis": "अपना (काम)",
+   "glosse": {
+    "de": "meine"
+   },
+   "uebersetzung": {
+    "de": "Ich mache meine Arbeit."
+   },
+   "umschrift": "Main apnā kām kartā hūn.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-074",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-apna",
+   "satz": "बच्चे [अपने] दोस्तों के साथ खेलते हैं।",
+   "hinweis": "अपना (दोस्त)",
+   "glosse": {
+    "de": "ihren"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen mit ihren Freunden."
+   },
+   "umschrift": "Bachche apne doston ke sāth khelte hain.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-075",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-apna",
+   "satz": "तुम [अपनी] किताब लाओ।",
+   "hinweis": "अपना (किताब)",
+   "glosse": {
+    "de": "dein"
+   },
+   "uebersetzung": {
+    "de": "Bring dein Buch mit."
+   },
+   "umschrift": "Tum apnī kitāb lāo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-076",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhi-hi",
+   "satz": "मैं [भी] चलूँगा।",
+   "hinweis": "और कोई",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Ich komme auch mit."
+   },
+   "umschrift": "Main bhī chalūngā.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-077",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhi-hi",
+   "satz": "हंस आज [ही] आया।",
+   "hinweis": "ठीक आज",
+   "glosse": {
+    "de": "erst"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist erst heute gekommen."
+   },
+   "umschrift": "Hans āj hī āyā.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-078",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhi-hi",
+   "satz": "प्रिया [भी] हिंदी सीख रही है।",
+   "hinweis": "और कोई",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Priya lernt auch Hindi."
+   },
+   "umschrift": "Priyā bhī Hindī sīkh rahī hai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-079",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhi-hi",
+   "satz": "यह [वही] किताब है।",
+   "hinweis": "वह + ही",
+   "glosse": {
+    "de": "dasselbe"
+   },
+   "uebersetzung": {
+    "de": "Das ist genau dieses Buch."
+   },
+   "umschrift": "Yah vahī kitāb hai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-080",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-bhi-hi",
+   "satz": "मुझे सिर्फ़ चाय [ही] चाहिए।",
+   "hinweis": "केवल",
+   "glosse": {
+    "de": "nur"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte nur Tee."
+   },
+   "umschrift": "Mujhe sirf chāy hī chāhie.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-081",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-samay",
+   "satz": "मैं सात [बजे] उठता हूँ।",
+   "hinweis": "घड़ी",
+   "glosse": {
+    "de": "Uhr"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe um sieben Uhr auf."
+   },
+   "umschrift": "Main sāt baje uthtā hūn.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-082",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-samay",
+   "satz": "दुकान नौ से पाँच [तक] खुली है।",
+   "hinweis": "अंत",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Der Laden ist von neun bis fünf geöffnet."
+   },
+   "umschrift": "Dukān nau se pānch tak khulī hai.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-083",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-samay",
+   "satz": "खाने के [बाद] हम टहलते हैं।",
+   "hinweis": "पीछे",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Essen gehen wir spazieren."
+   },
+   "umschrift": "Khāne ke bād ham tahalte hain.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-084",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-samay",
+   "satz": "सोने से [पहले] हंस किताब पढ़ता है।",
+   "hinweis": "आगे",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Vor dem Schlafen liest die Gans ein Buch."
+   },
+   "umschrift": "Sone se pahle hans kitāb parhtā hai.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-085",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-samay",
+   "satz": "मैं दो घंटे [में] लौटूँगा।",
+   "hinweis": "भविष्य",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Ich bin in zwei Stunden zurück."
+   },
+   "umschrift": "Main do ghante men lautūngā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-086",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ke-liye",
+   "satz": "यह तोहफ़ा तुम्हारे [लिए] है।",
+   "hinweis": "उद्देश्य",
+   "glosse": {
+    "de": "für"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für dich."
+   },
+   "umschrift": "Yah tohfā tumhāre lie hai.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-087",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ke-liye",
+   "satz": "मैं दोस्तों के [साथ] हूँ।",
+   "hinweis": "संग",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich bin mit Freunden zusammen."
+   },
+   "umschrift": "Main doston ke sāth hūn.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-088",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ke-liye",
+   "satz": "हंस पेड़ के [पीछे] छिपा है।",
+   "hinweis": "पीछे",
+   "glosse": {
+    "de": "hinter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans versteckt sich hinter dem Baum."
+   },
+   "umschrift": "Hans per ke pīchhe chhipā hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-089",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ke-liye",
+   "satz": "बैंक स्टेशन के [सामने] है।",
+   "hinweis": "आगे",
+   "glosse": {
+    "de": "gegenüber"
+   },
+   "uebersetzung": {
+    "de": "Die Bank ist gegenüber dem Bahnhof."
+   },
+   "umschrift": "Baink steshan ke sāmne hai.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-090",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-ke-liye",
+   "satz": "झील हमारे घर के [पास] है।",
+   "hinweis": "नज़दीक",
+   "glosse": {
+    "de": "nahe"
+   },
+   "uebersetzung": {
+    "de": "Der See ist in der Nähe unseres Hauses."
+   },
+   "umschrift": "Jhīl hamāre ghar ke pās hai.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-091",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chuka",
+   "satz": "मैं यह फ़िल्म देख [चुका] हूँ।",
+   "hinweis": "चुकना (मैं, पुरुष)",
+   "glosse": {
+    "de": "habe schon"
+   },
+   "uebersetzung": {
+    "de": "Ich habe diesen Film schon gesehen."
+   },
+   "umschrift": "Main yah film dekh chukā hūn.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-092",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chuka",
+   "satz": "ट्रेन जा [चुकी] है।",
+   "hinweis": "चुकना (ट्रेन, f)",
+   "glosse": {
+    "de": "ist schon"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist schon abgefahren."
+   },
+   "umschrift": "Tren jā chukī hai.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-093",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chuka",
+   "satz": "हंस खाना खा [चुका] है।",
+   "hinweis": "चुकना (हंस)",
+   "glosse": {
+    "de": "hat schon"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat schon gegessen."
+   },
+   "umschrift": "Hans khānā khā chukā hai.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-094",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chuka",
+   "satz": "हम टिकट ख़रीद [चुके] हैं।",
+   "hinweis": "चुकना (हम)",
+   "glosse": {
+    "de": "haben schon"
+   },
+   "uebersetzung": {
+    "de": "Wir haben die Tickets schon gekauft."
+   },
+   "umschrift": "Ham tikat kharīd chuke hain.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-095",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-chuka",
+   "satz": "प्रिया घर पहुँच [चुकी] थी।",
+   "hinweis": "चुकना (प्रिया)",
+   "glosse": {
+    "de": "war schon"
+   },
+   "uebersetzung": {
+    "de": "Priya war schon zu Hause angekommen."
+   },
+   "umschrift": "Priyā ghar pahunch chukī thī.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-096",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-isliye",
+   "satz": "मैं थका था, [इसलिए] जल्दी सो गया।",
+   "hinweis": "नतीजा",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Ich war müde, deshalb ging ich früh schlafen."
+   },
+   "umschrift": "Main thakā thā, islie jaldī so gayā.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-097",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-isliye",
+   "satz": "हंस ख़ुश है [क्योंकि] धूप निकली है।",
+   "hinweis": "कारण",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist froh, weil die Sonne scheint."
+   },
+   "umschrift": "Hans khush hai kyonki dhūp niklī hai.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-098",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-isliye",
+   "satz": "बस नहीं आई, [इसलिए] हम पैदल गए।",
+   "hinweis": "नतीजा",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Der Bus kam nicht, deshalb gingen wir zu Fuß."
+   },
+   "umschrift": "Bas nahīn āī, islie ham paidal gae.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-099",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-isliye",
+   "satz": "वह नहीं आया [क्योंकि] वह बीमार था।",
+   "hinweis": "कारण",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Er kam nicht, weil er krank war."
+   },
+   "umschrift": "Vah nahīn āyā kyonki vah bīmār thā.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-100",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-isliye",
+   "satz": "दुकान बंद थी, [इसलिए] दूध नहीं मिला।",
+   "hinweis": "नतीजा",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Der Laden war zu, deshalb gab es keine Milch."
+   },
+   "umschrift": "Dukān band thī, islie dūdh nahīn milā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-101",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-vinamr",
+   "satz": "क्या आप मेरी मदद कर [सकते] हैं?",
+   "hinweis": "सकना (आप)",
+   "glosse": {
+    "de": "könnten"
+   },
+   "uebersetzung": {
+    "de": "Könnten Sie mir helfen?"
+   },
+   "umschrift": "Kyā āp merī madad kar sakte hain?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-102",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-vinamr",
+   "satz": "ज़रा नमक [दीजिए]।",
+   "hinweis": "देना (आप)",
+   "glosse": {
+    "de": "geben Sie"
+   },
+   "uebersetzung": {
+    "de": "Geben Sie mir bitte mal das Salz."
+   },
+   "umschrift": "Zarā namak dījie.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-103",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-vinamr",
+   "satz": "कृपया यहाँ [रुकिएगा]।",
+   "hinweis": "रुकना (आप, भविष्य)",
+   "glosse": {
+    "de": "warten Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte warten Sie hier."
+   },
+   "umschrift": "Kripyā yahān rukiegā.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-104",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-vinamr",
+   "satz": "[ज़रा] खिड़की बंद कर दीजिए।",
+   "hinweis": "थोड़ा",
+   "glosse": {
+    "de": "mal"
+   },
+   "uebersetzung": {
+    "de": "Machen Sie bitte mal das Fenster zu."
+   },
+   "umschrift": "Zarā khirkī band kar dījie.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-105",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-vinamr",
+   "satz": "क्या आप फिर से [बताएँगे]?",
+   "hinweis": "बताना (आप)",
+   "glosse": {
+    "de": "sagen Sie"
+   },
+   "uebersetzung": {
+    "de": "Würden Sie das noch einmal sagen?"
+   },
+   "umschrift": "Kyā āp phir se batāenge?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-106",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-kitna",
+   "satz": "तुम्हारे [कितने] भाई हैं?",
+   "hinweis": "कितना (भाई, m Pl.)",
+   "glosse": {
+    "de": "wie viele"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Brüder hast du?"
+   },
+   "umschrift": "Tumhāre kitne bhāī hain?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-107",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-kitna",
+   "satz": "चाय में [थोड़ी] चीनी डालो।",
+   "hinweis": "थोड़ा (चीनी, f)",
+   "glosse": {
+    "de": "etwas"
+   },
+   "uebersetzung": {
+    "de": "Tu etwas Zucker in den Tee."
+   },
+   "umschrift": "Chāy men thorī chīnī dālo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-108",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-kitna",
+   "satz": "हंस ने [सारा] पानी पी लिया।",
+   "hinweis": "सब (पानी, m)",
+   "glosse": {
+    "de": "das ganze"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat das ganze Wasser getrunken."
+   },
+   "umschrift": "Hans ne sārā pānī pī liyā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-a2-109",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-kitna",
+   "satz": "इस शहर में [बहुत] लोग रहते हैं।",
+   "hinweis": "अधिक",
+   "glosse": {
+    "de": "viele"
+   },
+   "uebersetzung": {
+    "de": "In dieser Stadt leben viele Menschen."
+   },
+   "umschrift": "Is shahar men bahut log rahte hain.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-a2-110",
+   "ziel": "hi",
+   "niveau": "a2",
+   "thema": "hi-a2-kitna",
+   "satz": "यह साड़ी [कितनी] सुंदर है!",
+   "hinweis": "कितना (साड़ी, f)",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie schön dieser Sari ist!"
+   },
+   "umschrift": "Yah sārī kitnī sundar hai!",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  }
+ ]
+}

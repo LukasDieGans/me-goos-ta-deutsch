@@ -1,0 +1,1851 @@
+{
+ "ziel": "hi",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-hi-b2-001",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[रोता] हुआ बच्चा माँ को ढूँढ रहा है।",
+   "hinweis": "रोना",
+   "glosse": {
+    "de": "weinende"
+   },
+   "uebersetzung": {
+    "de": "Das weinende Kind sucht seine Mutter."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-002",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "हंस को [उबले] हुए आलू पसंद हैं।",
+   "hinweis": "उबलना",
+   "glosse": {
+    "de": "gekochte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans mag gekochte Kartoffeln."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-003",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[सोता] हुआ हंस धीरे-धीरे खर्राटे लेता है।",
+   "hinweis": "सोना",
+   "glosse": {
+    "de": "schlafende"
+   },
+   "uebersetzung": {
+    "de": "Die schlafende Gans schnarcht leise."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-004",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[चोरी] हुई साइकिल मिल गई।",
+   "hinweis": "चोरी होना",
+   "glosse": {
+    "de": "gestohlene"
+   },
+   "uebersetzung": {
+    "de": "Das gestohlene Fahrrad wurde gefunden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-005",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[बढ़ती] हुई क़ीमतों से सब परेशान हैं।",
+   "hinweis": "बढ़ना",
+   "glosse": {
+    "de": "steigenden"
+   },
+   "uebersetzung": {
+    "de": "Alle leiden unter den steigenden Preisen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-006",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "मेज़ पर [रखी] हुई किताब किसकी है?",
+   "hinweis": "रखना",
+   "glosse": {
+    "de": "liegende"
+   },
+   "uebersetzung": {
+    "de": "Wem gehört das Buch, das auf dem Tisch liegt?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-007",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[पके] हुए आम बहुत मीठे होते हैं।",
+   "hinweis": "पकना",
+   "glosse": {
+    "de": "reifen"
+   },
+   "uebersetzung": {
+    "de": "Reife Mangos sind sehr süß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-008",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "दीवार पर [टँगी] हुई तस्वीर पुरानी है।",
+   "hinweis": "टँगना",
+   "glosse": {
+    "de": "hängende"
+   },
+   "uebersetzung": {
+    "de": "Das Bild, das an der Wand hängt, ist alt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-009",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[भागती] हुई ट्रेन में मत चढ़ो।",
+   "hinweis": "भागना",
+   "glosse": {
+    "de": "fahrenden"
+   },
+   "uebersetzung": {
+    "de": "Steig nicht in einen fahrenden Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-010",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-krdant",
+   "satz": "[खोई] हुई चाबी सोफ़े के नीचे थी।",
+   "hinweis": "खोना",
+   "glosse": {
+    "de": "verlorene"
+   },
+   "uebersetzung": {
+    "de": "Der verlorene Schlüssel lag unter dem Sofa."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-011",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "पुल अभी बनाया जा [रहा] है।",
+   "hinweis": "रहना (अभी)",
+   "glosse": {
+    "de": "wird gerade"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wird gerade gebaut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-012",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "यह पुल 1990 में बनाया [गया] था।",
+   "hinweis": "जाना (भूत)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Diese Brücke wurde 1990 gebaut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-013",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "नया स्टेशन अगले साल खोला [जाएगा]।",
+   "hinweis": "जाना (भविष्य)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Der neue Bahnhof wird nächstes Jahr eröffnet."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-014",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "आवेदन शुक्रवार तक भरा जाना [चाहिए]।",
+   "hinweis": "ज़रूरी",
+   "glosse": {
+    "de": "muss"
+   },
+   "uebersetzung": {
+    "de": "Der Antrag muss bis Freitag ausgefüllt werden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-015",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "हंस को तालाब की रानी [चुना] गया है।",
+   "hinweis": "चुनना",
+   "glosse": {
+    "de": "gewählt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zur Königin des Teichs gewählt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-016",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "यह समस्या आसानी से हल की जा [सकती] है।",
+   "hinweis": "सकना (समस्या, f)",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Dieses Problem kann leicht gelöst werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-017",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "सारे बिस्कुट खा लिए [गए] हैं।",
+   "hinweis": "जाना (बहुवचन)",
+   "glosse": {
+    "de": "wurden"
+   },
+   "uebersetzung": {
+    "de": "Alle Kekse wurden gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-018",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-karmvachya-b2",
+   "satz": "यह तस्वीर किसके द्वारा [बनाई] गई?",
+   "hinweis": "बनाना (तस्वीर, f)",
+   "glosse": {
+    "de": "gemalt"
+   },
+   "uebersetzung": {
+    "de": "Von wem wurde dieses Bild gemalt?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-019",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "अगर मुझे पता [होता], तो मैं आ जाता।",
+   "hinweis": "होना",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich es gewusst hätte, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-020",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "अगर तुम आए होते, तो हंस से [मिलते]।",
+   "hinweis": "मिलना",
+   "glosse": {
+    "de": "hättest getroffen"
+   },
+   "uebersetzung": {
+    "de": "Wenn du gekommen wärst, hättest du die Gans getroffen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-021",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "तुम्हारी मदद के बिना हम कभी सफल न [होते]।",
+   "hinweis": "होना (हम)",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Ohne deine Hilfe hätten wir es nie geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-022",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "काश मैं भी साथ [गया] होता!",
+   "hinweis": "जाना (मैं, पुरुष)",
+   "glosse": {
+    "de": "gefahren"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich doch nur mitgefahren!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-023",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "हंस लगभग पानी में गिर [जाता]।",
+   "hinweis": "जाना",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wäre fast ins Wasser gefallen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-024",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "अगर बस समय पर आती, तो हम देर से न [पहुँचते]।",
+   "hinweis": "पहुँचना (हम)",
+   "glosse": {
+    "de": "wären angekommen"
+   },
+   "uebersetzung": {
+    "de": "Wenn der Bus pünktlich gekommen wäre, wären wir nicht zu spät gekommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-025",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "तुम्हें पहले फ़ोन करना चाहिए [था]।",
+   "hinweis": "होना (भूत)",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Du hättest früher anrufen sollen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-026",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sharti-b2",
+   "satz": "[काश] आज छुट्टी होती!",
+   "hinweis": "इच्छा",
+   "glosse": {
+    "de": "wenn doch"
+   },
+   "uebersetzung": {
+    "de": "Wenn heute doch frei wäre!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-027",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "सब लोग अचानक हँस [पड़े]।",
+   "hinweis": "पड़ना (अचानक)",
+   "glosse": {
+    "de": "(brachen aus)"
+   },
+   "uebersetzung": {
+    "de": "Alle brachen plötzlich in Lachen aus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-028",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "बच्चा नींद से चौंक [उठा]।",
+   "hinweis": "उठना (अचानक)",
+   "glosse": {
+    "de": "(schreckte hoch)"
+   },
+   "uebersetzung": {
+    "de": "Das Kind schreckte aus dem Schlaf hoch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-029",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "मैंने तुम्हारे लिए खाना बना [रखा] है।",
+   "hinweis": "रखना (पहले से)",
+   "glosse": {
+    "de": "(schon bereit)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe dir schon Essen gemacht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-030",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "हंस घर से निकल [पड़ा]।",
+   "hinweis": "पड़ना (चल देना)",
+   "glosse": {
+    "de": "(machte sich auf)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans machte sich auf den Weg."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-031",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "अँधेरा होता [चला] गया।",
+   "hinweis": "चलना (धीरे-धीरे)",
+   "glosse": {
+    "de": "(immer mehr)"
+   },
+   "uebersetzung": {
+    "de": "Es wurde allmählich dunkel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-032",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "उसने ग़ुस्से में चिट्ठी फाड़ [डाली]।",
+   "hinweis": "डालना (पूरी तरह)",
+   "glosse": {
+    "de": "(zerriss)"
+   },
+   "uebersetzung": {
+    "de": "Im Zorn zerriss er den Brief."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-033",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "यह बात ध्यान में [रखिए]।",
+   "hinweis": "रखना (आप)",
+   "glosse": {
+    "de": "(behalten)"
+   },
+   "uebersetzung": {
+    "de": "Behalten Sie das im Kopf."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-034",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanyukt-b2",
+   "satz": "अचानक पेड़ से एक बंदर कूद [पड़ा]।",
+   "hinweis": "पड़ना",
+   "glosse": {
+    "de": "(sprang herunter)"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich sprang ein Affe vom Baum."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-035",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "उसने कहा कि वह बीमार [है]।",
+   "hinweis": "होना",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Sie sagte, sie sei krank."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-036",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "कोच ने बताया कि उसे कुछ नहीं [पता] था।",
+   "hinweis": "मालूम",
+   "glosse": {
+    "de": "gewusst"
+   },
+   "uebersetzung": {
+    "de": "Der Trainer sagte, er habe nichts gewusst."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-037",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "हंस का दावा है कि वह चील की तरह उड़ [सकता] है।",
+   "hinweis": "सकना (हंस)",
+   "glosse": {
+    "de": "könne"
+   },
+   "uebersetzung": {
+    "de": "Die Gans behauptet, sie könne fliegen wie ein Adler."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-038",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "माँ ने कहा कि हम जल्दी [सोएँ]।",
+   "hinweis": "सोना (हम, संभावनार्थ)",
+   "glosse": {
+    "de": "sollen schlafen"
+   },
+   "uebersetzung": {
+    "de": "Mama sagte, wir sollen früh schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-039",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "उसने पूछा [कि] क्या कल हमारे पास समय है।",
+   "hinweis": "संयोजक",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er fragte, ob wir morgen Zeit haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-040",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "डॉक्टर ने कहा कि मैं आराम [करूँ]।",
+   "hinweis": "करना (मैं, संभावनार्थ)",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Der Arzt sagte, ich solle mich ausruhen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-041",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "गवाहों के अनुसार चालक ने ब्रेक नहीं [लगाया]।",
+   "hinweis": "लगाना (ब्रेक)",
+   "glosse": {
+    "de": "gebremst"
+   },
+   "uebersetzung": {
+    "de": "Laut Zeugen hat der Fahrer nicht gebremst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-042",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-pratyaksh",
+   "satz": "मेई कहती है कि उसे इस बारे में कुछ नहीं [पता]।",
+   "hinweis": "मालूम",
+   "glosse": {
+    "de": "wisse"
+   },
+   "uebersetzung": {
+    "de": "Mei sagt, sie wisse nichts davon."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-043",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "[जो भी] आए, उसे चाय पिलाओ।",
+   "hinweis": "कोई भी",
+   "glosse": {
+    "de": "wer auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wer auch immer kommt, gib ihm Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-044",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "[जहाँ भी] हंस जाता है, लोग मुस्कुराते हैं।",
+   "hinweis": "कोई भी जगह",
+   "glosse": {
+    "de": "wo auch immer"
+   },
+   "uebersetzung": {
+    "de": "Wohin die Gans auch geht, die Leute lächeln."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-045",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "[जैसा] तुम कहोगे, वैसा ही होगा।",
+   "hinweis": "तरीक़ा",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Es wird so sein, wie du sagst."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-046",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "जो कुछ तुम कहते हो, [वह] सच है।",
+   "hinweis": "सहसंबंधी",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Alles, was du sagst, ist wahr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-047",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "[जिसके] साथ मैं यात्रा करती हूँ, वह मेरी सहेली है।",
+   "hinweis": "जो + के साथ",
+   "glosse": {
+    "de": "mit der"
+   },
+   "uebersetzung": {
+    "de": "Die, mit der ich reise, ist meine Freundin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-048",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "[जब भी] बारिश होती है, हंस नाचता है।",
+   "hinweis": "कोई भी समय",
+   "glosse": {
+    "de": "immer wenn"
+   },
+   "uebersetzung": {
+    "de": "Immer wenn es regnet, tanzt die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-049",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "जैसा देश, [वैसा] भेष।",
+   "hinweis": "सहसंबंधी",
+   "glosse": {
+    "de": "so"
+   },
+   "uebersetzung": {
+    "de": "Andere Länder, andere Sitten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-050",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jo-bhi",
+   "satz": "जिस शहर में मैं पैदा हुआ, [वह] समुद्र के किनारे है।",
+   "hinweis": "सहसंबंधी",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Stadt, in der ich geboren wurde, liegt am Meer."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-051",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-hoga",
+   "satz": "बत्ती जल रही है, हंस घर पर [होगा]।",
+   "hinweis": "होना (अनुमान)",
+   "glosse": {
+    "de": "wird sein"
+   },
+   "uebersetzung": {
+    "de": "Das Licht ist an, die Gans wird zu Hause sein."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-052",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-hoga",
+   "satz": "उसकी ट्रेन छूट गई [होगी]।",
+   "hinweis": "होना (ट्रेन, f)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Sie wird den Zug verpasst haben."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-053",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-hoga",
+   "satz": "अब तक वह पहुँच गया [होगा]।",
+   "hinweis": "होना (वह, पुरुष)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Inzwischen wird er angekommen sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-054",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-hoga",
+   "satz": "तुम थक गए [होगे]।",
+   "hinweis": "होना (तुम)",
+   "glosse": {
+    "de": "wirst"
+   },
+   "uebersetzung": {
+    "de": "Du wirst müde sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-055",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-hoga",
+   "satz": "हंस सो गया होगा, इसलिए फ़ोन नहीं [उठा] रहा।",
+   "hinweis": "उठाना",
+   "glosse": {
+    "de": "abnehmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist wohl eingeschlafen, deshalb nimmt sie nicht ab."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-056",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-balki",
+   "satz": "वह न सिर्फ़ होशियार है, [बल्कि] मज़ाकिया भी है।",
+   "hinweis": "विरोध + जोड़",
+   "glosse": {
+    "de": "sondern"
+   },
+   "uebersetzung": {
+    "de": "Sie ist nicht nur klug, sondern auch lustig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-057",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-balki",
+   "satz": "हंस [न] कॉफ़ी पीता है, न चाय।",
+   "hinweis": "ना (दोनों)",
+   "glosse": {
+    "de": "weder"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trinkt weder Kaffee noch Tee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-058",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-balki",
+   "satz": "[या तो] हम अभी चलें, या यहीं रुकें।",
+   "hinweis": "चुनाव",
+   "glosse": {
+    "de": "entweder"
+   },
+   "uebersetzung": {
+    "de": "Entweder gehen wir jetzt, oder wir bleiben hier."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-059",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-balki",
+   "satz": "होटल महँगा [ज़रूर] था, पर बहुत सुंदर था।",
+   "hinweis": "सच है",
+   "glosse": {
+    "de": "zwar"
+   },
+   "uebersetzung": {
+    "de": "Das Hotel war zwar teuer, aber sehr schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-060",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-balki",
+   "satz": "रवि हिंदी ही नहीं, तमिल [भी] बोलता है।",
+   "hinweis": "और",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Ravi spricht nicht nur Hindi, sondern auch Tamil."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-061",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bavjood",
+   "satz": "बारिश के [बावजूद] हम घूमने गए।",
+   "hinweis": "फिर भी",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz des Regens gingen wir wandern."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-062",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bavjood",
+   "satz": "[हालाँकि] हंस थका था, फिर भी उसने नाच किया।",
+   "hinweis": "विरोध",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl die Gans müde war, tanzte sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-063",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bavjood",
+   "satz": "वह बीमार था, [फिर भी] काम पर गया।",
+   "hinweis": "विरोध",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Er war krank, trotzdem ging er zur Arbeit."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-064",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bavjood",
+   "satz": "आलोचना के बावजूद वह अपनी योजना पर [अड़ा] रहा।",
+   "hinweis": "अड़ना",
+   "glosse": {
+    "de": "hielt fest"
+   },
+   "uebersetzung": {
+    "de": "Trotz der Kritik hielt er an seinem Plan fest."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-065",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bavjood",
+   "satz": "हालाँकि टिकट महँगा था, [फिर भी] हमने ख़रीदा।",
+   "hinweis": "विरोध",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Obwohl das Ticket teuer war, haben wir es gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-066",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-vajah",
+   "satz": "तूफ़ान की [वजह] से मैच रद्द हो गया।",
+   "hinweis": "कारण (बोलचाल)",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Wegen des Sturms wurde das Spiel abgesagt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-067",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-vajah",
+   "satz": "हड़ताल के [कारण] आज कोई ट्रेन नहीं चल रही।",
+   "hinweis": "वजह (औपचारिक)",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Wegen des Streiks fährt heute kein Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-068",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-vajah",
+   "satz": "जाम की वजह [से] हम देर से पहुँचे।",
+   "hinweis": "पोस्टपोज़िशन",
+   "glosse": {
+    "de": "(wegen)"
+   },
+   "uebersetzung": {
+    "de": "Wegen des Staus kamen wir zu spät."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-069",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-vajah",
+   "satz": "उसकी सर्दी के कारण वह बिस्तर पर [है]।",
+   "hinweis": "होना",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Wegen ihrer Erkältung liegt sie im Bett."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-070",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-vajah",
+   "satz": "बहुत बर्फ़ गिरी, [इसलिए] स्कूल बंद रहा।",
+   "hinweis": "नतीजा",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Es schneite stark, deshalb blieb die Schule geschlossen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-071",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-rahna",
+   "satz": "हंस पूरी रात गाता [रहा]।",
+   "hinweis": "रहना (भूत)",
+   "glosse": {
+    "de": "weiter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sang die ganze Nacht."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-072",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-rahna",
+   "satz": "बारिश होती [रही]।",
+   "hinweis": "रहना (बारिश, f)",
+   "glosse": {
+    "de": "weiter"
+   },
+   "uebersetzung": {
+    "de": "Es regnete immer weiter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-073",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-rahna",
+   "satz": "मेहनत करते [रहो], सफलता मिलेगी।",
+   "hinweis": "रहना (तुम)",
+   "glosse": {
+    "de": "weiter"
+   },
+   "uebersetzung": {
+    "de": "Arbeite weiter hart, dann kommt der Erfolg."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-074",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-rahna",
+   "satz": "वह मुझे देखकर मुस्कुराती [रही]।",
+   "hinweis": "रहना (वह, स्त्री)",
+   "glosse": {
+    "de": "weiter"
+   },
+   "uebersetzung": {
+    "de": "Sie lächelte mich immer weiter an."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-075",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-rahna",
+   "satz": "मैं तुम्हें फ़ोन [करता] रहूँगा।",
+   "hinweis": "करना",
+   "glosse": {
+    "de": "immer wieder"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich immer wieder an."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-076",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bhavvachya",
+   "satz": "मुझसे और [चला] नहीं जाता।",
+   "hinweis": "चलना",
+   "glosse": {
+    "de": "gehen"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nicht mehr weitergehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-077",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bhavvachya",
+   "satz": "हंस से रात भर [सोया] नहीं गया।",
+   "hinweis": "सोना",
+   "glosse": {
+    "de": "schlafen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans konnte die ganze Nacht nicht schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-078",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bhavvachya",
+   "satz": "इतनी गर्मी में [बैठा] नहीं जाता।",
+   "hinweis": "बैठना",
+   "glosse": {
+    "de": "sitzen"
+   },
+   "uebersetzung": {
+    "de": "Bei dieser Hitze kann man nicht sitzen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-079",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bhavvachya",
+   "satz": "उससे [हँसी] रोकी नहीं गई।",
+   "hinweis": "हँसी (f)",
+   "glosse": {
+    "de": "Lachen"
+   },
+   "uebersetzung": {
+    "de": "Sie konnte ihr Lachen nicht zurückhalten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-080",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-bhavvachya",
+   "satz": "बच्चों से चुप नहीं [रहा] जाता।",
+   "hinweis": "रहना",
+   "glosse": {
+    "de": "still sein"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder können nicht still sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-081",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanjna",
+   "satz": "[तैरना] अच्छी कसरत है।",
+   "hinweis": "तैरना (क्रिया)",
+   "glosse": {
+    "de": "Schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Schwimmen ist ein gutes Training."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-082",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanjna",
+   "satz": "मेरा [बचपन] गाँव में बीता।",
+   "hinweis": "बच्चा + पन",
+   "glosse": {
+    "de": "Kindheit"
+   },
+   "uebersetzung": {
+    "de": "Meine Kindheit verbrachte ich im Dorf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-083",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanjna",
+   "satz": "इस नदी की [लंबाई] कितनी है?",
+   "hinweis": "लंबा + आई",
+   "glosse": {
+    "de": "Länge"
+   },
+   "uebersetzung": {
+    "de": "Wie lang ist dieser Fluss?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-084",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanjna",
+   "satz": "हंस की [सुंदरता] सबको भाती है।",
+   "hinweis": "सुंदर + ता",
+   "glosse": {
+    "de": "Schönheit"
+   },
+   "uebersetzung": {
+    "de": "Die Schönheit der Gans gefällt allen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-085",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-sanjna",
+   "satz": "उसकी [घबराहट] साफ़ दिख रही थी।",
+   "hinweis": "घबराना + आहट",
+   "glosse": {
+    "de": "Nervosität"
+   },
+   "uebersetzung": {
+    "de": "Ihre Nervosität war deutlich zu sehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-086",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-aupcharik",
+   "satz": "कृपया एक सप्ताह के भीतर उत्तर [दें]।",
+   "hinweis": "देना (औपचारिक)",
+   "glosse": {
+    "de": "antworten Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte antworten Sie innerhalb einer Woche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-087",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-aupcharik",
+   "satz": "आपकी [सहायता] के लिए धन्यवाद।",
+   "hinweis": "मदद (औपचारिक)",
+   "glosse": {
+    "de": "Hilfe"
+   },
+   "uebersetzung": {
+    "de": "Danke für Ihre Hilfe."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-088",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-aupcharik",
+   "satz": "कार्यक्रम दस बजे [आरंभ] होगा।",
+   "hinweis": "शुरू (औपचारिक)",
+   "glosse": {
+    "de": "beginnen"
+   },
+   "uebersetzung": {
+    "de": "Die Veranstaltung beginnt um zehn Uhr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-089",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-aupcharik",
+   "satz": "यहाँ पहचान-पत्र [आवश्यक] है।",
+   "hinweis": "ज़रूरी (औपचारिक)",
+   "glosse": {
+    "de": "erforderlich"
+   },
+   "uebersetzung": {
+    "de": "Hier ist ein Ausweis erforderlich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-090",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-aupcharik",
+   "satz": "कृपया हंसों का [ध्यान] रखें।",
+   "hinweis": "ख़याल (औपचारिक)",
+   "glosse": {
+    "de": "Rücksicht"
+   },
+   "uebersetzung": {
+    "de": "Bitte nehmen Sie Rücksicht auf die Gänse."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-hi-b2-091",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jitna",
+   "satz": "[जितना] मैं अभ्यास करता हूँ, उतना बेहतर बोलता हूँ।",
+   "hinweis": "मात्रा",
+   "glosse": {
+    "de": "je mehr"
+   },
+   "uebersetzung": {
+    "de": "Je mehr ich übe, desto besser spreche ich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-092",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jitna",
+   "satz": "जितनी देर हंस सोता है, [उतना] ख़ुश रहता है।",
+   "hinweis": "सहसंबंधी",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je länger die Gans schläft, desto fröhlicher ist sie."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-093",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jitna",
+   "satz": "जितनी जल्दी हम निकलेंगे, उतना [कम] जाम मिलेगा।",
+   "hinweis": "थोड़ा",
+   "glosse": {
+    "de": "weniger"
+   },
+   "uebersetzung": {
+    "de": "Je früher wir losfahren, desto weniger Stau gibt es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-094",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jitna",
+   "satz": "[जितनी] जल्दी हो सके, आ जाओ।",
+   "hinweis": "मात्रा (जल्दी, f)",
+   "glosse": {
+    "de": "so … wie"
+   },
+   "uebersetzung": {
+    "de": "Komm so schnell wie möglich."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-hi-b2-095",
+   "ziel": "hi",
+   "niveau": "b2",
+   "thema": "hi-b2-jitna",
+   "satz": "यह गाना जितना सुनो, उतना ही [अच्छा] लगता है।",
+   "hinweis": "अच्छा",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Je öfter man dieses Lied hört, desto besser gefällt es."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  }
+ ]
+}

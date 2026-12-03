@@ -1,0 +1,2250 @@
+{
+ "ziel": "ar",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ar-a2-001",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "[كَتَبْتُ] رِسَالَةً أَمْسِ.",
+   "hinweis": "كَتَبَ · أَنَا",
+   "glosse": {
+    "de": "schrieb"
+   },
+   "uebersetzung": {
+    "de": "Ich schrieb gestern einen Brief."
+   },
+   "umschrift": "Katabtu risālatan ams.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-002",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "هَلْ [أَكَلْتَ] يَا كَرِيمُ؟",
+   "hinweis": "أَكَلَ · أَنْتَ",
+   "glosse": {
+    "de": "hast gegessen (m.)"
+   },
+   "uebersetzung": {
+    "de": "Hast du gegessen, Karim?"
+   },
+   "umschrift": "Hal akalta jā Karīm?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-003",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "مَاذَا [شَرِبْتِ] يَا آنَا؟",
+   "hinweis": "شَرِبَ · أَنْتِ",
+   "glosse": {
+    "de": "hast getrunken (f.)"
+   },
+   "uebersetzung": {
+    "de": "Was hast du getrunken, Ana?"
+   },
+   "umschrift": "Mādhā scharibti jā Ānā?",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-004",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "الْإِوَزَّةُ [ذَهَبَتْ] إِلَى السُّوقِ.",
+   "hinweis": "ذَهَبَ · هِيَ",
+   "glosse": {
+    "de": "ging"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ging zum Markt."
+   },
+   "umschrift": "Al-’iwazzatu dhahabat ilā s-sūq.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-005",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "مَاتِيُو [لَعِبَ] مَعَ الْكَلْبِ.",
+   "hinweis": "يَلْعَبُ · أَمْسِ",
+   "glosse": {
+    "de": "spielte"
+   },
+   "uebersetzung": {
+    "de": "Mateo spielte mit dem Hund."
+   },
+   "umschrift": "Mātijū la‘iba ma‘a l-kalb.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-006",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "[سَكَنَّا] فِي فِيِينَّا سَنَةً.",
+   "hinweis": "سَكَنَ · نَحْنُ",
+   "glosse": {
+    "de": "wohnten"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnten ein Jahr in Wien."
+   },
+   "umschrift": "Sakannā fī fijīnnā sana.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-007",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "الْأَوْلَادُ [ضَحِكُوا] كَثِيرًا.",
+   "hinweis": "ضَحِكَ · هُمْ",
+   "glosse": {
+    "de": "lachten"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder lachten viel."
+   },
+   "umschrift": "Al-’aulādu dahikū kathīran.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-008",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "مَتَى [وَصَلْتُمْ]؟",
+   "hinweis": "وَصَلَ · أَنْتُمْ",
+   "glosse": {
+    "de": "seid angekommen"
+   },
+   "uebersetzung": {
+    "de": "Wann seid ihr angekommen?"
+   },
+   "umschrift": "Matā wasaltum?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-009",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "الْإِوَزَّةُ [سَبَحَتْ] أَمْسِ.",
+   "hinweis": "سَبَحَ · هِيَ",
+   "glosse": {
+    "de": "schwamm"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwamm gestern."
+   },
+   "umschrift": "Al-’iwazzatu sabahat ams.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-010",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-madi",
+   "satz": "[فَهِمْتُ] الدَّرْسَ الْآنَ.",
+   "hinweis": "فَهِمَ · أَنَا",
+   "glosse": {
+    "de": "habe verstanden"
+   },
+   "uebersetzung": {
+    "de": "Ich habe die Lektion jetzt verstanden."
+   },
+   "umschrift": "Fahimtu d-darsa l-’ān.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-011",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "أُحِبُّ أَنْ [أَسْمَعَ] الْمُوسِيقَى.",
+   "hinweis": "أَسْمَعُ",
+   "glosse": {
+    "de": "hören"
+   },
+   "uebersetzung": {
+    "de": "Ich höre gern Musik."
+   },
+   "umschrift": "Uhibbu an asma‘a l-mūsīqā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-012",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "[لَنْ] أَنْسَى هٰذَا الْيَوْمَ.",
+   "hinweis": "نَفْيُ الْمُسْتَقْبَلِ",
+   "glosse": {
+    "de": "werde nie"
+   },
+   "uebersetzung": {
+    "de": "Ich werde diesen Tag nicht vergessen."
+   },
+   "umschrift": "Lan ansā hādhā l-jaum.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-013",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "الْإِوَزَّةُ لَنْ [تَطْبُخَ] الْيَوْمَ.",
+   "hinweis": "تَطْبُخُ",
+   "glosse": {
+    "de": "kochen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird heute nicht kochen."
+   },
+   "umschrift": "Al-’iwazzatu lan tatbucha l-jaum.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-014",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "أَدْرُسُ [لِكَيْ] أَنْجَحَ.",
+   "hinweis": "الْهَدَفُ",
+   "glosse": {
+    "de": "damit, um zu"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne, um zu bestehen."
+   },
+   "umschrift": "Adrusu likai andschah.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-015",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "هَلْ تُرِيدُونَ أَنْ [تَلْعَبُوا]؟",
+   "hinweis": "تَلْعَبُونَ",
+   "glosse": {
+    "de": "spielen (ihr)"
+   },
+   "uebersetzung": {
+    "de": "Wollt ihr spielen?"
+   },
+   "umschrift": "Hal turīdūna an tal‘abū?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-016",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "يُحِبُّ الْأَوْلَادُ أَنْ [يَرْسُمُوا].",
+   "hinweis": "يَرْسُمُونَ",
+   "glosse": {
+    "de": "malen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder malen gern."
+   },
+   "umschrift": "Juhibbu l-’aulādu an jarsumū.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-017",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "أُرِيدُ أَنْ [تَفْتَحِي] الْبَابَ يَا مُنَى.",
+   "hinweis": "تَفْتَحِينَ",
+   "glosse": {
+    "de": "öffnest (f.)"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte, dass du die Tür öffnest, Muna."
+   },
+   "umschrift": "Urīdu an taftahī l-bāba jā Munā.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-018",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-an-lan",
+   "satz": "تَذْهَبُ الْإِوَزَّةُ إِلَى الْمَاءِ لِكَيْ [تَسْبَحَ].",
+   "hinweis": "تَسْبَحُ",
+   "glosse": {
+    "de": "schwimmt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht zum Wasser, um zu schwimmen."
+   },
+   "umschrift": "Tadhhabu l-’iwazzatu ilā l-mā’i likai tasbah.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-019",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "هٰذِهِ [بُيُوتٌ] قَدِيمَةٌ.",
+   "hinweis": "بَيْتٌ",
+   "glosse": {
+    "de": "Häuser"
+   },
+   "uebersetzung": {
+    "de": "Das sind alte Häuser."
+   },
+   "umschrift": "Hādhihi bujūtun qadīma.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-020",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "زُرْنَا [مُدُنًا] كَثِيرَةً.",
+   "hinweis": "مَدِينَةٌ",
+   "glosse": {
+    "de": "Städte"
+   },
+   "uebersetzung": {
+    "de": "Wir haben viele Städte besucht."
+   },
+   "umschrift": "Zurnā mudunan kathīra.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-021",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "عِنْدِي [أَصْدِقَاءُ] فِي تُونِسَ.",
+   "hinweis": "صَدِيقٌ",
+   "glosse": {
+    "de": "Freunde"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Freunde in Tunis."
+   },
+   "umschrift": "‘Indī asdiqā’u fī Tūnis.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-022",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "الْكُتُبُ [الْجَدِيدَةُ] عَلَى الطَّاوِلَةِ.",
+   "hinweis": "جَدِيدٌ · كُتُبٌ",
+   "glosse": {
+    "de": "neuen (Dinge im Plural)"
+   },
+   "uebersetzung": {
+    "de": "Die neuen Bücher liegen auf dem Tisch."
+   },
+   "umschrift": "Al-kutubu l-dschadīdatu ‘alā t-tāwila.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-023",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "فِي الْحَدِيقَةِ [أَشْجَارٌ] عَالِيَةٌ.",
+   "hinweis": "شَجَرَةٌ",
+   "glosse": {
+    "de": "Bäume"
+   },
+   "uebersetzung": {
+    "de": "Im Garten stehen hohe Bäume."
+   },
+   "umschrift": "Fī l-hadīqati aschdschārun ‘ālija.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-024",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "أَيْنَ [الْمَفَاتِيحُ]؟",
+   "hinweis": "الْمِفْتَاحُ",
+   "glosse": {
+    "de": "die Schlüssel"
+   },
+   "uebersetzung": {
+    "de": "Wo sind die Schlüssel?"
+   },
+   "umschrift": "Aina l-mafātīh?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-025",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "الْإِوَزَّةُ تَعْرِفُ [أَغَانِيَ] جَمِيلَةً.",
+   "hinweis": "أُغْنِيَةٌ",
+   "glosse": {
+    "de": "Lieder"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kennt schöne Lieder."
+   },
+   "umschrift": "Al-’iwazzatu ta‘rifu aghānija dschamīla.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-026",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jam-taksir",
+   "satz": "هٰؤُلَاءِ [رِجَالٌ] مِنَ الْقَرْيَةِ.",
+   "hinweis": "رَجُلٌ",
+   "glosse": {
+    "de": "Männer"
+   },
+   "uebersetzung": {
+    "de": "Das sind Männer aus dem Dorf."
+   },
+   "umschrift": "Hā’ulā’i ridschālun mina l-qarja.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-027",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "هَلْ [تَسْمَعُنِي]؟",
+   "hinweis": "تَسْمَعُ أَنَا",
+   "glosse": {
+    "de": "hörst mich"
+   },
+   "uebersetzung": {
+    "de": "Hörst du mich?"
+   },
+   "umschrift": "Hal tasma‘unī?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-028",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "الْكِتَابُ جَيِّدٌ. [قَرَأْتُهُ] أَمْسِ.",
+   "hinweis": "قَرَأْتُ الْكِتَابَ",
+   "glosse": {
+    "de": "habe es gelesen"
+   },
+   "uebersetzung": {
+    "de": "Das Buch ist gut. Ich habe es gestern gelesen."
+   },
+   "umschrift": "Al-kitābu dschajjid. Qara’tuhu ams.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-029",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "أَيْنَ الْإِوَزَّةُ؟ أَنَا [أَبْحَثُ] عَنْهَا.",
+   "hinweis": "بَحَثَ · أَنَا",
+   "glosse": {
+    "de": "suche"
+   },
+   "uebersetzung": {
+    "de": "Wo ist die Gans? Ich suche sie."
+   },
+   "umschrift": "Aina l-’iwazza? Anā abhathu ‘anhā.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-030",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "هٰذِهِ أُغْنِيَةٌ جَمِيلَةٌ. [أُحِبُّهَا].",
+   "hinweis": "أُحِبُّ الْأُغْنِيَةَ",
+   "glosse": {
+    "de": "ich mag es"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein schönes Lied. Ich mag es."
+   },
+   "umschrift": "Hādhihi ughnijatun dschamīla. Uhibbuhā.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-031",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "[سَاعَدَنَا] الْجَارُ أَمْسِ.",
+   "hinweis": "سَاعَدَ نَحْنُ",
+   "glosse": {
+    "de": "half uns"
+   },
+   "uebersetzung": {
+    "de": "Der Nachbar half uns gestern."
+   },
+   "umschrift": "Sā‘adanā l-dschāru ams.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-032",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "الْأَوْلَادُ هُنَا. هَلْ [تَرَاهُمْ]؟",
+   "hinweis": "تَرَى الْأَوْلَادَ",
+   "glosse": {
+    "de": "siehst sie (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder sind hier. Siehst du sie?"
+   },
+   "umschrift": "Al-’aulādu hunā. Hal tarāhum?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-033",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "[أَعْرِفُكَ] يَا مُرَادُ!",
+   "hinweis": "أَعْرِفُ أَنْتَ",
+   "glosse": {
+    "de": "ich kenne dich (m.)"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne dich, Murad!"
+   },
+   "umschrift": "A‘rifuka jā Murād!",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-034",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-damair-nasb",
+   "satz": "الْإِوَزَّةُ جَائِعَةٌ. مَنْ [يُطْعِمُهَا]؟",
+   "hinweis": "يُطْعِمُ الْإِوَزَّةَ",
+   "glosse": {
+    "de": "füttert sie"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist hungrig. Wer füttert sie?"
+   },
+   "umschrift": "Al-’iwazzatu dschā’i‘a. Man jut‘imuhā?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-035",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "الْإِوَزَّةُ [أَكْبَرُ] مِنَ الْبَطَّةِ.",
+   "hinweis": "كَبِيرٌ",
+   "glosse": {
+    "de": "größer"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "umschrift": "Al-’iwazzatu akbaru mina l-batta.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-036",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "الْقِطَارُ [أَسْرَعُ] مِنَ الْحَافِلَةِ.",
+   "hinweis": "سَرِيعٌ",
+   "glosse": {
+    "de": "schneller"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist schneller als der Bus."
+   },
+   "umschrift": "Al-qitāru asra‘u mina l-hāfila.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-037",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "أُخْتِي أَصْغَرُ [مِنِّي].",
+   "hinweis": "مِنْ + أَنَا",
+   "glosse": {
+    "de": "als ich"
+   },
+   "uebersetzung": {
+    "de": "Meine Schwester ist jünger als ich."
+   },
+   "umschrift": "Uchtī asgharu minnī.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-038",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "الْيَوْمَ الْجَوُّ [أَجْمَلُ] مِنْ أَمْسِ.",
+   "hinweis": "جَمِيلٌ",
+   "glosse": {
+    "de": "schöner"
+   },
+   "uebersetzung": {
+    "de": "Heute ist das Wetter schöner als gestern."
+   },
+   "umschrift": "Al-jauma l-dschawwu adschmalu min ams.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-039",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "الْقَاهِرَةُ [أَكْبَرُ] مَدِينَةٍ فِي مِصْرَ.",
+   "hinweis": "كَبِيرٌ",
+   "glosse": {
+    "de": "größte"
+   },
+   "uebersetzung": {
+    "de": "Kairo ist die größte Stadt Ägyptens."
+   },
+   "umschrift": "Al-qāhiratu akbaru madīnatin fī Misr.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-040",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "هٰذِهِ [أَطْوَلُ] إِوَزَّةٍ هُنَا.",
+   "hinweis": "طَوِيلٌ",
+   "glosse": {
+    "de": "größte, längste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die längste Gans hier."
+   },
+   "umschrift": "Hādhihi atwalu iwazzatin hunā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-041",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "الصِّحَّةُ [أَهَمُّ] مِنَ الْمَالِ.",
+   "hinweis": "مُهِمٌّ",
+   "glosse": {
+    "de": "wichtiger"
+   },
+   "uebersetzung": {
+    "de": "Gesundheit ist wichtiger als Geld."
+   },
+   "umschrift": "As-sihhatu ahammu mina l-māl.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-042",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-muqarana",
+   "satz": "هٰذَا الْمَطْعَمُ [أَرْخَصُ] مِنْ ذٰلِكَ.",
+   "hinweis": "رَخِيصٌ",
+   "glosse": {
+    "de": "billiger"
+   },
+   "uebersetzung": {
+    "de": "Dieses Restaurant ist billiger als jenes."
+   },
+   "umschrift": "Hādhā l-mat‘amu archasu min dhālik.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-043",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "سَافَرْنَا [إِلَى] الْمَغْرِبِ.",
+   "hinweis": "عَكْسُ: مِنْ",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Wir sind nach Marokko gereist."
+   },
+   "umschrift": "Sāfarnā ilā l-maghrib.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-044",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "رَجَعَ كَوَامِي [مِنَ] الْعَمَلِ.",
+   "hinweis": "عَكْسُ: إِلَى",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Kwame kam von der Arbeit zurück."
+   },
+   "umschrift": "Radscha‘a Kawāmī mina l-‘amal.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-045",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "أَكْتُبُ [بِالْقَلَمِ].",
+   "hinweis": "الْقَلَمُ · الْأَدَاةُ",
+   "glosse": {
+    "de": "mit dem Stift"
+   },
+   "uebersetzung": {
+    "de": "Ich schreibe mit dem Stift."
+   },
+   "umschrift": "Aktubu bil-qalam.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-046",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "هٰذِهِ الْهَدِيَّةُ [لِلْإِوَزَّةِ].",
+   "hinweis": "الْإِوَزَّةُ · لِمَنْ؟",
+   "glosse": {
+    "de": "für die Gans"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für die Gans."
+   },
+   "umschrift": "Hādhihi l-hadijjatu lil-’iwazza.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-047",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "نَتَكَلَّمُ [عَنِ] الْفِيلْمِ.",
+   "hinweis": "الْمَوْضُوعُ",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Wir sprechen über den Film."
+   },
+   "umschrift": "Natakallamu ‘ani l-fīlm.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-048",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "ذَهَبَتْ [مَعَ] صَدِيقَتِهَا.",
+   "hinweis": "لَيْسَتْ وَحْدَهَا",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Sie ging mit ihrer Freundin."
+   },
+   "umschrift": "Dhahabat ma‘a sadīqatihā.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-049",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "نَذْهَبُ إِلَى الْعَمَلِ [بِالْحَافِلَةِ].",
+   "hinweis": "الْحَافِلَةُ · كَيْفَ؟",
+   "glosse": {
+    "de": "mit dem Bus"
+   },
+   "uebersetzung": {
+    "de": "Wir fahren mit dem Bus zur Arbeit."
+   },
+   "umschrift": "Nadhhabu ilā l-‘amali bil-hāfila.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-050",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-jarr",
+   "satz": "أُخْتِي [عِنْدَ] الطَّبِيبِ.",
+   "hinweis": "أَيْنَ؟ · شَخْصٌ",
+   "glosse": {
+    "de": "beim"
+   },
+   "uebersetzung": {
+    "de": "Meine Schwester ist beim Arzt."
+   },
+   "umschrift": "Uchtī ‘inda t-tabīb.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-051",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-lam",
+   "satz": "[لَمْ] أَفْهَمِ السُّؤَالَ.",
+   "hinweis": "نَفْيُ الْمَاضِي",
+   "glosse": {
+    "de": "nicht (Vergangenheit)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe die Frage nicht verstanden."
+   },
+   "umschrift": "Lam afhami s-su’āl.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-052",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-lam",
+   "satz": "الْإِوَزَّةُ لَمْ [تَنَمْ] أَمْسِ.",
+   "hinweis": "تَنَامُ",
+   "glosse": {
+    "de": "schlief (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat gestern nicht geschlafen."
+   },
+   "umschrift": "Al-’iwazzatu lam tanam ams.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-053",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-lam",
+   "satz": "لَمْ [يَكْتُبْ] سَامِي الرِّسَالَةَ.",
+   "hinweis": "يَكْتُبُ",
+   "glosse": {
+    "de": "schrieb (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Sami hat den Brief nicht geschrieben."
+   },
+   "umschrift": "Lam jaktub Sāmī r-risāla.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-054",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-lam",
+   "satz": "الضُّيُوفُ لَمْ [يَأْكُلُوا] الْكَعْكَةَ.",
+   "hinweis": "يَأْكُلُونَ",
+   "glosse": {
+    "de": "aßen (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gäste haben den Kuchen nicht gegessen."
+   },
+   "umschrift": "Ad-dujūfu lam ja’kulū l-ka‘ka.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-055",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-lam",
+   "satz": "لَمْ [نَذْهَبْ] إِلَى الْبَحْرِ.",
+   "hinweis": "نَذْهَبُ",
+   "glosse": {
+    "de": "gingen (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Wir sind nicht ans Meer gefahren."
+   },
+   "umschrift": "Lam nadhhab ilā l-bahr.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-056",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-sawfa",
+   "satz": "[سَأَكْتُبُ] لَكِ غَدًا.",
+   "hinweis": "أَكْتُبُ · سَـ",
+   "glosse": {
+    "de": "werde schreiben"
+   },
+   "uebersetzung": {
+    "de": "Ich werde dir morgen schreiben."
+   },
+   "umschrift": "Sa’aktubu laki ghadan.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-057",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-sawfa",
+   "satz": "[سَوْفَ] نَزُورُ الْجَدَّةَ.",
+   "hinweis": "الْمُسْتَقْبَلُ",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Wir werden die Oma besuchen."
+   },
+   "umschrift": "Saufa nazūru l-dschadda.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-058",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-sawfa",
+   "satz": "الْإِوَزَّةُ [سَتُسَافِرُ] فِي الصَّيْفِ.",
+   "hinweis": "تُسَافِرُ · سَـ",
+   "glosse": {
+    "de": "wird verreisen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird im Sommer verreisen."
+   },
+   "umschrift": "Al-’iwazzatu satusāfiru fī s-saif.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-059",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-sawfa",
+   "satz": "مَتَى [سَتَرْجِعُ] يَا نُوحُ؟",
+   "hinweis": "تَرْجِعُ · سَـ",
+   "glosse": {
+    "de": "wirst zurückkommen"
+   },
+   "uebersetzung": {
+    "de": "Wann wirst du zurückkommen, Noah?"
+   },
+   "umschrift": "Matā satardschi‘u jā Nūh?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-060",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-sawfa",
+   "satz": "[سَيَبْدَأُ] الْفِيلْمُ بَعْدَ قَلِيلٍ.",
+   "hinweis": "يَبْدَأُ · سَـ",
+   "glosse": {
+    "de": "wird anfangen"
+   },
+   "uebersetzung": {
+    "de": "Der Film wird gleich anfangen."
+   },
+   "umschrift": "Sajabda’u l-fīlmu ba‘da qalīl.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-061",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-amr",
+   "satz": "[اُكْتُبْ] اسْمَكَ هُنَا يَا سَامِي.",
+   "hinweis": "تَكْتُبُ · أَنْتَ",
+   "glosse": {
+    "de": "schreib (m.)"
+   },
+   "uebersetzung": {
+    "de": "Schreib deinen Namen hierher, Sami."
+   },
+   "umschrift": "Uktub ismaka hunā jā Sāmī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-062",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-amr",
+   "satz": "[اِفْتَحِي] النَّافِذَةَ يَا لَيْلَى.",
+   "hinweis": "تَفْتَحِينَ · أَنْتِ",
+   "glosse": {
+    "de": "öffne (f.)"
+   },
+   "uebersetzung": {
+    "de": "Öffne das Fenster, Leila."
+   },
+   "umschrift": "Iftahī n-nāfidhata jā Lailā.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-063",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-amr",
+   "satz": "[اِجْلِسُوا] يَا أَوْلَادُ!",
+   "hinweis": "تَجْلِسُونَ · أَنْتُمْ",
+   "glosse": {
+    "de": "setzt euch"
+   },
+   "uebersetzung": {
+    "de": "Setzt euch, Kinder!"
+   },
+   "umschrift": "Idschlisū jā aulād!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-064",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-amr",
+   "satz": "[اُنْظُرْ] إِلَى الْإِوَزَّةِ يَا عَلِيُّ!",
+   "hinweis": "تَنْظُرُ · أَنْتَ",
+   "glosse": {
+    "de": "schau (m.)"
+   },
+   "uebersetzung": {
+    "de": "Schau dir die Gans an, Ali!"
+   },
+   "umschrift": "Unzur ilā l-’iwazzati jā ‘Alijj!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-065",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-amr",
+   "satz": "[كُلِي] الْخُبْزَ يَا إِوَزَّتِي.",
+   "hinweis": "تَأْكُلِينَ · أَنْتِ",
+   "glosse": {
+    "de": "iss (f.)"
+   },
+   "uebersetzung": {
+    "de": "Iss das Brot, meine Gans."
+   },
+   "umschrift": "Kulī l-chubza jā iwazzatī.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-066",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-la-nahy",
+   "satz": "لَا [تَفْتَحِ] الْبَابَ يَا سَامِي!",
+   "hinweis": "تَفْتَحُ",
+   "glosse": {
+    "de": "öffne (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Öffne die Tür nicht, Sami!"
+   },
+   "umschrift": "Lā taftahi l-bāba jā Sāmī!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-067",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-la-nahy",
+   "satz": "لَا [تَنْسَيْ] الْمِظَلَّةَ يَا مُنَى.",
+   "hinweis": "تَنْسَيْنَ",
+   "glosse": {
+    "de": "vergiss (nicht, f.)"
+   },
+   "uebersetzung": {
+    "de": "Vergiss den Regenschirm nicht, Muna."
+   },
+   "umschrift": "Lā tansai al-mizallata jā Munā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-068",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-la-nahy",
+   "satz": "لَا [تَلْعَبُوا] فِي الشَّارِعِ!",
+   "hinweis": "تَلْعَبُونَ",
+   "glosse": {
+    "de": "spielt (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Spielt nicht auf der Straße!"
+   },
+   "umschrift": "Lā tal‘abū fī sch-schāri‘!",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-069",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-la-nahy",
+   "satz": "لَا [تَضْحَكْ] يَا كَرِيمُ!",
+   "hinweis": "تَضْحَكُ",
+   "glosse": {
+    "de": "lach (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Lach nicht, Karim!"
+   },
+   "umschrift": "Lā tadhak jā Karīm!",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-070",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-la-nahy",
+   "satz": "لَا [تُطْعِمُوا] الْإِوَزَّةَ خُبْزًا.",
+   "hinweis": "تُطْعِمُونَ",
+   "glosse": {
+    "de": "füttert (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Füttert die Gans nicht mit Brot."
+   },
+   "umschrift": "Lā tut‘imū l-’iwazzata chubzan.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-071",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-kana",
+   "satz": "[كَانَ] الْجَوُّ بَارِدًا.",
+   "hinweis": "يَكُونُ · أَمْسِ · هُوَ",
+   "glosse": {
+    "de": "war (m.)"
+   },
+   "uebersetzung": {
+    "de": "Das Wetter war kalt."
+   },
+   "umschrift": "Kāna l-dschawwu bāridan.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-072",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-kana",
+   "satz": "[كَانَتِ] الْإِوَزَّةُ سَعِيدَةً.",
+   "hinweis": "كَانَ · هِيَ",
+   "glosse": {
+    "de": "war (f.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war glücklich."
+   },
+   "umschrift": "Kānati l-’iwazzatu sa‘īda.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-073",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-kana",
+   "satz": "أَيْنَ [كُنْتَ] أَمْسِ يَا يُوسُفُ؟",
+   "hinweis": "كَانَ · أَنْتَ",
+   "glosse": {
+    "de": "warst (m.)"
+   },
+   "uebersetzung": {
+    "de": "Wo warst du gestern, Yusuf?"
+   },
+   "umschrift": "Aina kunta amsi jā Jūsuf?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-074",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-kana",
+   "satz": "كَانَ الْفِيلْمُ [جَمِيلًا].",
+   "hinweis": "جَمِيلٌ · بَعْدَ كَانَ",
+   "glosse": {
+    "de": "schön (Akkusativ)"
+   },
+   "uebersetzung": {
+    "de": "Der Film war schön."
+   },
+   "umschrift": "Kāna l-fīlmu dschamīlan.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-075",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-kana",
+   "satz": "[كُنْتُ] أَلْعَبُ هُنَا كُلَّ يَوْمٍ.",
+   "hinweis": "كَانَ · أَنَا",
+   "glosse": {
+    "de": "(früher) ich"
+   },
+   "uebersetzung": {
+    "de": "Früher spielte ich jeden Tag hier."
+   },
+   "umschrift": "Kuntu al‘abu hunā kulla jaum.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-076",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-yajib",
+   "satz": "[يَجِبُ] أَنْ نَذْهَبَ الْآنَ.",
+   "hinweis": "ضَرُورِيٌّ",
+   "glosse": {
+    "de": "müssen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen jetzt gehen."
+   },
+   "umschrift": "Jadschibu an nadhhaba l-’ān.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-077",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-yajib",
+   "satz": "يَجِبُ أَنْ [أَعْمَلَ] غَدًا.",
+   "hinweis": "أَعْمَلُ",
+   "glosse": {
+    "de": "arbeiten"
+   },
+   "uebersetzung": {
+    "de": "Ich muss morgen arbeiten."
+   },
+   "umschrift": "Jadschibu an a‘mala ghadan.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-078",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-yajib",
+   "satz": "هَلْ [يُمْكِنُكَ] أَنْ تُسَاعِدَنِي؟",
+   "hinweis": "يُمْكِنُ + أَنْتَ",
+   "glosse": {
+    "de": "kannst du (m.)"
+   },
+   "uebersetzung": {
+    "de": "Kannst du mir helfen?"
+   },
+   "umschrift": "Hal jumkinuka an tusā‘idanī?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-079",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-yajib",
+   "satz": "يَجِبُ [عَلَيْهَا] أَنْ تَنَامَ.",
+   "hinweis": "عَلَى + هِيَ",
+   "glosse": {
+    "de": "(auf) ihr → sie muss"
+   },
+   "uebersetzung": {
+    "de": "Sie muss schlafen."
+   },
+   "umschrift": "Jadschibu ‘alaihā an tanām.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-080",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-yajib",
+   "satz": "لَا يُمْكِنُ لِلْإِوَزَّةِ [أَنْ] تَقُودَ السَّيَّارَةَ.",
+   "hinweis": "يُمْكِنُ … تَقُودَ",
+   "glosse": {
+    "de": "(dass) zu"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann nicht Auto fahren."
+   },
+   "umschrift": "Lā jumkinu lil-’iwazzati an taqūda s-sajjāra.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-081",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-adad",
+   "satz": "عِنْدِي [ثَلَاثَةُ] كُتُبٍ.",
+   "hinweis": "٣ · كِتَابٌ (مُذَكَّرٌ)",
+   "glosse": {
+    "de": "drei (bei m. Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe drei Bücher."
+   },
+   "umschrift": "‘Indī thalāthatu kutub.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-082",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-adad",
+   "satz": "فِي الْبُحَيْرَةِ [خَمْسُ] إِوَزَّاتٍ.",
+   "hinweis": "٥ · إِوَزَّةٌ (مُؤَنَّثٌ)",
+   "glosse": {
+    "de": "fünf (bei f. Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Im See sind fünf Gänse."
+   },
+   "umschrift": "Fī l-buhairati chamsu iwazzāt.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-083",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-adad",
+   "satz": "لَهُ [أَرْبَعَةُ] أَوْلَادٍ.",
+   "hinweis": "٤ · وَلَدٌ (مُذَكَّرٌ)",
+   "glosse": {
+    "de": "vier (bei m. Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Er hat vier Kinder."
+   },
+   "umschrift": "Lahu arba‘atu aulād.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-084",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-adad",
+   "satz": "نَعْمَلُ [سَبْعَ] سَاعَاتٍ.",
+   "hinweis": "٧ · سَاعَةٌ (مُؤَنَّثٌ)",
+   "glosse": {
+    "de": "sieben (bei f. Nomen)"
+   },
+   "uebersetzung": {
+    "de": "Wir arbeiten sieben Stunden."
+   },
+   "umschrift": "Na‘malu sab‘a sā‘āt.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-085",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-adad",
+   "satz": "بَقِينَا هُنَاكَ عَشَرَةَ [أَيَّامٍ].",
+   "hinweis": "يَوْمٌ · جَمْعٌ",
+   "glosse": {
+    "de": "Tage (Gen. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Wir blieben zehn Tage dort."
+   },
+   "umschrift": "Baqīnā hunāka ‘ascharata ajjām.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-086",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-wazn-2",
+   "satz": "الْمُعَلِّمَةُ [تُدَرِّسُ] الْعَرَبِيَّةَ.",
+   "hinweis": "دَرَّسَ · هِيَ",
+   "glosse": {
+    "de": "unterrichtet"
+   },
+   "uebersetzung": {
+    "de": "Die Lehrerin unterrichtet Arabisch."
+   },
+   "umschrift": "Al-mu‘allimatu tudarrisu l-‘arabijja.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-087",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-wazn-2",
+   "satz": "هَلْ [تُفَضِّلُ] الشَّايَ يَا رَافِي؟",
+   "hinweis": "فَضَّلَ · أَنْتَ",
+   "glosse": {
+    "de": "bevorzugst"
+   },
+   "uebersetzung": {
+    "de": "Bevorzugst du Tee, Ravi?"
+   },
+   "umschrift": "Hal tufaddilu sch-schāja jā Rāfī?",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-088",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-wazn-2",
+   "satz": "[نَظَّفَتِ] الْإِوَزَّةُ الْمَطْبَخَ.",
+   "hinweis": "نَظَّفَ · هِيَ · أَمْسِ",
+   "glosse": {
+    "de": "putzte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans putzte die Küche."
+   },
+   "umschrift": "Nazzafati l-’iwazzatu l-matbach.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-089",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-wazn-2",
+   "satz": "[أُصَلِّحُ] دَرَّاجَتِي الْآنَ.",
+   "hinweis": "صَلَّحَ · أَنَا",
+   "glosse": {
+    "de": "repariere"
+   },
+   "uebersetzung": {
+    "de": "Ich repariere gerade mein Fahrrad."
+   },
+   "umschrift": "Usallihu darrādschatī l-’ān.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-090",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-wazn-2",
+   "satz": "[غَيَّرَ] عُمَرُ رَأْيَهُ أَمْسِ.",
+   "hinweis": "يُغَيِّرُ · أَمْسِ · هُوَ",
+   "glosse": {
+    "de": "änderte"
+   },
+   "uebersetzung": {
+    "de": "Omar änderte gestern seine Meinung."
+   },
+   "umschrift": "Ghajjara ‘Umaru ra’jahu ams.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-091",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-nasb",
+   "satz": "اِشْتَرَيْتُ [قَمِيصًا].",
+   "hinweis": "قَمِيصٌ",
+   "glosse": {
+    "de": "ein Hemd (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein Hemd gekauft."
+   },
+   "umschrift": "Ischtaraitu qamīsan.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-092",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-nasb",
+   "satz": "تَقْرَأُ الْإِوَزَّةُ [الْكِتَابَ].",
+   "hinweis": "الْكِتَابُ",
+   "glosse": {
+    "de": "das Buch (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liest das Buch."
+   },
+   "umschrift": "Taqra’u l-’iwazzatu l-kitāb.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-093",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-nasb",
+   "satz": "رَأَيْنَا [الْمُعَلِّمِينَ] فِي السُّوقِ.",
+   "hinweis": "الْمُعَلِّمُونَ",
+   "glosse": {
+    "de": "die Lehrer (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben die Lehrer auf dem Markt gesehen."
+   },
+   "umschrift": "Ra’ainā l-mu‘allimīna fī s-sūq.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-094",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-nasb",
+   "satz": "تُحِبُّ مَيْ [الْحَيَوَانَاتِ].",
+   "hinweis": "الْحَيَوَانَاتُ",
+   "glosse": {
+    "de": "Tiere (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Mei mag Tiere."
+   },
+   "umschrift": "Tuhibbu Mai al-hajawānāt.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-095",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-nasb",
+   "satz": "أُرِيدُ [كُوبًا] مِنَ الْحَلِيبِ.",
+   "hinweis": "كُوبٌ",
+   "glosse": {
+    "de": "ein Glas (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte ein Glas Milch."
+   },
+   "umschrift": "Urīdu kūban mina l-halīb.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-096",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-masdar",
+   "satz": "تُحِبُّ الْإِوَزَّةُ [السِّبَاحَةَ].",
+   "hinweis": "سَبَحَ",
+   "glosse": {
+    "de": "das Schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt das Schwimmen."
+   },
+   "umschrift": "Tuhibbu l-’iwazzatu s-sibāha.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-097",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-masdar",
+   "satz": "[الْقِرَاءَةُ] مُفِيدَةٌ.",
+   "hinweis": "قَرَأَ",
+   "glosse": {
+    "de": "das Lesen"
+   },
+   "uebersetzung": {
+    "de": "Lesen ist nützlich."
+   },
+   "umschrift": "Al-qirā’atu mufīda.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-098",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-masdar",
+   "satz": "أُرِيدُ [الذَّهَابَ] إِلَى الْبَيْتِ.",
+   "hinweis": "ذَهَبَ",
+   "glosse": {
+    "de": "das Gehen"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte nach Hause gehen."
+   },
+   "umschrift": "Urīdu dh-dhahāba ilā l-bait.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-099",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-masdar",
+   "satz": "قَبْلَ [النَّوْمِ] أَشْرَبُ الْحَلِيبَ.",
+   "hinweis": "نَامَ",
+   "glosse": {
+    "de": "dem Schlafen"
+   },
+   "uebersetzung": {
+    "de": "Vor dem Schlafen trinke ich Milch."
+   },
+   "umschrift": "Qabla n-naumi aschrabu l-halīb.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-100",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-masdar",
+   "satz": "هِوَايَتِي [الطَّبْخُ].",
+   "hinweis": "طَبَخَ",
+   "glosse": {
+    "de": "das Kochen"
+   },
+   "uebersetzung": {
+    "de": "Mein Hobby ist Kochen."
+   },
+   "umschrift": "Hiwājatī t-tabch.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-101",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-alladhi",
+   "satz": "هٰذَا هُوَ الرَّجُلُ [الَّذِي] سَاعَدَنِي.",
+   "hinweis": "الرَّجُلُ",
+   "glosse": {
+    "de": "der (m.)"
+   },
+   "uebersetzung": {
+    "de": "Das ist der Mann, der mir geholfen hat."
+   },
+   "umschrift": "Hādhā huwa r-radschulu l-ladhī sā‘adanī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-102",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-alladhi",
+   "satz": "الْإِوَزَّةُ [الَّتِي] تَرْقُصُ صَدِيقَتِي.",
+   "hinweis": "الْإِوَزَّةُ",
+   "glosse": {
+    "de": "die (f.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die tanzt, ist meine Freundin."
+   },
+   "umschrift": "Al-’iwazzatu l-latī tarqusu sadīqatī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-103",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-alladhi",
+   "satz": "أَيْنَ الْكِتَابُ [الَّذِي] اشْتَرَيْتَهُ؟",
+   "hinweis": "الْكِتَابُ",
+   "glosse": {
+    "de": "das (m.)"
+   },
+   "uebersetzung": {
+    "de": "Wo ist das Buch, das du gekauft hast?"
+   },
+   "umschrift": "Aina l-kitābu l-ladhī ischtaraitah?",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ar-a2-104",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-alladhi",
+   "satz": "السَّيَّارَةُ [الَّتِي] أَمَامَ الْبَيْتِ لِي.",
+   "hinweis": "السَّيَّارَةُ",
+   "glosse": {
+    "de": "das (f.)"
+   },
+   "uebersetzung": {
+    "de": "Das Auto vor dem Haus gehört mir."
+   },
+   "umschrift": "As-sajjāratu l-latī amāma l-baiti lī.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-105",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-alladhi",
+   "satz": "أَعْرِفُ النَّاسَ [الَّذِينَ] يَسْكُنُونَ هُنَا.",
+   "hinweis": "النَّاسُ · جَمْعٌ",
+   "glosse": {
+    "de": "die (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne die Leute, die hier wohnen."
+   },
+   "umschrift": "A‘rifu n-nāsa l-ladhīna jaskunūna hunā.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-106",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-zaman",
+   "satz": "[بَعْدَ] الدَّرْسِ نَلْعَبُ.",
+   "hinweis": "أَوَّلًا الدَّرْسُ",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Unterricht spielen wir."
+   },
+   "umschrift": "Ba‘da d-darsi nal‘ab.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-107",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-zaman",
+   "satz": "أَسْكُنُ هُنَا [مُنْذُ] سَنَةٍ.",
+   "hinweis": "مِنَ الْمَاضِي إِلَى الْآنَ",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne seit einem Jahr hier."
+   },
+   "umschrift": "Askunu hunā mundhu sana.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-108",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-zaman",
+   "satz": "[قَبْلَ] الْأَكْلِ نَغْسِلُ أَيْدِيَنَا.",
+   "hinweis": "عَكْسُ: بَعْدَ",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Vor dem Essen waschen wir uns die Hände."
+   },
+   "umschrift": "Qabla l-’akli naghsilu aidijanā.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-109",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-zaman",
+   "satz": "وَصَلَتِ الْإِوَزَّةُ قَبْلَ [سَاعَةٍ].",
+   "hinweis": "سَاعَةٌ · مَجْرُورٌ",
+   "glosse": {
+    "de": "einer Stunde (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam vor einer Stunde an."
+   },
+   "umschrift": "Wasalati l-’iwazzatu qabla sā‘a.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ar-a2-110",
+   "ziel": "ar",
+   "niveau": "a2",
+   "thema": "ar-a2-zaman",
+   "satz": "نَعْمَلُ مِنَ الصَّبَاحِ [حَتَّى] الْمَسَاءِ.",
+   "hinweis": "مِنْ … النِّهَايَةُ",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Wir arbeiten vom Morgen bis zum Abend."
+   },
+   "umschrift": "Na‘malu mina s-sabāhi hattā l-masā’.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

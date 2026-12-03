@@ -1,0 +1,1552 @@
+{
+ "ziel": "nds",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-nds-c1-001",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Wat de Buer nich [kennt], dat fritt he nich.",
+   "hinweis": "kennen (he)",
+   "glosse": {
+    "de": "kennt"
+   },
+   "uebersetzung": {
+    "de": "Was der Bauer nicht kennt, das frisst er nicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-002",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Mit'n Hoot in de [Hand] kummt man dörch dat ganze Land.",
+   "hinweis": "dor sitt fief Fingers an",
+   "glosse": {
+    "de": "Hand"
+   },
+   "uebersetzung": {
+    "de": "Mit dem Hut in der Hand kommt man durch das ganze Land."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-003",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Wat mutt, dat [mutt].",
+   "hinweis": "möten (dat)",
+   "glosse": {
+    "de": "muss"
+   },
+   "uebersetzung": {
+    "de": "Was sein muss, muss sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-004",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Lütt Kinner, lütt [Sorgen], groot Kinner, groot Sorgen.",
+   "hinweis": "Kummer (Mehrtall)",
+   "glosse": {
+    "de": "Sorgen"
+   },
+   "uebersetzung": {
+    "de": "Kleine Kinder, kleine Sorgen, große Kinder, große Sorgen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-005",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Wokeen nich will, de [hett] al.",
+   "hinweis": "hebben (he)",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Wer nicht will, der hat schon."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-006",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Dat is nich mien [Beer].",
+   "hinweis": "Drunk ut Gasten",
+   "glosse": {
+    "de": "Bier"
+   },
+   "uebersetzung": {
+    "de": "Das ist nicht mein Bier (nicht meine Sache)."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-007",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Allens hett sien [Tiet].",
+   "hinweis": "Stünnen un Daag",
+   "glosse": {
+    "de": "Zeit"
+   },
+   "uebersetzung": {
+    "de": "Alles hat seine Zeit."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-008",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-sproek",
+   "satz": "Nu man [to]!",
+   "hinweis": "anfangen, los",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Nur zu!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-009",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "De Goos deit, [as] wenn se de Königin weer.",
+   "hinweis": "Vergliek",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tut, als wäre sie die Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-010",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "Du kiekst, as wenn du dat nich [glöövst].",
+   "hinweis": "glöven (du)",
+   "glosse": {
+    "de": "glaubst"
+   },
+   "uebersetzung": {
+    "de": "Du schaust, als ob du es nicht glaubst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-011",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "He kiekt, as [wenn] he nix hört harr.",
+   "hinweis": "as …",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er schaut, als ob er nichts gehört hätte."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-012",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "Dat süht ut, as wenn dat glieks anfangt to [regen].",
+   "hinweis": "Water vun baven (Infinitiv)",
+   "glosse": {
+    "de": "regnen"
+   },
+   "uebersetzung": {
+    "de": "Es sieht aus, als ob es gleich anfängt zu regnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-013",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "De Goos lacht, as wenn se den Witz [verstahn] harr.",
+   "hinweis": "versteiht → Partizip",
+   "glosse": {
+    "de": "verstanden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lacht, als hätte sie den Witz verstanden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-014",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "He deit, as [of] he de Baas weer.",
+   "hinweis": "as …",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er tut, als ob er der Chef wäre."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-015",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "Se smuustert, as wenn allens in de Reeg [weer].",
+   "hinweis": "wesen (Konjunktiv)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Sie schmunzelt, als wäre alles in Ordnung."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-016",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-as-wenn",
+   "satz": "Dat föhlt sik an, as [of] wi uns al jümmers kennt.",
+   "hinweis": "as …",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Es fühlt sich an, als ob wir uns schon immer kennen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-017",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "[Eerst] eet wi, denn snackt wi.",
+   "hinweis": "Anfang",
+   "glosse": {
+    "de": "Zuerst"
+   },
+   "uebersetzung": {
+    "de": "Zuerst essen wir, dann reden wir."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-018",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "[Tolest] keem de Goos.",
+   "hinweis": "Enn",
+   "glosse": {
+    "de": "Zuletzt"
+   },
+   "uebersetzung": {
+    "de": "Zuletzt kam die Gans."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-019",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "Dat Huus is groot un [dorto] billig.",
+   "hinweis": "noch wat mehr",
+   "glosse": {
+    "de": "dazu"
+   },
+   "uebersetzung": {
+    "de": "Das Haus ist groß und dazu billig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-020",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "De Plaan is goot, [man] he is düür.",
+   "hinweis": "Gegensatz",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist gut, aber er ist teuer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-021",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "Dat regent, [also] blievt wi binnen.",
+   "hinweis": "Folg",
+   "glosse": {
+    "de": "also"
+   },
+   "uebersetzung": {
+    "de": "Es regnet, also bleiben wir drinnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-022",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "De Goos bleev to Huus, dat geev [nämlich] Storm.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "nämlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans blieb zu Hause, es gab nämlich Sturm."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-023",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "Dat is goot, [blots] to düür.",
+   "hinweis": "Inschränken",
+   "glosse": {
+    "de": "nur"
+   },
+   "uebersetzung": {
+    "de": "Das ist gut, nur zu teuer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-024",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bindewoer",
+   "satz": "Dat geiht [övrigens] ok anners.",
+   "hinweis": "Bimarken",
+   "glosse": {
+    "de": "übrigens"
+   },
+   "uebersetzung": {
+    "de": "Das geht übrigens auch anders."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-025",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "De Goos itt en [Appel].",
+   "hinweis": "Hoochdüütsch: Apfel",
+   "glosse": {
+    "de": "Apfel"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst einen Apfel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-026",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "De Goos swemmt in't [Water].",
+   "hinweis": "Hoochdüütsch: Wasser",
+   "glosse": {
+    "de": "Wasser"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt im Wasser."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-027",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "Wi hebbt keen [Tiet].",
+   "hinweis": "Hoochdüütsch: Zeit",
+   "glosse": {
+    "de": "Zeit"
+   },
+   "uebersetzung": {
+    "de": "Wir haben keine Zeit."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-028",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "Wat [maakst] du hüüt?",
+   "hinweis": "Hoochdüütsch: machst",
+   "glosse": {
+    "de": "machst"
+   },
+   "uebersetzung": {
+    "de": "Was machst du heute?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-029",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "Dat [Peerd] steiht op de Wisch.",
+   "hinweis": "Hoochdüütsch: Pferd",
+   "glosse": {
+    "de": "Pferd"
+   },
+   "uebersetzung": {
+    "de": "Das Pferd steht auf der Wiese."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-030",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "Mien [Kopp] deit weh.",
+   "hinweis": "Hoochdüütsch: Kopf",
+   "glosse": {
+    "de": "Kopf"
+   },
+   "uebersetzung": {
+    "de": "Mein Kopf tut weh."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-031",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "Dat is en grootes [Schipp].",
+   "hinweis": "Hoochdüütsch: Schiff",
+   "glosse": {
+    "de": "Schiff"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein großes Schiff."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-032",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-lautverschiebung",
+   "satz": "De Katt sitt op de [Straat].",
+   "hinweis": "Hoochdüütsch: Straße",
+   "glosse": {
+    "de": "Straße"
+   },
+   "uebersetzung": {
+    "de": "Die Katze sitzt auf der Straße."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-033",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Wo geiht [Se] dat?",
+   "hinweis": "formell Anreed",
+   "glosse": {
+    "de": "Ihnen"
+   },
+   "uebersetzung": {
+    "de": "Wie geht es Ihnen?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-034",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "[Leve] Fro Meier, …",
+   "hinweis": "Breefanfang",
+   "glosse": {
+    "de": "Liebe"
+   },
+   "uebersetzung": {
+    "de": "Liebe Frau Meier, …"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-035",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Mit fründliche [Gröten]",
+   "hinweis": "Breefenn",
+   "glosse": {
+    "de": "Grüßen"
+   },
+   "uebersetzung": {
+    "de": "Mit freundlichen Grüßen"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-036",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Köönt [Se] mi helpen?",
+   "hinweis": "formell Anreed",
+   "glosse": {
+    "de": "Sie"
+   },
+   "uebersetzung": {
+    "de": "Können Sie mir helfen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-037",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Ik [bedank] mi för Ehr Breef.",
+   "hinweis": "sik bedanken (ik)",
+   "glosse": {
+    "de": "bedanke"
+   },
+   "uebersetzung": {
+    "de": "Ich bedanke mich für Ihren Brief."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-038",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Hebbt Se [Ehr] Fohrkoort?",
+   "hinweis": "formell Besitt",
+   "glosse": {
+    "de": "Ihre"
+   },
+   "uebersetzung": {
+    "de": "Haben Sie Ihre Fahrkarte?"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-039",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "[Kaamt] Se doch rin!",
+   "hinweis": "kamen (formell Befehl)",
+   "glosse": {
+    "de": "Kommen"
+   },
+   "uebersetzung": {
+    "de": "Kommen Sie doch herein!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-040",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-formell",
+   "satz": "Dat deit mi [leed].",
+   "hinweis": "Bedüern",
+   "glosse": {
+    "de": "leid"
+   },
+   "uebersetzung": {
+    "de": "Das tut mir leid."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-041",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-partikeln",
+   "satz": "Kumm [man] rin!",
+   "hinweis": "fründlich Opfordern",
+   "glosse": {
+    "de": "nur"
+   },
+   "uebersetzung": {
+    "de": "Komm nur herein!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-042",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-partikeln",
+   "satz": "Dat weetst du [jo].",
+   "hinweis": "bekannt",
+   "glosse": {
+    "de": "ja"
+   },
+   "uebersetzung": {
+    "de": "Das weißt du ja."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-043",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-partikeln",
+   "satz": "Dat is [woll] so.",
+   "hinweis": "Vermoden",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Das ist wohl so."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-044",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-partikeln",
+   "satz": "Nu man [sinnig]!",
+   "hinweis": "langsam",
+   "glosse": {
+    "de": "sachte"
+   },
+   "uebersetzung": {
+    "de": "Nur sachte!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-045",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-partikeln",
+   "satz": "Kiek [mal] an!",
+   "hinweis": "Staunen",
+   "glosse": {
+    "de": "mal"
+   },
+   "uebersetzung": {
+    "de": "Sieh mal an!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-046",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bedingung",
+   "satz": "[Hest] du Tiet, kumm vörbi.",
+   "hinweis": "hebben (du, Verb vörn)",
+   "glosse": {
+    "de": "Hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du Zeit, komm vorbei."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-047",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bedingung",
+   "satz": "[Schull] dat regen, blievt wi binnen.",
+   "hinweis": "Bedingung",
+   "glosse": {
+    "de": "Sollte"
+   },
+   "uebersetzung": {
+    "de": "Sollte es regnen, bleiben wir drinnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-048",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bedingung",
+   "satz": "[Harr] ik mehr Tiet, würr ik Japaansch lehren.",
+   "hinweis": "hebben (Konjunktiv)",
+   "glosse": {
+    "de": "Hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich mehr Zeit, würde ich Japanisch lernen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-049",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bedingung",
+   "satz": "[Süht] du de Goos, denn gröt ehr vun mi.",
+   "hinweis": "sehn (du)",
+   "glosse": {
+    "de": "Siehst"
+   },
+   "uebersetzung": {
+    "de": "Siehst du die Gans, dann grüß sie von mir."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-050",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-bedingung",
+   "satz": "[Weer] dat nich so kold, güngen wi rut.",
+   "hinweis": "wesen (Konjunktiv)",
+   "glosse": {
+    "de": "Wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre es nicht so kalt, gingen wir raus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-051",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-laten-sik",
+   "satz": "Dat [lett] sik maken.",
+   "hinweis": "laten (dat)",
+   "glosse": {
+    "de": "lässt"
+   },
+   "uebersetzung": {
+    "de": "Das lässt sich machen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-052",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-laten-sik",
+   "satz": "De Placken lett sik nich [rutmaken].",
+   "hinweis": "weg kriegen (Infinitiv)",
+   "glosse": {
+    "de": "entfernen"
+   },
+   "uebersetzung": {
+    "de": "Der Fleck lässt sich nicht entfernen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-053",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-laten-sik",
+   "satz": "Dat is licht [to] verstahn.",
+   "hinweis": "Infinitiv-Teken",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Das ist leicht zu verstehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-054",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-laten-sik",
+   "satz": "Dor is nix an to [maken].",
+   "hinweis": "doon (Infinitiv)",
+   "glosse": {
+    "de": "machen"
+   },
+   "uebersetzung": {
+    "de": "Da ist nichts zu machen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-055",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-laten-sik",
+   "satz": "Över Smack lett sik nich [strieden].",
+   "hinweis": "sik zanken (Infinitiv)",
+   "glosse": {
+    "de": "streiten"
+   },
+   "uebersetzung": {
+    "de": "Über Geschmack lässt sich nicht streiten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-056",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-wortbildung",
+   "satz": "De Antwoort weer [unfründlich].",
+   "hinweis": "nich fründlich",
+   "glosse": {
+    "de": "unfreundlich"
+   },
+   "uebersetzung": {
+    "de": "Die Antwort war unfreundlich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-057",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-wortbildung",
+   "satz": "De Goos sammelt [Goosfeddern].",
+   "hinweis": "Goos + Fedder (Mehrtall)",
+   "glosse": {
+    "de": "Gänsefedern"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sammelt Gänsefedern."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-058",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-wortbildung",
+   "satz": "Dat weer en lange [Arbeitsdag].",
+   "hinweis": "Arbeit + Dag",
+   "glosse": {
+    "de": "Arbeitstag"
+   },
+   "uebersetzung": {
+    "de": "Das war ein langer Arbeitstag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-059",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-wortbildung",
+   "satz": "Wi hebbt en gode [Naverschop].",
+   "hinweis": "Naver + -schop",
+   "glosse": {
+    "de": "Nachbarschaft"
+   },
+   "uebersetzung": {
+    "de": "Wir haben eine gute Nachbarschaft."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-060",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-wortbildung",
+   "satz": "He is bannig [fründlich].",
+   "hinweis": "Fründ + -lich",
+   "glosse": {
+    "de": "freundlich"
+   },
+   "uebersetzung": {
+    "de": "Er ist sehr freundlich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-061",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-infinitiv-c1",
+   "satz": "He güng, [ahn] wat to seggen.",
+   "hinweis": "nich mit",
+   "glosse": {
+    "de": "ohne"
+   },
+   "uebersetzung": {
+    "de": "Er ging, ohne etwas zu sagen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-062",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-infinitiv-c1",
+   "satz": "[Statt] to arbeiden, slöppt he.",
+   "hinweis": "an de Steed vun",
+   "glosse": {
+    "de": "Statt"
+   },
+   "uebersetzung": {
+    "de": "Statt zu arbeiten, schläft er."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-063",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-infinitiv-c1",
+   "satz": "De Goos keem rin, ahn [to] kloppen.",
+   "hinweis": "Infinitiv-Teken",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam herein, ohne zu klopfen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-064",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-infinitiv-c1",
+   "satz": "Statt to schrieven, [röppt] he an.",
+   "hinweis": "anropen (he)",
+   "glosse": {
+    "de": "ruft"
+   },
+   "uebersetzung": {
+    "de": "Statt zu schreiben, ruft er an."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-065",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-infinitiv-c1",
+   "satz": "Se lehrt Platt, ahn en Book to [bruken].",
+   "hinweis": "nutten (Infinitiv)",
+   "glosse": {
+    "de": "benutzen"
+   },
+   "uebersetzung": {
+    "de": "Sie lernt Plattdeutsch, ohne ein Buch zu benutzen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-066",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-ursaak",
+   "satz": "[Wegen] den Storm bleev de Goos to Huus.",
+   "hinweis": "Grund (vör en Nomen)",
+   "glosse": {
+    "de": "Wegen"
+   },
+   "uebersetzung": {
+    "de": "Wegen des Sturms blieb die Gans zu Hause."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-067",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-ursaak",
+   "satz": "[Dank] dien Hölp hebbt wi dat schafft.",
+   "hinweis": "goden Grund",
+   "glosse": {
+    "de": "Dank"
+   },
+   "uebersetzung": {
+    "de": "Dank deiner Hilfe haben wir es geschafft."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-068",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-ursaak",
+   "satz": "Wi blievt binnen, [wiel] dat stormt.",
+   "hinweis": "Grund (Nebensatz)",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Wir bleiben drinnen, weil es stürmt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-069",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-ursaak",
+   "satz": "Du hest wunnen? Vun [wegen]!",
+   "hinweis": "Afwiesen",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Du hast gewonnen? Von wegen!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-070",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-ursaak",
+   "satz": "Dat regent, [dorüm] nehmt wi den Bus.",
+   "hinweis": "Folg",
+   "glosse": {
+    "de": "darum"
+   },
+   "uebersetzung": {
+    "de": "Es regnet, darum nehmen wir den Bus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-071",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-hervorheben",
+   "satz": "Kaffee [drink] ik nie.",
+   "hinweis": "drinken (ik)",
+   "glosse": {
+    "de": "trinke"
+   },
+   "uebersetzung": {
+    "de": "Kaffee trinke ich nie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-c1-072",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-hervorheben",
+   "satz": "Den Film [heff] ik dree Mal sehn.",
+   "hinweis": "hebben (ik)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Diesen Film habe ich dreimal gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-073",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-hervorheben",
+   "satz": "De Goos [kennt] in't Dörp jedeen.",
+   "hinweis": "kennen",
+   "glosse": {
+    "de": "kennt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kennt im Dorf jeder."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-074",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-hervorheben",
+   "satz": "Ehr [vergeet] ik nienich.",
+   "hinweis": "vergeten (ik)",
+   "glosse": {
+    "de": "vergesse"
+   },
+   "uebersetzung": {
+    "de": "Sie vergesse ich nie."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-075",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-hervorheben",
+   "satz": "Dat [wuss] ik nich.",
+   "hinweis": "weten (Vergangenheit)",
+   "glosse": {
+    "de": "wusste"
+   },
+   "uebersetzung": {
+    "de": "Das wusste ich nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-076",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-typisch",
+   "satz": "Hüüt is wedder [Schietwedder].",
+   "hinweis": "slecht Weer",
+   "glosse": {
+    "de": "Mistwetter"
+   },
+   "uebersetzung": {
+    "de": "Heute ist wieder Mistwetter."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-077",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-typisch",
+   "satz": "Kumm to'n [Klönsnack] vörbi!",
+   "hinweis": "gemütlich snacken",
+   "glosse": {
+    "de": "Plausch"
+   },
+   "uebersetzung": {
+    "de": "Komm auf einen Plausch vorbei!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-078",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-typisch",
+   "satz": "Nu maakt wi [Fofftein].",
+   "hinweis": "lütt Paus",
+   "glosse": {
+    "de": "Pause"
+   },
+   "uebersetzung": {
+    "de": "Jetzt machen wir Pause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-079",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-typisch",
+   "satz": "De Goos is bannig [plietsch].",
+   "hinweis": "klook",
+   "glosse": {
+    "de": "schlau"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr schlau."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-c1-080",
+   "ziel": "nds",
+   "niveau": "c1",
+   "thema": "nds-c1-typisch",
+   "satz": "Wat för en [Kuddelmuddel]!",
+   "hinweis": "Dörchenanner",
+   "glosse": {
+    "de": "Durcheinander"
+   },
+   "uebersetzung": {
+    "de": "Was für ein Durcheinander!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  }
+ ]
+}

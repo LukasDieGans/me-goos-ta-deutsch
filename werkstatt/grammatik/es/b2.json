@@ -1,0 +1,2045 @@
+{
+ "ziel": "es",
+ "niveau": "b2",
+ "version": 2,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-es-b2-001",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Mi mamá quería que [estudiara] ingeniería.",
+   "hinweis": "estudiar (yo)",
+   "glosse": {
+    "de": "(dass ich) studiere"
+   },
+   "uebersetzung": {
+    "de": "Meine Mutter wollte, dass ich Ingenieurwesen studiere."
+   },
+   "auch": [
+    "estudiase"
+   ],
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-002",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Le pedí que me [llamara] al llegar.",
+   "hinweis": "llamar (él)",
+   "glosse": {
+    "de": "(dass er) anruft"
+   },
+   "uebersetzung": {
+    "de": "Ich bat ihn, mich nach seiner Ankunft anzurufen."
+   },
+   "auch": [
+    "llamase"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-003",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "La gansa esperaba que alguien le [trajera] pan.",
+   "hinweis": "traer",
+   "glosse": {
+    "de": "(dass jemand) bringt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hoffte, dass ihr jemand Brot bringt."
+   },
+   "auch": [
+    "trajese"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-004",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Fue una sorpresa que [vinieran] todos.",
+   "hinweis": "venir (ellos)",
+   "glosse": {
+    "de": "(dass alle) kamen"
+   },
+   "uebersetzung": {
+    "de": "Es war eine Überraschung, dass alle kamen."
+   },
+   "auch": [
+    "viniesen"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-005",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "No había nadie que [supiera] la respuesta.",
+   "hinweis": "saber",
+   "glosse": {
+    "de": "wusste"
+   },
+   "uebersetzung": {
+    "de": "Es gab niemanden, der die Antwort wusste."
+   },
+   "auch": [
+    "supiese"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-006",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si [tengo] tiempo, te llamo.",
+   "hinweis": "tener (yo)",
+   "glosse": {
+    "de": "(ich) habe"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich Zeit habe, rufe ich dich an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-007",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si [tuviera] alas, volaría como la gansa.",
+   "hinweis": "tener (yo)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich Flügel hätte, würde ich fliegen wie die Gans."
+   },
+   "auch": [
+    "tuviese"
+   ],
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-008",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si ganara la lotería, [compraría] una casa en la playa.",
+   "hinweis": "comprar (yo)",
+   "glosse": {
+    "de": "würde kaufen"
+   },
+   "uebersetzung": {
+    "de": "Würde ich im Lotto gewinnen, würde ich ein Haus am Strand kaufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-009",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "La gansa estaría más tranquila si no [hubiera] tantos turistas.",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "gäbe"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wäre entspannter, wenn es nicht so viele Touristen gäbe."
+   },
+   "auch": [
+    "hubiese"
+   ],
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-010",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si [llueve] mañana, nos quedamos en casa.",
+   "hinweis": "llover",
+   "glosse": {
+    "de": "regnet"
+   },
+   "uebersetzung": {
+    "de": "Wenn es morgen regnet, bleiben wir zu Hause."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-011",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Te llamo cuando [llegue] a casa.",
+   "hinweis": "llegar (yo)",
+   "glosse": {
+    "de": "(wenn ich) ankomme"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich an, wenn ich zu Hause bin."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-012",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "En cuanto [termines], avísame.",
+   "hinweis": "terminar (tú)",
+   "glosse": {
+    "de": "(sobald du) fertig bist"
+   },
+   "uebersetzung": {
+    "de": "Sag mir Bescheid, sobald du fertig bist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-013",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "La gansa no se mueve hasta que le [den] su pan.",
+   "hinweis": "dar (ellos)",
+   "glosse": {
+    "de": "(bis man) gibt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans rührt sich nicht, bis man ihr ihr Brot gibt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-014",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Aunque [llueva] mañana, iremos al partido.",
+   "hinweis": "llover · ¿quizás?",
+   "glosse": {
+    "de": "(selbst wenn es) regnet"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn es morgen regnen sollte, gehen wir zum Spiel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-015",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Aunque [está] cansada, Priya sigue trabajando.",
+   "hinweis": "estar · es un hecho",
+   "glosse": {
+    "de": "(obwohl sie) ist"
+   },
+   "uebersetzung": {
+    "de": "Obwohl Priya müde ist, arbeitet sie weiter."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-016",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Lucía dijo que [estaba] muy ocupada.",
+   "hinweis": "«Estoy muy ocupada.»",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Lucía sagte, sie sei sehr beschäftigt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-017",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Me contó que [había] visto a la gansa en el metro.",
+   "hinweis": "«Vi a la gansa en el metro.»",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Er erzählte mir, er habe die Gans in der U-Bahn gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-018",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Prometieron que [vendrían] temprano.",
+   "hinweis": "«Vendremos temprano.»",
+   "glosse": {
+    "de": "würden kommen"
+   },
+   "uebersetzung": {
+    "de": "Sie versprachen, früh zu kommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-019",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "La maestra nos pidió que [apagáramos] los celulares.",
+   "hinweis": "«Apaguen los celulares.»",
+   "glosse": {
+    "de": "(dass wir) ausschalten"
+   },
+   "uebersetzung": {
+    "de": "Die Lehrerin bat uns, die Handys auszuschalten."
+   },
+   "auch": [
+    "apagásemos"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-020",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Me preguntó si [quería] un café.",
+   "hinweis": "«¿Quieres un café?»",
+   "glosse": {
+    "de": "(ob ich) wolle"
+   },
+   "uebersetzung": {
+    "de": "Er fragte mich, ob ich einen Kaffee möchte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-021",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "El puente [fue] construido en 1910.",
+   "hinweis": "ser (pretérito)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wurde 1910 gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-022",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "La novela fue [escrita] por una autora chilena.",
+   "hinweis": "escribir",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Der Roman wurde von einer chilenischen Autorin geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-023",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "Los resultados [serán] publicados mañana.",
+   "hinweis": "ser (futuro)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Die Ergebnisse werden morgen veröffentlicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-024",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "Se [vendieron] todos los boletos en una hora.",
+   "hinweis": "vender",
+   "glosse": {
+    "de": "wurden verkauft"
+   },
+   "uebersetzung": {
+    "de": "Alle Tickets waren in einer Stunde verkauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-025",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "La gansa fue [elegida] reina del estanque.",
+   "hinweis": "elegir",
+   "glosse": {
+    "de": "gewählt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zur Königin des Teichs gewählt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-026",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-relativo-preposicion",
+   "satz": "La casa en [la] que crecí ya no existe.",
+   "hinweis": "artículo · casa",
+   "glosse": {
+    "de": "(in) dem"
+   },
+   "uebersetzung": {
+    "de": "Das Haus, in dem ich aufgewachsen bin, gibt es nicht mehr."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-027",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-relativo-preposicion",
+   "satz": "Ese es el tema del [que] hablamos ayer.",
+   "hinweis": "relativo · tema",
+   "glosse": {
+    "de": "(über) das"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Thema, über das wir gestern gesprochen haben."
+   },
+   "auch": [
+    "cual"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-028",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-relativo-preposicion",
+   "satz": "La gansa tiene un sombrero sin [el] que no sale.",
+   "hinweis": "artículo · sombrero",
+   "glosse": {
+    "de": "(ohne) den"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat einen Sombrero, ohne den sie nicht ausgeht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-029",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-relativo-preposicion",
+   "satz": "Las personas con [las] que trabajo son muy amables.",
+   "hinweis": "artículo · personas",
+   "glosse": {
+    "de": "(mit) denen"
+   },
+   "uebersetzung": {
+    "de": "Die Leute, mit denen ich arbeite, sind sehr freundlich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-030",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-relativo-preposicion",
+   "satz": "Esa es la razón por la [cual] me mudé.",
+   "hinweis": "relativo · razón",
+   "glosse": {
+    "de": "(weshalb)"
+   },
+   "uebersetzung": {
+    "de": "Das ist der Grund, weshalb ich umgezogen bin."
+   },
+   "auch": [
+    "que"
+   ],
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-031",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-probabilidad",
+   "satz": "¿Dónde está Kenji? [Estará] en el tráfico.",
+   "hinweis": "estar · suposición",
+   "glosse": {
+    "de": "(ist) wohl"
+   },
+   "uebersetzung": {
+    "de": "Wo ist Kenji? Er steckt wohl im Stau."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-032",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-probabilidad",
+   "satz": "¿Qué hora es? [Serán] las cinco.",
+   "hinweis": "ser · suposición",
+   "glosse": {
+    "de": "(wird) wohl sein"
+   },
+   "uebersetzung": {
+    "de": "Wie spät ist es? Es wird so fünf sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-033",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-probabilidad",
+   "satz": "La gansa no come; [tendrá] sueño.",
+   "hinweis": "tener · suposición",
+   "glosse": {
+    "de": "(hat) wohl"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frisst nicht; sie ist wohl müde."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-034",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-probabilidad",
+   "satz": "Cuando llegamos, [serían] las once.",
+   "hinweis": "ser · suposición pasada",
+   "glosse": {
+    "de": "(war) wohl"
+   },
+   "uebersetzung": {
+    "de": "Als wir ankamen, war es wohl elf Uhr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-035",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-probabilidad",
+   "satz": "No contestó; [estaría] ocupado.",
+   "hinweis": "estar · suposición pasada",
+   "glosse": {
+    "de": "(war) wohl"
+   },
+   "uebersetzung": {
+    "de": "Er ging nicht ran; er war wohl beschäftigt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-036",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "La gansa [es] muy lista: abre todas las puertas.",
+   "hinweis": "listo = inteligente",
+   "glosse": {
+    "de": "ist (Eigenschaft)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr schlau: Sie öffnet alle Türen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-037",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "¿[Estás] lista? Nos vamos en cinco minutos.",
+   "hinweis": "listo = preparado",
+   "glosse": {
+    "de": "bist (bereit)"
+   },
+   "uebersetzung": {
+    "de": "Bist du fertig? Wir gehen in fünf Minuten."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-038",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "Este mole [está] riquísimo.",
+   "hinweis": "rico = sabroso",
+   "glosse": {
+    "de": "ist (schmeckt)"
+   },
+   "uebersetzung": {
+    "de": "Diese Mole schmeckt hervorragend."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-039",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "El tío de Mateo [es] muy rico; tiene tres empresas.",
+   "hinweis": "rico = con dinero",
+   "glosse": {
+    "de": "ist (Eigenschaft)"
+   },
+   "uebersetzung": {
+    "de": "Mateos Onkel ist sehr reich; er hat drei Firmen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-040",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "Esta película [es] muy aburrida.",
+   "hinweis": "aburrido = que aburre",
+   "glosse": {
+    "de": "ist (Eigenschaft)"
+   },
+   "uebersetzung": {
+    "de": "Dieser Film ist sehr langweilig."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-041",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Creo que Ravi [tiene] razón.",
+   "hinweis": "tener · creo que",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, Ravi hat recht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-042",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "No creo que la gansa [sepa] nadar de espaldas.",
+   "hinweis": "saber · no creo que",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass die Gans rückenschwimmen kann."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-043",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Dudo que [haya] boletos para hoy.",
+   "hinweis": "haber · dudo que",
+   "glosse": {
+    "de": "(es) gibt"
+   },
+   "uebersetzung": {
+    "de": "Ich bezweifle, dass es noch Tickets für heute gibt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-044",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Es posible que [lleguemos] tarde.",
+   "hinweis": "llegar (nosotros)",
+   "glosse": {
+    "de": "(dass wir) ankommen"
+   },
+   "uebersetzung": {
+    "de": "Es kann sein, dass wir zu spät kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-045",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Pienso que [es] una buena idea.",
+   "hinweis": "ser · pienso que",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ich denke, das ist eine gute Idee."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-046",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-perfecto",
+   "satz": "Me alegra que [hayas] venido.",
+   "hinweis": "haber (tú)",
+   "glosse": {
+    "de": "(dass du gekommen) bist"
+   },
+   "uebersetzung": {
+    "de": "Ich freue mich, dass du gekommen bist."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-047",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-perfecto",
+   "satz": "Espero que la gansa no se [haya] comido el pastel.",
+   "hinweis": "haber (ella)",
+   "glosse": {
+    "de": "(hat)"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffe, die Gans hat den Kuchen nicht gegessen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-048",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-perfecto",
+   "satz": "No creo que hayan [terminado] todavía.",
+   "hinweis": "terminar",
+   "glosse": {
+    "de": "fertig geworden"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass sie schon fertig sind."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-049",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-perfecto",
+   "satz": "Es raro que Mei no haya [llamado].",
+   "hinweis": "llamar",
+   "glosse": {
+    "de": "angerufen"
+   },
+   "uebersetzung": {
+    "de": "Es ist seltsam, dass Mei nicht angerufen hat."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-050",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-perfecto",
+   "satz": "Cuando [hayas] leído el libro, me lo prestas.",
+   "hinweis": "haber (tú)",
+   "glosse": {
+    "de": "(gelesen) hast"
+   },
+   "uebersetzung": {
+    "de": "Wenn du das Buch gelesen hast, leihst du es mir."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-051",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-como-si",
+   "satz": "La gansa camina como si [fuera] la reina del parque.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Die Gans läuft, als wäre sie die Königin des Parks."
+   },
+   "auch": [
+    "fuese"
+   ],
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-052",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-como-si",
+   "satz": "Me miró como si no me [conociera].",
+   "hinweis": "conocer",
+   "glosse": {
+    "de": "kennen würde"
+   },
+   "uebersetzung": {
+    "de": "Er sah mich an, als würde er mich nicht kennen."
+   },
+   "auch": [
+    "conociese"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-053",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-como-si",
+   "satz": "Hablas como si [supieras] todo.",
+   "hinweis": "saber (tú)",
+   "glosse": {
+    "de": "wüsstest"
+   },
+   "uebersetzung": {
+    "de": "Du redest, als ob du alles wüsstest."
+   },
+   "auch": [
+    "supieses"
+   ],
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-054",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-como-si",
+   "satz": "Gastan dinero como si [fueran] millonarios.",
+   "hinweis": "ser (ellos)",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Sie geben Geld aus, als wären sie Millionäre."
+   },
+   "auch": [
+    "fuesen"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-055",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-como-si",
+   "satz": "Se comporta como si no [hubiera] pasado nada.",
+   "hinweis": "haber",
+   "glosse": {
+    "de": "(wäre)"
+   },
+   "uebersetzung": {
+    "de": "Er tut so, als wäre nichts passiert."
+   },
+   "auch": [
+    "hubiese"
+   ],
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-056",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-se-accidental",
+   "satz": "Se me [olvidó] la contraseña.",
+   "hinweis": "olvidar",
+   "glosse": {
+    "de": "(ist mir entfallen)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe das Passwort vergessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-057",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-se-accidental",
+   "satz": "A la gansa se le [cayeron] dos plumas.",
+   "hinweis": "caer",
+   "glosse": {
+    "de": "fielen aus"
+   },
+   "uebersetzung": {
+    "de": "Der Gans sind zwei Federn ausgefallen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-058",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-se-accidental",
+   "satz": "Se [nos] acabó la leche.",
+   "hinweis": "a nosotros",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Uns ist die Milch ausgegangen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-059",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-se-accidental",
+   "satz": "¿Se [te] perdieron las llaves otra vez?",
+   "hinweis": "a ti",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Hast du die Schlüssel schon wieder verloren?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-060",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-se-accidental",
+   "satz": "Al mesero se le [rompió] un plato.",
+   "hinweis": "romper",
+   "glosse": {
+    "de": "ist zerbrochen"
+   },
+   "uebersetzung": {
+    "de": "Dem Kellner ist ein Teller zerbrochen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-061",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Quería que me [dijeras] la verdad.",
+   "hinweis": "decir (tú)",
+   "glosse": {
+    "de": "sagst"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte, dass du mir die Wahrheit sagst."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-062",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "La gansa nos pidió que [habláramos] más bajo.",
+   "hinweis": "hablar (nosotros)",
+   "glosse": {
+    "de": "sprechen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans bat uns, leiser zu sprechen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-063",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Era necesario que todos [estuvieran] presentes.",
+   "hinweis": "estar (ellos)",
+   "glosse": {
+    "de": "anwesend sind"
+   },
+   "uebersetzung": {
+    "de": "Alle mussten anwesend sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-064",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Me sorprendió que la gansa [cantara] tan bien.",
+   "hinweis": "cantar",
+   "glosse": {
+    "de": "sang"
+   },
+   "uebersetzung": {
+    "de": "Es überraschte mich, dass die Gans so gut sang."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-065",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Buscábamos un departamento que [tuviera] jardín.",
+   "hinweis": "tener",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Wir suchten eine Wohnung, die einen Garten hatte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-066",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "No pensé que [fueras] tan puntual.",
+   "hinweis": "ser (tú)",
+   "glosse": {
+    "de": "bist"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte nicht gedacht, dass du so pünktlich bist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-067",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-subj-imperfecto",
+   "satz": "Mis abuelos querían que [aprendiéramos] náhuatl.",
+   "hinweis": "aprender (nosotros)",
+   "glosse": {
+    "de": "lernen"
+   },
+   "uebersetzung": {
+    "de": "Meine Großeltern wollten, dass wir Nahuatl lernen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-068",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si [estudias] mucho, vas a aprobar.",
+   "hinweis": "estudiar (tú)",
+   "glosse": {
+    "de": "lernst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du viel lernst, bestehst du."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-069",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si la gansa [pudiera], viajaría a Japón.",
+   "hinweis": "poder",
+   "glosse": {
+    "de": "könnte"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans könnte, würde sie nach Japan reisen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-070",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si yo fuera tú, no [diría] nada.",
+   "hinweis": "decir (yo)",
+   "glosse": {
+    "de": "würde sagen"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle würde ich nichts sagen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-071",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "Si [vienes] a México, te invito a comer.",
+   "hinweis": "venir (tú)",
+   "glosse": {
+    "de": "kommst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du nach Mexiko kommst, lade ich dich zum Essen ein."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-072",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-condicionales",
+   "satz": "¿Qué harías si [vieras] un fantasma?",
+   "hinweis": "ver (tú)",
+   "glosse": {
+    "de": "sähest"
+   },
+   "uebersetzung": {
+    "de": "Was würdest du tun, wenn du ein Gespenst sähest?"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-073",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Cuando la gansa [sea] mayor, quiere ser piloto.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "ist (dann)"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans groß ist, will sie Pilotin werden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-074",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Aunque me lo [pidas] mil veces, no voy.",
+   "hinweis": "pedir (tú) · ¿quizás?",
+   "glosse": {
+    "de": "bittest"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn du mich tausendmal bittest, gehe ich nicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-075",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-cuando-aunque",
+   "satz": "Aunque [hace] sol, llevo paraguas.",
+   "hinweis": "hacer · es un hecho",
+   "glosse": {
+    "de": "scheint (die Sonne)"
+   },
+   "uebersetzung": {
+    "de": "Obwohl die Sonne scheint, nehme ich einen Schirm mit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-076",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Mateo dijo que [iría] a la fiesta.",
+   "hinweis": "«Iré a la fiesta.»",
+   "glosse": {
+    "de": "würde gehen"
+   },
+   "uebersetzung": {
+    "de": "Mateo sagte, er würde zur Party gehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-077",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "La gansa dijo que no [tenía] hambre.",
+   "hinweis": "«No tengo hambre.»",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte, sie habe keinen Hunger."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-078",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-indirecto-pasado",
+   "satz": "Me preguntaron dónde [había] dejado el carro.",
+   "hinweis": "«¿Dónde dejaste el carro?»",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Sie fragten mich, wo ich das Auto abgestellt hatte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-079",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "La ley [fue] aprobada por el Congreso.",
+   "hinweis": "ser (pretérito)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Das Gesetz wurde vom Kongress verabschiedet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-080",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "Se [habla] español en veinte países.",
+   "hinweis": "hablar (se)",
+   "glosse": {
+    "de": "spricht man"
+   },
+   "uebersetzung": {
+    "de": "In zwanzig Ländern spricht man Spanisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-081",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-pasiva",
+   "satz": "Las fotos de la gansa fueron [publicadas] en el periódico.",
+   "hinweis": "publicar",
+   "glosse": {
+    "de": "veröffentlicht"
+   },
+   "uebersetzung": {
+    "de": "Die Fotos der Gans wurden in der Zeitung veröffentlicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-082",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "¡Qué aburrida [estoy]! No hay nada que hacer.",
+   "hinweis": "aburrido = sin diversión",
+   "glosse": {
+    "de": "(mir ist) langweilig"
+   },
+   "uebersetzung": {
+    "de": "Mir ist so langweilig! Es gibt nichts zu tun."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-083",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "El plátano todavía [está] verde.",
+   "hinweis": "verde = no maduro",
+   "glosse": {
+    "de": "ist (noch unreif)"
+   },
+   "uebersetzung": {
+    "de": "Die Banane ist noch unreif."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-084",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-ser-estar-sentido",
+   "satz": "La gansa [es] muy despierta.",
+   "hinweis": "despierto = listo",
+   "glosse": {
+    "de": "aufgeweckt, clever"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr aufgeweckt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-085",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Me parece que la gansa [está] enojada.",
+   "hinweis": "estar · me parece que",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Mir scheint, die Gans ist sauer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-086",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "No pienso que [sea] tan difícil.",
+   "hinweis": "ser · no pienso que",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass es so schwer ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-087",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-opinion-duda",
+   "satz": "Es probable que mañana [haga] frío.",
+   "hinweis": "hacer",
+   "glosse": {
+    "de": "wird (kalt)"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird es wahrscheinlich kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-088",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-antes-de-que",
+   "satz": "Vámonos antes de que [empiece] a llover.",
+   "hinweis": "empezar",
+   "glosse": {
+    "de": "anfängt"
+   },
+   "uebersetzung": {
+    "de": "Lass uns gehen, bevor es zu regnen anfängt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-089",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-antes-de-que",
+   "satz": "La gansa se comió el pastel sin que nadie lo [notara].",
+   "hinweis": "notar",
+   "glosse": {
+    "de": "bemerkte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans aß den Kuchen, ohne dass es jemand bemerkte."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-090",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-antes-de-que",
+   "satz": "No te vayas a menos que [sea] urgente.",
+   "hinweis": "ser",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Geh nicht, es sei denn, es ist dringend."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-091",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-antes-de-que",
+   "satz": "Limpia tu cuarto antes de que [lleguen] tus abuelos.",
+   "hinweis": "llegar (ellos)",
+   "glosse": {
+    "de": "kommen"
+   },
+   "uebersetzung": {
+    "de": "Räum dein Zimmer auf, bevor deine Großeltern kommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-092",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-antes-de-que",
+   "satz": "Salí de la casa sin que mi perro me [oyera].",
+   "hinweis": "oír",
+   "glosse": {
+    "de": "hörte"
+   },
+   "uebersetzung": {
+    "de": "Ich ging aus dem Haus, ohne dass mein Hund mich hörte."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-093",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-influencia",
+   "satz": "Te aconsejo que [descanses] más.",
+   "hinweis": "descansar (tú)",
+   "glosse": {
+    "de": "dich ausruhst"
+   },
+   "uebersetzung": {
+    "de": "Ich rate dir, dich mehr auszuruhen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-094",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-influencia",
+   "satz": "La gansa nos prohíbe que [toquemos] su sombrero.",
+   "hinweis": "tocar (nosotros)",
+   "glosse": {
+    "de": "anfassen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans verbietet uns, ihren Hut anzufassen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-095",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-influencia",
+   "satz": "El médico me recomendó que [comiera] menos azúcar.",
+   "hinweis": "comer (yo)",
+   "glosse": {
+    "de": "esse"
+   },
+   "uebersetzung": {
+    "de": "Der Arzt empfahl mir, weniger Zucker zu essen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-096",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-influencia",
+   "satz": "Les pido que [apaguen] sus celulares.",
+   "hinweis": "apagar (ustedes)",
+   "glosse": {
+    "de": "ausschaltet"
+   },
+   "uebersetzung": {
+    "de": "Ich bitte euch, eure Handys auszuschalten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-097",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-influencia",
+   "satz": "Mi jefa me sugirió que [tomara] vacaciones.",
+   "hinweis": "tomar (yo)",
+   "glosse": {
+    "de": "nehme"
+   },
+   "uebersetzung": {
+    "de": "Meine Chefin schlug mir vor, Urlaub zu nehmen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-098",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-consecutivas",
+   "satz": "Llovía mucho, [así que] nos quedamos en casa.",
+   "hinweis": "consecuencia",
+   "glosse": {
+    "de": "also"
+   },
+   "uebersetzung": {
+    "de": "Es regnete stark, also blieben wir zu Hause."
+   },
+   "auch": [
+    "de modo que",
+    "por eso"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-es-b2-099",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-consecutivas",
+   "satz": "La gansa estaba cansada, de modo que se [durmió] temprano.",
+   "hinweis": "dormirse",
+   "glosse": {
+    "de": "schlief ein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war müde, also schlief sie früh ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-100",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-consecutivas",
+   "satz": "Comí tanto [que] no pude moverme.",
+   "hinweis": "tanto …",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ich habe so viel gegessen, dass ich mich nicht bewegen konnte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-101",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-consecutivas",
+   "satz": "Era [tan] tarde que no había camiones.",
+   "hinweis": "… que",
+   "glosse": {
+    "de": "so"
+   },
+   "uebersetzung": {
+    "de": "Es war so spät, dass keine Busse mehr fuhren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-es-b2-102",
+   "ziel": "es",
+   "niveau": "b2",
+   "thema": "es-b2-consecutivas",
+   "satz": "No tengo dinero; [por eso] no voy al concierto.",
+   "hinweis": "consecuencia",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Ich habe kein Geld, deshalb gehe ich nicht zum Konzert."
+   },
+   "auch": [
+    "así que",
+    "por lo tanto"
+   ],
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  }
+ ]
+}

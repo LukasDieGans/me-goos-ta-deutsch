@@ -1,0 +1,805 @@
+{
+ "ziel": "fr",
+ "themen": [
+  {
+   "id": "fr-a1-etre-avoir",
+   "niveau": "a1",
+   "etikett": "être et avoir",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "être: je suis, tu es, il est, nous sommes, vous êtes, ils sont · avoir: j'ai, tu as, il a, nous avons, ils ont."
+   }
+  },
+  {
+   "id": "fr-a1-present-er",
+   "niveau": "a1",
+   "etikett": "Présent en -er",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Verben auf -er: Stamm + -e, -es, -e, -ons, -ez, -ent (parler → je parle, nous parlons, ils parlent)."
+   }
+  },
+  {
+   "id": "fr-a1-articles",
+   "niveau": "a1",
+   "etikett": "Articles et genre",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "le (m.), la (f.), l' (vor Vokal), les (Plural) · un (m.), une (f.), des (Plural). Genus lernt man mit dem Wort."
+   }
+  },
+  {
+   "id": "fr-a1-pluriel",
+   "niveau": "a1",
+   "etikett": "Pluriel et accord",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural meist + -s (stumm): un chat → des chats. Adjektiv passt sich an: petit, petite, petits, petites. -eau → -eaux."
+   }
+  },
+  {
+   "id": "fr-a1-negation",
+   "niveau": "a1",
+   "etikett": "ne … pas",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verneinung umrahmt das Verb: je ne parle pas. Vor Vokal n': je n'aime pas. Nach Verneinung de statt un/du: pas de café."
+   }
+  },
+  {
+   "id": "fr-a1-questions",
+   "niveau": "a1",
+   "etikett": "Questions",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewort + est-ce que + Satz: Où est-ce que tu habites ? Oder Intonation: Tu viens ? Dazu où, quand, comment, pourquoi, qui."
+   }
+  },
+  {
+   "id": "fr-a1-possessifs",
+   "niveau": "a1",
+   "etikett": "mon, ton, son",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessiv richtet sich nach dem Besitz: mon frère, ma sœur, mes amis · ton/ta/tes, son/sa/ses. Vor Vokal mon: mon amie."
+   }
+  },
+  {
+   "id": "fr-a1-aller-futur",
+   "niveau": "a1",
+   "etikett": "aller + infinitif",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Nahe Zukunft: aller (je vais, tu vas, il va, nous allons, vous allez, ils vont) + Infinitiv: Je vais manger."
+   }
+  },
+  {
+   "id": "fr-a1-prepositions",
+   "niveau": "a1",
+   "etikett": "à, en, au",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Stadt: à Paris · weibliches Land: en France · männliches Land: au Japon · Plural: aux États-Unis."
+   }
+  },
+  {
+   "id": "fr-a1-articles-contractes",
+   "niveau": "a1",
+   "etikett": "au, du",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "à + le = au, à + les = aux · de + le = du, de + les = des. Mit la und l' bleibt alles: à la, de l'."
+   }
+  },
+  {
+   "id": "fr-a1-il-y-a",
+   "niveau": "a1",
+   "etikett": "il y a",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "il y a = es gibt (Singular und Plural). Verneint: il n'y a pas de. Frage: Est-ce qu'il y a … ?"
+   }
+  },
+  {
+   "id": "fr-a1-heure",
+   "niveau": "a1",
+   "etikett": "L'heure",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Il est trois heures. Halb: et demie, Viertel: et quart / moins le quart. Uhrzeit mit à: à huit heures."
+   }
+  },
+  {
+   "id": "fr-a1-demonstratifs",
+   "niveau": "a1",
+   "etikett": "ce, cette, ces",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Demonstrativ: ce (m.), cet (m. vor Vokal), cette (f.), ces (Plural): ce livre, cet ami, cette robe, ces fleurs."
+   }
+  },
+  {
+   "id": "fr-a1-irreguliers",
+   "niveau": "a1",
+   "etikett": "faire, aller, venir",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Häufige unregelmäßige Verben: faire (je fais, nous faisons, ils font), aller (je vais), venir (je viens, ils viennent)."
+   }
+  },
+  {
+   "id": "fr-a1-pronominaux",
+   "niveau": "a1",
+   "etikett": "Verbes pronominaux",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reflexive Verben mit me, te, se, nous, vous, se: je me lève, tu te lèves, elle se lève. Vor Vokal m', t', s'."
+   }
+  },
+  {
+   "id": "fr-a1-et-mais",
+   "niveau": "a1",
+   "etikett": "et, mais, parce que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "et = und, mais = aber, ou = oder, parce que = weil (Wortstellung bleibt): Je reste, parce qu'il pleut."
+   }
+  },
+  {
+   "id": "fr-a2-passe-compose",
+   "niveau": "a2",
+   "etikett": "Passé composé (avoir)",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "avoir + Partizip: j'ai mangé, tu as fini, il a vendu. Partizip: -er → -é, -ir → -i, -re → -u; unregelmäßig: fait, pris, vu, eu."
+   }
+  },
+  {
+   "id": "fr-a2-etre-auxiliaire",
+   "niveau": "a2",
+   "etikett": "Passé composé (être)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "être bei Bewegung/Zustandswechsel (aller, venir, partir, arriver, naître …) und bei se-Verben; Partizip angeglichen: elle est allée."
+   }
+  },
+  {
+   "id": "fr-a2-imparfait",
+   "niveau": "a2",
+   "etikett": "Imparfait",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Stamm von nous (Präsens) + -ais, -ais, -ait, -ions, -iez, -aient: nous parlons → je parlais. être: j'étais."
+   }
+  },
+  {
+   "id": "fr-a2-pc-imparfait",
+   "niveau": "a2",
+   "etikett": "Passé composé ou imparfait",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "imparfait = Hintergrund, Zustand, Gewohnheit · passé composé = einmaliges, abgeschlossenes Ereignis: Il pleuvait quand je suis sorti."
+   }
+  },
+  {
+   "id": "fr-a2-cod",
+   "niveau": "a2",
+   "etikett": "le, la, les",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Direktes Objekt vor dem Verb: le (m.), la (f.), l' (vor Vokal), les (Pl.): Je vois Paul → Je le vois."
+   }
+  },
+  {
+   "id": "fr-a2-coi",
+   "niveau": "a2",
+   "etikett": "lui, leur",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Indirektes Objekt (à + Person) vor dem Verb: lui (ihm/ihr), leur (ihnen); me, te, nous, vous: Je parle à Ana → Je lui parle."
+   }
+  },
+  {
+   "id": "fr-a2-comparatif",
+   "niveau": "a2",
+   "etikett": "Comparatif",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "plus/moins/aussi + Adjektiv + que: plus grand que, aussi rapide que. Ausnahme: bon → meilleur, bien → mieux."
+   }
+  },
+  {
+   "id": "fr-a2-superlatif",
+   "niveau": "a2",
+   "etikett": "Superlatif",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "le/la/les plus + Adjektiv: la plus belle ville. Gut: le meilleur, la meilleure. „von“ = de: le plus grand du monde."
+   }
+  },
+  {
+   "id": "fr-a2-futur-simple",
+   "niveau": "a2",
+   "etikett": "Futur simple",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Infinitiv + -ai, -as, -a, -ons, -ez, -ont: je parlerai. Unregelmäßig: être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai."
+   }
+  },
+  {
+   "id": "fr-a2-imperatif",
+   "niveau": "a2",
+   "etikett": "Impératif",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Befehl ohne Subjekt: Parle ! Parlons ! Parlez ! Bei -er fällt das -s bei tu weg: Mange ! Unregelmäßig: sois, aie, va."
+   }
+  },
+  {
+   "id": "fr-a2-partitif",
+   "niveau": "a2",
+   "etikett": "du, de la, des",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Unbestimmte Menge: du (m.), de la (f.), de l' (Vokal), des (Pl.): Je bois du café. Nach Mengen nur de: beaucoup de, un kilo de."
+   }
+  },
+  {
+   "id": "fr-a2-y-lieu",
+   "niveau": "a2",
+   "etikett": "y (dort)",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "y ersetzt einen Ort mit à, en, dans, chez …: Tu vas à Paris ? – Oui, j'y vais. Stellung vor dem Verb."
+   }
+  },
+  {
+   "id": "fr-a2-negation-plus",
+   "niveau": "a2",
+   "etikett": "ne … plus, jamais, rien",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "ne … plus (nicht mehr), ne … jamais (nie), ne … rien (nichts), ne … personne (niemand): Je ne fume plus."
+   }
+  },
+  {
+   "id": "fr-a2-depuis-il-y-a",
+   "niveau": "a2",
+   "etikett": "depuis, il y a",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "depuis + Präsens = seit (dauert an): J'habite ici depuis 2019. il y a = vor: Je suis arrivé il y a deux jours."
+   }
+  },
+  {
+   "id": "fr-a2-adverbes-ment",
+   "niveau": "a2",
+   "etikett": "Adverbes en -ment",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb = weibliche Form + -ment: lente → lentement. Auf -ant/-ent: courant → couramment, évident → évidemment."
+   }
+  },
+  {
+   "id": "fr-a2-venir-de",
+   "niveau": "a2",
+   "etikett": "venir de + infinitif",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Gerade eben: venir de + Infinitiv: Je viens de manger = Ich habe gerade gegessen. Vor Vokal: d'."
+   }
+  },
+  {
+   "id": "fr-a2-pronoms-toniques",
+   "niveau": "a2",
+   "etikett": "moi, toi, lui",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Betonte Pronomen nach Präpositionen und zur Betonung: moi, toi, lui, elle, nous, vous, eux, elles: avec moi, chez eux."
+   }
+  },
+  {
+   "id": "fr-a2-qui-que",
+   "niveau": "a2",
+   "etikett": "qui, que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Relativpronomen: qui = Subjekt (la femme qui chante), que/qu' = direktes Objekt (le livre que je lis)."
+   }
+  },
+  {
+   "id": "fr-b1-subjonctif",
+   "niveau": "b1",
+   "etikett": "Subjonctif présent",
+   "symbol": "wunsch",
+   "karten": 12,
+   "regel": {
+    "de": "Nach il faut que, vouloir que, avant que …: Stamm von ils (Präsens) + -e, -es, -e, -ions, -iez, -ent. Unregelmäßig: sois, aie, fasse, aille."
+   }
+  },
+  {
+   "id": "fr-b1-conditionnel",
+   "niveau": "b1",
+   "etikett": "Conditionnel présent",
+   "symbol": "wunsch",
+   "karten": 10,
+   "regel": {
+    "de": "Futur-Stamm + Imparfait-Endungen: je voudrais, tu pourrais, il serait, nous aurions. Für Höflichkeit, Wunsch, Rat."
+   }
+  },
+  {
+   "id": "fr-b1-y-en",
+   "niveau": "b1",
+   "etikett": "y et en",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "en ersetzt de + Sache/Menge: J'en veux deux. y ersetzt à + Sache/Ort: J'y pense. Beide stehen vor dem Verb."
+   }
+  },
+  {
+   "id": "fr-b1-doubles-pronoms",
+   "niveau": "b1",
+   "etikett": "Doubles pronoms",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Reihenfolge: me/te/nous/vous → le/la/les → lui/leur → y → en: Je te le donne. Je le lui donne. Il y en a."
+   }
+  },
+  {
+   "id": "fr-b1-accord-participe",
+   "niveau": "b1",
+   "etikett": "Accord du participe passé",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Mit être: Partizip richtet sich nach dem Subjekt (elles sont parties). Mit avoir: nach einem vorangehenden direkten Objekt."
+   }
+  },
+  {
+   "id": "fr-b1-plus-que-parfait",
+   "niveau": "b1",
+   "etikett": "Plus-que-parfait",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vorvergangenheit: avais/étais (Imparfait) + Partizip: Quand je suis arrivé, le film avait commencé."
+   }
+  },
+  {
+   "id": "fr-b1-si-hypothese",
+   "niveau": "b1",
+   "etikett": "Phrases avec si",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "si + Präsens → Futur (real): S'il pleut, je resterai. si + Imparfait → Conditionnel (irreal): Si j'étais riche, je voyagerais."
+   }
+  },
+  {
+   "id": "fr-b1-relatifs",
+   "niveau": "b1",
+   "etikett": "dont, où",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "dont ersetzt de + Wort (le livre dont je parle), où steht für Ort und Zeit (la ville où j'habite, le jour où …)."
+   }
+  },
+  {
+   "id": "fr-b1-discours-indirect",
+   "niveau": "b1",
+   "etikett": "Discours indirect",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede im Präsens: il dit que …, il demande si …, il demande ce que …; Pronomen anpassen: « Je viens » → Il dit qu'il vient."
+   }
+  },
+  {
+   "id": "fr-b1-gerondif",
+   "niveau": "b1",
+   "etikett": "Gérondif",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "en + Partizip Präsens (Stamm von nous + -ant): en chantant. Gleichzeitigkeit oder Art und Weise: Elle lit en mangeant."
+   }
+  },
+  {
+   "id": "fr-b1-passif",
+   "niveau": "b1",
+   "etikett": "Voix passive",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Passiv: être + Partizip (angeglichen), Handelnder mit par: La lettre est écrite par Ana. Zeit steckt in être."
+   }
+  },
+  {
+   "id": "fr-b1-celui-celle",
+   "niveau": "b1",
+   "etikett": "celui, celle",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Demonstrativpronomen: celui (m.), celle (f.), ceux, celles + de / qui / -ci, -là: celui de Paul, celle qui chante."
+   }
+  },
+  {
+   "id": "fr-b1-le-mien",
+   "niveau": "b1",
+   "etikett": "le mien, le tien",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessivpronomen ersetzen Possessiv + Nomen: le mien, la mienne, les miens; le tien, le sien, le nôtre, le vôtre, le leur."
+   }
+  },
+  {
+   "id": "fr-b1-connecteurs",
+   "niveau": "b1",
+   "etikett": "pourtant, donc, alors que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "donc (also), pourtant (trotzdem), alors que (während, wohingegen), puisque (da ja), cependant (jedoch)."
+   }
+  },
+  {
+   "id": "fr-b1-pour-que",
+   "niveau": "b1",
+   "etikett": "pour, pour que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "pour + Infinitiv bei gleichem Subjekt (Je travaille pour voyager), pour que + Subjonctif bei anderem Subjekt."
+   }
+  },
+  {
+   "id": "fr-b1-faire-faire",
+   "niveau": "b1",
+   "etikett": "faire + infinitif",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "faire + Infinitiv = lassen, veranlassen: Je fais réparer ma voiture. Reflexiv: se faire couper les cheveux."
+   }
+  },
+  {
+   "id": "fr-b1-ne-que",
+   "niveau": "b1",
+   "etikett": "ne … que, ni … ni",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "ne … que = nur: Je n'ai que dix euros. ni … ni = weder … noch: Je ne bois ni thé ni café."
+   }
+  },
+  {
+   "id": "fr-b1-avant-apres",
+   "niveau": "b1",
+   "etikett": "avant de, après avoir",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "avant de + Infinitiv (bevor), après avoir/être + Partizip (nachdem), pendant que + Satz (während): après avoir mangé."
+   }
+  },
+  {
+   "id": "fr-b2-conditionnel-passe",
+   "niveau": "b2",
+   "etikett": "Conditionnel passé",
+   "symbol": "wunsch",
+   "karten": 10,
+   "regel": {
+    "de": "aurais/serais + Partizip = hätte/wäre … Irreale Vergangenheit: Si j'avais su, je serais venu (si + plus-que-parfait)."
+   }
+  },
+  {
+   "id": "fr-b2-subj-ou-ind",
+   "niveau": "b2",
+   "etikett": "Subjonctif ou indicatif",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Gewissheit → Indikativ (je pense que, je suis sûr que). Zweifel, Gefühl, Verneinung → Subjonctif (je ne pense pas que, je doute que)."
+   }
+  },
+  {
+   "id": "fr-b2-subj-passe",
+   "niveau": "b2",
+   "etikett": "Subjonctif passé",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "aie/sois (Subjonctif) + Partizip für Abgeschlossenes: Je suis content que tu sois venu. Bien qu'il ait plu …"
+   }
+  },
+  {
+   "id": "fr-b2-indirect-passe",
+   "niveau": "b2",
+   "etikett": "Discours indirect au passé",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Nach Vergangenheit verschieben sich die Zeiten: présent → imparfait, passé composé → plus-que-parfait, futur → conditionnel."
+   }
+  },
+  {
+   "id": "fr-b2-futur-anterieur",
+   "niveau": "b2",
+   "etikett": "Futur antérieur",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "aurai/serai (Futur) + Partizip: was in der Zukunft abgeschlossen sein wird: Quand tu arriveras, j'aurai fini."
+   }
+  },
+  {
+   "id": "fr-b2-lequel",
+   "niveau": "b2",
+   "etikett": "lequel, auquel, duquel",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Nach Präposition (Sachen): lequel, laquelle, lesquels, lesquelles; à + lequel = auquel, de + lequel = duquel."
+   }
+  },
+  {
+   "id": "fr-b2-participe-present",
+   "niveau": "b2",
+   "etikett": "Participe présent",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partizip Präsens (-ant) ersetzt einen Relativ- oder Grundsatz, vor allem schriftlich: les élèves ayant fini = die Schüler, die fertig sind."
+   }
+  },
+  {
+   "id": "fr-b2-concession",
+   "niveau": "b2",
+   "etikett": "bien que, même si",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "bien que/quoique + Subjonctif, même si + Indikativ (auch wenn), malgré + Nomen: malgré la pluie."
+   }
+  },
+  {
+   "id": "fr-b2-cause-consequence",
+   "niveau": "b2",
+   "etikett": "Cause et conséquence",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Grund: comme (am Satzanfang), étant donné que, grâce à (positiv), à cause de (negativ). Folge: si bien que, c'est pourquoi."
+   }
+  },
+  {
+   "id": "fr-b2-passif-pronominal",
+   "niveau": "b2",
+   "etikett": "se vendre, se faire",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Passiv-Ersatz: se + Verb (Ça se mange froid) und se faire + Infinitiv (Il s'est fait voler son vélo)."
+   }
+  },
+  {
+   "id": "fr-b2-mise-en-relief",
+   "niveau": "b2",
+   "etikett": "C'est … qui, c'est … que",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Hervorhebung: c'est … qui (Subjekt), c'est … que (anderes Satzglied): C'est l'oie qui a gagné. C'est demain que je pars."
+   }
+  },
+  {
+   "id": "fr-b2-infinitif-passe",
+   "niveau": "b2",
+   "etikett": "Infinitif passé",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "avoir/être + Partizip als Infinitiv: après avoir mangé, sans être vu, je regrette d'avoir dit ça."
+   }
+  },
+  {
+   "id": "fr-b2-indefinis",
+   "niveau": "b2",
+   "etikett": "chacun, n'importe qui",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Indefinita: chacun/chacune (jeder), quelques-uns, plusieurs, n'importe qui/quoi/où (egal wer/was/wo), quiconque."
+   }
+  },
+  {
+   "id": "fr-b2-ne-aucun",
+   "niveau": "b2",
+   "etikett": "ne … aucun, nulle part",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "ne … aucun(e) (kein einziger), ne … nulle part (nirgends), ne … guère (kaum), ne … pas encore (noch nicht)."
+   }
+  },
+  {
+   "id": "fr-b2-verbe-a-de",
+   "niveau": "b2",
+   "etikett": "Verbes + à / de",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Feste Präposition vor Infinitiv: commencer à, réussir à, hésiter à · décider de, essayer de, oublier de, refuser de."
+   }
+  },
+  {
+   "id": "fr-c1-passe-simple",
+   "niveau": "c1",
+   "etikett": "Passé simple (erkennen)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Erzählzeit der Literatur: -er → il parla, ils parlèrent; -ir/-re → il finit, il prit; être → il fut, avoir → il eut. Nur erkennen."
+   }
+  },
+  {
+   "id": "fr-c1-subj-imparfait",
+   "niveau": "c1",
+   "etikett": "Subjonctif imparfait (erkennen)",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Literarisch statt Subjonctif présent nach Vergangenheit: qu'il fût, qu'il eût, qu'il parlât. Heute nur lesen, selbst Präsens verwenden."
+   }
+  },
+  {
+   "id": "fr-c1-concordance",
+   "niveau": "c1",
+   "etikett": "Concordance des temps",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Hauptsatz Vergangenheit → Nebensatz: Gleichzeitigkeit imparfait, Vorzeitigkeit plus-que-parfait, Nachzeitigkeit conditionnel."
+   }
+  },
+  {
+   "id": "fr-c1-nominalisation",
+   "niveau": "c1",
+   "etikett": "Nominalisation",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verb → Nomen im formellen Stil: augmenter → l'augmentation, partir → le départ, choisir → le choix. Typisch für Titel und Berichte."
+   }
+  },
+  {
+   "id": "fr-c1-connecteurs-logiques",
+   "niveau": "c1",
+   "etikett": "en revanche, néanmoins, or",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehobene Konnektoren: en revanche (dagegen), néanmoins (dennoch), or (nun aber), dès lors (folglich), d'ailleurs (übrigens)."
+   }
+  },
+  {
+   "id": "fr-c1-hypothese",
+   "niveau": "c1",
+   "etikett": "à condition que, au cas où",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "à condition que/pourvu que + Subjonctif, au cas où + Conditionnel, à moins que + Subjonctif (es sei denn)."
+   }
+  },
+  {
+   "id": "fr-c1-inversion",
+   "niveau": "c1",
+   "etikett": "Inversion stylistique",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Nach peut-être, à peine, sans doute, ainsi am Satzanfang wird oft invertiert: Peut-être viendra-t-il. À peine était-il parti que …"
+   }
+  },
+  {
+   "id": "fr-c1-ne-expletif",
+   "niveau": "c1",
+   "etikett": "ne explétif",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "In gehobener Sprache steht ne ohne Verneinung nach avant que, à moins que, craindre que, plus … que: avant qu'il ne parte."
+   }
+  },
+  {
+   "id": "fr-c1-participe-compose",
+   "niveau": "c1",
+   "etikett": "Participe composé",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "ayant/étant + Partizip für Vorzeitigkeit: Ayant fini, il partit. Kurzform: Une fois le travail terminé, …"
+   }
+  },
+  {
+   "id": "fr-c1-impersonnel",
+   "niveau": "c1",
+   "etikett": "il s'agit de, il importe que",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Unpersönliche Wendungen: il s'agit de (es geht um), il importe que + Subj., il reste (es bleibt), il se peut que + Subj."
+   }
+  },
+  {
+   "id": "fr-c1-quoi-que",
+   "niveau": "c1",
+   "etikett": "quoi que, qui que, où que",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Verallgemeinernd + Subjonctif: quoi que tu fasses (was du auch tust), qui que ce soit, où que tu ailles, quel que soit."
+   }
+  },
+  {
+   "id": "fr-c1-opposition",
+   "niveau": "c1",
+   "etikett": "tandis que, au lieu de",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gegenüberstellung: tandis que (während), au lieu de + Inf. (statt), loin de + Inf. (weit davon entfernt), contrairement à."
+   }
+  },
+  {
+   "id": "fr-c1-registre",
+   "niveau": "c1",
+   "etikett": "Registre soutenu",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Gehoben vs. umgangssprachlich: nous statt on, ne bleibt (je ne sais pas), Inversion in Fragen (Voulez-vous …?), cela statt ça."
+   }
+  }
+ ]
+}

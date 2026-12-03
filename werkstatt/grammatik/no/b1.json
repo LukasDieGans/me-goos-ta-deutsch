@@ -1,0 +1,2354 @@
+{
+ "ziel": "no",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-no-b1-001",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Gåsa [fløy] over fjorden.",
+   "hinweis": "fly (preteritum)",
+   "glosse": {
+    "de": "flog"
+   },
+   "uebersetzung": {
+    "de": "Die Gans flog über den Fjord."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-002",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Jeg [så] en elg i går.",
+   "hinweis": "se (preteritum)",
+   "glosse": {
+    "de": "sah"
+   },
+   "uebersetzung": {
+    "de": "Ich sah gestern einen Elch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-003",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Vi har [sett] filmen før.",
+   "hinweis": "se (perfektum partisipp)",
+   "glosse": {
+    "de": "gesehen"
+   },
+   "uebersetzung": {
+    "de": "Wir haben den Film schon gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-004",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Hun [sang] i koret.",
+   "hinweis": "synge (preteritum)",
+   "glosse": {
+    "de": "sang"
+   },
+   "uebersetzung": {
+    "de": "Sie sang im Chor."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-005",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Barna har [sovet] lenge.",
+   "hinweis": "sove (perfektum partisipp)",
+   "glosse": {
+    "de": "geschlafen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder haben lange geschlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-006",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Han [tok] toget til Oslo.",
+   "hinweis": "ta (preteritum)",
+   "glosse": {
+    "de": "nahm"
+   },
+   "uebersetzung": {
+    "de": "Er nahm den Zug nach Oslo."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-007",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Gåsa har [skrevet] et dikt.",
+   "hinweis": "skrive (perfektum partisipp)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat ein Gedicht geschrieben."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-008",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Vi [satt] i hagen hele kvelden.",
+   "hinweis": "sitte (preteritum)",
+   "glosse": {
+    "de": "saßen"
+   },
+   "uebersetzung": {
+    "de": "Wir saßen den ganzen Abend im Garten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-009",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Jeg [fikk] et brev fra Kwame.",
+   "hinweis": "få (preteritum)",
+   "glosse": {
+    "de": "bekam"
+   },
+   "uebersetzung": {
+    "de": "Ich bekam einen Brief von Kwame."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-010",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "De har [gått] hjem.",
+   "hinweis": "gå (perfektum partisipp)",
+   "glosse": {
+    "de": "gegangen"
+   },
+   "uebersetzung": {
+    "de": "Sie sind nach Hause gegangen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-011",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Hun [visste] ikke svaret.",
+   "hinweis": "vite (preteritum)",
+   "glosse": {
+    "de": "wusste"
+   },
+   "uebersetzung": {
+    "de": "Sie wusste die Antwort nicht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-012",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sterke",
+   "satz": "Toget har allerede [dratt].",
+   "hinweis": "dra (perfektum partisipp)",
+   "glosse": {
+    "de": "abgefahren"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist schon abgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-013",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Kwame ringer moren [sin].",
+   "hinweis": "eier = subjekt (en)",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Kwame ruft seine Mutter an."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-014",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Gåsa leser boka [si].",
+   "hinweis": "eier = subjekt (ei)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liest ihr Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-015",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Ingrid elsker huset [sitt].",
+   "hinweis": "eier = subjekt (et)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ingrid liebt ihr Haus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-016",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Lars besøker vennene [sine].",
+   "hinweis": "eier = subjekt (flertall)",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Lars besucht seine Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-017",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Moren [hans] er lærer.",
+   "hinweis": "eier ≠ subjekt",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Seine Mutter ist Lehrerin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-018",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Jeg kjenner søsteren [hennes].",
+   "hinweis": "eier ≠ subjekt",
+   "glosse": {
+    "de": "ihre"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne ihre Schwester."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-019",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Barna rydder rommet [sitt].",
+   "hinweis": "eier = subjekt (et)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder räumen ihr Zimmer auf."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-020",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Mateo og vennene [hans] spiller fotball.",
+   "hinweis": "eier ≠ hele subjektet",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Mateo und seine Freunde spielen Fußball."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-021",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Gåsa ga anda kaka [si].",
+   "hinweis": "eier = subjekt (ei)",
+   "glosse": {
+    "de": "ihren"
+   },
+   "uebersetzung": {
+    "de": "Die Gans gab der Ente ihren Kuchen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-022",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-sin-hans",
+   "satz": "Huset [deres] er stort.",
+   "hinweis": "eier ≠ subjekt (flertall)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ihr Haus ist groß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-023",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Huset [selges] i år.",
+   "hinweis": "selge (s-passiv)",
+   "glosse": {
+    "de": "wird verkauft"
+   },
+   "uebersetzung": {
+    "de": "Das Haus wird dieses Jahr verkauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-024",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Her [snakkes] det norsk.",
+   "hinweis": "snakke (s-passiv)",
+   "glosse": {
+    "de": "wird gesprochen"
+   },
+   "uebersetzung": {
+    "de": "Hier wird Norwegisch gesprochen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-025",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Brua må [repareres].",
+   "hinweis": "reparere (s-passiv)",
+   "glosse": {
+    "de": "repariert werden"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke muss repariert werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-026",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Butikken [åpnes] klokka ni.",
+   "hinweis": "åpne (s-passiv)",
+   "glosse": {
+    "de": "wird geöffnet"
+   },
+   "uebersetzung": {
+    "de": "Der Laden wird um neun Uhr geöffnet."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-027",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Billetter kan [kjøpes] på nettet.",
+   "hinweis": "kjøpe (s-passiv)",
+   "glosse": {
+    "de": "gekauft werden"
+   },
+   "uebersetzung": {
+    "de": "Fahrkarten können im Internet gekauft werden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-028",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Avisa [leses] av mange.",
+   "hinweis": "lese (s-passiv)",
+   "glosse": {
+    "de": "wird gelesen"
+   },
+   "uebersetzung": {
+    "de": "Die Zeitung wird von vielen gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-029",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Kaka skal [spises] i dag.",
+   "hinweis": "spise (s-passiv)",
+   "glosse": {
+    "de": "gegessen werden"
+   },
+   "uebersetzung": {
+    "de": "Der Kuchen soll heute gegessen werden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-030",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-s-passiv",
+   "satz": "Det [søkes] etter en ny lærer.",
+   "hinweis": "søke (s-passiv)",
+   "glosse": {
+    "de": "wird gesucht"
+   },
+   "uebersetzung": {
+    "de": "Es wird ein neuer Lehrer gesucht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-031",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Huset [ble] bygd i 1900.",
+   "hinweis": "bli (preteritum)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Das Haus wurde 1900 gebaut."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-032",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Gåsa ble [invitert] til festen.",
+   "hinweis": "invitere (partisipp)",
+   "glosse": {
+    "de": "eingeladen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zum Fest eingeladen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-033",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Brevet er [blitt] sendt.",
+   "hinweis": "bli (perfektum partisipp)",
+   "glosse": {
+    "de": "worden"
+   },
+   "uebersetzung": {
+    "de": "Der Brief ist geschickt worden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-034",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Boka ble skrevet [av] Ibsen.",
+   "hinweis": "agent",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Das Buch wurde von Ibsen geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-035",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Vi [blir] hentet klokka fem.",
+   "hinweis": "bli (presens)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Wir werden um fünf Uhr abgeholt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-036",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Vinduet ble [knust] i natt.",
+   "hinweis": "knuse (partisipp)",
+   "glosse": {
+    "de": "zerbrochen"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster wurde heute Nacht zerbrochen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-037",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Maten blir [servert] nå.",
+   "hinweis": "servere (partisipp)",
+   "glosse": {
+    "de": "serviert"
+   },
+   "uebersetzung": {
+    "de": "Das Essen wird jetzt serviert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-038",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-bli-passiv",
+   "satz": "Hun ble [valgt] til leder.",
+   "hinweis": "velge (partisipp)",
+   "glosse": {
+    "de": "gewählt"
+   },
+   "uebersetzung": {
+    "de": "Sie wurde zur Vorsitzenden gewählt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-039",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Toget [hadde] allerede gått.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Der Zug war schon abgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-040",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Gåsa hadde [spist] før vi kom.",
+   "hinweis": "spise (perfektum partisipp)",
+   "glosse": {
+    "de": "gegessen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hatte gegessen, bevor wir kamen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-041",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Jeg hadde aldri [sett] snø før.",
+   "hinweis": "se (perfektum partisipp)",
+   "glosse": {
+    "de": "gesehen"
+   },
+   "uebersetzung": {
+    "de": "Ich hatte nie zuvor Schnee gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-042",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Da vi kom, hadde filmen [begynt].",
+   "hinweis": "begynne (partisipp)",
+   "glosse": {
+    "de": "begonnen"
+   },
+   "uebersetzung": {
+    "de": "Als wir kamen, hatte der Film begonnen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-043",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Hun [hadde] glemt nøklene.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Sie hatte die Schlüssel vergessen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-044",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Etter at vi hadde [ryddet], la vi oss.",
+   "hinweis": "rydde (perfektum partisipp)",
+   "glosse": {
+    "de": "aufgeräumt"
+   },
+   "uebersetzung": {
+    "de": "Nachdem wir aufgeräumt hatten, gingen wir ins Bett."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-045",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "Han hadde [bodd] i Spania i ti år.",
+   "hinweis": "bo (perfektum partisipp)",
+   "glosse": {
+    "de": "gewohnt"
+   },
+   "uebersetzung": {
+    "de": "Er hatte zehn Jahre in Spanien gewohnt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-046",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-pluskvamperfektum",
+   "satz": "De hadde [lest] om det i avisa.",
+   "hinweis": "lese (perfektum partisipp)",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Sie hatten darüber in der Zeitung gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-047",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Gåsa [som] bor her, synger.",
+   "hinweis": "relativ",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die hier wohnt, singt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-048",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Mannen som [jeg] snakket med, er lege.",
+   "hinweis": "subjekt",
+   "glosse": {
+    "de": "ich"
+   },
+   "uebersetzung": {
+    "de": "Der Mann, mit dem ich sprach, ist Arzt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-049",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Det er byen [der] jeg ble født.",
+   "hinweis": "sted",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Das ist die Stadt, wo ich geboren wurde."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-050",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Kvinnen [hvis] bil står her, er sint.",
+   "hinweis": "eier",
+   "glosse": {
+    "de": "deren"
+   },
+   "uebersetzung": {
+    "de": "Die Frau, deren Auto hier steht, ist wütend."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-051",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Boka [som] ligger på bordet, er min.",
+   "hinweis": "relativ",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das Buch, das auf dem Tisch liegt, gehört mir."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-052",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Hun er den [som] vet mest.",
+   "hinweis": "relativ",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Sie ist diejenige, die am meisten weiß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-053",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Huset vi [kjøpte], er gammelt.",
+   "hinweis": "kjøpe (preteritum)",
+   "glosse": {
+    "de": "kauften"
+   },
+   "uebersetzung": {
+    "de": "Das Haus, das wir kauften, ist alt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-054",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-som",
+   "satz": "Det var dagen [da] gåsa kom.",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "an dem"
+   },
+   "uebersetzung": {
+    "de": "Das war der Tag, an dem die Gans kam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-055",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Hvis jeg hadde tid, [ville] jeg komme.",
+   "hinweis": "kondisjonalis",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich Zeit hätte, würde ich kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-056",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Hvis gåsa [var] rik, ville hun reise.",
+   "hinweis": "være (preteritum)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans reich wäre, würde sie reisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-057",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Jeg [skulle] gjerne hjulpet deg.",
+   "hinweis": "ønske",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte dir gern geholfen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-058",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Hva ville du [gjøre] da?",
+   "hinweis": "handle, foreta seg (infinitiv)",
+   "glosse": {
+    "de": "tun"
+   },
+   "uebersetzung": {
+    "de": "Was würdest du dann tun?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-059",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Hvis det [regnet], ville vi bli hjemme.",
+   "hinweis": "regne (preteritum)",
+   "glosse": {
+    "de": "regnen würde"
+   },
+   "uebersetzung": {
+    "de": "Wenn es regnen würde, würden wir zu Hause bleiben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-060",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Det [ville] vært fint.",
+   "hinweis": "kondisjonalis",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Das wäre schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-061",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Hvis jeg [hadde] en bil, ville jeg kjøre nordover.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich ein Auto hätte, würde ich nach Norden fahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-062",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-kondisjonalis",
+   "satz": "Du [burde] sove mer.",
+   "hinweis": "råd",
+   "glosse": {
+    "de": "solltest"
+   },
+   "uebersetzung": {
+    "de": "Du solltest mehr schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-063",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Hun er sint fordi han [aldri] kommer i tide.",
+   "hinweis": "ikke noen gang (plass)",
+   "glosse": {
+    "de": "nie"
+   },
+   "uebersetzung": {
+    "de": "Sie ist wütend, weil er nie pünktlich kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-064",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Jeg håper at gåsa [ikke] er syk.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffe, dass die Gans nicht krank ist."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-065",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Han sa at han [alltid] drikker te.",
+   "hinweis": "hele tiden (plass)",
+   "glosse": {
+    "de": "immer"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, dass er immer Tee trinkt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-066",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Vi vet at hun [ofte] jobber sent.",
+   "hinweis": "mange ganger (plass)",
+   "glosse": {
+    "de": "oft"
+   },
+   "uebersetzung": {
+    "de": "Wir wissen, dass sie oft lange arbeitet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-067",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Det er synd at du [ikke] kan komme.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Schade, dass du nicht kommen kannst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-068",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Hun sier at hun allerede [har] spist.",
+   "hinweis": "ha",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Sie sagt, dass sie schon gegessen hat."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-069",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Jeg tror at gåsa [kanskje] kommer.",
+   "hinweis": "muligens (plass)",
+   "glosse": {
+    "de": "vielleicht"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, dass die Gans vielleicht kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-070",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-setningsadverb",
+   "satz": "Han spurte om jeg ikke [ville] bli med.",
+   "hinweis": "vil (preteritum)",
+   "glosse": {
+    "de": "wollte"
+   },
+   "uebersetzung": {
+    "de": "Er fragte, ob ich nicht mitkommen wollte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-071",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-aa",
+   "satz": "Jeg lærer norsk [for] å jobbe her.",
+   "hinweis": "hensikt",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne Norwegisch, um hier zu arbeiten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-072",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-aa",
+   "satz": "Gåsa står opp tidlig for å [rekke] toget.",
+   "hinweis": "nå i tide (infinitiv)",
+   "glosse": {
+    "de": "erreichen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans steht früh auf, um den Zug zu erreichen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-073",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-aa",
+   "satz": "Snakk høyt, [slik] at alle hører.",
+   "hinweis": "følge",
+   "glosse": {
+    "de": "damit"
+   },
+   "uebersetzung": {
+    "de": "Sprich laut, damit alle hören."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-074",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-aa",
+   "satz": "Vi sparer penger for [å] reise.",
+   "hinweis": "infinitivsmerke",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Wir sparen Geld, um zu reisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-075",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-aa",
+   "satz": "Hun åpnet vinduet, så [det] ble kaldt.",
+   "hinweis": "følge (subjekt)",
+   "glosse": {
+    "de": "es"
+   },
+   "uebersetzung": {
+    "de": "Sie öffnete das Fenster, sodass es kalt wurde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-076",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv-om",
+   "satz": "Vi går ut [selv] om det regner.",
+   "hinweis": "innrømmelse",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen raus, auch wenn es regnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-077",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv-om",
+   "satz": "Vi går tur selv om vi [er] trøtte.",
+   "hinweis": "være",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen spazieren, obwohl wir müde sind."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-078",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv-om",
+   "satz": "Selv om gåsa er trøtt, [jobber] hun.",
+   "hinweis": "jobbe",
+   "glosse": {
+    "de": "arbeitet"
+   },
+   "uebersetzung": {
+    "de": "Obwohl die Gans müde ist, arbeitet sie."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-079",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv-om",
+   "satz": "Hun kom, [enda] hun var syk.",
+   "hinweis": "motsetning",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Sie kam, obwohl sie krank war."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-080",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv-om",
+   "satz": "Han smilte, selv om han [ikke] var glad.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Er lächelte, obwohl er nicht froh war."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-081",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-da-naar",
+   "satz": "[Da] jeg var liten, bodde vi i Narvik.",
+   "hinweis": "en gang i fortiden",
+   "glosse": {
+    "de": "Als"
+   },
+   "uebersetzung": {
+    "de": "Als ich klein war, wohnten wir in Narvik."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-082",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-da-naar",
+   "satz": "[Når] det snør, går vi på ski.",
+   "hinweis": "gjentatt",
+   "glosse": {
+    "de": "Wenn"
+   },
+   "uebersetzung": {
+    "de": "Wenn es schneit, laufen wir Ski."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-083",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-da-naar",
+   "satz": "[Mens] jeg lager mat, dekker Mateo bordet.",
+   "hinweis": "samtidig",
+   "glosse": {
+    "de": "Während"
+   },
+   "uebersetzung": {
+    "de": "Während ich koche, deckt Mateo den Tisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-084",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-da-naar",
+   "satz": "Gåsa sov [da] vi kom hjem.",
+   "hinweis": "en gang i fortiden",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief, als wir nach Hause kamen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-085",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-da-naar",
+   "satz": "Ring meg [når] du er ferdig.",
+   "hinweis": "framtid",
+   "glosse": {
+    "de": "wenn"
+   },
+   "uebersetzung": {
+    "de": "Ruf mich an, wenn du fertig bist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-086",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-etter",
+   "satz": "Vask hendene [før] du spiser.",
+   "hinweis": "tidligere enn",
+   "glosse": {
+    "de": "bevor"
+   },
+   "uebersetzung": {
+    "de": "Wasch dir die Hände, bevor du isst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-087",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-etter",
+   "satz": "[Etter] at vi hadde spist, gikk vi.",
+   "hinweis": "tid etter",
+   "glosse": {
+    "de": "Nachdem"
+   },
+   "uebersetzung": {
+    "de": "Nachdem wir gegessen hatten, gingen wir."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-088",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-etter",
+   "satz": "Vent [til] regnet slutter!",
+   "hinweis": "inntil",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Warte, bis der Regen aufhört!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-089",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-etter",
+   "satz": "[Siden] hun flyttet, har jeg ikke sett henne.",
+   "hinweis": "tid fra",
+   "glosse": {
+    "de": "Seit"
+   },
+   "uebersetzung": {
+    "de": "Seit sie umgezogen ist, habe ich sie nicht gesehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-090",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-for-etter",
+   "satz": "Gåsa leser [før] hun sovner.",
+   "hinweis": "tidligere enn",
+   "glosse": {
+    "de": "bevor"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liest, bevor sie einschläft."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-091",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-adj-uregel",
+   "satz": "Vi har to [små] barn.",
+   "hinweis": "liten (flertall)",
+   "glosse": {
+    "de": "kleine"
+   },
+   "uebersetzung": {
+    "de": "Wir haben zwei kleine Kinder."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-092",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-adj-uregel",
+   "satz": "Den [lille] gåsa sover.",
+   "hinweis": "liten (bestemt)",
+   "glosse": {
+    "de": "kleine"
+   },
+   "uebersetzung": {
+    "de": "Die kleine Gans schläft."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-093",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-adj-uregel",
+   "satz": "Det er et [gammelt] hus.",
+   "hinweis": "gammel (et)",
+   "glosse": {
+    "de": "altes"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein altes Haus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-094",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-adj-uregel",
+   "satz": "Jeg tar et [annet] tog.",
+   "hinweis": "annen (et)",
+   "glosse": {
+    "de": "anderen"
+   },
+   "uebersetzung": {
+    "de": "Ich nehme einen anderen Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-095",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-adj-uregel",
+   "satz": "De [gamle] bøkene er dyre.",
+   "hinweis": "gammel (bestemt)",
+   "glosse": {
+    "de": "alten"
+   },
+   "uebersetzung": {
+    "de": "Die alten Bücher sind teuer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-096",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-la",
+   "satz": "[La] meg hjelpe deg!",
+   "hinweis": "la (imperativ)",
+   "glosse": {
+    "de": "Lass"
+   },
+   "uebersetzung": {
+    "de": "Lass mich dir helfen!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-097",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-la",
+   "satz": "[La] oss gå!",
+   "hinweis": "la (imperativ)",
+   "glosse": {
+    "de": "Lass"
+   },
+   "uebersetzung": {
+    "de": "Lass uns gehen!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-098",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-la",
+   "satz": "Hun lar barna [se] på TV.",
+   "hinweis": "titte (infinitiv)",
+   "glosse": {
+    "de": "fernsehen"
+   },
+   "uebersetzung": {
+    "de": "Sie lässt die Kinder fernsehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-099",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-la",
+   "satz": "Gåsa [lot] døra stå åpen.",
+   "hinweis": "la (preteritum)",
+   "glosse": {
+    "de": "ließ"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ließ die Tür offen stehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-100",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-la",
+   "satz": "Vi [lar] bilen stå hjemme.",
+   "hinweis": "la (presens)",
+   "glosse": {
+    "de": "lassen"
+   },
+   "uebersetzung": {
+    "de": "Wir lassen das Auto zu Hause stehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-101",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-trenger-ikke",
+   "satz": "Du [trenger] ikke å komme.",
+   "hinweis": "trenge",
+   "glosse": {
+    "de": "brauchst"
+   },
+   "uebersetzung": {
+    "de": "Du brauchst nicht zu kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-102",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-trenger-ikke",
+   "satz": "Du [slipper] å vaske opp i dag.",
+   "hinweis": "slippe",
+   "glosse": {
+    "de": "musst nicht"
+   },
+   "uebersetzung": {
+    "de": "Du musst heute nicht abwaschen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-103",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-trenger-ikke",
+   "satz": "Gåsa trenger [ikke] å jobbe i morgen.",
+   "hinweis": "nektelse",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans muss morgen nicht arbeiten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-104",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-trenger-ikke",
+   "satz": "Vi [slapp] å vente.",
+   "hinweis": "slippe (preteritum)",
+   "glosse": {
+    "de": "mussten nicht"
+   },
+   "uebersetzung": {
+    "de": "Wir mussten nicht warten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-105",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-trenger-ikke",
+   "satz": "Du trenger ikke [å] betale.",
+   "hinweis": "infinitivsmerke",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Du brauchst nicht zu bezahlen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-106",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-baade-og",
+   "satz": "Gåsa snakker [både] norsk og svensk.",
+   "hinweis": "begge",
+   "glosse": {
+    "de": "sowohl"
+   },
+   "uebersetzung": {
+    "de": "Die Gans spricht sowohl Norwegisch als auch Schwedisch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-107",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-baade-og",
+   "satz": "Jeg drikker [verken] te eller kaffe.",
+   "hinweis": "ingen av dem",
+   "glosse": {
+    "de": "weder"
+   },
+   "uebersetzung": {
+    "de": "Ich trinke weder Tee noch Kaffee."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-108",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-baade-og",
+   "satz": "Vi tar [enten] buss eller tog.",
+   "hinweis": "ett av to",
+   "glosse": {
+    "de": "entweder"
+   },
+   "uebersetzung": {
+    "de": "Wir nehmen entweder den Bus oder den Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-109",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-baade-og",
+   "satz": "Hun er både klok [og] snill.",
+   "hinweis": "begge",
+   "glosse": {
+    "de": "als auch"
+   },
+   "uebersetzung": {
+    "de": "Sie ist sowohl klug als auch lieb."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-110",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-baade-og",
+   "satz": "Han har verken tid [eller] penger.",
+   "hinweis": "ingen av dem",
+   "glosse": {
+    "de": "noch"
+   },
+   "uebersetzung": {
+    "de": "Er hat weder Zeit noch Geld."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-111",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-ende",
+   "satz": "En [sovende] gås ligger på plenen.",
+   "hinweis": "sove (presens partisipp)",
+   "glosse": {
+    "de": "schlafende"
+   },
+   "uebersetzung": {
+    "de": "Eine schlafende Gans liegt auf dem Rasen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-112",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-ende",
+   "satz": "Barnet kom [løpende].",
+   "hinweis": "løpe (presens partisipp)",
+   "glosse": {
+    "de": "gelaufen"
+   },
+   "uebersetzung": {
+    "de": "Das Kind kam gelaufen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-113",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-ende",
+   "satz": "Vi så en [smilende] mann.",
+   "hinweis": "smile (presens partisipp)",
+   "glosse": {
+    "de": "lächelnden"
+   },
+   "uebersetzung": {
+    "de": "Wir sahen einen lächelnden Mann."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-114",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-ende",
+   "satz": "Det er en [spennende] bok.",
+   "hinweis": "spenne (presens partisipp)",
+   "glosse": {
+    "de": "spannendes"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein spannendes Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-115",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-ende",
+   "satz": "Gåsa kom [syngende] inn.",
+   "hinweis": "synge (presens partisipp)",
+   "glosse": {
+    "de": "singend"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam singend herein."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-no-b1-116",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv",
+   "satz": "Jeg gjorde det [selv].",
+   "hinweis": "uten hjelp",
+   "glosse": {
+    "de": "selbst"
+   },
+   "uebersetzung": {
+    "de": "Ich habe es selbst gemacht."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-117",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv",
+   "satz": "Gåsa og anda hjelper [hverandre].",
+   "hinweis": "gjensidig",
+   "glosse": {
+    "de": "einander"
+   },
+   "uebersetzung": {
+    "de": "Die Gans und die Ente helfen einander."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-118",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv",
+   "satz": "Hun ser på [seg] selv i speilet.",
+   "hinweis": "refleksiv",
+   "glosse": {
+    "de": "sich"
+   },
+   "uebersetzung": {
+    "de": "Sie sieht sich selbst im Spiegel an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-119",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv",
+   "satz": "Vi kjenner [hverandre] godt.",
+   "hinweis": "gjensidig",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Wir kennen uns gut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-no-b1-120",
+   "ziel": "no",
+   "niveau": "b1",
+   "thema": "no-b1-selv",
+   "satz": "Barna lagde maten [selv].",
+   "hinweis": "uten hjelp",
+   "glosse": {
+    "de": "selbst"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder haben das Essen selbst gemacht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

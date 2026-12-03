@@ -1,0 +1,2334 @@
+{
+ "ziel": "pl",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-pl-b1-001",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Idę do [sklepu].",
+   "hinweis": "sklep · do",
+   "glosse": {
+    "de": "in den Laden (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe in den Laden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-002",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Dzięki [tobie] wszystko się udało.",
+   "hinweis": "ty · dzięki",
+   "glosse": {
+    "de": "dir (Dat.)"
+   },
+   "uebersetzung": {
+    "de": "Dank dir hat alles geklappt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-003",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Jadę na [wakacje].",
+   "hinweis": "wakacje · na (wohin)",
+   "glosse": {
+    "de": "in den Urlaub (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Ich fahre in den Urlaub."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-004",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Czekam przed [kinem].",
+   "hinweis": "kino · przed",
+   "glosse": {
+    "de": "vor dem Kino (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Ich warte vor dem Kino."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-005",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Rozmawiamy o [filmie].",
+   "hinweis": "film · o",
+   "glosse": {
+    "de": "über den Film (Lok.)"
+   },
+   "uebersetzung": {
+    "de": "Wir sprechen über den Film."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-006",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Gęś mieszka przy [jeziorze].",
+   "hinweis": "jezioro · przy",
+   "glosse": {
+    "de": "am See (Lok.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wohnt am See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-007",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Herbata bez [cukru], proszę.",
+   "hinweis": "cukier · bez",
+   "glosse": {
+    "de": "ohne Zucker (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Tee ohne Zucker, bitte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-008",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Idę z [psem] na spacer.",
+   "hinweis": "pies · z",
+   "glosse": {
+    "de": "mit dem Hund (Instr.)"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe mit dem Hund spazieren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-009",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Przez [okno] widać morze.",
+   "hinweis": "okno · przez",
+   "glosse": {
+    "de": "durch das Fenster (Akk.)"
+   },
+   "uebersetzung": {
+    "de": "Durch das Fenster sieht man das Meer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-010",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Dostałam list od [babci].",
+   "hinweis": "babcia · od",
+   "glosse": {
+    "de": "von Oma (Gen.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Brief von Oma bekommen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-011",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Gęś leży na [trawie].",
+   "hinweis": "trawa · na (wo)",
+   "glosse": {
+    "de": "auf dem Gras (Lok.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liegt auf dem Gras."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-012",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przypadki",
+   "satz": "Myślę o [tobie].",
+   "hinweis": "ty · o",
+   "glosse": {
+    "de": "an dich (Lok.)"
+   },
+   "uebersetzung": {
+    "de": "Ich denke an dich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-013",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Proszę, [zamknij] okno.",
+   "hinweis": "zamykać / zamknąć",
+   "glosse": {
+    "de": "mach zu"
+   },
+   "uebersetzung": {
+    "de": "Mach bitte das Fenster zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-014",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Nie [zamykaj] drzwi!",
+   "hinweis": "zamykać / zamknąć",
+   "glosse": {
+    "de": "schließ (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Mach die Tür nicht zu!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-015",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Gęś [napisała] wreszcie książkę.",
+   "hinweis": "pisać / napisać",
+   "glosse": {
+    "de": "hat geschrieben (fertig)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat endlich ein Buch geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-016",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Często [oglądam] filmy po polsku.",
+   "hinweis": "oglądać / obejrzeć",
+   "glosse": {
+    "de": "schaue (oft)"
+   },
+   "uebersetzung": {
+    "de": "Ich schaue oft Filme auf Polnisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-017",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Wczoraj [obejrzałem] świetny film.",
+   "hinweis": "oglądać / obejrzeć",
+   "glosse": {
+    "de": "habe gesehen"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich einen tollen Film gesehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-018",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Jutro [oddam] ci książkę.",
+   "hinweis": "oddawać / oddać",
+   "glosse": {
+    "de": "werde zurückgeben"
+   },
+   "uebersetzung": {
+    "de": "Morgen gebe ich dir das Buch zurück."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-019",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Kiedy byłam mała, [jeździłam] na rowerze.",
+   "hinweis": "jeździć / pojechać",
+   "glosse": {
+    "de": "fuhr (oft)"
+   },
+   "uebersetzung": {
+    "de": "Als ich klein war, fuhr ich Fahrrad."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-020",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Nagle gęś [krzyknęła].",
+   "hinweis": "krzyczeć / krzyknąć",
+   "glosse": {
+    "de": "schrie (einmal)"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich schrie die Gans auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-021",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Nie [mów] nikomu!",
+   "hinweis": "mówić / powiedzieć",
+   "glosse": {
+    "de": "sag (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Sag es niemandem!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-022",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-aspekt-b1",
+   "satz": "Musisz to [zrobić] do jutra.",
+   "hinweis": "robić / zrobić",
+   "glosse": {
+    "de": "erledigen"
+   },
+   "uebersetzung": {
+    "de": "Du musst das bis morgen erledigen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-023",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "Gęś [przyszła] na imprezę.",
+   "hinweis": "przy- (ankommen)",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam zur Party."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-024",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "[Wyszedłem] z domu o siódmej.",
+   "hinweis": "wy- (hinaus)",
+   "glosse": {
+    "de": "ging hinaus"
+   },
+   "uebersetzung": {
+    "de": "Ich ging um sieben aus dem Haus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-025",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "Proszę [wejść]!",
+   "hinweis": "w- (hinein)",
+   "glosse": {
+    "de": "hereinkommen"
+   },
+   "uebersetzung": {
+    "de": "Kommen Sie herein!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-026",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "[Przejdź] przez ulicę ostrożnie.",
+   "hinweis": "prze- (hinüber)",
+   "glosse": {
+    "de": "geh (hinüber)"
+   },
+   "uebersetzung": {
+    "de": "Geh vorsichtig über die Straße."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-027",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "Pociąg [odjechał] bez nas.",
+   "hinweis": "od- (weg)",
+   "glosse": {
+    "de": "fuhr ab"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist ohne uns abgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-028",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "Kiedy [dojedziesz] do Gdańska?",
+   "hinweis": "do- (ankommen)",
+   "glosse": {
+    "de": "wirst ankommen"
+   },
+   "uebersetzung": {
+    "de": "Wann kommst du in Danzig an?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-029",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "Gęś [poleciała] do Hiszpanii.",
+   "hinweis": "po- (losfliegen)",
+   "glosse": {
+    "de": "flog (los)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans flog nach Spanien."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-030",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przedrostki-ruchu",
+   "satz": "[Wjechaliśmy] do tunelu.",
+   "hinweis": "w- (hineinfahren)",
+   "glosse": {
+    "de": "fuhren hinein"
+   },
+   "uebersetzung": {
+    "de": "Wir fuhren in den Tunnel."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-031",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "[Chciałbym] kawę, proszę.",
+   "hinweis": "chcieć (ja, m.)",
+   "glosse": {
+    "de": "hätte gern"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte gern einen Kaffee."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-032",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "[Mógłbyś] mi pomóc?",
+   "hinweis": "móc (ty, m.)",
+   "glosse": {
+    "de": "könntest"
+   },
+   "uebersetzung": {
+    "de": "Könntest du mir helfen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-033",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "Gęś [pojechałaby] do Paryża.",
+   "hinweis": "pojechać (ona)",
+   "glosse": {
+    "de": "würde fahren"
+   },
+   "uebersetzung": {
+    "de": "Die Gans würde nach Paris fahren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-034",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "Na twoim miejscu [poszłabym] spać.",
+   "hinweis": "pójść (ja, f.)",
+   "glosse": {
+    "de": "würde gehen"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle würde ich schlafen gehen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-035",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "[Powinniście] więcej odpoczywać.",
+   "hinweis": "powinien (wy)",
+   "glosse": {
+    "de": "solltet"
+   },
+   "uebersetzung": {
+    "de": "Ihr solltet euch mehr ausruhen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-036",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "To [byłoby] super!",
+   "hinweis": "być (to)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Das wäre super!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-037",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "Co [zrobiłabyś] na moim miejscu?",
+   "hinweis": "zrobić (ty, f.)",
+   "glosse": {
+    "de": "würdest tun"
+   },
+   "uebersetzung": {
+    "de": "Was würdest du an meiner Stelle tun?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-038",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-tryb-przypuszczajacy",
+   "satz": "Chętnie [byśmy] przyszli.",
+   "hinweis": "by + my",
+   "glosse": {
+    "de": "würden"
+   },
+   "uebersetzung": {
+    "de": "Wir würden gern kommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-039",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Mam dużo [przyjaciół].",
+   "hinweis": "przyjaciel",
+   "glosse": {
+    "de": "Freunde"
+   },
+   "uebersetzung": {
+    "de": "Ich habe viele Freunde."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-040",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "W parku jest dziesięć [gęsi].",
+   "hinweis": "gęś",
+   "glosse": {
+    "de": "Gänse"
+   },
+   "uebersetzung": {
+    "de": "Im Park sind zehn Gänse."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-041",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Kupiłam kilo [jabłek].",
+   "hinweis": "jabłko",
+   "glosse": {
+    "de": "Äpfel"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein Kilo Äpfel gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-042",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Nie ma tu żadnych [sklepów].",
+   "hinweis": "sklep",
+   "glosse": {
+    "de": "Läden"
+   },
+   "uebersetzung": {
+    "de": "Hier gibt es keine Läden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-043",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Ile [osób] przyjdzie?",
+   "hinweis": "osoba",
+   "glosse": {
+    "de": "Personen"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Personen kommen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-044",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Ta książka ma pięćset [stron].",
+   "hinweis": "strona",
+   "glosse": {
+    "de": "Seiten"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch hat fünfhundert Seiten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-045",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Pięć [kaw], proszę!",
+   "hinweis": "kawa",
+   "glosse": {
+    "de": "Kaffee (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Fünf Kaffee, bitte!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-046",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-dopelniacz-mnoga",
+   "satz": "Nie lubię [pająków].",
+   "hinweis": "pająk",
+   "glosse": {
+    "de": "Spinnen"
+   },
+   "uebersetzung": {
+    "de": "Ich mag keine Spinnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-047",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "Przyszło [dwóch] kolegów.",
+   "hinweis": "2 · Männer",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Zwei Kollegen sind gekommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-048",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "Mam [trzech] braci.",
+   "hinweis": "3 · Männer",
+   "glosse": {
+    "de": "drei"
+   },
+   "uebersetzung": {
+    "de": "Ich habe drei Brüder."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-049",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "W grupie jest pięciu [studentów].",
+   "hinweis": "student · ab 5",
+   "glosse": {
+    "de": "Studenten"
+   },
+   "uebersetzung": {
+    "de": "In der Gruppe sind fünf Studenten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-050",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "[Czterech] panów czeka na zewnątrz.",
+   "hinweis": "4 · Männer",
+   "glosse": {
+    "de": "vier"
+   },
+   "uebersetzung": {
+    "de": "Vier Herren warten draußen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-051",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "Na sali było [dwudziestu] lekarzy.",
+   "hinweis": "20 · Männer",
+   "glosse": {
+    "de": "zwanzig"
+   },
+   "uebersetzung": {
+    "de": "Im Saal waren zwanzig Ärzte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-052",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "Gęś zaprosiła [sześciu] gości.",
+   "hinweis": "6 · Männer",
+   "glosse": {
+    "de": "sechs"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat sechs Gäste eingeladen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-053",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "[Obaj] bracia grają na gitarze.",
+   "hinweis": "beide · Männer",
+   "glosse": {
+    "de": "beide"
+   },
+   "uebersetzung": {
+    "de": "Beide Brüder spielen Gitarre."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-054",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-meskoosobowe",
+   "satz": "Ilu [ludzi] tu mieszka?",
+   "hinweis": "ludzie",
+   "glosse": {
+    "de": "Menschen"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Menschen wohnen hier?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-055",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "[Mamo], gdzie jest kot?",
+   "hinweis": "mama",
+   "glosse": {
+    "de": "Mama (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Mama, wo ist die Katze?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-056",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "Dzień dobry, [panie] doktorze!",
+   "hinweis": "pan",
+   "glosse": {
+    "de": "Herr (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Guten Tag, Herr Doktor!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-057",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "[Tomku], chodź tutaj!",
+   "hinweis": "Tomek",
+   "glosse": {
+    "de": "Tomek (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Tomek, komm her!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-058",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "Kochana [gęsi], dziękuję!",
+   "hinweis": "gęś",
+   "glosse": {
+    "de": "liebe Gans (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Liebe Gans, danke!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-059",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "[Ewo], masz chwilę?",
+   "hinweis": "Ewa",
+   "glosse": {
+    "de": "Ewa (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Ewa, hast du einen Moment?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-060",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "Drodzy [przyjaciele]!",
+   "hinweis": "przyjaciele",
+   "glosse": {
+    "de": "Freunde (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Liebe Freunde!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-061",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "[Pani] Anno, proszę wejść.",
+   "hinweis": "pani",
+   "glosse": {
+    "de": "Frau (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Frau Anna, kommen Sie herein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-062",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-wolacz",
+   "satz": "[Tato], pomożesz mi?",
+   "hinweis": "tata",
+   "glosse": {
+    "de": "Papa (Anrede)"
+   },
+   "uebersetzung": {
+    "de": "Papa, hilfst du mir?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-063",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "To kolega, [któremu] pomagam.",
+   "hinweis": "Dativ",
+   "glosse": {
+    "de": "dem"
+   },
+   "uebersetzung": {
+    "de": "Das ist der Kollege, dem ich helfe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-064",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "To dziewczyna, z [którą] tańczyłem.",
+   "hinweis": "Instrumental f.",
+   "glosse": {
+    "de": "mit der"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Mädchen, mit dem ich getanzt habe."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-065",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "Film, o [którym] mówisz, jest świetny.",
+   "hinweis": "Lokativ m.",
+   "glosse": {
+    "de": "über den"
+   },
+   "uebersetzung": {
+    "de": "Der Film, über den du sprichst, ist toll."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-066",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "To człowiek, [którego] nie znam.",
+   "hinweis": "Gen. (Verneinung)",
+   "glosse": {
+    "de": "den"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein Mann, den ich nicht kenne."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-067",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "Gęś, [której] szukasz, jest w parku.",
+   "hinweis": "Gen. f. (szukać)",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die du suchst, ist im Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-068",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "Miasto, w [którym] się urodziłam, jest małe.",
+   "hinweis": "Lokativ n.",
+   "glosse": {
+    "de": "in der"
+   },
+   "uebersetzung": {
+    "de": "Die Stadt, in der ich geboren bin, ist klein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-069",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "Ludzie, [którzy] tu mieszkają, są mili.",
+   "hinweis": "Nom. Pl. Männer",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Leute, die hier wohnen, sind nett."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-070",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-ktory-b1",
+   "satz": "Książki, [które] kupiłam, są nowe.",
+   "hinweis": "Akk. Pl.",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Die Bücher, die ich gekauft habe, sind neu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-071",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-imieslowy",
+   "satz": "[Śpiąca] gęś chrapie cicho.",
+   "hinweis": "spać · aktiv",
+   "glosse": {
+    "de": "schlafend"
+   },
+   "uebersetzung": {
+    "de": "Die schlafende Gans schnarcht leise."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-072",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-imieslowy",
+   "satz": "Sklep jest [zamknięty].",
+   "hinweis": "zamknąć · passiv",
+   "glosse": {
+    "de": "geschlossen"
+   },
+   "uebersetzung": {
+    "de": "Der Laden ist geschlossen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-073",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-imieslowy",
+   "satz": "To [przeczytana] już książka.",
+   "hinweis": "przeczytać · passiv",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein schon gelesenes Buch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-074",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-imieslowy",
+   "satz": "Zobaczyłem [płaczące] dziecko.",
+   "hinweis": "płakać · aktiv",
+   "glosse": {
+    "de": "weinend"
+   },
+   "uebersetzung": {
+    "de": "Ich sah ein weinendes Kind."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-075",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-imieslowy",
+   "satz": "[Ukradziony] rower się znalazł.",
+   "hinweis": "ukraść · passiv",
+   "glosse": {
+    "de": "gestohlen"
+   },
+   "uebersetzung": {
+    "de": "Das gestohlene Fahrrad ist wieder aufgetaucht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-076",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-strona-bierna",
+   "satz": "Dom [został] zbudowany w 1900 roku.",
+   "hinweis": "zostać",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Das Haus wurde 1900 gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-077",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-strona-bierna",
+   "satz": "Tort został [upieczony] przez gęś.",
+   "hinweis": "upiec",
+   "glosse": {
+    "de": "gebacken"
+   },
+   "uebersetzung": {
+    "de": "Die Torte wurde von der Gans gebacken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-078",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-strona-bierna",
+   "satz": "List został wysłany [przez] Ewę.",
+   "hinweis": "Handelnder",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Der Brief wurde von Ewa abgeschickt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-079",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-strona-bierna",
+   "satz": "Złodziej został [złapany].",
+   "hinweis": "złapać",
+   "glosse": {
+    "de": "gefasst"
+   },
+   "uebersetzung": {
+    "de": "Der Dieb wurde gefasst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-080",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-strona-bierna",
+   "satz": "Gęś [zostanie] przyjęta przez królową.",
+   "hinweis": "zostać (Zukunft)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird von der Königin empfangen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-081",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-mowa-zalezna",
+   "satz": "Ewa mówi, [że] jest zmęczona.",
+   "hinweis": "Aussage",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ewa sagt, dass sie müde ist."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-082",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-mowa-zalezna",
+   "satz": "Pytam, [czy] przyjdziesz.",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Ich frage, ob du kommst."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-083",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-mowa-zalezna",
+   "satz": "Gęś pyta, [co] jemy.",
+   "hinweis": "Was …?",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fragt, was wir essen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-084",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-mowa-zalezna",
+   "satz": "Powiedział, że [jest] chory.",
+   "hinweis": "„Jestem chory“",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, dass er krank sei."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-085",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-mowa-zalezna",
+   "satz": "Nie wiem, [gdzie] on mieszka.",
+   "hinweis": "Wo …?",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, wo er wohnt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-086",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-zeby",
+   "satz": "Uczę się, [żeby] zdać egzamin.",
+   "hinweis": "Ziel",
+   "glosse": {
+    "de": "um … zu"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne, um die Prüfung zu bestehen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-087",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-zeby",
+   "satz": "Chcę, [żebyś] przyszedł.",
+   "hinweis": "du (anderes Subjekt)",
+   "glosse": {
+    "de": "dass du"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte, dass du kommst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-088",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-zeby",
+   "satz": "Mówię wolno, żebyś [zrozumiał].",
+   "hinweis": "zrozumieć (l-Form)",
+   "glosse": {
+    "de": "verstehst"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche langsam, damit du verstehst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-089",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-zeby",
+   "satz": "Gęś śpiewa, żeby wszyscy [tańczyli].",
+   "hinweis": "tańczyć (l-Form)",
+   "glosse": {
+    "de": "tanzen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt, damit alle tanzen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-090",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-zeby",
+   "satz": "Poproś go, [żeby] zadzwonił.",
+   "hinweis": "Bitte",
+   "glosse": {
+    "de": "dass (er)"
+   },
+   "uebersetzung": {
+    "de": "Bitte ihn anzurufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-091",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-jesli-gdyby",
+   "satz": "[Jeśli] będzie ładnie, pójdziemy na plażę.",
+   "hinweis": "real",
+   "glosse": {
+    "de": "wenn"
+   },
+   "uebersetzung": {
+    "de": "Wenn es schön ist, gehen wir an den Strand."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-092",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-jesli-gdyby",
+   "satz": "[Gdybym] był bogaty, kupiłbym wyspę.",
+   "hinweis": "irreal (ja)",
+   "glosse": {
+    "de": "wenn ich (wäre)"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich reich wäre, würde ich eine Insel kaufen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-093",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-jesli-gdyby",
+   "satz": "Gdyby gęś miała czas, [pojechałaby] nad morze.",
+   "hinweis": "pojechać",
+   "glosse": {
+    "de": "würde fahren"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans Zeit, würde sie ans Meer fahren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-094",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-jesli-gdyby",
+   "satz": "Jeśli [przyjdziesz], przynieś chleb.",
+   "hinweis": "przyjść (Zukunft)",
+   "glosse": {
+    "de": "kommst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du kommst, bring Brot mit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-095",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-jesli-gdyby",
+   "satz": "[Gdybyśmy] mieli samochód, byłoby łatwiej.",
+   "hinweis": "irreal (my)",
+   "glosse": {
+    "de": "wenn wir (hätten)"
+   },
+   "uebersetzung": {
+    "de": "Hätten wir ein Auto, wäre es einfacher."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-096",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-nieokreslone",
+   "satz": "[Ktoś] puka do drzwi.",
+   "hinweis": "Person",
+   "glosse": {
+    "de": "jemand"
+   },
+   "uebersetzung": {
+    "de": "Jemand klopft an die Tür."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-097",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-nieokreslone",
+   "satz": "Gęś [nic] nie jadła.",
+   "hinweis": "nichts",
+   "glosse": {
+    "de": "nichts"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat nichts gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-098",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-nieokreslone",
+   "satz": "[Nikt] nie wie, gdzie jest klucz.",
+   "hinweis": "niemand",
+   "glosse": {
+    "de": "niemand"
+   },
+   "uebersetzung": {
+    "de": "Niemand weiß, wo der Schlüssel ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-099",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-nieokreslone",
+   "satz": "Byłeś [kiedyś] w Polsce?",
+   "hinweis": "irgendwann",
+   "glosse": {
+    "de": "schon einmal"
+   },
+   "uebersetzung": {
+    "de": "Warst du schon einmal in Polen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-100",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-nieokreslone",
+   "satz": "Nigdy [nie] byłem w Japonii.",
+   "hinweis": "Verneinung",
+   "glosse": {
+    "de": "(nie)"
+   },
+   "uebersetzung": {
+    "de": "Ich war nie in Japan."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-101",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-sie-bezosobowe",
+   "satz": "Tu [się] nie pali.",
+   "hinweis": "man",
+   "glosse": {
+    "de": "(raucht man)"
+   },
+   "uebersetzung": {
+    "de": "Hier wird nicht geraucht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-102",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-sie-bezosobowe",
+   "satz": "Jak się [mówi] „Gans” po polsku?",
+   "hinweis": "mówić",
+   "glosse": {
+    "de": "sagt (man)"
+   },
+   "uebersetzung": {
+    "de": "Wie sagt man „Gans“ auf Polnisch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-103",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-sie-bezosobowe",
+   "satz": "W Polsce [je] się pierogi.",
+   "hinweis": "jeść",
+   "glosse": {
+    "de": "isst (man)"
+   },
+   "uebersetzung": {
+    "de": "In Polen isst man Piroggen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-104",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-sie-bezosobowe",
+   "satz": "Latem jeździ [się] nad morze.",
+   "hinweis": "man",
+   "glosse": {
+    "de": "(fährt man)"
+   },
+   "uebersetzung": {
+    "de": "Im Sommer fährt man ans Meer."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-105",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-sie-bezosobowe",
+   "satz": "Tego się nie [robi]!",
+   "hinweis": "robić",
+   "glosse": {
+    "de": "macht (man nicht)"
+   },
+   "uebersetzung": {
+    "de": "Das macht man nicht!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-106",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przyimki-czasu",
+   "satz": "Myję ręce przed [jedzeniem].",
+   "hinweis": "jedzenie · Instr.",
+   "glosse": {
+    "de": "dem Essen"
+   },
+   "uebersetzung": {
+    "de": "Ich wasche mir vor dem Essen die Hände."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-107",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przyimki-czasu",
+   "satz": "Po [pracy] idę na basen.",
+   "hinweis": "praca · Lok.",
+   "glosse": {
+    "de": "der Arbeit"
+   },
+   "uebersetzung": {
+    "de": "Nach der Arbeit gehe ich schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-108",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przyimki-czasu",
+   "satz": "Gęś zasnęła [podczas] koncertu.",
+   "hinweis": "während",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief während des Konzerts ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-109",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przyimki-czasu",
+   "satz": "Pociąg odjeżdża [za] pięć minut.",
+   "hinweis": "in … Zeit",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt in fünf Minuten ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-110",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-przyimki-czasu",
+   "satz": "Czekałem [przez] godzinę.",
+   "hinweis": "Dauer",
+   "glosse": {
+    "de": "(eine Stunde) lang"
+   },
+   "uebersetzung": {
+    "de": "Ich habe eine Stunde gewartet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-111",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-swoj",
+   "satz": "Gęś szuka [swojego] kapelusza.",
+   "hinweis": "eigener (Subjekt)",
+   "glosse": {
+    "de": "ihren (eigenen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sucht ihren Hut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-112",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-swoj",
+   "satz": "Tomek kocha [swoją] żonę.",
+   "hinweis": "eigene (Subjekt)",
+   "glosse": {
+    "de": "seine (eigene)"
+   },
+   "uebersetzung": {
+    "de": "Tomek liebt seine Frau."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-113",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-swoj",
+   "satz": "Znam Pawła i [jego] siostrę.",
+   "hinweis": "Pawła (nicht Subjekt)",
+   "glosse": {
+    "de": "seine"
+   },
+   "uebersetzung": {
+    "de": "Ich kenne Paweł und seine Schwester."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-114",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-swoj",
+   "satz": "Dzieci bawią się [swoimi] zabawkami.",
+   "hinweis": "eigene (Subjekt)",
+   "glosse": {
+    "de": "ihren (eigenen)"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder spielen mit ihren Spielsachen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-115",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-swoj",
+   "satz": "Ewa mówi, że [jej] brat jest lekarzem.",
+   "hinweis": "Ewa (anderer Satz)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ewa sagt, dass ihr Bruder Arzt ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-116",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-bezosobnik",
+   "satz": "W 1900 roku [zbudowano] most.",
+   "hinweis": "zbudować",
+   "glosse": {
+    "de": "wurde gebaut"
+   },
+   "uebersetzung": {
+    "de": "1900 wurde die Brücke gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-117",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-bezosobnik",
+   "satz": "Wczoraj [otwarto] nowy sklep.",
+   "hinweis": "otworzyć",
+   "glosse": {
+    "de": "wurde eröffnet"
+   },
+   "uebersetzung": {
+    "de": "Gestern wurde ein neuer Laden eröffnet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-118",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-bezosobnik",
+   "satz": "Gęś [zaproszono] na bal.",
+   "hinweis": "zaprosić",
+   "glosse": {
+    "de": "wurde eingeladen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zum Ball eingeladen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "verliebt",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-b1-119",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-bezosobnik",
+   "satz": "Nie [znaleziono] kluczy.",
+   "hinweis": "znaleźć",
+   "glosse": {
+    "de": "wurde gefunden"
+   },
+   "uebersetzung": {
+    "de": "Die Schlüssel wurden nicht gefunden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-b1-120",
+   "ziel": "pl",
+   "niveau": "b1",
+   "thema": "pl-b1-bezosobnik",
+   "satz": "Na dworcu [ogłoszono] opóźnienie.",
+   "hinweis": "ogłosić",
+   "glosse": {
+    "de": "wurde angesagt"
+   },
+   "uebersetzung": {
+    "de": "Am Bahnhof wurde eine Verspätung angesagt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  }
+ ]
+}

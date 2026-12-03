@@ -1,0 +1,2354 @@
+{
+ "ziel": "ja",
+ "niveau": "b1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ja-b1-001",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "この漢字が[読めます]か。",
+   "hinweis": "読む（よむ）· 可能（かのう）",
+   "glosse": {
+    "de": "kannst lesen"
+   },
+   "uebersetzung": {
+    "de": "Kannst du dieses Kanji lesen?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-002",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "ガチョウは速く[泳げます]。",
+   "hinweis": "泳ぐ（およぐ）· 可能",
+   "glosse": {
+    "de": "kann schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kann schnell schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-003",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "納豆は[食べられます]か。",
+   "hinweis": "食べる（たべる）· 可能",
+   "glosse": {
+    "de": "kannst essen"
+   },
+   "uebersetzung": {
+    "de": "Kannst du Natto essen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-004",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "明日は六時に[来られます]。",
+   "hinweis": "来る（くる）· 可能",
+   "glosse": {
+    "de": "kann kommen"
+   },
+   "uebersetzung": {
+    "de": "Morgen kann ich um sechs kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-005",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "うるさくて[寝られません]。",
+   "hinweis": "寝る（ねる）· 可能 → いいえ",
+   "glosse": {
+    "de": "kann nicht schlafen"
+   },
+   "uebersetzung": {
+    "de": "Es ist so laut, ich kann nicht schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-006",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "ここから海が[見えます]。",
+   "hinweis": "自然に目に入る：見（み）……",
+   "glosse": {
+    "de": "ist zu sehen"
+   },
+   "uebersetzung": {
+    "de": "Von hier sieht man das Meer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-007",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "マリアさんは三か国語が[話せます]。",
+   "hinweis": "話す（はなす）· 可能",
+   "glosse": {
+    "de": "kann sprechen"
+   },
+   "uebersetzung": {
+    "de": "Maria kann drei Sprachen sprechen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-008",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "どこでガチョウに[会えます]か。",
+   "hinweis": "会う（あう）· 可能",
+   "glosse": {
+    "de": "kann treffen"
+   },
+   "uebersetzung": {
+    "de": "Wo kann man die Gans treffen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-009",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "遠くからガチョウの声が[聞こえます]。",
+   "hinweis": "自然に耳に入る：聞（き）……",
+   "glosse": {
+    "de": "ist zu hören"
+   },
+   "uebersetzung": {
+    "de": "Von weitem hört man die Stimme der Gans."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-010",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "このカードで切符が[買えます]。",
+   "hinweis": "買う（かう）· 可能",
+   "glosse": {
+    "de": "kann kaufen"
+   },
+   "uebersetzung": {
+    "de": "Mit dieser Karte kann man Tickets kaufen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-011",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "重すぎて、一人では[持てません]。",
+   "hinweis": "持つ（もつ）· 可能 → いいえ",
+   "glosse": {
+    "de": "kann nicht tragen"
+   },
+   "uebersetzung": {
+    "de": "Es ist zu schwer, allein kann ich es nicht tragen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-012",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-kanou",
+   "satz": "やっと宿題が[できた]。",
+   "hinweis": "完成（かんせい）した",
+   "glosse": {
+    "de": "fertig geworden"
+   },
+   "uebersetzung": {
+    "de": "Endlich sind die Hausaufgaben fertig."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-013",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "右に曲がる[と]、駅があります。",
+   "hinweis": "いつもそうなる · 道（みち）",
+   "glosse": {
+    "de": "wenn (immer)"
+   },
+   "uebersetzung": {
+    "de": "Wenn man rechts abbiegt, ist dort der Bahnhof."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-014",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "[安ければ]、買います。",
+   "hinweis": "安い（やすい）· ば形",
+   "glosse": {
+    "de": "wenn es billig ist"
+   },
+   "uebersetzung": {
+    "de": "Wenn es billig ist, kaufe ich es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-015",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "ガチョウ[なら]、あの湖にたくさんいますよ。",
+   "hinweis": "話題（わだい）を受けて教える",
+   "glosse": {
+    "de": "was … angeht"
+   },
+   "uebersetzung": {
+    "de": "Gänse? Davon gibt es viele an jenem See."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-016",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "練習[すれば]、上手になります。",
+   "hinweis": "する · ば形",
+   "glosse": {
+    "de": "wenn man (macht)"
+   },
+   "uebersetzung": {
+    "de": "Wenn man übt, wird man gut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-017",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "春になる[と]、ガチョウが帰ってきます。",
+   "hinweis": "毎年（まいとし）そうなる",
+   "glosse": {
+    "de": "wenn (immer)"
+   },
+   "uebersetzung": {
+    "de": "Wenn es Frühling wird, kommen die Gänse zurück."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-018",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "薬を[飲めば]、よくなりますよ。",
+   "hinweis": "飲む（のむ）· ば形",
+   "glosse": {
+    "de": "wenn du nimmst"
+   },
+   "uebersetzung": {
+    "de": "Wenn du Medizin nimmst, wird es besser."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-019",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "日本へ行く[なら]、秋がいいですよ。",
+   "hinweis": "相手の計画を聞いて、すすめる",
+   "glosse": {
+    "de": "wenn (schon)"
+   },
+   "uebersetzung": {
+    "de": "Wenn du nach Japan reist, ist der Herbst gut."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-020",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "ガチョウは食べれば食べる[ほど]元気になる。",
+   "hinweis": "ば……もっと",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je mehr die Gans frisst, desto munterer wird sie."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-021",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "このボタンを押す[と]、お茶が出ます。",
+   "hinweis": "機械（きかい）· いつも",
+   "glosse": {
+    "de": "wenn (immer)"
+   },
+   "uebersetzung": {
+    "de": "Wenn man diesen Knopf drückt, kommt Tee heraus."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-022",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jouken",
+   "satz": "どう[すれば]いいですか。",
+   "hinweis": "する · ば形 · アドバイスを聞く",
+   "glosse": {
+    "de": "wenn ich (mache)"
+   },
+   "uebersetzung": {
+    "de": "Was soll ich tun?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-023",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "この寺は500年前に[建てられました]。",
+   "hinweis": "建てる（たてる）· 受身",
+   "glosse": {
+    "de": "wurde gebaut"
+   },
+   "uebersetzung": {
+    "de": "Dieser Tempel wurde vor 500 Jahren gebaut."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-024",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "先生に[ほめられました]。",
+   "hinweis": "ほめる · 受身",
+   "glosse": {
+    "de": "wurde gelobt"
+   },
+   "uebersetzung": {
+    "de": "Ich wurde vom Lehrer gelobt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-025",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "ガチョウにパンを[食べられました]。",
+   "hinweis": "食べる · 受身 · 困った",
+   "glosse": {
+    "de": "wurde weggefressen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat mir das Brot weggefressen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-026",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "財布を[盗まれました]。",
+   "hinweis": "盗む（ぬすむ）· 受身",
+   "glosse": {
+    "de": "wurde gestohlen"
+   },
+   "uebersetzung": {
+    "de": "Mir wurde der Geldbeutel gestohlen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-027",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "この歌は世界中で[歌われて]います。",
+   "hinweis": "歌う（うたう）· 受身",
+   "glosse": {
+    "de": "wird gesungen"
+   },
+   "uebersetzung": {
+    "de": "Dieses Lied wird auf der ganzen Welt gesungen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-028",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "ガチョウは子どもたち[に]愛されています。",
+   "hinweis": "する人（ひと）",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird von den Kindern geliebt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-029",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "昨日、雨に[降られました]。",
+   "hinweis": "降る（ふる）· 受身 · 困った",
+   "glosse": {
+    "de": "wurde verregnet"
+   },
+   "uebersetzung": {
+    "de": "Gestern wurde ich vom Regen überrascht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-030",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ukemi",
+   "satz": "この小説は村上春樹[によって]書かれました。",
+   "hinweis": "作った人（書き言葉）",
+   "glosse": {
+    "de": "von, durch"
+   },
+   "uebersetzung": {
+    "de": "Dieser Roman wurde von Haruki Murakami geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-031",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "母は弟に野菜を[食べさせます]。",
+   "hinweis": "食べる · 使役（しえき）",
+   "glosse": {
+    "de": "lässt essen"
+   },
+   "uebersetzung": {
+    "de": "Mutter lässt meinen Bruder Gemüse essen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-032",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "先生は学生に作文を[書かせました]。",
+   "hinweis": "書く（かく）· 使役",
+   "glosse": {
+    "de": "ließ schreiben"
+   },
+   "uebersetzung": {
+    "de": "Der Lehrer ließ die Studenten einen Aufsatz schreiben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-033",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "ガチョウはみんなを[笑わせました]。",
+   "hinweis": "笑う（わらう）· 使役",
+   "glosse": {
+    "de": "brachte zum Lachen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans brachte alle zum Lachen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-034",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "すみません、ちょっと[休ませて]ください。",
+   "hinweis": "休む（やすむ）· 使役 · お願い",
+   "glosse": {
+    "de": "lassen Sie mich ausruhen"
+   },
+   "uebersetzung": {
+    "de": "Entschuldigung, lassen Sie mich kurz ausruhen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-035",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "父は私を一人で旅行に[行かせて]くれた。",
+   "hinweis": "行く（いく）· 使役 · 許可",
+   "glosse": {
+    "de": "ließ gehen"
+   },
+   "uebersetzung": {
+    "de": "Mein Vater ließ mich allein verreisen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-036",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "子どもにピアノを[習わせたい]です。",
+   "hinweis": "習う（ならう）· 使役 · 希望",
+   "glosse": {
+    "de": "möchte lernen lassen"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte mein Kind Klavier lernen lassen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-037",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "ガチョウは友だちを長く[待たせました]。",
+   "hinweis": "待つ（まつ）· 使役",
+   "glosse": {
+    "de": "ließ warten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ließ ihre Freunde lange warten."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-038",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-shieki",
+   "satz": "その仕事は私に[やらせて]ください。",
+   "hinweis": "やる · 使役 · お願い",
+   "glosse": {
+    "de": "lassen Sie mich machen"
+   },
+   "uebersetzung": {
+    "de": "Lassen Sie mich diese Arbeit machen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-039",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "友だちが手伝って[くれました]。",
+   "hinweis": "友だち → 私 · 過去",
+   "glosse": {
+    "de": "(für mich)"
+   },
+   "uebersetzung": {
+    "de": "Ein Freund hat mir geholfen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-040",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "先生に作文を直して[もらいました]。",
+   "hinweis": "私 ← 先生 · 過去",
+   "glosse": {
+    "de": "(ließ mir)"
+   },
+   "uebersetzung": {
+    "de": "Ich ließ mir den Aufsatz vom Lehrer korrigieren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-041",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "ガチョウに本を読んで[あげました]。",
+   "hinweis": "私 → ガチョウ · 過去",
+   "glosse": {
+    "de": "(für sie)"
+   },
+   "uebersetzung": {
+    "de": "Ich las der Gans ein Buch vor."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-042",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "写真を撮って[くれませんか]。",
+   "hinweis": "友だちにお願い · 私のため",
+   "glosse": {
+    "de": "würdest du (für mich)"
+   },
+   "uebersetzung": {
+    "de": "Würdest du ein Foto machen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-043",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "駅までの道を[教えて]もらいました。",
+   "hinweis": "教える（おしえる）· て形",
+   "glosse": {
+    "de": "zeigen, erklären"
+   },
+   "uebersetzung": {
+    "de": "Ich ließ mir den Weg zum Bahnhof erklären."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-044",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "ガチョウが私のために歌って[くれました]。",
+   "hinweis": "ガチョウ → 私 · 過去",
+   "glosse": {
+    "de": "(für mich)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat für mich gesungen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-045",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "弟の宿題を手伝って[あげました]。",
+   "hinweis": "私 → 弟（おとうと）· 過去",
+   "glosse": {
+    "de": "(für ihn)"
+   },
+   "uebersetzung": {
+    "de": "Ich half meinem Bruder bei den Hausaufgaben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-046",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-kureru",
+   "satz": "兄[に]車で送ってもらいました。",
+   "hinweis": "してくれた人（もらう）",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Ich ließ mich von meinem Bruder im Auto bringen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-047",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "天気予報によると、明日は雨だ[そうです]。",
+   "hinweis": "聞いた話",
+   "glosse": {
+    "de": "man sagt"
+   },
+   "uebersetzung": {
+    "de": "Laut Wetterbericht soll es morgen regnen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-048",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "このケーキは[おいしそう]ですね。",
+   "hinweis": "おいしい＋見た感じ",
+   "glosse": {
+    "de": "sieht lecker aus"
+   },
+   "uebersetzung": {
+    "de": "Dieser Kuchen sieht lecker aus."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-049",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "今にも雨が[降りそう]です。",
+   "hinweis": "降る（ふる）＋見た感じ",
+   "glosse": {
+    "de": "sieht nach Regnen aus"
+   },
+   "uebersetzung": {
+    "de": "Es sieht aus, als würde es gleich regnen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-050",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "ガチョウは眠い[みたい]です。",
+   "hinweis": "話し言葉の「ようだ」",
+   "glosse": {
+    "de": "anscheinend"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist anscheinend müde."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-051",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "誰もいない[よう]です。",
+   "hinweis": "「みたい」の丁寧な言い方",
+   "glosse": {
+    "de": "anscheinend"
+   },
+   "uebersetzung": {
+    "de": "Anscheinend ist niemand da."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-052",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "あのガチョウは[幸せそう]に歌っています。",
+   "hinweis": "幸せ（しあわせ）＋見た感じ",
+   "glosse": {
+    "de": "glücklich wirkend"
+   },
+   "uebersetzung": {
+    "de": "Jene Gans singt und wirkt dabei glücklich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-053",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "今日は春[らしい]天気ですね。",
+   "hinweis": "典型的（てんけいてき）な春",
+   "glosse": {
+    "de": "typisch"
+   },
+   "uebersetzung": {
+    "de": "Heute ist ein richtiges Frühlingswetter."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-054",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-sou-you",
+   "satz": "このガチョウは人間の[ように]話します。",
+   "hinweis": "人間に似ている ＋ 動詞",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Diese Gans spricht wie ein Mensch."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-055",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "家を買う[ために]、貯金しています。",
+   "hinweis": "目的 · 意志（いし）の動詞",
+   "glosse": {
+    "de": "um zu"
+   },
+   "uebersetzung": {
+    "de": "Ich spare, um ein Haus zu kaufen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-056",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "忘れない[ように]、メモします。",
+   "hinweis": "目的 · ない形の後",
+   "glosse": {
+    "de": "damit (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Ich notiere es, damit ich es nicht vergesse."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-057",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "日本語が話せる[ように]なりました。",
+   "hinweis": "できなかった → できる",
+   "glosse": {
+    "de": "(so) dass"
+   },
+   "uebersetzung": {
+    "de": "Ich kann jetzt Japanisch sprechen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-058",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "毎日、野菜を食べる[ように]しています。",
+   "hinweis": "努力（どりょく）の習慣",
+   "glosse": {
+    "de": "(so) dass"
+   },
+   "uebersetzung": {
+    "de": "Ich bemühe mich, jeden Tag Gemüse zu essen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-059",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "ガチョウは健康の[ために]毎朝走ります。",
+   "hinweis": "健康（けんこう）の＋目的",
+   "glosse": {
+    "de": "für, wegen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans läuft jeden Morgen für ihre Gesundheit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-060",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "みんなに聞こえる[ように]、大きい声で話します。",
+   "hinweis": "目的 · 可能の動詞の後",
+   "glosse": {
+    "de": "damit"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche laut, damit mich alle hören."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-061",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "医者は父にたばこをやめる[ように]言いました。",
+   "hinweis": "アドバイス、命令を伝える",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Der Arzt sagte meinem Vater, er solle mit dem Rauchen aufhören."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-062",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-you-ni",
+   "satz": "事故の[ために]、電車が遅れました。",
+   "hinweis": "事故（じこ）の＋原因",
+   "glosse": {
+    "de": "wegen"
+   },
+   "uebersetzung": {
+    "de": "Wegen eines Unfalls hatte der Zug Verspätung."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-063",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "新しい店に行って[みます]。",
+   "hinweis": "試す（ためす）· ます形",
+   "glosse": {
+    "de": "probiere"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe mal in das neue Geschäft."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-064",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "財布を忘れて[しまいました]。",
+   "hinweis": "残念（ざんねん）· 過去",
+   "glosse": {
+    "de": "leider"
+   },
+   "uebersetzung": {
+    "de": "Ich habe leider meinen Geldbeutel vergessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-065",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "パーティーの前に、飲み物を買って[おきます]。",
+   "hinweis": "準備（じゅんび）· ます形",
+   "glosse": {
+    "de": "im Voraus"
+   },
+   "uebersetzung": {
+    "de": "Vor der Party kaufe ich Getränke ein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-066",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "ガチョウがケーキを全部食べて[しまいました]。",
+   "hinweis": "完了、残念 · 過去",
+   "glosse": {
+    "de": "ganz (leider)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat den ganzen Kuchen aufgefressen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-067",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "壁に地図が貼って[あります]。",
+   "hinweis": "誰かがした後の状態（物）",
+   "glosse": {
+    "de": "ist (getan)"
+   },
+   "uebersetzung": {
+    "de": "An der Wand ist eine Karte angebracht."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-068",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "この服を着て[みても]いいですか。",
+   "hinweis": "試す · ても",
+   "glosse": {
+    "de": "auch probieren"
+   },
+   "uebersetzung": {
+    "de": "Darf ich dieses Kleidungsstück anprobieren?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-069",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "明日の会議の資料を読んで[おいて]ください。",
+   "hinweis": "準備 · て形",
+   "glosse": {
+    "de": "im Voraus"
+   },
+   "uebersetzung": {
+    "de": "Bitte lies die Unterlagen für morgen vorher."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-070",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-te-shimau",
+   "satz": "暗くなって[きました]ね。",
+   "hinweis": "変化が今へ近づく：来る",
+   "glosse": {
+    "de": "(kommen) allmählich"
+   },
+   "uebersetzung": {
+    "de": "Es ist dunkel geworden, nicht wahr?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-071",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ikou",
+   "satz": "来年、留学[しよう]と思っています。",
+   "hinweis": "する · 意向形（いこうけい）",
+   "glosse": {
+    "de": "machen wollen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vor, nächstes Jahr im Ausland zu studieren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-072",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ikou",
+   "satz": "さあ、[行こう]！",
+   "hinweis": "行く（いく）· 意向形",
+   "glosse": {
+    "de": "lass uns gehen"
+   },
+   "uebersetzung": {
+    "de": "Los, lass uns gehen!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-073",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ikou",
+   "satz": "ガチョウは[飛ぼう]としましたが、眠すぎました。",
+   "hinweis": "飛ぶ（とぶ）· 意向形",
+   "glosse": {
+    "de": "(versuchte zu) fliegen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wollte losfliegen, war aber zu müde."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-074",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ikou",
+   "satz": "週末は家で映画を[見よう]と思います。",
+   "hinweis": "見る（みる）· 意向形",
+   "glosse": {
+    "de": "ansehen wollen"
+   },
+   "uebersetzung": {
+    "de": "Am Wochenende will ich zu Hause einen Film sehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-075",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ikou",
+   "satz": "ちょっと[休もう]か。",
+   "hinweis": "休む（やすむ）· 意向形",
+   "glosse": {
+    "de": "uns ausruhen"
+   },
+   "uebersetzung": {
+    "de": "Sollen wir uns kurz ausruhen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-076",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-meirei",
+   "satz": "危ない！[止まれ]！",
+   "hinweis": "止まる · 命令（めいれい）",
+   "glosse": {
+    "de": "halt an"
+   },
+   "uebersetzung": {
+    "de": "Gefährlich! Halt!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-077",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-meirei",
+   "satz": "ここに入る[な]！",
+   "hinweis": "禁止（きんし）の一文字",
+   "glosse": {
+    "de": "nicht (Verbot)"
+   },
+   "uebersetzung": {
+    "de": "Betreten verboten!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-078",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-meirei",
+   "satz": "早く[寝なさい]。",
+   "hinweis": "寝る（ねる）· 親が子に言う",
+   "glosse": {
+    "de": "geh schlafen"
+   },
+   "uebersetzung": {
+    "de": "Geh bald schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-079",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-meirei",
+   "satz": "[頑張れ]、ガチョウ！",
+   "hinweis": "頑張る（がんばる）· 命令 · 応援",
+   "glosse": {
+    "de": "gib alles"
+   },
+   "uebersetzung": {
+    "de": "Gib alles, Gans!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-080",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-meirei",
+   "satz": "ガチョウにお菓子をやる[な]！",
+   "hinweis": "禁止の一文字",
+   "glosse": {
+    "de": "nicht (Verbot)"
+   },
+   "uebersetzung": {
+    "de": "Gebt der Gans keine Süßigkeiten!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-081",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-noni",
+   "satz": "薬を飲んだ[のに]、治りません。",
+   "hinweis": "予想（よそう）と違う · 不満",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl ich Medizin genommen habe, wird es nicht besser."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-082",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-noni",
+   "satz": "雨が降っ[ても]、行きます。",
+   "hinweis": "もし……関係ない",
+   "glosse": {
+    "de": "auch wenn"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn es regnet, gehe ich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-083",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-noni",
+   "satz": "冬[なのに]、ガチョウは泳いでいます。",
+   "hinweis": "冬だ＋予想と違う",
+   "glosse": {
+    "de": "obwohl … ist"
+   },
+   "uebersetzung": {
+    "de": "Obwohl Winter ist, schwimmt die Gans."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-084",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-noni",
+   "satz": "いくら探し[ても]、見つかりません。",
+   "hinweis": "いくら…… · 結果は同じ",
+   "glosse": {
+    "de": "wie viel auch"
+   },
+   "uebersetzung": {
+    "de": "So viel ich auch suche, ich finde es nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-085",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-noni",
+   "satz": "ガチョウは子ども[でも]描けます。",
+   "hinweis": "子ども＋さえ",
+   "glosse": {
+    "de": "sogar"
+   },
+   "uebersetzung": {
+    "de": "Eine Gans können sogar Kinder zeichnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-086",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-hazu",
+   "satz": "荷物は今日届く[はず]です。",
+   "hinweis": "理由がある予想（よそう）",
+   "glosse": {
+    "de": "müsste"
+   },
+   "uebersetzung": {
+    "de": "Das Paket müsste heute ankommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-087",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-hazu",
+   "satz": "明日は雪が降る[かもしれません]。",
+   "hinweis": "50% · ていねい",
+   "glosse": {
+    "de": "vielleicht"
+   },
+   "uebersetzung": {
+    "de": "Morgen schneit es vielleicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-088",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-hazu",
+   "satz": "約束は守る[べき]です。",
+   "hinweis": "義務（ぎむ）、正しいこと",
+   "glosse": {
+    "de": "sollte"
+   },
+   "uebersetzung": {
+    "de": "Versprechen sollte man halten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-089",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-hazu",
+   "satz": "犯人はあのガチョウに[違いない]。",
+   "hinweis": "絶対そうだ：に……",
+   "glosse": {
+    "de": "bestimmt (kein Irrtum)"
+   },
+   "uebersetzung": {
+    "de": "Der Täter ist bestimmt jene Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-090",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-hazu",
+   "satz": "明日はいい天気に[なるでしょう]。",
+   "hinweis": "なる · 天気予報の言い方",
+   "glosse": {
+    "de": "wird wohl"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird das Wetter wohl gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-091",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-bakari",
+   "satz": "日本へ来た[ばかり]です。",
+   "hinweis": "まだ短いと感じる",
+   "glosse": {
+    "de": "gerade erst"
+   },
+   "uebersetzung": {
+    "de": "Ich bin gerade erst nach Japan gekommen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-092",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-bakari",
+   "satz": "今から出かける[ところ]です。",
+   "hinweis": "直前（ちょくぜん）· 場面",
+   "glosse": {
+    "de": "(bin) im Begriff"
+   },
+   "uebersetzung": {
+    "de": "Ich will gerade losgehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-093",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-bakari",
+   "satz": "ガチョウは今、ご飯を[食べている]ところです。",
+   "hinweis": "食べる · 今している",
+   "glosse": {
+    "de": "ist am Fressen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist gerade am Fressen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-094",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-bakari",
+   "satz": "ガチョウは寝て[ばかり]います。",
+   "hinweis": "それだけをする",
+   "glosse": {
+    "de": "nur, ständig"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft ständig."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-095",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-bakari",
+   "satz": "ちょうど今、電車が[出た]ところです。",
+   "hinweis": "出る（でる）· 直後（ちょくご）",
+   "glosse": {
+    "de": "ist abgefahren"
+   },
+   "uebersetzung": {
+    "de": "Der Zug ist gerade eben abgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-096",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-yasui",
+   "satz": "この本は[読みやすい]です。",
+   "hinweis": "読む（よむ）· 簡単（かんたん）",
+   "glosse": {
+    "de": "leicht zu lesen"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch ist leicht zu lesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-097",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-yasui",
+   "satz": "この薬は[飲みにくい]です。",
+   "hinweis": "飲む（のむ）· 難しい",
+   "glosse": {
+    "de": "schwer einzunehmen"
+   },
+   "uebersetzung": {
+    "de": "Diese Medizin ist schwer einzunehmen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-098",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-yasui",
+   "satz": "箸の[使い方]を教えてください。",
+   "hinweis": "使う（つかう）· 方法",
+   "glosse": {
+    "de": "Gebrauch, wie man benutzt"
+   },
+   "uebersetzung": {
+    "de": "Zeig mir bitte, wie man Stäbchen benutzt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-099",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-yasui",
+   "satz": "ガチョウの足は[歩きにくい]です。",
+   "hinweis": "歩く（あるく）· 難しい",
+   "glosse": {
+    "de": "schwer zu gehen"
+   },
+   "uebersetzung": {
+    "de": "Mit Gänsefüßen geht es sich schwer."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-100",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-yasui",
+   "satz": "このペンはとても書き[やすい]です。",
+   "hinweis": "書く · 簡単",
+   "glosse": {
+    "de": "leicht zu"
+   },
+   "uebersetzung": {
+    "de": "Mit diesem Stift schreibt es sich sehr leicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-101",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-koto-no",
+   "satz": "ガチョウが歌う[の]を聞きました。",
+   "hinweis": "聞く、見る：一文字",
+   "glosse": {
+    "de": "(das) (Singen)"
+   },
+   "uebersetzung": {
+    "de": "Ich hörte die Gans singen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-102",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-koto-no",
+   "satz": "来月、引っ越す[こと]にしました。",
+   "hinweis": "自分で決めた：……にする",
+   "glosse": {
+    "de": "(die Sache)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe beschlossen, nächsten Monat umzuziehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-103",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-koto-no",
+   "satz": "来年、大阪で働く[こと]になりました。",
+   "hinweis": "会社が決めた：……になる",
+   "glosse": {
+    "de": "(die Sache)"
+   },
+   "uebersetzung": {
+    "de": "Es wurde beschlossen, dass ich nächstes Jahr in Osaka arbeite."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-104",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-koto-no",
+   "satz": "窓を閉める[の]を忘れました。",
+   "hinweis": "忘れる：一文字",
+   "glosse": {
+    "de": "(das) (Schließen)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vergessen, das Fenster zu schließen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-105",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-koto-no",
+   "satz": "私の夢はガチョウと旅をする[こと]です。",
+   "hinweis": "……です の前",
+   "glosse": {
+    "de": "(die Sache)"
+   },
+   "uebersetzung": {
+    "de": "Mein Traum ist es, mit der Gans zu reisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-106",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jidoushi",
+   "satz": "ドアが[開きました]。",
+   "hinweis": "開く／開ける · 過去",
+   "glosse": {
+    "de": "ging auf"
+   },
+   "uebersetzung": {
+    "de": "Die Tür ging auf."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-107",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jidoushi",
+   "satz": "電気を[消して]ください。",
+   "hinweis": "消える／消す · て形",
+   "glosse": {
+    "de": "ausmachen"
+   },
+   "uebersetzung": {
+    "de": "Bitte mach das Licht aus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-108",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jidoushi",
+   "satz": "授業は九時に[始まります]。",
+   "hinweis": "始まる／始める（はじ……）",
+   "glosse": {
+    "de": "beginnt"
+   },
+   "uebersetzung": {
+    "de": "Der Unterricht beginnt um neun Uhr."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-109",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jidoushi",
+   "satz": "ガチョウがコップを[落としました]。",
+   "hinweis": "落ちる／落とす · 過去",
+   "glosse": {
+    "de": "ließ fallen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ließ das Glas fallen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-110",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-jidoushi",
+   "satz": "木からりんごが[落ちました]。",
+   "hinweis": "落ちる／落とす · 過去",
+   "glosse": {
+    "de": "fiel herunter"
+   },
+   "uebersetzung": {
+    "de": "Ein Apfel fiel vom Baum."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-111",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ka-douka",
+   "satz": "彼が来る[かどうか]わかりません。",
+   "hinweis": "はい？ いいえ？",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß nicht, ob er kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-112",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ka-douka",
+   "satz": "ガチョウがどこにいる[か]知っていますか。",
+   "hinweis": "どこ…… · 質問を入れる",
+   "glosse": {
+    "de": "(indirekte Frage)"
+   },
+   "uebersetzung": {
+    "de": "Weißt du, wo die Gans ist?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-113",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ka-douka",
+   "satz": "パーティーに[誰]が来るか教えてください。",
+   "hinweis": "人の質問（しつもん）",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Sag mir bitte, wer zur Party kommt."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-114",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ka-douka",
+   "satz": "正しい[かどうか]、調べてください。",
+   "hinweis": "はい？ いいえ？",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Prüf bitte, ob es richtig ist."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-115",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-ka-douka",
+   "satz": "何時に始まる[か]忘れました。",
+   "hinweis": "何時…… · 質問を入れる",
+   "glosse": {
+    "de": "(indirekte Frage)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe vergessen, um wie viel Uhr es anfängt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-116",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-keigo-b1",
+   "satz": "先生は研究室に[いらっしゃいます]。",
+   "hinweis": "いる · 尊敬語（そんけいご）",
+   "glosse": {
+    "de": "ist (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Der Professor ist in seinem Büro."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-117",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-keigo-b1",
+   "satz": "どうぞ、[召し上がって]ください。",
+   "hinweis": "食べる · 尊敬語（め……）",
+   "glosse": {
+    "de": "essen Sie"
+   },
+   "uebersetzung": {
+    "de": "Bitte, greifen Sie zu."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ja-b1-118",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-keigo-b1",
+   "satz": "荷物を[お持ちします]。",
+   "hinweis": "持つ（もつ）· 謙譲語",
+   "glosse": {
+    "de": "ich trage für Sie"
+   },
+   "uebersetzung": {
+    "de": "Ich trage Ihr Gepäck."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-119",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-keigo-b1",
+   "satz": "ガチョウと[申します]。どうぞよろしく。",
+   "hinweis": "言う · 謙譲語（もう……）",
+   "glosse": {
+    "de": "heiße (bescheiden)"
+   },
+   "uebersetzung": {
+    "de": "Ich heiße Gans. Sehr erfreut."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ja-b1-120",
+   "ziel": "ja",
+   "niveau": "b1",
+   "thema": "ja-b1-keigo-b1",
+   "satz": "社長はもう[お帰りに]なりました。",
+   "hinweis": "帰る（かえる）· 尊敬語",
+   "glosse": {
+    "de": "heimgehen (geehrt)"
+   },
+   "uebersetzung": {
+    "de": "Der Chef ist schon heimgegangen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  }
+ ]
+}

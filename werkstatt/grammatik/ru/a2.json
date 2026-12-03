@@ -1,0 +1,2256 @@
+{
+ "ziel": "ru",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-ru-a2-001",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Вчера я [читал] газету.",
+   "hinweis": "чита́ть (я, m.)",
+   "glosse": {
+    "de": "las"
+   },
+   "uebersetzung": {
+    "de": "Gestern las ich die Zeitung."
+   },
+   "umschrift": "Včera ja čital gazetu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-002",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Гусыня [пела] всю ночь.",
+   "hinweis": "петь (она)",
+   "glosse": {
+    "de": "sang"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sang die ganze Nacht."
+   },
+   "umschrift": "Gusynja pela vsju noč'.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-003",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Где ты [была] вчера, Таня?",
+   "hinweis": "быть (ты, f.)",
+   "glosse": {
+    "de": "warst"
+   },
+   "uebersetzung": {
+    "de": "Wo warst du gestern, Tanja?"
+   },
+   "umschrift": "Gde ty byla včera, Tanja?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-004",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Мы [жили] в Казани.",
+   "hinweis": "жить (мы)",
+   "glosse": {
+    "de": "wohnten"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnten in Kasan."
+   },
+   "umschrift": "My žili v Kazani.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-005",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Дети уже [спали].",
+   "hinweis": "спать (они)",
+   "glosse": {
+    "de": "schliefen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder schliefen schon."
+   },
+   "umschrift": "Deti uže spali.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-006",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Иван [купил] новый велосипед.",
+   "hinweis": "купи́ть (он)",
+   "glosse": {
+    "de": "kaufte"
+   },
+   "uebersetzung": {
+    "de": "Iwan kaufte ein neues Fahrrad."
+   },
+   "umschrift": "Ivan kupil novyj velosiped.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-007",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Окно [было] открыто.",
+   "hinweis": "быть (n.)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster war offen."
+   },
+   "umschrift": "Okno bylo otkryto.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-008",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Гусыня [съела] весь торт.",
+   "hinweis": "съесть (она)",
+   "glosse": {
+    "de": "aß (auf)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans aß die ganze Torte auf."
+   },
+   "umschrift": "Gusynja sela ves' tort.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-009",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Что ты [делал] в выходные?",
+   "hinweis": "де́лать (ты, m.)",
+   "glosse": {
+    "de": "machtest"
+   },
+   "uebersetzung": {
+    "de": "Was hast du am Wochenende gemacht?"
+   },
+   "umschrift": "Čto ty delal v vychodnye?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-010",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-proshedshee",
+   "satz": "Вчера [было] холодно.",
+   "hinweis": "быть (es)",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Gestern war es kalt."
+   },
+   "umschrift": "Včera bylo cholodno.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-011",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Каждый день я [читаю] газету.",
+   "hinweis": "чита́ть / прочита́ть",
+   "glosse": {
+    "de": "lese (immer)"
+   },
+   "uebersetzung": {
+    "de": "Ich lese jeden Tag die Zeitung."
+   },
+   "umschrift": "Každyj den' ja čitaju gazetu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-012",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Вчера я [прочитал] всю книгу.",
+   "hinweis": "чита́ть / прочита́ть",
+   "glosse": {
+    "de": "las (ganz)"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich das ganze Buch gelesen."
+   },
+   "umschrift": "Včera ja pročital vsju knigu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-013",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Гусыня долго [писала] письмо.",
+   "hinweis": "писа́ть / написа́ть",
+   "glosse": {
+    "de": "schrieb (lange)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schrieb lange an einem Brief."
+   },
+   "umschrift": "Gusynja dolgo pisala pis'mo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-014",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Я уже [написала] письмо!",
+   "hinweis": "писа́ть / написа́ть",
+   "glosse": {
+    "de": "habe geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Ich habe den Brief schon geschrieben!"
+   },
+   "umschrift": "Ja uže napisala pis'mo!",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-015",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Завтра я [куплю] хлеб.",
+   "hinweis": "покупа́ть / купи́ть",
+   "glosse": {
+    "de": "werde kaufen"
+   },
+   "uebersetzung": {
+    "de": "Morgen kaufe ich Brot."
+   },
+   "umschrift": "Zavtra ja kuplju chleb.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-016",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Я всегда [покупаю] хлеб утром.",
+   "hinweis": "покупа́ть / купи́ть",
+   "glosse": {
+    "de": "kaufe (immer)"
+   },
+   "uebersetzung": {
+    "de": "Ich kaufe Brot immer morgens."
+   },
+   "umschrift": "Ja vsegda pokupaju chleb utrom.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-017",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Когда ты [сделаешь] задание?",
+   "hinweis": "де́лать / сде́лать",
+   "glosse": {
+    "de": "wirst erledigen"
+   },
+   "uebersetzung": {
+    "de": "Wann erledigst du die Aufgabe?"
+   },
+   "umschrift": "Kogda ty sdelaeš' zadanie?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-018",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vid",
+   "satz": "Гусыня всегда [завтракает] в семь.",
+   "hinweis": "за́втракать / поза́втракать",
+   "glosse": {
+    "de": "frühstückt (immer)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans frühstückt immer um sieben."
+   },
+   "umschrift": "Gusynja vsegda zavtrakaet v sem'.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-019",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Завтра я [буду] работать.",
+   "hinweis": "быть (я)",
+   "glosse": {
+    "de": "werde"
+   },
+   "uebersetzung": {
+    "de": "Morgen werde ich arbeiten."
+   },
+   "umschrift": "Zavtra ja budu rabotat'.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-020",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Гусыня будет [плавать] в озере.",
+   "hinweis": "пла́вать",
+   "glosse": {
+    "de": "schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird im See schwimmen."
+   },
+   "umschrift": "Gusynja budet plavat' v ozere.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-021",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Что ты [будешь] делать летом?",
+   "hinweis": "быть (ты)",
+   "glosse": {
+    "de": "wirst"
+   },
+   "uebersetzung": {
+    "de": "Was wirst du im Sommer machen?"
+   },
+   "umschrift": "Čto ty budeš' delat' letom?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-022",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Завтра я тебе [позвоню].",
+   "hinweis": "позвони́ть (vollendet)",
+   "glosse": {
+    "de": "werde anrufen"
+   },
+   "uebersetzung": {
+    "de": "Morgen rufe ich dich an."
+   },
+   "umschrift": "Zavtra ja tebe pozvonju.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-023",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Мы [будем] жить в Новосибирске.",
+   "hinweis": "быть (мы)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Wir werden in Nowosibirsk wohnen."
+   },
+   "umschrift": "My budem žit' v Novosibirske.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-024",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Гусыня [испечёт] торт на день рождения.",
+   "hinweis": "испе́чь (vollendet)",
+   "glosse": {
+    "de": "wird backen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans backt eine Torte zum Geburtstag."
+   },
+   "umschrift": "Gusynja ispečët tort na den' roždenija.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-025",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Они [будут] ждать на вокзале.",
+   "hinweis": "быть (они)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Sie werden am Bahnhof warten."
+   },
+   "umschrift": "Oni budut ždat' na vokzale.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-026",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-buduschee",
+   "satz": "Когда ты [закончишь] работу?",
+   "hinweis": "зако́нчить (vollendet)",
+   "glosse": {
+    "de": "wirst beenden"
+   },
+   "uebersetzung": {
+    "de": "Wann bist du mit der Arbeit fertig?"
+   },
+   "umschrift": "Kogda ty zakončiš' rabotu?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-027",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Я из [Германии].",
+   "hinweis": "Герма́ния",
+   "glosse": {
+    "de": "aus Deutschland"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "umschrift": "Ja iz Germanii.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-028",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Чай без [сахара], пожалуйста.",
+   "hinweis": "са́хар",
+   "glosse": {
+    "de": "ohne Zucker"
+   },
+   "uebersetzung": {
+    "de": "Tee ohne Zucker, bitte."
+   },
+   "umschrift": "Čaj bez sachara, požalujsta.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-029",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Это дом [мамы].",
+   "hinweis": "ма́ма",
+   "glosse": {
+    "de": "von Mama"
+   },
+   "uebersetzung": {
+    "de": "Das ist Mamas Haus."
+   },
+   "umschrift": "Èto dom mamy.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-030",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "У меня много [работы].",
+   "hinweis": "рабо́та",
+   "glosse": {
+    "de": "viel Arbeit"
+   },
+   "uebersetzung": {
+    "de": "Ich habe viel Arbeit."
+   },
+   "umschrift": "U menja mnogo raboty.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-031",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Гусыня купила бутылку [воды].",
+   "hinweis": "вода́",
+   "glosse": {
+    "de": "Wasser"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kaufte eine Flasche Wasser."
+   },
+   "umschrift": "Gusynja kupila butylku vody.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-032",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Этот подарок для [тебя].",
+   "hinweis": "ты",
+   "glosse": {
+    "de": "für dich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für dich."
+   },
+   "umschrift": "Ètot podarok dlja tebja.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-033",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "После [работы] я иду домой.",
+   "hinweis": "рабо́та",
+   "glosse": {
+    "de": "nach der Arbeit"
+   },
+   "uebersetzung": {
+    "de": "Nach der Arbeit gehe ich nach Hause."
+   },
+   "umschrift": "Posle raboty ja idu domoj.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-034",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-roditelnyj",
+   "satz": "Я живу недалеко от [озера].",
+   "hinweis": "о́зеро",
+   "glosse": {
+    "de": "vom See"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne nicht weit vom See."
+   },
+   "umschrift": "Ja živu nedaleko ot ozera.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-035",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Я помогаю [маме].",
+   "hinweis": "ма́ма",
+   "glosse": {
+    "de": "der Mutter"
+   },
+   "uebersetzung": {
+    "de": "Ich helfe Mama."
+   },
+   "umschrift": "Ja pomogaju mame.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-036",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Я дарю подарок [брату].",
+   "hinweis": "брат",
+   "glosse": {
+    "de": "dem Bruder"
+   },
+   "uebersetzung": {
+    "de": "Ich schenke meinem Bruder ein Geschenk."
+   },
+   "umschrift": "Ja darju podarok bratu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-037",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Гусыня даёт хлеб [утке].",
+   "hinweis": "у́тка",
+   "glosse": {
+    "de": "der Ente"
+   },
+   "uebersetzung": {
+    "de": "Die Gans gibt der Ente Brot."
+   },
+   "umschrift": "Gusynja daët chleb utke.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-038",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "[Мне] нравится эта шляпа.",
+   "hinweis": "я",
+   "glosse": {
+    "de": "mir"
+   },
+   "uebersetzung": {
+    "de": "Mir gefällt dieser Hut."
+   },
+   "umschrift": "Mne nravitsja èta šljapa.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-039",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Сколько [тебе] лет?",
+   "hinweis": "ты",
+   "glosse": {
+    "de": "dir (Alter)"
+   },
+   "uebersetzung": {
+    "de": "Wie alt bist du?"
+   },
+   "umschrift": "Skol'ko tebe let?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-040",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "[Мне] холодно.",
+   "hinweis": "я",
+   "glosse": {
+    "de": "mir (kalt)"
+   },
+   "uebersetzung": {
+    "de": "Mir ist kalt."
+   },
+   "umschrift": "Mne cholodno.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-041",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Позвони [ему] завтра!",
+   "hinweis": "он",
+   "glosse": {
+    "de": "ihm"
+   },
+   "uebersetzung": {
+    "de": "Ruf ihn morgen an!"
+   },
+   "umschrift": "Pozvoni emu zavtra!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-042",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-datelnyj",
+   "satz": "Мы идём к [врачу].",
+   "hinweis": "врач · к",
+   "glosse": {
+    "de": "zum Arzt"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen zum Arzt."
+   },
+   "umschrift": "My idëm k vraču.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-043",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Я говорю с [мамой].",
+   "hinweis": "ма́ма",
+   "glosse": {
+    "de": "mit Mama"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche mit Mama."
+   },
+   "umschrift": "Ja govorju s mamoj.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-044",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Гусыня интересуется [музыкой].",
+   "hinweis": "му́зыка",
+   "glosse": {
+    "de": "für Musik"
+   },
+   "uebersetzung": {
+    "de": "Die Gans interessiert sich für Musik."
+   },
+   "umschrift": "Gusynja interesuetsja muzykoj.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-045",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Я пишу [ручкой].",
+   "hinweis": "ру́чка",
+   "glosse": {
+    "de": "mit einem Stift"
+   },
+   "uebersetzung": {
+    "de": "Ich schreibe mit einem Stift."
+   },
+   "umschrift": "Ja pišu ručkoj.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-046",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Он работает [врачом].",
+   "hinweis": "врач",
+   "glosse": {
+    "de": "als Arzt"
+   },
+   "uebersetzung": {
+    "de": "Er arbeitet als Arzt."
+   },
+   "umschrift": "On rabotaet vračom.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-047",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Кофе с [молоком], пожалуйста.",
+   "hinweis": "молоко́",
+   "glosse": {
+    "de": "mit Milch"
+   },
+   "uebersetzung": {
+    "de": "Einen Kaffee mit Milch, bitte."
+   },
+   "umschrift": "Kofe s molokom, požalujsta.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-048",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Я иду в кино с [другом].",
+   "hinweis": "друг",
+   "glosse": {
+    "de": "mit einem Freund"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe mit einem Freund ins Kino."
+   },
+   "umschrift": "Ja idu v kino s drugom.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-049",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Под [столом] спит кошка.",
+   "hinweis": "стол · под",
+   "glosse": {
+    "de": "unter dem Tisch"
+   },
+   "uebersetzung": {
+    "de": "Unter dem Tisch schläft eine Katze."
+   },
+   "umschrift": "Pod stolom spit koška.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-050",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-tvoritelnyj",
+   "satz": "Гусыня хочет стать [певицей].",
+   "hinweis": "певи́ца",
+   "glosse": {
+    "de": "Sängerin"
+   },
+   "uebersetzung": {
+    "de": "Die Gans will Sängerin werden."
+   },
+   "umschrift": "Gusynja chočet stat' pevicej.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-051",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-sravnitelnaja",
+   "satz": "Гусыня [больше] утки.",
+   "hinweis": "большо́й",
+   "glosse": {
+    "de": "größer"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "umschrift": "Gusynja bol'še utki.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-052",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-sravnitelnaja",
+   "satz": "Москва больше, [чем] Казань.",
+   "hinweis": "Vergleich",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Moskau ist größer als Kasan."
+   },
+   "umschrift": "Moskva bol'še, čem Kazan'.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-053",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-sravnitelnaja",
+   "satz": "Этот торт [лучше], чем тот.",
+   "hinweis": "хоро́ший",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Diese Torte ist besser als die andere."
+   },
+   "umschrift": "Ètot tort lučše, čem tot.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-054",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-sravnitelnaja",
+   "satz": "Автобус едет [медленнее] поезда.",
+   "hinweis": "ме́дленный",
+   "glosse": {
+    "de": "langsamer"
+   },
+   "uebersetzung": {
+    "de": "Der Bus fährt langsamer als der Zug."
+   },
+   "umschrift": "Avtobus edet medlennee poezda.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-055",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-sravnitelnaja",
+   "satz": "Сегодня [теплее], чем вчера.",
+   "hinweis": "тёплый",
+   "glosse": {
+    "de": "wärmer"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es wärmer als gestern."
+   },
+   "umschrift": "Segodnja teplee, čem včera.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-056",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-samyj",
+   "satz": "Это [самый] красивый город.",
+   "hinweis": "са́мый (m.)",
+   "glosse": {
+    "de": "der schönste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die schönste Stadt."
+   },
+   "umschrift": "Èto samyj krasivyj gorod.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-057",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-samyj",
+   "satz": "Гусыня — [самая] быстрая в классе.",
+   "hinweis": "са́мый (f.)",
+   "glosse": {
+    "de": "die schnellste"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist die Schnellste in der Klasse."
+   },
+   "umschrift": "Gusynja — samaja bystraja v klasse.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-058",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-samyj",
+   "satz": "Это самый [лучший] ресторан в городе.",
+   "hinweis": "хоро́ший",
+   "glosse": {
+    "de": "beste"
+   },
+   "uebersetzung": {
+    "de": "Das ist das beste Restaurant der Stadt."
+   },
+   "umschrift": "Èto samyj lučšij restoran v gorode.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-059",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-samyj",
+   "satz": "Волга — самая [длинная] река Европы.",
+   "hinweis": "дли́нный",
+   "glosse": {
+    "de": "längste"
+   },
+   "uebersetzung": {
+    "de": "Die Wolga ist der längste Fluss Europas."
+   },
+   "umschrift": "Volga — samaja dlinnaja reka Evropy.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-060",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-samyj",
+   "satz": "Июль — [самый] тёплый месяц.",
+   "hinweis": "са́мый (m.)",
+   "glosse": {
+    "de": "der wärmste"
+   },
+   "uebersetzung": {
+    "de": "Der Juli ist der wärmste Monat."
+   },
+   "umschrift": "Ijul' — samyj tëplyj mesjac.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-061",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-imperativ",
+   "satz": "[Читай] громко!",
+   "hinweis": "чита́ть (ты)",
+   "glosse": {
+    "de": "lies"
+   },
+   "uebersetzung": {
+    "de": "Lies laut!"
+   },
+   "umschrift": "Čitaj gromko!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-062",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-imperativ",
+   "satz": "[Говорите] медленнее, пожалуйста.",
+   "hinweis": "говори́ть (вы)",
+   "glosse": {
+    "de": "sprechen Sie"
+   },
+   "uebersetzung": {
+    "de": "Sprechen Sie bitte langsamer."
+   },
+   "umschrift": "Govorite medlennee, požalujsta.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-063",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-imperativ",
+   "satz": "Не [давай] гусям хлеб!",
+   "hinweis": "дава́ть (ты, verneint)",
+   "glosse": {
+    "de": "gib (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Gib den Gänsen kein Brot!"
+   },
+   "umschrift": "Ne davaj gusjam chleb!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-064",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-imperativ",
+   "satz": "[Слушайте] внимательно!",
+   "hinweis": "слу́шать (вы)",
+   "glosse": {
+    "de": "hört zu"
+   },
+   "uebersetzung": {
+    "de": "Hört aufmerksam zu!"
+   },
+   "umschrift": "Slušajte vnimatel'no!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-065",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-imperativ",
+   "satz": "[Возьми] зонт!",
+   "hinweis": "взять (ты)",
+   "glosse": {
+    "de": "nimm"
+   },
+   "uebersetzung": {
+    "de": "Nimm einen Schirm mit!"
+   },
+   "umschrift": "Voz'mi zont!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-066",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-hodit-idti",
+   "satz": "Каждый день я [хожу] в бассейн.",
+   "hinweis": "regelmäßig",
+   "glosse": {
+    "de": "gehe (immer)"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe jeden Tag ins Schwimmbad."
+   },
+   "umschrift": "Každyj den' ja chožu v bassejn.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-067",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-hodit-idti",
+   "satz": "Сейчас я [иду] в бассейн.",
+   "hinweis": "jetzt",
+   "glosse": {
+    "de": "gehe (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe gerade ins Schwimmbad."
+   },
+   "umschrift": "Sejčas ja idu v bassejn.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-068",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-hodit-idti",
+   "satz": "Гусыня часто [ездит] в Сочи.",
+   "hinweis": "regelmäßig, fahren",
+   "glosse": {
+    "de": "fährt (oft)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans fährt oft nach Sotschi."
+   },
+   "umschrift": "Gusynja často ezdit v Soči.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-069",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-hodit-idti",
+   "satz": "Куда ты [едешь]?",
+   "hinweis": "jetzt, fahren",
+   "glosse": {
+    "de": "fährst"
+   },
+   "uebersetzung": {
+    "de": "Wohin fährst du?"
+   },
+   "umschrift": "Kuda ty edeš'?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-070",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-hodit-idti",
+   "satz": "По субботам мы [ходим] в кино.",
+   "hinweis": "regelmäßig",
+   "glosse": {
+    "de": "gehen (immer)"
+   },
+   "uebersetzung": {
+    "de": "Samstags gehen wir ins Kino."
+   },
+   "umschrift": "Po subbotam my chodim v kino.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-071",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-modalnye",
+   "satz": "Завтра мне [надо] работать.",
+   "hinweis": "müssen",
+   "glosse": {
+    "de": "(muss)"
+   },
+   "uebersetzung": {
+    "de": "Morgen muss ich arbeiten."
+   },
+   "umschrift": "Zavtra mne nado rabotat'.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   },
+   "auch": [
+    "нужно"
+   ]
+  },
+  {
+   "id": "g-ru-a2-072",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-modalnye",
+   "satz": "[Можно] войти?",
+   "hinweis": "dürfen",
+   "glosse": {
+    "de": "darf (man)"
+   },
+   "uebersetzung": {
+    "de": "Darf ich reinkommen?"
+   },
+   "umschrift": "Možno vojti?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-073",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-modalnye",
+   "satz": "Гусыне [нельзя] есть хлеб.",
+   "hinweis": "nicht dürfen",
+   "glosse": {
+    "de": "darf (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans darf kein Brot essen."
+   },
+   "umschrift": "Gusyne nel'zja est' chleb.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-074",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-modalnye",
+   "satz": "Ты [можешь] мне помочь?",
+   "hinweis": "мочь (ты)",
+   "glosse": {
+    "de": "kannst"
+   },
+   "uebersetzung": {
+    "de": "Kannst du mir helfen?"
+   },
+   "umschrift": "Ty možeš' mne pomoč'?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-075",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-modalnye",
+   "satz": "Нам [нужно] купить билеты.",
+   "hinweis": "müssen",
+   "glosse": {
+    "de": "(müssen)"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen Fahrkarten kaufen."
+   },
+   "umschrift": "Nam nužno kupit' bilety.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   },
+   "auch": [
+    "надо"
+   ]
+  },
+  {
+   "id": "g-ru-a2-076",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-lichnye",
+   "satz": "Ты знаешь Ивана? Да, я знаю [его].",
+   "hinweis": "Ива́н (Akk.)",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Kennst du Iwan? Ja, ich kenne ihn."
+   },
+   "umschrift": "Ty znaeš' Ivana? Da, ja znaju ego.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-077",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-lichnye",
+   "satz": "Таня? Я вижу [её] каждый день.",
+   "hinweis": "Та́ня (Akk.)",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Tanja? Ich sehe sie jeden Tag."
+   },
+   "umschrift": "Tanja? Ja vižu eë každyj den'.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-078",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-lichnye",
+   "satz": "Гусыня? Я даю [ей] хлеб.",
+   "hinweis": "гусы́ня (Dativ)",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Gans? Ich gebe ihr Brot."
+   },
+   "umschrift": "Gusynja? Ja daju ej chleb.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-079",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-lichnye",
+   "satz": "У Ивана день рождения. Я куплю [ему] книгу.",
+   "hinweis": "Ива́н (Dativ)",
+   "glosse": {
+    "de": "ihm"
+   },
+   "uebersetzung": {
+    "de": "Iwan hat Geburtstag. Ich kaufe ihm ein Buch."
+   },
+   "umschrift": "U Ivana den' roždenija. Ja kuplju emu knigu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-080",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-lichnye",
+   "satz": "Дети? Я читаю [им] сказку.",
+   "hinweis": "де́ти (Dativ)",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder? Ich lese ihnen ein Märchen vor."
+   },
+   "umschrift": "Deti? Ja čitaju im skazku.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-081",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-chisla",
+   "satz": "У меня [два] кота.",
+   "hinweis": "2 · кот (m.)",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Katzen."
+   },
+   "umschrift": "U menja dva kota.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-082",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-chisla",
+   "satz": "[Две] чашки кофе, пожалуйста.",
+   "hinweis": "2 · ча́шка (f.)",
+   "glosse": {
+    "de": "zwei"
+   },
+   "uebersetzung": {
+    "de": "Zwei Tassen Kaffee, bitte."
+   },
+   "umschrift": "Dve čaški kofe, požalujsta.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-083",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-chisla",
+   "satz": "В парке пять [гусей].",
+   "hinweis": "гусь · ab 5",
+   "glosse": {
+    "de": "Gänse (Gen. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Im Park sind fünf Gänse."
+   },
+   "umschrift": "V parke pjat' gusej.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-084",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-chisla",
+   "satz": "У меня три [сестры].",
+   "hinweis": "сестра́ · 2–4",
+   "glosse": {
+    "de": "Schwestern (Gen. Sg.)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe drei Schwestern."
+   },
+   "umschrift": "U menja tri sestry.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-085",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-chisla",
+   "satz": "Это стоит десять [рублей].",
+   "hinweis": "рубль · ab 5",
+   "glosse": {
+    "de": "Rubel (Gen. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Das kostet zehn Rubel."
+   },
+   "umschrift": "Èto stoit desjat' rublej.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-086",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vozvratnye",
+   "satz": "Утром я быстро [одеваюсь].",
+   "hinweis": "одева́ться (я)",
+   "glosse": {
+    "de": "ziehe mich an"
+   },
+   "uebersetzung": {
+    "de": "Morgens ziehe ich mich schnell an."
+   },
+   "umschrift": "Utrom ja bystro odevajus'.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-087",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vozvratnye",
+   "satz": "Гусыня [моется] в озере.",
+   "hinweis": "мы́ться (она)",
+   "glosse": {
+    "de": "wäscht sich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wäscht sich im See."
+   },
+   "umschrift": "Gusynja moetsja v ozere.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-088",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vozvratnye",
+   "satz": "Я [учусь] в университете.",
+   "hinweis": "учи́ться (я)",
+   "glosse": {
+    "de": "studiere"
+   },
+   "uebersetzung": {
+    "de": "Ich studiere an der Uni."
+   },
+   "umschrift": "Ja učus' v universitete.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-089",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vozvratnye",
+   "satz": "Фильм [начинается] в восемь.",
+   "hinweis": "начина́ться",
+   "glosse": {
+    "de": "beginnt"
+   },
+   "uebersetzung": {
+    "de": "Der Film beginnt um acht."
+   },
+   "umschrift": "Fil'm načinaetsja v vosem'.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-090",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-vozvratnye",
+   "satz": "Мы [встречаемся] в шесть.",
+   "hinweis": "встреча́ться (мы)",
+   "glosse": {
+    "de": "treffen uns"
+   },
+   "uebersetzung": {
+    "de": "Wir treffen uns um sechs."
+   },
+   "umschrift": "My vstrečaemsja v šest'.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-091",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-narechija",
+   "satz": "Гусыня бегает очень [быстро].",
+   "hinweis": "бы́стрый",
+   "glosse": {
+    "de": "schnell"
+   },
+   "uebersetzung": {
+    "de": "Die Gans läuft sehr schnell."
+   },
+   "umschrift": "Gusynja begaet očen' bystro.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-092",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-narechija",
+   "satz": "Ты [хорошо] говоришь по-русски!",
+   "hinweis": "хоро́ший",
+   "glosse": {
+    "de": "gut"
+   },
+   "uebersetzung": {
+    "de": "Du sprichst gut Russisch!"
+   },
+   "umschrift": "Ty chorošo govoriš' po-russki!",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-093",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-narechija",
+   "satz": "Говори [медленно], пожалуйста.",
+   "hinweis": "ме́дленный",
+   "glosse": {
+    "de": "langsam"
+   },
+   "uebersetzung": {
+    "de": "Sprich bitte langsam."
+   },
+   "umschrift": "Govori medlenno, požalujsta.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-094",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-narechija",
+   "satz": "Я говорю [по-немецки].",
+   "hinweis": "неме́цкий · Sprache",
+   "glosse": {
+    "de": "Deutsch"
+   },
+   "uebersetzung": {
+    "de": "Ich spreche Deutsch."
+   },
+   "umschrift": "Ja govorju po-nemecki.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-095",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-narechija",
+   "satz": "На улице [тепло].",
+   "hinweis": "тёплый",
+   "glosse": {
+    "de": "warm"
+   },
+   "uebersetzung": {
+    "de": "Draußen ist es warm."
+   },
+   "umschrift": "Na ulice teplo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-096",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-kotoryj",
+   "satz": "Это гусыня, [которая] поёт.",
+   "hinweis": "гусы́ня (f.) · Subjekt",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Das ist die Gans, die singt."
+   },
+   "umschrift": "Èto gusynja, kotoraja poët.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-097",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-kotoryj",
+   "satz": "У меня есть брат, [который] живёт в Омске.",
+   "hinweis": "брат (m.) · Subjekt",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Bruder, der in Omsk wohnt."
+   },
+   "umschrift": "U menja est' brat, kotoryj živët v Omske.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-098",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-kotoryj",
+   "satz": "Книга, [которую] я читаю, интересная.",
+   "hinweis": "кни́га (f.) · Akk.",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das Buch, das ich lese, ist spannend."
+   },
+   "umschrift": "Kniga, kotoruju ja čitaju, interesnaja.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-099",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-kotoryj",
+   "satz": "Окно, [которое] открыто, на кухне.",
+   "hinweis": "окно́ (n.)",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das offene Fenster ist in der Küche."
+   },
+   "umschrift": "Okno, kotoroe otkryto, na kuchne.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-100",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-kotoryj",
+   "satz": "Это дом, в [котором] я живу.",
+   "hinweis": "дом (m.) · Präp.",
+   "glosse": {
+    "de": "dem (in dem)"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Haus, in dem ich wohne."
+   },
+   "umschrift": "Èto dom, v kotorom ja živu.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-101",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-data",
+   "satz": "Сегодня [первое] июня.",
+   "hinweis": "1.",
+   "glosse": {
+    "de": "der erste"
+   },
+   "uebersetzung": {
+    "de": "Heute ist der erste Juni."
+   },
+   "umschrift": "Segodnja pervoe ijunja.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-102",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-data",
+   "satz": "У меня день рождения [третьего] мая.",
+   "hinweis": "3. · am",
+   "glosse": {
+    "de": "am dritten"
+   },
+   "uebersetzung": {
+    "de": "Ich habe am dritten Mai Geburtstag."
+   },
+   "umschrift": "U menja den' roždenija tret'ego maja.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-103",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-data",
+   "satz": "В [июле] мы едем на море.",
+   "hinweis": "ию́ль",
+   "glosse": {
+    "de": "im Juli"
+   },
+   "uebersetzung": {
+    "de": "Im Juli fahren wir ans Meer."
+   },
+   "umschrift": "V ijule my edem na more.",
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-104",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-data",
+   "satz": "Гусыня летит на юг в [октябре].",
+   "hinweis": "октя́брь",
+   "glosse": {
+    "de": "im Oktober"
+   },
+   "uebersetzung": {
+    "de": "Im Oktober fliegt die Gans nach Süden."
+   },
+   "umschrift": "Gusynja letit na jug v oktjabre.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-105",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-data",
+   "satz": "Новый год — [первого] января.",
+   "hinweis": "1. · am",
+   "glosse": {
+    "de": "am ersten"
+   },
+   "uebersetzung": {
+    "de": "Neujahr ist am ersten Januar."
+   },
+   "umschrift": "Novyj god — pervogo janvarja.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-106",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-poetomu",
+   "satz": "Идёт дождь, [поэтому] я дома.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Es regnet, deshalb bin ich zu Hause."
+   },
+   "umschrift": "Idët dožd', poètomu ja doma.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-ru-a2-107",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-poetomu",
+   "satz": "Я думаю, [что] ты прав.",
+   "hinweis": "Inhalt",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, dass du recht hast."
+   },
+   "umschrift": "Ja dumaju, čto ty prav.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-108",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-poetomu",
+   "satz": "Гусыня устала, [поэтому] спит.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist müde, deshalb schläft sie."
+   },
+   "umschrift": "Gusynja ustala, poètomu spit.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-109",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-poetomu",
+   "satz": "Я знаю, [что] завтра ты занят.",
+   "hinweis": "Inhalt",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ich weiß, dass du morgen beschäftigt bist."
+   },
+   "umschrift": "Ja znaju, čto zavtra ty zanjat.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-ru-a2-110",
+   "ziel": "ru",
+   "niveau": "a2",
+   "thema": "ru-a2-poetomu",
+   "satz": "Я дома, [потому что] болею.",
+   "hinweis": "Grund",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Ich bin zu Hause, weil ich krank bin."
+   },
+   "umschrift": "Ja doma, potomu čto boleju.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  }
+ ]
+}

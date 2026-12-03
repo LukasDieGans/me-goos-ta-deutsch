@@ -1,0 +1,2150 @@
+{
+ "ziel": "it",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-it-a2-001",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Ieri [ho] mangiato una pizza.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Gestern habe ich eine Pizza gegessen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-002",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "L'oca ha [cantato] tutta la notte.",
+   "hinweis": "cantare",
+   "glosse": {
+    "de": "gesungen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat die ganze Nacht gesungen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-003",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Abbiamo [finito] il lavoro.",
+   "hinweis": "finire",
+   "glosse": {
+    "de": "beendet"
+   },
+   "uebersetzung": {
+    "de": "Wir haben die Arbeit beendet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-004",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "[Hai] visto il film?",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hast"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Film gesehen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-005",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Hanno [venduto] la macchina.",
+   "hinweis": "vendere",
+   "glosse": {
+    "de": "verkauft"
+   },
+   "uebersetzung": {
+    "de": "Sie haben das Auto verkauft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-006",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Che cosa avete [fatto] sabato?",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "gemacht"
+   },
+   "uebersetzung": {
+    "de": "Was habt ihr am Samstag gemacht?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-007",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Amira ha [preso] l'autobus.",
+   "hinweis": "prendere",
+   "glosse": {
+    "de": "genommen"
+   },
+   "uebersetzung": {
+    "de": "Amira hat den Bus genommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-008",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "L'oca ha [scritto] una lettera alla regina.",
+   "hinweis": "scrivere",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat der Königin einen Brief geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-009",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Ho [letto] un libro bellissimo.",
+   "hinweis": "leggere",
+   "glosse": {
+    "de": "gelesen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe ein wunderschönes Buch gelesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-010",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-passato-prossimo",
+   "satz": "Abbiamo [bevuto] troppo caffè.",
+   "hinweis": "bere",
+   "glosse": {
+    "de": "getrunken"
+   },
+   "uebersetzung": {
+    "de": "Wir haben zu viel Kaffee getrunken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-011",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "[Sono] andato a Firenze.",
+   "hinweis": "essere / avere ?",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nach Florenz gefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-012",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "L'oca è [arrivata] in ritardo.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "angekommen (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist zu spät angekommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-013",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "[Siamo] partiti a mezzogiorno.",
+   "hinweis": "essere / avere ?",
+   "glosse": {
+    "de": "sind"
+   },
+   "uebersetzung": {
+    "de": "Wir sind mittags losgefahren."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-014",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "Le ragazze sono [venute] con noi.",
+   "hinweis": "venire",
+   "glosse": {
+    "de": "gekommen (f. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Die Mädchen sind mit uns gekommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-015",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "Mei si è [alzata] presto.",
+   "hinweis": "alzarsi",
+   "glosse": {
+    "de": "aufgestanden (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Mei ist früh aufgestanden."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-016",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "L'oca è [caduta] nel lago.",
+   "hinweis": "cadere",
+   "glosse": {
+    "de": "gefallen (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist in den See gefallen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-017",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "Sono [rimasti] a casa.",
+   "hinweis": "rimanere",
+   "glosse": {
+    "de": "geblieben (m. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Sie sind zu Hause geblieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-018",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-essere-ausiliare",
+   "satz": "Tu [sei] nato a Palermo?",
+   "hinweis": "essere / avere ?",
+   "glosse": {
+    "de": "bist"
+   },
+   "uebersetzung": {
+    "de": "Bist du in Palermo geboren?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-019",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "Da piccolo [giocavo] a calcio.",
+   "hinweis": "giocare",
+   "glosse": {
+    "de": "spielte"
+   },
+   "uebersetzung": {
+    "de": "Als Kind spielte ich Fußball."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-020",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "Prima l'oca [abitava] in Sicilia.",
+   "hinweis": "abitare",
+   "glosse": {
+    "de": "wohnte"
+   },
+   "uebersetzung": {
+    "de": "Früher wohnte die Gans auf Sizilien."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-021",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "[Era] una bella giornata.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Es war ein schöner Tag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-022",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "[Avevamo] un piccolo cane.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hatten"
+   },
+   "uebersetzung": {
+    "de": "Wir hatten einen kleinen Hund."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-023",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "Dove [eri] ieri sera?",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "warst"
+   },
+   "uebersetzung": {
+    "de": "Wo warst du gestern Abend?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-024",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "I bambini [dormivano] già.",
+   "hinweis": "dormire",
+   "glosse": {
+    "de": "schliefen"
+   },
+   "uebersetzung": {
+    "de": "Die Kinder schliefen schon."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-025",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "L'oca [portava] sempre un cappello.",
+   "hinweis": "portare",
+   "glosse": {
+    "de": "trug"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trug immer einen Hut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-026",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperfetto",
+   "satz": "[Avevo] tanta fame!",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Ich hatte so einen Hunger!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-027",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "[Pioveva] quando sono uscito.",
+   "hinweis": "piovere · Hintergrund",
+   "glosse": {
+    "de": "regnete"
+   },
+   "uebersetzung": {
+    "de": "Es regnete, als ich hinausging."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-028",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "Leggevo quando [ha suonato] il telefono.",
+   "hinweis": "suonare · Ereignis",
+   "glosse": {
+    "de": "klingelte"
+   },
+   "uebersetzung": {
+    "de": "Ich las, als das Telefon klingelte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-029",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "Ogni estate [andavamo] al mare.",
+   "hinweis": "andare · Gewohnheit",
+   "glosse": {
+    "de": "fuhren"
+   },
+   "uebersetzung": {
+    "de": "Jeden Sommer fuhren wir ans Meer."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-030",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "All'improvviso l'oca [ha gridato].",
+   "hinweis": "gridare · Ereignis",
+   "glosse": {
+    "de": "schrie"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich schrie die Gans."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-031",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "La casa [era] grande e silenziosa.",
+   "hinweis": "essere · Beschreibung",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Das Haus war groß und still."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-032",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "Ieri [ho incontrato] Ravi al mercato.",
+   "hinweis": "incontrare · Ereignis",
+   "glosse": {
+    "de": "traf"
+   },
+   "uebersetzung": {
+    "de": "Gestern traf ich Ravi auf dem Markt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-033",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "L'oca [dormiva] quando è arrivato il postino.",
+   "hinweis": "dormire · Hintergrund",
+   "glosse": {
+    "de": "schlief"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schlief, als der Briefträger kam."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-034",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pp-imperfetto",
+   "satz": "Nel 2020 Lucía [si è trasferita] a Bologna.",
+   "hinweis": "trasferirsi · Ereignis",
+   "glosse": {
+    "de": "zog um"
+   },
+   "uebersetzung": {
+    "de": "2020 zog Lucía nach Bologna."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-035",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "La torta? L'oca [la] mangia.",
+   "hinweis": "la torta",
+   "glosse": {
+    "de": "ihn (Kuchen)"
+   },
+   "uebersetzung": {
+    "de": "Der Kuchen? Die Gans isst ihn."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-036",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "Conosci Paolo? Sì, [lo] conosco.",
+   "hinweis": "Paolo",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Kennst du Paolo? Ja, ich kenne ihn."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-037",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "Le chiavi? [Le] cerco da un'ora.",
+   "hinweis": "le chiavi",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Die Schlüssel? Ich suche sie seit einer Stunde."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-038",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "I biglietti? [Li] ho io.",
+   "hinweis": "i biglietti",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Die Tickets? Ich habe sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-039",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "Il giornale? L'oca [lo] legge ogni giorno.",
+   "hinweis": "il giornale",
+   "glosse": {
+    "de": "sie (Zeitung)"
+   },
+   "uebersetzung": {
+    "de": "Die Zeitung? Die Gans liest sie jeden Tag."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-040",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "Le oche? [Le] vedo al parco.",
+   "hinweis": "le oche",
+   "glosse": {
+    "de": "sie"
+   },
+   "uebersetzung": {
+    "de": "Die Gänse? Ich sehe sie im Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-041",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "La valigia? Non [la] trovo.",
+   "hinweis": "la valigia",
+   "glosse": {
+    "de": "ihn (Koffer)"
+   },
+   "uebersetzung": {
+    "de": "Der Koffer? Ich finde ihn nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-042",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-diretti",
+   "satz": "Questo film? [Lo] adoro!",
+   "hinweis": "il film",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Dieser Film? Ich liebe ihn!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-043",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Telefono a mia madre. [Le] telefono ogni giorno.",
+   "hinweis": "a mia madre",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe meine Mutter an. Ich rufe sie jeden Tag an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-044",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Scrivi a Luca? Sì, [gli] scrivo.",
+   "hinweis": "a Luca",
+   "glosse": {
+    "de": "ihm"
+   },
+   "uebersetzung": {
+    "de": "Schreibst du Luca? Ja, ich schreibe ihm."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-045",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "L'oca [mi] regala una piuma.",
+   "hinweis": "a me",
+   "glosse": {
+    "de": "mir"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schenkt mir eine Feder."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-046",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "[Ti] presto la bici.",
+   "hinweis": "a te",
+   "glosse": {
+    "de": "dir"
+   },
+   "uebersetzung": {
+    "de": "Ich leihe dir das Fahrrad."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-047",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Signora, [Le] mostro la camera.",
+   "hinweis": "a Lei (Sie)",
+   "glosse": {
+    "de": "Ihnen"
+   },
+   "uebersetzung": {
+    "de": "Ich zeige Ihnen das Zimmer, gnädige Frau."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-048",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Ai bambini? [Gli] leggo una storia.",
+   "hinweis": "ai bambini",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Den Kindern? Ich lese ihnen eine Geschichte vor."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-049",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Il professore [ci] spiega la regola.",
+   "hinweis": "a noi",
+   "glosse": {
+    "de": "uns"
+   },
+   "uebersetzung": {
+    "de": "Der Lehrer erklärt uns die Regel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-050",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-indiretti",
+   "satz": "Questo cappello [vi] piace?",
+   "hinweis": "a voi",
+   "glosse": {
+    "de": "euch"
+   },
+   "uebersetzung": {
+    "de": "Gefällt euch dieser Hut?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-051",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-futuro",
+   "satz": "Domani [farà] bel tempo.",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "wird (sein)"
+   },
+   "uebersetzung": {
+    "de": "Morgen wird schönes Wetter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-052",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-futuro",
+   "satz": "L'oca [sarà] famosa un giorno.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wird sein"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird eines Tages berühmt sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-053",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-futuro",
+   "satz": "[Partiremo] a luglio.",
+   "hinweis": "partire",
+   "glosse": {
+    "de": "werden abreisen"
+   },
+   "uebersetzung": {
+    "de": "Wir reisen im Juli ab."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-054",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-futuro",
+   "satz": "[Avrai] tempo stasera?",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "wirst haben"
+   },
+   "uebersetzung": {
+    "de": "Hast du heute Abend Zeit?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-055",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-futuro",
+   "satz": "L'anno prossimo [andrò] in Giappone.",
+   "hinweis": "andare",
+   "glosse": {
+    "de": "werde fahren"
+   },
+   "uebersetzung": {
+    "de": "Nächstes Jahr fahre ich nach Japan."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-056",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-comparativo",
+   "satz": "L'oca è più grande [dell']anatra.",
+   "hinweis": "di + l'",
+   "glosse": {
+    "de": "als (die Ente)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-057",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-comparativo",
+   "satz": "Roma è [più] grande di Firenze.",
+   "hinweis": "mehr",
+   "glosse": {
+    "de": "größer (mehr)"
+   },
+   "uebersetzung": {
+    "de": "Rom ist größer als Florenz."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-058",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-comparativo",
+   "satz": "Questa torta è [migliore] dell'altra.",
+   "hinweis": "buono",
+   "glosse": {
+    "de": "besser"
+   },
+   "uebersetzung": {
+    "de": "Dieser Kuchen ist besser als der andere."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-059",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-comparativo",
+   "satz": "È più bello viaggiare [che] lavorare.",
+   "hinweis": "zwei Verben",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Reisen ist schöner als arbeiten."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-060",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-comparativo",
+   "satz": "L'autobus è [meno] veloce del treno.",
+   "hinweis": "weniger",
+   "glosse": {
+    "de": "langsamer (weniger)"
+   },
+   "uebersetzung": {
+    "de": "Der Bus ist langsamer als der Zug."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-061",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-superlativo",
+   "satz": "È la città [più] bella del mondo.",
+   "hinweis": "mehr",
+   "glosse": {
+    "de": "schönste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die schönste Stadt der Welt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-062",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-superlativo",
+   "satz": "L'oca è [bellissima]!",
+   "hinweis": "bello · -issimo",
+   "glosse": {
+    "de": "wunderschön"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist wunderschön!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-063",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-superlativo",
+   "satz": "È la [migliore] pizzeria di Bologna.",
+   "hinweis": "buono",
+   "glosse": {
+    "de": "beste"
+   },
+   "uebersetzung": {
+    "de": "Das ist die beste Pizzeria in Bologna."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-064",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-superlativo",
+   "satz": "Il Po è il fiume più lungo [d']Italia.",
+   "hinweis": "Vergleichsgruppe",
+   "glosse": {
+    "de": "(von)"
+   },
+   "uebersetzung": {
+    "de": "Der Po ist der längste Fluss Italiens."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-065",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-superlativo",
+   "satz": "Questo caffè è [buonissimo].",
+   "hinweis": "buono · -issimo",
+   "glosse": {
+    "de": "sehr gut"
+   },
+   "uebersetzung": {
+    "de": "Dieser Kaffee ist sehr gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-066",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperativo",
+   "satz": "[Mangia] la minestra!",
+   "hinweis": "mangiare (tu)",
+   "glosse": {
+    "de": "iss"
+   },
+   "uebersetzung": {
+    "de": "Iss die Suppe!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-067",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperativo",
+   "satz": "[Ascoltate] bene!",
+   "hinweis": "ascoltare (voi)",
+   "glosse": {
+    "de": "hört zu"
+   },
+   "uebersetzung": {
+    "de": "Hört gut zu!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-068",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperativo",
+   "satz": "[Andiamo] al parco!",
+   "hinweis": "andare (noi)",
+   "glosse": {
+    "de": "lass uns gehen"
+   },
+   "uebersetzung": {
+    "de": "Lasst uns in den Park gehen!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-069",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperativo",
+   "satz": "Non [dare] il pane alle oche!",
+   "hinweis": "dare (tu, verneint)",
+   "glosse": {
+    "de": "gib (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Gib den Gänsen kein Brot!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-070",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-imperativo",
+   "satz": "[Prendi] l'ombrello!",
+   "hinweis": "prendere (tu)",
+   "glosse": {
+    "de": "nimm"
+   },
+   "uebersetzung": {
+    "de": "Nimm den Schirm mit!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-071",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-partitivo",
+   "satz": "Vorrei [del] pane.",
+   "hinweis": "pane · m.",
+   "glosse": {
+    "de": "(etwas) Brot"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte gern Brot."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-072",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-partitivo",
+   "satz": "L'oca mangia [della] frutta.",
+   "hinweis": "frutta · f.",
+   "glosse": {
+    "de": "(etwas) Obst"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst Obst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-073",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-partitivo",
+   "satz": "Ho comprato [dei] biscotti.",
+   "hinweis": "biscotti · m. Pl.",
+   "glosse": {
+    "de": "(einige) Kekse"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Kekse gekauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-074",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-partitivo",
+   "satz": "Ci sono [delle] mele sul tavolo.",
+   "hinweis": "mele · f. Pl.",
+   "glosse": {
+    "de": "(einige) Äpfel"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Tisch liegen Äpfel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-075",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-partitivo",
+   "satz": "Vuoi [dell']acqua?",
+   "hinweis": "acqua · f., Vokal",
+   "glosse": {
+    "de": "(etwas) Wasser"
+   },
+   "uebersetzung": {
+    "de": "Möchtest du Wasser?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-076",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ci-luogo",
+   "satz": "Vai a Venezia? – Sì, [ci] vado domani.",
+   "hinweis": "a Venezia",
+   "glosse": {
+    "de": "dorthin"
+   },
+   "uebersetzung": {
+    "de": "Fährst du nach Venedig? – Ja, ich fahre morgen hin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-077",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ci-luogo",
+   "satz": "L'oca ama il lago. [Ci] nuota ogni giorno.",
+   "hinweis": "nel lago",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt den See. Sie schwimmt jeden Tag dort."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-078",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ci-luogo",
+   "satz": "Sei stato a Napoli? – No, non [ci] sono mai stato.",
+   "hinweis": "a Napoli",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Warst du in Neapel? – Nein, ich war nie dort."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-079",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ci-luogo",
+   "satz": "Per arrivare [ci] vogliono due ore.",
+   "hinweis": "ci vuole/vogliono",
+   "glosse": {
+    "de": "(man braucht)"
+   },
+   "uebersetzung": {
+    "de": "Man braucht zwei Stunden bis dorthin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-080",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ci-luogo",
+   "satz": "Abito a Pisa e [ci] sto bene.",
+   "hinweis": "a Pisa",
+   "glosse": {
+    "de": "dort"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne in Pisa und fühle mich dort wohl."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-081",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ne-quantita",
+   "satz": "Del pane? Sì, [ne] voglio un po'.",
+   "hinweis": "del pane",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Brot? Ja, ich möchte ein bisschen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-082",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ne-quantita",
+   "satz": "Quante oche ci sono? Ce [ne] sono tre.",
+   "hinweis": "oche",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Gänse sind da? Es sind drei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-083",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ne-quantita",
+   "satz": "Quanti fratelli hai? [Ne] ho due.",
+   "hinweis": "fratelli",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Wie viele Brüder hast du? Ich habe zwei."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-084",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ne-quantita",
+   "satz": "Caffè? No grazie, [ne] ho già bevuti tre.",
+   "hinweis": "caffè",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Kaffee? Nein danke, ich habe schon drei getrunken."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-085",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-ne-quantita",
+   "satz": "Parlate del viaggio? Sì, [ne] parliamo.",
+   "hinweis": "del viaggio",
+   "glosse": {
+    "de": "davon"
+   },
+   "uebersetzung": {
+    "de": "Sprecht ihr über die Reise? Ja, wir sprechen darüber."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-086",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-stare-gerundio",
+   "satz": "Non posso, [sto] lavorando.",
+   "hinweis": "stare",
+   "glosse": {
+    "de": "bin (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nicht, ich arbeite gerade."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-087",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-stare-gerundio",
+   "satz": "L'oca sta [dormendo].",
+   "hinweis": "dormire",
+   "glosse": {
+    "de": "schläft (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft gerade."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-088",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-stare-gerundio",
+   "satz": "Che cosa stai [facendo]?",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "machst (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Was machst du gerade?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-089",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-stare-gerundio",
+   "satz": "[Stiamo] guardando un film.",
+   "hinweis": "stare",
+   "glosse": {
+    "de": "sehen (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Wir schauen gerade einen Film."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-090",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-stare-gerundio",
+   "satz": "Sta [piovendo] forte.",
+   "hinweis": "piovere",
+   "glosse": {
+    "de": "regnet (gerade)"
+   },
+   "uebersetzung": {
+    "de": "Es regnet gerade stark."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-091",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-da-fa",
+   "satz": "Studio italiano [da] tre anni.",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Ich lerne seit drei Jahren Italienisch."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-092",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-da-fa",
+   "satz": "L'oca è arrivata un'ora [fa].",
+   "hinweis": "vor",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist vor einer Stunde angekommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-093",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-da-fa",
+   "satz": "Abitiamo qui [da] marzo.",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "seit"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen seit März hier."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-094",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-da-fa",
+   "satz": "Ho visto Mateo tre giorni [fa].",
+   "hinweis": "vor",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Ich habe Mateo vor drei Tagen gesehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-095",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-da-fa",
+   "satz": "Aspetti [da] molto?",
+   "hinweis": "seit",
+   "glosse": {
+    "de": "(schon lange)"
+   },
+   "uebersetzung": {
+    "de": "Wartest du schon lange?"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-096",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-avverbi-mente",
+   "satz": "L'oca cammina [lentamente].",
+   "hinweis": "lento",
+   "glosse": {
+    "de": "langsam"
+   },
+   "uebersetzung": {
+    "de": "Die Gans geht langsam."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-097",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-avverbi-mente",
+   "satz": "Parla [perfettamente] l'inglese.",
+   "hinweis": "perfetto",
+   "glosse": {
+    "de": "perfekt"
+   },
+   "uebersetzung": {
+    "de": "Er spricht perfekt Englisch."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-098",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-avverbi-mente",
+   "satz": "Abbiamo [veramente] fame.",
+   "hinweis": "vero",
+   "glosse": {
+    "de": "wirklich"
+   },
+   "uebersetzung": {
+    "de": "Wir haben wirklich Hunger."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-099",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-avverbi-mente",
+   "satz": "Si risolve [facilmente].",
+   "hinweis": "facile",
+   "glosse": {
+    "de": "leicht"
+   },
+   "uebersetzung": {
+    "de": "Das lässt sich leicht lösen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-100",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-avverbi-mente",
+   "satz": "L'oca canta molto [bene].",
+   "hinweis": "buono",
+   "glosse": {
+    "de": "gut"
+   },
+   "uebersetzung": {
+    "de": "Die Gans singt sehr gut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-101",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-tonici",
+   "satz": "Vieni con [me]?",
+   "hinweis": "io",
+   "glosse": {
+    "de": "mir"
+   },
+   "uebersetzung": {
+    "de": "Kommst du mit mir?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-102",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-tonici",
+   "satz": "Questo regalo è per [te].",
+   "hinweis": "tu",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Geschenk ist für dich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-103",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-tonici",
+   "satz": "Stasera ceniamo da [loro].",
+   "hinweis": "loro",
+   "glosse": {
+    "de": "ihnen"
+   },
+   "uebersetzung": {
+    "de": "Heute Abend essen wir bei ihnen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-104",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-tonici",
+   "satz": "L'oca lavora con [lei].",
+   "hinweis": "lei",
+   "glosse": {
+    "de": "ihr"
+   },
+   "uebersetzung": {
+    "de": "Die Gans arbeitet mit ihr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-105",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-pronomi-tonici",
+   "satz": "Pensa sempre a [lui].",
+   "hinweis": "lui",
+   "glosse": {
+    "de": "ihn"
+   },
+   "uebersetzung": {
+    "de": "Sie denkt immer an ihn."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-106",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-relativi",
+   "satz": "È l'oca [che] canta meglio.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Das ist die Gans, die am besten singt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-107",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-relativi",
+   "satz": "Il libro [che] leggo è divertente.",
+   "hinweis": "Objekt",
+   "glosse": {
+    "de": "das"
+   },
+   "uebersetzung": {
+    "de": "Das Buch, das ich lese, ist lustig."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-a2-108",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-relativi",
+   "satz": "La città in [cui] abito è piccola.",
+   "hinweis": "nach Präposition",
+   "glosse": {
+    "de": "der (in der)"
+   },
+   "uebersetzung": {
+    "de": "Die Stadt, in der ich wohne, ist klein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-109",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-relativi",
+   "satz": "Ho un amico [che] vive a Lima.",
+   "hinweis": "Subjekt",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Ich habe einen Freund, der in Lima lebt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-a2-110",
+   "ziel": "it",
+   "niveau": "a2",
+   "thema": "it-a2-relativi",
+   "satz": "Ecco la ragazza con [cui] lavoro.",
+   "hinweis": "nach Präposition",
+   "glosse": {
+    "de": "der (mit der)"
+   },
+   "uebersetzung": {
+    "de": "Da ist das Mädchen, mit dem ich arbeite."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

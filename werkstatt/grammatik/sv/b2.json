@@ -1,0 +1,1847 @@
+{
+ "ziel": "sv",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-sv-b2-001",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Bron [byggs] just nu.",
+   "hinweis": "bygga (presens)",
+   "glosse": {
+    "de": "wird gebaut"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wird gerade gebaut."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-002",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Bron [byggdes] 1990.",
+   "hinweis": "bygga (preteritum)",
+   "glosse": {
+    "de": "wurde gebaut"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke wurde 1990 gebaut."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-003",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Bron har [byggts] av ett danskt företag.",
+   "hinweis": "bygga (supinum)",
+   "glosse": {
+    "de": "gebaut worden"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke ist von einer dänischen Firma gebaut worden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "fliege"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-004",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Ansökan måste [fyllas] i före fredag.",
+   "hinweis": "fylla i (passiv)",
+   "glosse": {
+    "de": "ausgefüllt werden"
+   },
+   "uebersetzung": {
+    "de": "Der Antrag muss bis Freitag ausgefüllt werden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-005",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Museet [är] stängt på måndagar.",
+   "hinweis": "tillstånd",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Das Museum ist montags geschlossen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-006",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Gåsen [blev] vald till dammens drottning.",
+   "hinweis": "bli (preteritum)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wurde zur Königin des Teichs gewählt."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-007",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Alla biljetter är redan [sålda].",
+   "hinweis": "sälja (particip, plural)",
+   "glosse": {
+    "de": "verkauft"
+   },
+   "uebersetzung": {
+    "de": "Alle Karten sind schon verkauft."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-008",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "När vi kom hade maten redan [serverats].",
+   "hinweis": "servera (supinum)",
+   "glosse": {
+    "de": "serviert worden"
+   },
+   "uebersetzung": {
+    "de": "Als wir kamen, war das Essen schon serviert worden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-009",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Den nya stationen ska [öppnas] nästa år.",
+   "hinweis": "öppna (passiv)",
+   "glosse": {
+    "de": "eröffnet werden"
+   },
+   "uebersetzung": {
+    "de": "Der neue Bahnhof soll nächstes Jahr eröffnet werden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-010",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-passiv-b2",
+   "satz": "Problemet kan lätt [lösas].",
+   "hinweis": "lösa (passiv)",
+   "glosse": {
+    "de": "gelöst werden"
+   },
+   "uebersetzung": {
+    "de": "Das Problem kann leicht gelöst werden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-011",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Den [stulna] cykeln har hittats.",
+   "hinweis": "stjäla (bestämd)",
+   "glosse": {
+    "de": "gestohlene"
+   },
+   "uebersetzung": {
+    "de": "Das gestohlene Fahrrad ist gefunden worden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-012",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Gåsen äter gärna [kokt] potatis.",
+   "hinweis": "koka",
+   "glosse": {
+    "de": "gekochte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans isst gern gekochte Kartoffeln."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-013",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Vi hittade den [borttappade] nyckeln.",
+   "hinweis": "tappa bort (bestämd)",
+   "glosse": {
+    "de": "verlorenen"
+   },
+   "uebersetzung": {
+    "de": "Wir fanden den verlorenen Schlüssel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-014",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Gåsen älskar [nybakat] bröd.",
+   "hinweis": "nybaka (ett bröd)",
+   "glosse": {
+    "de": "frisch gebackenes"
+   },
+   "uebersetzung": {
+    "de": "Die Gans liebt frisch gebackenes Brot."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-015",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Fönstret är [stängt].",
+   "hinweis": "stänga (ett)",
+   "glosse": {
+    "de": "geschlossen"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster ist geschlossen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-016",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Dörrarna är [målade] i blått.",
+   "hinweis": "måla (plural)",
+   "glosse": {
+    "de": "gestrichen"
+   },
+   "uebersetzung": {
+    "de": "Die Türen sind blau gestrichen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-017",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Brevet är [skrivet] för hand.",
+   "hinweis": "skriva (ett)",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Der Brief ist von Hand geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-018",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-particip",
+   "satz": "Alla kakor är [uppätna].",
+   "hinweis": "äta upp (plural)",
+   "glosse": {
+    "de": "aufgegessen"
+   },
+   "uebersetzung": {
+    "de": "Alle Kekse sind aufgegessen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-019",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Hon sa att hon [var] sjuk.",
+   "hinweis": "vara (preteritum)",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Sie sagte, sie sei krank."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-020",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Tränaren förklarade att han inte [hade] vetat något.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Der Trainer erklärte, er habe nichts gewusst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-021",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Gåsen påstår att hon [kan] flyga som en örn.",
+   "hinweis": "kunna (presens)",
+   "glosse": {
+    "de": "könne"
+   },
+   "uebersetzung": {
+    "de": "Die Gans behauptet, sie könne fliegen wie eine Adlerin."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-022",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Han frågade [om] vi hade tid i morgon.",
+   "hinweis": "ja/nej",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er fragte, ob wir morgen Zeit hätten."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-023",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Mei säger att hon [inte] vet något om det.",
+   "hinweis": "negation (bisats)",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Mei sagt, sie wisse nichts davon."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-024",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Ministern sa att läget snart [skulle] bli bättre.",
+   "hinweis": "framtid i dåtid",
+   "glosse": {
+    "de": "würde"
+   },
+   "uebersetzung": {
+    "de": "Der Minister sagte, die Lage würde bald besser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-025",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Enligt vittnen [hade] föraren inte bromsat.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Laut Zeugen habe der Fahrer nicht gebremst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-026",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-indirekt-tal",
+   "satz": "Gåsen berättade att hon [hade] vunnit på lotto.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Die Gans erzählte, sie habe im Lotto gewonnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-027",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Lampan lyser, gåsen [måste] vara hemma.",
+   "hinweis": "nästan säkert",
+   "glosse": {
+    "de": "muss"
+   },
+   "uebersetzung": {
+    "de": "Das Licht brennt, die Gans muss zu Hause sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-028",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Gåsen [lär] ha varit operasångerska.",
+   "hinweis": "man säger",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Die Gans soll Opernsängerin gewesen sein."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-029",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Det [torde] ta ungefär två timmar.",
+   "hinweis": "troligt",
+   "glosse": {
+    "de": "dürfte"
+   },
+   "uebersetzung": {
+    "de": "Das dürfte etwa zwei Stunden dauern."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-030",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Det [kan] inte stämma!",
+   "hinweis": "omöjligt",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Das kann nicht stimmen!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-031",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Hon har [nog] missat tåget.",
+   "hinweis": "troligen",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Sie hat wohl den Zug verpasst."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-032",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Restaurangen [ska] vara mycket bra.",
+   "hinweis": "man säger",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Das Restaurant soll sehr gut sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-033",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Det [verkar] som om det ska regna.",
+   "hinweis": "intryck",
+   "glosse": {
+    "de": "scheint"
+   },
+   "uebersetzung": {
+    "de": "Es scheint, als würde es regnen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-034",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-modal-anta",
+   "satz": "Han påstår att han inte [märkte] felet.",
+   "hinweis": "märka (preteritum)",
+   "glosse": {
+    "de": "bemerkte"
+   },
+   "uebersetzung": {
+    "de": "Er behauptet, den Fehler nicht bemerkt zu haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-035",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Om jag hade [vetat] det hade jag kommit.",
+   "hinweis": "veta (supinum)",
+   "glosse": {
+    "de": "gewusst"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich das gewusst hätte, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-036",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Om du hade kommit [hade] du sett gåsen.",
+   "hinweis": "ha (preteritum)",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Wenn du gekommen wärst, hättest du die Gans gesehen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-037",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Gåsen hade [nästan] ramlat i vattnet.",
+   "hinweis": "lite till",
+   "glosse": {
+    "de": "fast"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wäre fast ins Wasser gefallen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-038",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Du borde ha [ringt] tidigare.",
+   "hinweis": "ringa (supinum)",
+   "glosse": {
+    "de": "angerufen"
+   },
+   "uebersetzung": {
+    "de": "Du hättest früher anrufen sollen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-039",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Utan din hjälp [skulle] vi aldrig ha klarat det.",
+   "hinweis": "villkor",
+   "glosse": {
+    "de": "hätten"
+   },
+   "uebersetzung": {
+    "de": "Ohne deine Hilfe hätten wir es nie geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-040",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Jag önskar att jag hade [följt] med!",
+   "hinweis": "följa (supinum)",
+   "glosse": {
+    "de": "mitgefahren"
+   },
+   "uebersetzung": {
+    "de": "Ich wünschte, ich wäre mitgefahren!"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-041",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Jag skulle gärna ha [hjälpt] dig.",
+   "hinweis": "hjälpa (supinum)",
+   "glosse": {
+    "de": "geholfen"
+   },
+   "uebersetzung": {
+    "de": "Ich hätte dir gern geholfen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-042",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-irreal",
+   "satz": "Om bussen hade [kommit] i tid hade vi hunnit.",
+   "hinweis": "komma (supinum)",
+   "glosse": {
+    "de": "gekommen"
+   },
+   "uebersetzung": {
+    "de": "Wäre der Bus pünktlich gekommen, hätten wir es geschafft."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-043",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "Efter [ankomsten] gick vi och åt.",
+   "hinweis": "ankomma",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Nach der Ankunft gingen wir essen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-044",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "[Beslutet] var svårt för gåsen.",
+   "hinweis": "besluta",
+   "glosse": {
+    "de": "Entscheidung"
+   },
+   "uebersetzung": {
+    "de": "Die Entscheidung fiel der Gans schwer."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-045",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "Lärarens [förklaring] var mycket tydlig.",
+   "hinweis": "förklara",
+   "glosse": {
+    "de": "Erklärung"
+   },
+   "uebersetzung": {
+    "de": "Die Erklärung der Lehrerin war sehr klar."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-046",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "[Lösningen] på problemet var enkel.",
+   "hinweis": "lösa",
+   "glosse": {
+    "de": "Lösung"
+   },
+   "uebersetzung": {
+    "de": "Die Lösung des Problems war einfach."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-047",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "[Deltagandet] i kursen är gratis.",
+   "hinweis": "delta",
+   "glosse": {
+    "de": "Teilnahme"
+   },
+   "uebersetzung": {
+    "de": "Die Teilnahme am Kurs ist kostenlos."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-048",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "Före [avfärden] kontrollerar vi däcken.",
+   "hinweis": "avfärda",
+   "glosse": {
+    "de": "Abfahrt"
+   },
+   "uebersetzung": {
+    "de": "Vor der Abfahrt prüfen wir die Reifen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-049",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "Gåsens [entusiasm] för opera är gränslös.",
+   "hinweis": "entusiastisk",
+   "glosse": {
+    "de": "Begeisterung"
+   },
+   "uebersetzung": {
+    "de": "Die Begeisterung der Gans für Oper ist grenzenlos."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-050",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-nominalisering",
+   "satz": "[Användningen] av mobiler är förbjuden här.",
+   "hinweis": "använda",
+   "glosse": {
+    "de": "Benutzung"
+   },
+   "uebersetzung": {
+    "de": "Die Benutzung von Handys ist hier verboten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-051",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-som-b2",
+   "satz": "Han vann, [vilket] ingen hade väntat sig.",
+   "hinweis": "hela satsen",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Er gewann, was niemand erwartet hatte."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-052",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-som-b2",
+   "satz": "Allt [vad] du säger stämmer.",
+   "hinweis": "allt …",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Alles, was du sagst, stimmt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-053",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-som-b2",
+   "satz": "Dammen som gåsen bor [vid] är pytteliten.",
+   "hinweis": "plats (efter)",
+   "glosse": {
+    "de": "an"
+   },
+   "uebersetzung": {
+    "de": "Der Teich, an dem die Gans wohnt, ist winzig."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-054",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-som-b2",
+   "satz": "Det är ämnet som vi pratade [om] i går.",
+   "hinweis": "preposition",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Thema, über das wir gestern gesprochen haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-055",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-som-b2",
+   "satz": "Författaren, [vars] bok jag läser, bor i Lund.",
+   "hinweis": "ägare",
+   "glosse": {
+    "de": "dessen"
+   },
+   "uebersetzung": {
+    "de": "Der Autor, dessen Buch ich lese, wohnt in Lund."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-056",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-genom-att",
+   "satz": "Gåsen lär sig svenska [genom] att sjunga visor.",
+   "hinweis": "sätt",
+   "glosse": {
+    "de": "indem"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lernt Schwedisch, indem sie Lieder singt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-057",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-genom-att",
+   "satz": "Det snöade kraftigt, [så] att skolan ställdes in.",
+   "hinweis": "följd",
+   "glosse": {
+    "de": "sodass"
+   },
+   "uebersetzung": {
+    "de": "Es schneite stark, sodass die Schule ausfiel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-058",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-genom-att",
+   "satz": "[Förutsatt] att vädret håller grillar vi på lördag.",
+   "hinweis": "villkor",
+   "glosse": {
+    "de": "vorausgesetzt"
+   },
+   "uebersetzung": {
+    "de": "Vorausgesetzt, das Wetter hält, grillen wir am Samstag."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-059",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-genom-att",
+   "satz": "Man sparar energi genom att [släcka] lampan.",
+   "hinweis": "släcker (infinitiv)",
+   "glosse": {
+    "de": "ausschaltet"
+   },
+   "uebersetzung": {
+    "de": "Man spart Energie, indem man das Licht ausschaltet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-060",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-genom-att",
+   "satz": "Gåsen snattrade så högt att alla [vaknade].",
+   "hinweis": "vakna (preteritum)",
+   "glosse": {
+    "de": "aufwachten"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schnatterte so laut, dass alle aufwachten."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-061",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-prep-b2",
+   "satz": "Matchen ställdes in på [grund] av stormen.",
+   "hinweis": "orsak",
+   "glosse": {
+    "de": "Grund"
+   },
+   "uebersetzung": {
+    "de": "Das Spiel wurde wegen des Sturms abgesagt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-062",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-prep-b2",
+   "satz": "[Under] konserten somnade gåsen.",
+   "hinweis": "tid",
+   "glosse": {
+    "de": "während"
+   },
+   "uebersetzung": {
+    "de": "Während des Konzerts schlief die Gans ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-063",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-prep-b2",
+   "satz": "Svara [inom] en vecka, tack.",
+   "hinweis": "tidsgräns",
+   "glosse": {
+    "de": "innerhalb"
+   },
+   "uebersetzung": {
+    "de": "Bitte antworten Sie innerhalb einer Woche."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-064",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-prep-b2",
+   "satz": "I [stället] för en bil köpte Priya en lådcykel.",
+   "hinweis": "ersättning",
+   "glosse": {
+    "de": "statt"
+   },
+   "uebersetzung": {
+    "de": "Statt eines Autos kaufte Priya ein Lastenrad."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-065",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-prep-b2",
+   "satz": "[Trots] regnet gick vi på vandring.",
+   "hinweis": "motsats",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz des Regens gingen wir wandern."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-066",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-futurum-perfekt",
+   "satz": "Till juni kommer jag att ha [klarat] provet.",
+   "hinweis": "klara (supinum)",
+   "glosse": {
+    "de": "bestanden"
+   },
+   "uebersetzung": {
+    "de": "Bis Juni werde ich die Prüfung bestanden haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-067",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-futurum-perfekt",
+   "satz": "Till i morgon kommer gåsen att [ha] ätit upp allt.",
+   "hinweis": "hjälpverb (infinitiv)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Bis morgen wird die Gans alles aufgegessen haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-068",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-futurum-perfekt",
+   "satz": "Om tio år kommer vi att ha [betalat] av huset.",
+   "hinweis": "betala (supinum)",
+   "glosse": {
+    "de": "abbezahlt"
+   },
+   "uebersetzung": {
+    "de": "In zehn Jahren werden wir das Haus abbezahlt haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-069",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-futurum-perfekt",
+   "satz": "När du kommer [har] jag redan gått.",
+   "hinweis": "ha (presens)",
+   "glosse": {
+    "de": "bin"
+   },
+   "uebersetzung": {
+    "de": "Wenn du kommst, bin ich schon gegangen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-070",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-futurum-perfekt",
+   "satz": "Gåsen ska ha [somnat] vid tio.",
+   "hinweis": "somna (supinum)",
+   "glosse": {
+    "de": "eingeschlafen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans soll um zehn eingeschlafen sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-071",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-adj-prep",
+   "satz": "Gåsen är mycket stolt [över] sina ungar.",
+   "hinweis": "stolt …",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist sehr stolz auf ihre Küken."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-072",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-adj-prep",
+   "satz": "Är du nöjd [med] resultatet?",
+   "hinweis": "nöjd …",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Bist du mit dem Ergebnis zufrieden?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-073",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-adj-prep",
+   "satz": "Priya är intresserad [av] modern konst.",
+   "hinweis": "intresserad …",
+   "glosse": {
+    "de": "an"
+   },
+   "uebersetzung": {
+    "de": "Priya interessiert sich für moderne Kunst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-074",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-adj-prep",
+   "satz": "Skörden är beroende [av] vädret.",
+   "hinweis": "beroende …",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Die Ernte hängt vom Wetter ab."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-075",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-adj-prep",
+   "satz": "Gåsen är inte rädd [för] någonting.",
+   "hinweis": "rädd …",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat vor nichts Angst."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-076",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-uttryck",
+   "satz": "Vi måste snart [fatta] ett beslut.",
+   "hinweis": "beslut",
+   "glosse": {
+    "de": "treffen"
+   },
+   "uebersetzung": {
+    "de": "Wir müssen bald eine Entscheidung treffen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-077",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-uttryck",
+   "satz": "Får jag [ställa] en fråga?",
+   "hinweis": "fråga",
+   "glosse": {
+    "de": "stellen"
+   },
+   "uebersetzung": {
+    "de": "Darf ich eine Frage stellen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-078",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-uttryck",
+   "satz": "Ta [hänsyn] till gässen, tack.",
+   "hinweis": "omtanke",
+   "glosse": {
+    "de": "Rücksicht"
+   },
+   "uebersetzung": {
+    "de": "Bitte nehmen Sie Rücksicht auf die Gänse."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-079",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-uttryck",
+   "satz": "Det kommer inte på [fråga]!",
+   "hinweis": "aldrig",
+   "glosse": {
+    "de": "Frage"
+   },
+   "uebersetzung": {
+    "de": "Das kommt nicht in Frage!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-080",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-uttryck",
+   "satz": "Planen sattes äntligen i [verket].",
+   "hinweis": "genomförande",
+   "glosse": {
+    "de": "Tat"
+   },
+   "uebersetzung": {
+    "de": "Der Plan wurde endlich in die Tat umgesetzt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-081",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-hur-an",
+   "satz": "Hur mycket hon [än] försökte, gick det inte.",
+   "hinweis": "medgivande",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Wie sehr sie es auch versuchte, es klappte nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-082",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-hur-an",
+   "satz": "[Även] om hatten är dyr köper gåsen den.",
+   "hinweis": "även …",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn der Hut teuer ist, kauft die Gans ihn."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-083",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-hur-an",
+   "satz": "[Vad] du än gör, ring mig.",
+   "hinweis": "medgivande",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Was du auch tust, ruf mich an."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-084",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-hur-an",
+   "satz": "[Oavsett] väder går gåsen ut.",
+   "hinweis": "utan hänsyn",
+   "glosse": {
+    "de": "egal bei welchem"
+   },
+   "uebersetzung": {
+    "de": "Bei jedem Wetter geht die Gans hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-085",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-hur-an",
+   "satz": "Hur svår uppgiften än [är], klarar vi det.",
+   "hinweis": "vara",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Wie schwer die Aufgabe auch ist, wir schaffen es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-086",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-ju-desto",
+   "satz": "Ju mer jag övar, [desto] bättre talar jag.",
+   "hinweis": "jämförelse",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je mehr ich übe, desto besser spreche ich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-087",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-ju-desto",
+   "satz": "[Ju] längre gåsen sover, desto gladare är hon.",
+   "hinweis": "jämförelse",
+   "glosse": {
+    "de": "je"
+   },
+   "uebersetzung": {
+    "de": "Je länger die Gans schläft, desto fröhlicher ist sie."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-088",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-ju-desto",
+   "satz": "Ju tidigare vi åker, desto [mindre] kö blir det.",
+   "hinweis": "lite",
+   "glosse": {
+    "de": "weniger"
+   },
+   "uebersetzung": {
+    "de": "Je früher wir fahren, desto weniger Stau gibt es."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-089",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-ju-desto",
+   "satz": "Ju oftare gåsen hör låten, desto mer [gillar] hon den.",
+   "hinweis": "gilla",
+   "glosse": {
+    "de": "mag"
+   },
+   "uebersetzung": {
+    "de": "Je öfter die Gans das Lied hört, desto mehr mag sie es."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-090",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-ju-desto",
+   "satz": "Ju [senare] kvällen, desto vackrare gästerna.",
+   "hinweis": "sen",
+   "glosse": {
+    "de": "später"
+   },
+   "uebersetzung": {
+    "de": "Je später der Abend, desto schöner die Gäste."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-091",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-det-satser",
+   "satz": "[Det] sitter en gås på taket.",
+   "hinweis": "formellt subjekt",
+   "glosse": {
+    "de": "es"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Dach sitzt eine Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-092",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-det-satser",
+   "satz": "Det är gåsen [som] sjunger så högt.",
+   "hinweis": "betoning",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Es ist die Gans, die so laut singt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-093",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-det-satser",
+   "satz": "Det [kom] många gäster till festen.",
+   "hinweis": "komma (preteritum)",
+   "glosse": {
+    "de": "kamen"
+   },
+   "uebersetzung": {
+    "de": "Es kamen viele Gäste zum Fest."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-sv-b2-094",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-det-satser",
+   "satz": "Det [finns] ingen mjölk kvar.",
+   "hinweis": "existens",
+   "glosse": {
+    "de": "gibt"
+   },
+   "uebersetzung": {
+    "de": "Es gibt keine Milch mehr."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-sv-b2-095",
+   "ziel": "sv",
+   "niveau": "b2",
+   "thema": "sv-b2-det-satser",
+   "satz": "Det var i Lund [som] vi träffades.",
+   "hinweis": "betoning",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Es war in Lund, wo wir uns kennenlernten."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,805 @@
+{
+ "ziel": "ko",
+ "themen": [
+  {
+   "id": "ko-a1-ieyo",
+   "niveau": "a1",
+   "etikett": "이에요 / 예요",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "A ist B: nach Konsonant 이에요, nach Vokal 예요: 학생이에요, 의사예요. Verneint: 이 / 가 아니에요."
+   }
+  },
+  {
+   "id": "ko-a1-eun-neun",
+   "niveau": "a1",
+   "etikett": "은/는, 이/가",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "은 (nach Konsonant) / 는 (nach Vokal) = Thema; 이 / 가 = Subjekt, neue Information: 저는 …, 비가 와요. 나 + 가 → 내가, 저 + 가 → 제가."
+   }
+  },
+  {
+   "id": "ko-a1-eul-reul",
+   "niveau": "a1",
+   "etikett": "을/를",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Direktes Objekt: 을 nach Konsonant, 를 nach Vokal: 밥을 먹어요, 커피를 마셔요. Das Verb steht am Satzende."
+   }
+  },
+  {
+   "id": "ko-a1-ayo-eoyo",
+   "niveau": "a1",
+   "etikett": "~아요/어요",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Alltagsform: Stamm mit ㅏ/ㅗ + 아요, sonst 어요, 하다 → 해요: 가요, 먹어요, 마셔요, 공부해요. Gleich in allen Personen."
+   }
+  },
+  {
+   "id": "ko-a1-an",
+   "niveau": "a1",
+   "etikett": "안, ~지 않아요",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Verneinung: 안 vor dem Verb (안 가요) oder Stamm + 지 않아요 (가지 않아요). Bei 하다-Nomen: 공부 안 해요. 못 = kann nicht."
+   }
+  },
+  {
+   "id": "ko-a1-isseoyo",
+   "niveau": "a1",
+   "etikett": "있어요, 없어요",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "있어요 = es gibt, haben, sein (Ort); 없어요 = nicht. Mit 이 / 가: 시간이 있어요. Ort mit 에: 집에 있어요."
+   }
+  },
+  {
+   "id": "ko-a1-e-eseo",
+   "niveau": "a1",
+   "etikett": "에, 에서",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "에 = Ziel, Zeitpunkt, Ort des Seins: 학교에 가요. 에서 = Ort der Handlung, Herkunft: 집에서 먹어요, 독일에서 왔어요."
+   }
+  },
+  {
+   "id": "ko-a1-ui",
+   "niveau": "a1",
+   "etikett": "의, 제, 내",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Besitz: 의 (gesprochen e), oft weggelassen: 거위 이름. 저의 → 제 (mein, formell), 나의 → 내 (mein, unter Freunden)."
+   }
+  },
+  {
+   "id": "ko-a1-ieot",
+   "niveau": "a1",
+   "etikett": "~았어요/었어요",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Vergangenheit: ㅏ/ㅗ + 았어요, sonst 었어요, 하다 → 했어요: 갔어요, 먹었어요, 공부했어요. Sein: 이었어요 / 였어요."
+   }
+  },
+  {
+   "id": "ko-a1-gosipda",
+   "niveau": "a1",
+   "etikett": "~고 싶어요",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Verbstamm + 고 싶어요 = ich will gern, du willst gern. Dritte Person: ~고 싶어해요: 거위가 자고 싶어해요."
+   }
+  },
+  {
+   "id": "ko-a1-suja",
+   "niveau": "a1",
+   "etikett": "하나, 둘, 개, 명",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Mit koreanischer Zahl + Einheit: 한 개 (Ding), 두 명 (Person), 세 마리 (Tier), 네 권 (Buch), 다섯 잔 (Tasse)."
+   }
+  },
+  {
+   "id": "ko-a1-sigan",
+   "niveau": "a1",
+   "etikett": "몇 시, 언제",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Uhrzeit: koreanische Zahl + 시, sinokoreanische + 분: 세 시 십 분. Halb = 반. Datum sinokoreanisch: 오월 삼일."
+   }
+  },
+  {
+   "id": "ko-a1-i-geu-jeo",
+   "niveau": "a1",
+   "etikett": "이, 그, 저",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "이 (hier, bei mir), 그 (bei dir, schon genannt), 저 (dort, fern) vor Nomen: 이 책. Ort: 여기, 거기, 저기. Ding: 이것, 그것, 저것."
+   }
+  },
+  {
+   "id": "ko-a1-jilmun",
+   "niveau": "a1",
+   "etikett": "뭐, 누구, 왜",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Fragewort: 뭐 / 무엇 (was), 누구 (wer), 어디 (wo), 언제 (wann), 왜 (warum), 어떻게 (wie), 얼마 (wie teuer). Wortfolge bleibt."
+   }
+  },
+  {
+   "id": "ko-a1-do-hago",
+   "niveau": "a1",
+   "etikett": "도, 하고",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "도 = auch (ersetzt 은/는, 이/가, 을/를): 저도. 하고 = und, mit: 빵하고 물. 만 = nur. 부터 … 까지 = von … bis (Zeit)."
+   }
+  },
+  {
+   "id": "ko-a1-seyo",
+   "niveau": "a1",
+   "etikett": "~세요, 주세요",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Stamm + (으)세요 = bitte tun Sie: 앉으세요, 가세요. Nomen + 주세요 = bitte geben Sie mir. Stamm + 지 마세요 = bitte nicht."
+   }
+  },
+  {
+   "id": "ko-a2-bulgyuchik",
+   "niveau": "a2",
+   "etikett": "불규칙 동사",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Lautwechsel: ㅂ → 우 (춥다 → 추워요), ㄷ → ㄹ (걷다 → 걸어요), ohne 으 (쓰다 → 써요), 르 → ㄹ라 (모르다 → 몰라요)."
+   }
+  },
+  {
+   "id": "ko-a2-eul-geoyeyo",
+   "niveau": "a2",
+   "etikett": "~(으)ㄹ 거예요",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Zukunft, Plan: Stamm ohne Endkonsonant + ㄹ 거예요 (갈 거예요), mit + 을 거예요 (먹을 거예요). Auch Vermutung."
+   }
+  },
+  {
+   "id": "ko-a2-eul-su",
+   "niveau": "a2",
+   "etikett": "~(으)ㄹ 수 있어요",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Stamm + (으)ㄹ 수 있어요 = kann, ist in der Lage: 할 수 있어요. Verneint: 수 없어요 oder 못 + Verb."
+   }
+  },
+  {
+   "id": "ko-a2-go",
+   "niveau": "a2",
+   "etikett": "~고, ~지만",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "~고 = und (dann): 싸고 맛있어요. ~지만 = aber: 비싸지만 좋아요. Beide direkt am Stamm, nach Vergangenheit: 했고, 했지만."
+   }
+  },
+  {
+   "id": "ko-a2-aseo",
+   "niveau": "a2",
+   "etikett": "~아서/어서, ~(으)니까",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Grund: ~아서/어서 (ohne Vergangenheit, ohne Befehl): 늦어서 미안해요. ~(으)니까 auch vor Befehl / Vorschlag: 추우니까 들어오세요."
+   }
+  },
+  {
+   "id": "ko-a2-go-itda",
+   "niveau": "a2",
+   "etikett": "~고 있어요",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Gerade jetzt: Stamm + 고 있어요: 먹고 있어요. Zustand nach 앉다, 서다, 열리다: ~아/어 있어요: 앉아 있어요."
+   }
+  },
+  {
+   "id": "ko-a2-boda",
+   "niveau": "a2",
+   "etikett": "보다, 제일",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "A가 B보다 (더) + Adjektiv = A ist mehr als B: 거위가 오리보다 커요. 제일 / 가장 = am meisten. 만큼 = so wie."
+   }
+  },
+  {
+   "id": "ko-a2-hante",
+   "niveau": "a2",
+   "etikett": "한테, 에게",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Wem? 한테 (gesprochen) / 에게 (geschrieben) / 께 (geehrt): 친구한테 줘요. Von wem? 한테서. Werkzeug: (으)로: 버스로."
+   }
+  },
+  {
+   "id": "ko-a2-myeon",
+   "niveau": "a2",
+   "etikett": "~(으)면",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Wenn, falls: Stamm ohne Endkonsonant + 면 (가면), mit + 으면 (먹으면). Bei ㄹ: 살면. Nomen: (이)면."
+   }
+  },
+  {
+   "id": "ko-a2-aya-hada",
+   "niveau": "a2",
+   "etikett": "~아야/어야 해요, ~아도 돼요",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "~아야/어야 해요 = muss; ~아도/어도 돼요 = darf; ~(으)면 안 돼요 = darf nicht."
+   }
+  },
+  {
+   "id": "ko-a2-eureo",
+   "niveau": "a2",
+   "etikett": "~(으)러, ~(으)려고",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweck: ~(으)러 + gehen / kommen: 밥 먹으러 가요. ~(으)려고 mit allen Verben: 배우려고 … = um zu."
+   }
+  },
+  {
+   "id": "ko-a2-neun-n",
+   "niveau": "a2",
+   "etikett": "~는, ~(으)ㄴ 명사",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Vor Nomen: Verb jetzt ~는 (먹는 사람), Vergangenheit ~(으)ㄴ (먹은 빵), Zukunft ~(으)ㄹ; Adjektiv ~(으)ㄴ (예쁜 꽃)."
+   }
+  },
+  {
+   "id": "ko-a2-jeon-hu",
+   "niveau": "a2",
+   "etikett": "~기 전에, ~(으)ㄴ 후에",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "~기 전에 = bevor: 자기 전에. ~(으)ㄴ 후에 / 다음에 = nachdem: 먹은 후에. ~(으)ㄹ 때 = wenn, als: 갈 때."
+   }
+  },
+  {
+   "id": "ko-a2-a-boda",
+   "niveau": "a2",
+   "etikett": "~아/어 보다, 주다",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "~아/어 봤어요 = habe schon einmal; ~아/어 보세요 = probieren Sie; ~아/어 주세요 = bitte tun Sie (es) mir zuliebe."
+   }
+  },
+  {
+   "id": "ko-a2-eulkkayo",
+   "niveau": "a2",
+   "etikett": "~(으)ㄹ까요, ~(으)ㄹ게요",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)ㄹ까요? = wollen wir, soll ich? ~(으)ㄹ게요 = ich mache das (Versprechen). ~(으)ㅂ시다 = lass uns."
+   }
+  },
+  {
+   "id": "ko-a2-si",
+   "niveau": "a2",
+   "etikett": "~(으)시-",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Respekt vor dem Subjekt: Stamm + (으)시: 가세요, 가셨어요. Eigene Verben: 드시다 (essen), 주무시다 (schlafen), 계시다 (sein)."
+   }
+  },
+  {
+   "id": "ko-a2-gi",
+   "niveau": "a2",
+   "etikett": "~기, ~는 것",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verb als Nomen: ~기 (듣기, 쉽다, 시작하다): 배우기 쉬워요; ~는 것 / 게: 노래하는 것을 좋아해요."
+   }
+  },
+  {
+   "id": "ko-a2-neunde-a2",
+   "niveau": "a2",
+   "etikett": "~는데",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Hintergrund oder Gegensatz: Verb ~는데, Adjektiv ~(으)ㄴ데, Nomen 인데, Vergangenheit ~았는데: 비가 오는데 우산이 없어요."
+   }
+  },
+  {
+   "id": "ko-b1-gwanhyeong",
+   "niveau": "b1",
+   "etikett": "관형형",
+   "symbol": "verbindung",
+   "karten": 12,
+   "regel": {
+    "de": "Attribut vor Nomen: ~는 (jetzt), ~(으)ㄴ (Vergangenheit / Adjektiv), ~(으)ㄹ (Zukunft), ~던 (damals, noch nicht beendet): 읽던 책."
+   }
+  },
+  {
+   "id": "ko-b1-ganjeop",
+   "niveau": "b1",
+   "etikett": "간접화법 ~다고",
+   "symbol": "verbindung",
+   "karten": 10,
+   "regel": {
+    "de": "Indirekte Rede: Verb ~ㄴ/는다고, Adjektiv ~다고, Nomen (이)라고 + 하다. Kurz: ~대요, ~래요. Vergangenheit: ~았다고."
+   }
+  },
+  {
+   "id": "ko-b1-ganjeop2",
+   "niveau": "b1",
+   "etikett": "~냐고, ~(으)라고, ~자고",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekt: Frage ~냐고, Befehl ~(으)라고, Vorschlag ~자고 + 하다. Mir zuliebe: 달라고. Kurz: ~냬요, ~래요, ~재요."
+   }
+  },
+  {
+   "id": "ko-b1-pidong",
+   "niveau": "b1",
+   "etikett": "피동",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv mit Suffix ~이-, ~히-, ~리-, ~기-: 보이다, 닫히다, 열리다, 안기다; oder 되다, ~아/어지다. Person mit 에게 / 한테."
+   }
+  },
+  {
+   "id": "ko-b1-sadong",
+   "niveau": "b1",
+   "etikett": "사동",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Kausativ: ~이-, ~히-, ~리-, ~기-, ~우-: 먹이다 (zu essen geben), 입히다, 웃기다, 깨우다; oder ~게 하다 (lassen)."
+   }
+  },
+  {
+   "id": "ko-b1-jeogi",
+   "niveau": "b1",
+   "etikett": "~(으)ㄴ 적이 있다",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "~(으)ㄴ 적이 있다 = schon einmal; ~(으)ㄴ 지 + Zeit + 되다 = seit; ~자마자 = sobald; ~는 동안 = solange; ~다가 = mittendrin."
+   }
+  },
+  {
+   "id": "ko-b1-geot-gata",
+   "niveau": "b1",
+   "etikett": "~(으)ㄴ/는/(으)ㄹ 것 같다",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Vermutung: ~는 것 같다 (jetzt), ~(으)ㄴ (Vergangenheit), ~(으)ㄹ (Zukunft) = es scheint, ich glaube. ~나 보다 = wohl."
+   }
+  },
+  {
+   "id": "ko-b1-nde-b1",
+   "niveau": "b1",
+   "etikett": "~는데도, ~아도",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "~는데도 = obwohl (Tatsache); ~아도/어도 = auch wenn; 아무리 … ~아도 = so sehr auch; ~기는 하지만 = zwar … aber."
+   }
+  },
+  {
+   "id": "ko-b1-geodeun",
+   "niveau": "b1",
+   "etikett": "~거든요, ~잖아요",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Satzende mit Ton: ~거든요 (denn, Grund), ~잖아요 (doch, wie du ja merkst), ~네요 (oh!), ~지요 / ~죠 (oder?), ~군요 (ach so)."
+   }
+  },
+  {
+   "id": "ko-b1-ryeomyeon",
+   "niveau": "b1",
+   "etikett": "~(으)려면, ~(으)ㄹ수록",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)려면 = wenn man … will; ~(으)면 ~(으)ㄹ수록 = je … desto; ~거나 = oder; ~든지 = egal ob."
+   }
+  },
+  {
+   "id": "ko-b1-deoni",
+   "niveau": "b1",
+   "etikett": "~더라고요, ~더니",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Eigene Beobachtung: ~더라고요 (ich habe gesehen, dass), ~더니 (erst … dann), ~았/었더니 (als ich … tat, da)."
+   }
+  },
+  {
+   "id": "ko-b1-eobeorida",
+   "niveau": "b1",
+   "etikett": "~아/어 버리다, 놓다",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "~아/어 버리다 (ganz weg, leider), ~아/어 놓다 / 두다 (im Voraus, so lassen), ~고 말다 (am Ende doch leider)."
+   }
+  },
+  {
+   "id": "ko-b1-dorok",
+   "niveau": "b1",
+   "etikett": "~도록, ~게",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "~도록 / ~게 = damit, so dass: 들리게 말하세요. ~기 위해서 = um zu (formell). ~기로 하다 = sich entscheiden. ~는 대신 = statt."
+   }
+  },
+  {
+   "id": "ko-b1-ttaemune",
+   "niveau": "b1",
+   "etikett": "때문에, 덕분에",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Nomen + 때문에 (wegen), 덕분에 (dank); Verb + ~기 때문에 (weil); ~느라고 (vor lauter …, meist negativ): 공부하느라고."
+   }
+  },
+  {
+   "id": "ko-b1-jal-mot",
+   "niveau": "b1",
+   "etikett": "부사: ~게, ~이/히",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb: Adjektivstamm + 게 (크게, 맛있게) oder ~이 / ~히 (많이, 조용히). Werden: ~아/어지다 (좋아지다), ~게 되다."
+   }
+  },
+  {
+   "id": "ko-b1-banmal",
+   "niveau": "b1",
+   "etikett": "반말",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Unter Freunden ohne 요: 가, 먹어, 학생이야 / 친구야. Frage: 뭐 해? / ~니? Vorschlag: 가자. Befehl: ~아/어(라)."
+   }
+  },
+  {
+   "id": "ko-b1-hamnida",
+   "niveau": "b1",
+   "etikett": "~습니다, ~ㅂ니다",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Formell: Stamm + ㅂ니다 (갑니다) / 습니다 (먹습니다), Frage ~ㅂ니까 / 습니까, Vergangenheit ~았습니다, Bitte ~(으)십시오."
+   }
+  },
+  {
+   "id": "ko-b1-ttae-mada",
+   "niveau": "b1",
+   "etikett": "마다, 밖에, (이)나",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "마다 = jede(r), 밖에 + Verneinung = nur, (이)나 = oder, sogar so viel, 씩 = je, 쯤 = etwa, 처럼 = wie."
+   }
+  },
+  {
+   "id": "ko-b2-nopim",
+   "niveau": "b2",
+   "etikett": "높임말",
+   "symbol": "hoeflichkeit",
+   "karten": 10,
+   "regel": {
+    "de": "Respekt: Subjekt ~(으)시-, 께서; Objekt: 드리다 (geben), 뵙다 (treffen), 모시다 (begleiten), 여쭙다 (fragen); Nomen: 성함, 연세, 말씀, 댁."
+   }
+  },
+  {
+   "id": "ko-b2-gihae",
+   "niveau": "b2",
+   "etikett": "~는 바람에, ~(으)ㄴ 탓에",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Grund mit Wertung: ~는 바람에 (ungeplant, schlecht), 탓에 (Schuld), 덕에 (dank), ~(으)ㄹ까 봐 (aus Angst, dass), ~길래 (da ich sah)."
+   }
+  },
+  {
+   "id": "ko-b2-majin",
+   "niveau": "b2",
+   "etikett": "~(으)ㄹ 뿐만 아니라",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "~(으)ㄹ 뿐만 아니라 = nicht nur … sondern auch; ~는 데다가 = und dazu noch; ~(으)ㄴ/는 반면에 = hingegen; ~기는커녕 = geschweige."
+   }
+  },
+  {
+   "id": "ko-b2-gajeong",
+   "niveau": "b2",
+   "etikett": "~았/었더라면, ~다면",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreal: ~았/었더라면 … ~았을 것이다 (dann … auch). ~ㄴ/는다면 = angenommen. ~았으면 좋겠다 = wenn doch. ~(으)ㄹ 텐데 = wohl."
+   }
+  },
+  {
+   "id": "ko-b2-ppeon",
+   "niveau": "b2",
+   "etikett": "~(으)ㄹ 뻔했다, ~(으)ㄹ 만하다",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "~(으)ㄹ 뻔했다 (beinahe), ~(으)ㄹ 만하다 (ist es wert), ~(으)ㄴ 척하다 (so tun als ob), ~기 마련이다 (es ist normal)."
+   }
+  },
+  {
+   "id": "ko-b2-e-ttara",
+   "niveau": "b2",
+   "etikett": "에 따라, 에 대해",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Formell: 에 대해서 (zum Thema), 에 따라 (je nach), 에 의해 (durch), (으)로서 (als), (으)로 인해 (wegen), 에 비해 (verglichen)."
+   }
+  },
+  {
+   "id": "ko-b2-suna",
+   "niveau": "b2",
+   "etikett": "~(으)ㄹ 수밖에 없다",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)ㄹ 수밖에 없다 (bleibt nur), ~지 않을 수 없다 (nicht anders kann als), ~(으)ㄹ 리가 없다 (kann nicht sein), ~아야지."
+   }
+  },
+  {
+   "id": "ko-b2-jungida",
+   "niveau": "b2",
+   "etikett": "~는 중이다, ~아/어 가다",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "~는 중이다 (mitten in), ~아/어 가다 (bald fertig), ~아/어 오다 (bis jetzt), ~(으)ㄹ 무렵 (um die Zeit), ~곤 하다 (pflegen)."
+   }
+  },
+  {
+   "id": "ko-b2-eullyeoda",
+   "niveau": "b2",
+   "etikett": "~(으)려던 참이다",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)려던 참이다 (wollte gerade), ~(으)려다가 (wollte, aber dann), ~고 나서 (nachdem), ~는 김에 (bei der Gelegenheit)."
+   }
+  },
+  {
+   "id": "ko-b2-daneun",
+   "niveau": "b2",
+   "etikett": "~다는, ~(이)라는",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Inhalt vor Nomen: ~ㄴ/는다는 소식 (Nachricht, dass), ~(이)라는 이름 (namens), ~자는 제안, ~(으)라는 말."
+   }
+  },
+  {
+   "id": "ko-b2-eu-neuni",
+   "niveau": "b2",
+   "etikett": "~느니 차라리",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "~느니 (차라리) = lieber als; ~다기보다는 = weniger … als vielmehr; ~(으)ㄴ/는 셈이다 = so gut wie; ~만 못하다 = nicht so gut wie."
+   }
+  },
+  {
+   "id": "ko-b2-myeonseo",
+   "niveau": "b2",
+   "etikett": "~(으)면서도, ~고도",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)면서도 (obwohl gleichzeitig), ~고도 (obwohl getan), ~(으)ㅁ에도 불구하고 (trotz, formell), ~더라도 (selbst wenn)."
+   }
+  },
+  {
+   "id": "ko-b2-daseo",
+   "niveau": "b2",
+   "etikett": "문어체 ~다",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Schriftstil: Verb ~ㄴ/는다 (간다, 먹는다), Adjektiv ~다 (좋다), Nomen (이)다, Vergangenheit ~았/었다, Frage ~(으)ㄴ/는가."
+   }
+  },
+  {
+   "id": "ko-b2-eumyeong",
+   "niveau": "b2",
+   "etikett": "~(으)ㅁ 명사형",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)ㅁ macht feste Nomen und knappe Notizen: 웃음, 믿음, 출입 금지함, 없음. 있다 → 있음. Auch ~(으)ㅁ으로써 (dadurch, dass)."
+   }
+  },
+  {
+   "id": "ko-b2-busa-b2",
+   "niveau": "b2",
+   "etikett": "호응 부사",
+   "symbol": "stellung",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb mit fester Form danach: 결코 … 않다 (niemals), 비록 … ~지만 (zwar), 만약 … ~면 (falls), 마치 … 처럼 (wie), 좀처럼 … 않다."
+   }
+  },
+  {
+   "id": "ko-c1-gyeoksik",
+   "niveau": "c1",
+   "etikett": "격식과 비즈니스",
+   "symbol": "hoeflichkeit",
+   "karten": 8,
+   "regel": {
+    "de": "Sehr formell: ~(으)시기 바랍니다 (wir bitten Sie), 귀사 (Ihre Firma), 당사 (wir), 드림 / 올림 (Briefende), ~고자 하다 (beabsichtigen)."
+   }
+  },
+  {
+   "id": "ko-c1-muneo",
+   "niveau": "c1",
+   "etikett": "문어체 연결",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Schriftliche Verbindung: ~(으)며 (und), ~(으)므로 (da), ~(으)나 (aber), ~거니와 (und zudem), ~(으)ㄴ바 (wie festgestellt)."
+   }
+  },
+  {
+   "id": "ko-c1-gangjo",
+   "niveau": "c1",
+   "etikett": "강조 표현",
+   "symbol": "stellung",
+   "karten": 8,
+   "regel": {
+    "de": "Nachdruck: ~(이)야말로 (gerade), 조차 (nicht einmal), 마저 (sogar das letzte), ~기 이를 데 없다 (unbeschreiblich), 바로 (genau)."
+   }
+  },
+  {
+   "id": "ko-c1-jeukgak",
+   "niveau": "c1",
+   "etikett": "~기가 무섭게, ~(으)ㄴ 채",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "~기가 무섭게 (kaum), ~는 족족 (jedes Mal gleich), ~(으)ㄴ 채(로) (im Zustand), ~기 일쑤다 (dauernd, negativ), ~(으)ㄹ 따름이다."
+   }
+  },
+  {
+   "id": "ko-c1-yangbo",
+   "niveau": "c1",
+   "etikett": "~(으)ㄹ지언정, ~(으)ㄹ망정",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Konzessiv: ~(으)ㄹ지라도 (selbst wenn), ~(으)ㄹ지언정 / ~(으)ㄹ망정 (eher … als), ~건만 (und doch), ~(으)나마 (wenigstens)."
+   }
+  },
+  {
+   "id": "ko-c1-sokdam",
+   "niveau": "c1",
+   "etikett": "속담과 관용어",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Sprichwort und Redewendung: 발이 넓다 (viele kennen), 눈이 높다 (anspruchsvoll), 시작이 반이다 (Anfang ist die halbe Arbeit)."
+   }
+  },
+  {
+   "id": "ko-c1-hanja",
+   "niveau": "c1",
+   "etikett": "한자어와 접사",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: ~적 (-lich), ~화 (-isierung), ~성 (-heit), ~자 (Person), 비- / 무- / 불- (un-), 재- (wieder), 초- (super-)."
+   }
+  },
+  {
+   "id": "ko-c1-inyong-c1",
+   "niveau": "c1",
+   "etikett": "인용과 추측",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Distanz: ~(으)ㄴ/는 듯하다 (es scheint), ~(으)ㄹ 법하다 (wohl denkbar), ~(이)라 불리다 (genannt), ~에 따르면 (laut)."
+   }
+  },
+  {
+   "id": "ko-c1-sinmun",
+   "niveau": "c1",
+   "etikett": "신문 문체",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Nachrichten: ~(으)ㄹ 전망이다 (wird voraussichtlich), ~(으)ㄴ 것으로 알려졌다 (es wurde bekannt, dass), ~에 나서다 (beginnen)."
+   }
+  },
+  {
+   "id": "ko-c1-ui-mun",
+   "niveau": "c1",
+   "etikett": "수사 의문",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Rhetorische Frage: ~(으)랴 (wie denn), ~(으)ㄹ 리가 있겠는가 (kann das sein?), ~지 않은가 (ist es nicht so?), 누가 … ~겠는가."
+   }
+  },
+  {
+   "id": "ko-c1-jeongdo",
+   "niveau": "c1",
+   "etikett": "~(으)ㄹ 정도로, ~다시피",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Grad: ~(으)ㄹ 정도로 (so, dass), ~다시피 (wie man, fast), ~(으)ㄹ 만큼 (so viel wie), ~(으)ㄴ/는 만큼 (da, entsprechend)."
+   }
+  },
+  {
+   "id": "ko-c1-eul-ppun",
+   "niveau": "c1",
+   "etikett": "~(으)ㄹ 바에야, ~(으)ㄴ 이상",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "~(으)ㄹ 바에야 (wenn schon, dann lieber), ~(으)ㄴ/는 이상 (da nun einmal), ~(으)ㄴ/는 한 (solange), ~기 나름이다 (je nach)."
+   }
+  },
+  {
+   "id": "ko-c1-gubyeol",
+   "niveau": "c1",
+   "etikett": "비슷한 표현 구별",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Leicht verwechselt: 로서 (als) / 로써 (mittels), 던 / 든, 되 / 돼, 안 / 않, 맞추다 / 맞히다, 가르치다 / 가리키다."
+   }
+  }
+ ]
+}

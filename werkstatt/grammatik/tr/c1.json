@@ -1,0 +1,1554 @@
+{
+ "ziel": "tr",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-tr-c1-001",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Fiyatların [artması] herkesi endişelendiriyor.",
+   "hinweis": "artmak",
+   "glosse": {
+    "de": "der Anstieg"
+   },
+   "uebersetzung": {
+    "de": "Der Preisanstieg beunruhigt alle."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-002",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Toplantının [ertelenmesi] kararlaştırıldı.",
+   "hinweis": "ertelenmek",
+   "glosse": {
+    "de": "die Verschiebung"
+   },
+   "uebersetzung": {
+    "de": "Es wurde beschlossen, das Treffen zu verschieben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-003",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Fabrikanın [kapanması] kesinleşti.",
+   "hinweis": "kapanmak",
+   "glosse": {
+    "de": "die Schließung"
+   },
+   "uebersetzung": {
+    "de": "Die Schließung der Fabrik steht fest."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-004",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Kazın [gelişi] büyük ilgi gördü.",
+   "hinweis": "gelmek · -iş",
+   "glosse": {
+    "de": "die Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Die Ankunft der Gans stieß auf großes Interesse."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-005",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Projenin [tamamlanması] üç yıl sürdü.",
+   "hinweis": "tamamlanmak",
+   "glosse": {
+    "de": "die Fertigstellung"
+   },
+   "uebersetzung": {
+    "de": "Die Fertigstellung des Projekts dauerte drei Jahre."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-006",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Kuralların [uygulanması] zorunludur.",
+   "hinweis": "uygulanmak",
+   "glosse": {
+    "de": "die Anwendung"
+   },
+   "uebersetzung": {
+    "de": "Die Anwendung der Regeln ist Pflicht."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-007",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Sözleşmenin [imzalanmasından] sonra kutlama yapıldı.",
+   "hinweis": "imzalanmak · Ablativ",
+   "glosse": {
+    "de": "nach der Unterzeichnung"
+   },
+   "uebersetzung": {
+    "de": "Nach der Vertragsunterzeichnung wurde gefeiert."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-008",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-resmi-dil",
+   "satz": "Havanın [iyileştirilmesi] için ağaç dikildi.",
+   "hinweis": "iyileştirilmek",
+   "glosse": {
+    "de": "die Verbesserung"
+   },
+   "uebersetzung": {
+    "de": "Zur Verbesserung der Luft wurden Bäume gepflanzt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-009",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Yıllardır boş [duran] dükkân kafe oluyor.",
+   "hinweis": "durmak",
+   "glosse": {
+    "de": "stehend"
+   },
+   "uebersetzung": {
+    "de": "Der seit Jahren leerstehende Laden wird ein Café."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-010",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Hızla [artmakta olan] kiralar sorun yaratıyor.",
+   "hinweis": "artmak · derzeit",
+   "glosse": {
+    "de": "steigend"
+   },
+   "uebersetzung": {
+    "de": "Die rasch steigenden Mieten schaffen Probleme."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-011",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Herkesin [hayran olduğu] kaz röportaj vermedi.",
+   "hinweis": "hayran olmak",
+   "glosse": {
+    "de": "bewundert"
+   },
+   "uebersetzung": {
+    "de": "Die von allen bewunderte Gans gab keine Interviews."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-012",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "1900'de [inşa edilmiş] ev koruma altında.",
+   "hinweis": "inşa edilmek",
+   "glosse": {
+    "de": "erbaut"
+   },
+   "uebersetzung": {
+    "de": "Das 1900 erbaute Haus steht unter Denkmalschutz."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-013",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Dün belediyede [sunulan] plan ikna edici değil.",
+   "hinweis": "sunulmak",
+   "glosse": {
+    "de": "vorgestellt"
+   },
+   "uebersetzung": {
+    "de": "Der gestern im Rathaus vorgestellte Plan überzeugt nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-014",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "[Ulaşılması] zor zirve dağcıları çekiyor.",
+   "hinweis": "ulaşılmak",
+   "glosse": {
+    "de": "(schwer) erreichbar"
+   },
+   "uebersetzung": {
+    "de": "Der schwer erreichbare Gipfel lockt Bergsteiger."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-015",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Yarın [açılacak olan] müze çok büyük.",
+   "hinweis": "açılmak · Zukunft",
+   "glosse": {
+    "de": "das eröffnet wird"
+   },
+   "uebersetzung": {
+    "de": "Das Museum, das morgen eröffnet wird, ist sehr groß."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-016",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-sifat-fiil-c1",
+   "satz": "Kazın [pişirdiği] kurabiyeler hemen bitti.",
+   "hinweis": "pişirmek · o",
+   "glosse": {
+    "de": "gebacken"
+   },
+   "uebersetzung": {
+    "de": "Die von der Gans gebackenen Kekse waren sofort weg."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-017",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Yorgun [olmakla] birlikte toplantıya katıldı.",
+   "hinweis": "olmak",
+   "glosse": {
+    "de": "(obwohl … war)"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er müde war, nahm er an der Sitzung teil."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-018",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Eleştirilmesine [karşın] planından vazgeçmedi.",
+   "hinweis": "trotz",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz der Kritik gab er seinen Plan nicht auf."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-019",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Formu [doldurmak] suretiyle başvurabilirsiniz.",
+   "hinweis": "doldurmak",
+   "glosse": {
+    "de": "(indem Sie ausfüllen)"
+   },
+   "uebersetzung": {
+    "de": "Sie können sich bewerben, indem Sie das Formular ausfüllen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-020",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Kuralları [ihlal ettiğiniz] takdirde ceza ödersiniz.",
+   "hinweis": "ihlal etmek · siz",
+   "glosse": {
+    "de": "falls Sie verstoßen"
+   },
+   "uebersetzung": {
+    "de": "Falls Sie gegen die Regeln verstoßen, zahlen Sie eine Strafe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-021",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Kaz suya [girer girmez] şarkı söylemeye başladı.",
+   "hinweis": "girmek",
+   "glosse": {
+    "de": "sobald sie hineinging"
+   },
+   "uebersetzung": {
+    "de": "Sobald die Gans ins Wasser ging, begann sie zu singen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-022",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Gerekli [görüldüğü] takdirde toplantı yapılacak.",
+   "hinweis": "görülmek",
+   "glosse": {
+    "de": "falls (für nötig) befunden"
+   },
+   "uebersetzung": {
+    "de": "Falls nötig, wird eine Sitzung abgehalten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-023",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Ne kadar [uğraşsa] da başaramadı.",
+   "hinweis": "uğraşmak",
+   "glosse": {
+    "de": "so sehr er sich bemühte"
+   },
+   "uebersetzung": {
+    "de": "So sehr er sich auch bemühte, er schaffte es nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-024",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-zarf-fiil-c1",
+   "satz": "Soruyu [cevaplamaksızın] odadan çıktı.",
+   "hinweis": "cevaplamak",
+   "glosse": {
+    "de": "ohne zu beantworten"
+   },
+   "uebersetzung": {
+    "de": "Er verließ den Raum, ohne die Frage zu beantworten."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-025",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Fiyatlar hızla [artmaktadır].",
+   "hinweis": "artmak",
+   "glosse": {
+    "de": "steigen (derzeit)"
+   },
+   "uebersetzung": {
+    "de": "Die Preise steigen rasch."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-026",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Kaz şu anda gölde [yüzmektedir].",
+   "hinweis": "yüzmek",
+   "glosse": {
+    "de": "schwimmt (derzeit)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schwimmt derzeit im See."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-027",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Çalışmalar devam [etmektedir].",
+   "hinweis": "devam etmek",
+   "glosse": {
+    "de": "dauern an"
+   },
+   "uebersetzung": {
+    "de": "Die Arbeiten dauern an."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-028",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Şirket yeni bir ürün [geliştirmektedir].",
+   "hinweis": "geliştirmek",
+   "glosse": {
+    "de": "entwickelt"
+   },
+   "uebersetzung": {
+    "de": "Das Unternehmen entwickelt ein neues Produkt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-029",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Uzmanlar sonuçların geçici olduğunu [belirtmektedir].",
+   "hinweis": "belirtmek",
+   "glosse": {
+    "de": "betonen"
+   },
+   "uebersetzung": {
+    "de": "Experten betonen, dass die Ergebnisse vorläufig sind."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-030",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "O yıllarda halk zor koşullarda [yaşamaktaydı].",
+   "hinweis": "yaşamak · Vergangenheit",
+   "glosse": {
+    "de": "lebte"
+   },
+   "uebersetzung": {
+    "de": "In jenen Jahren lebte die Bevölkerung unter harten Bedingungen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-031",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Nüfus her yıl [azalmaktadır].",
+   "hinweis": "azalmak",
+   "glosse": {
+    "de": "nimmt ab"
+   },
+   "uebersetzung": {
+    "de": "Die Bevölkerung nimmt jedes Jahr ab."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-032",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-mektedir",
+   "satz": "Kazın kitabı çok [satılmaktadır].",
+   "hinweis": "satılmak",
+   "glosse": {
+    "de": "verkauft sich"
+   },
+   "uebersetzung": {
+    "de": "Das Buch der Gans verkauft sich sehr gut."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-033",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Kimse itiraz etmedi; [dolayısıyla] öneri kabul edildi.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "folglich"
+   },
+   "uebersetzung": {
+    "de": "Niemand widersprach; folglich wurde der Vorschlag angenommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-034",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Plan iyiydi; [ne var ki] çok pahalıydı.",
+   "hinweis": "Einschränkung",
+   "glosse": {
+    "de": "jedoch"
+   },
+   "uebersetzung": {
+    "de": "Der Plan war gut; er war jedoch sehr teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-035",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Yağmur yağacağını söylemiştim; [nitekim] yağdı.",
+   "hinweis": "Bestätigung",
+   "glosse": {
+    "de": "und tatsächlich"
+   },
+   "uebersetzung": {
+    "de": "Ich hatte Regen vorhergesagt – und tatsächlich regnete es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-036",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Gitmem gerekmiyor; [kaldı ki] vaktim de yok.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "zumal"
+   },
+   "uebersetzung": {
+    "de": "Ich muss nicht hin; zumal ich auch keine Zeit habe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-037",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Ben kışı severim; Ana ise [buna karşın] yazı sever.",
+   "hinweis": "Kontrast",
+   "glosse": {
+    "de": "dagegen"
+   },
+   "uebersetzung": {
+    "de": "Ich mag den Winter; Ana dagegen liebt den Sommer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-038",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Proje riskli; [ayrıca] çok pahalı.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "zudem"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt ist riskant, zudem sehr teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-039",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "Kaz yorgundu; [buna rağmen] yarışı bitirdi.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "dennoch"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war müde; dennoch beendete sie das Rennen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-040",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-baglaclar-c1",
+   "satz": "[Kısacası], güzel bir akşamdı.",
+   "hinweis": "Zusammenfassung",
+   "glosse": {
+    "de": "kurz gesagt"
+   },
+   "uebersetzung": {
+    "de": "Kurz gesagt, es war ein schöner Abend."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-041",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-takdirde",
+   "satz": "Ödeme [yapılmadığı] takdirde sözleşme iptal edilir.",
+   "hinweis": "yapılmak · verneint",
+   "glosse": {
+    "de": "nicht erfolgt"
+   },
+   "uebersetzung": {
+    "de": "Erfolgt keine Zahlung, wird der Vertrag gekündigt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-042",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-takdirde",
+   "satz": "Yangın [çıkması] durumunda asansörü kullanmayın.",
+   "hinweis": "çıkmak",
+   "glosse": {
+    "de": "(im Brandfall)"
+   },
+   "uebersetzung": {
+    "de": "Benutzen Sie im Brandfall nicht den Aufzug."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-043",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-takdirde",
+   "satz": "Kabul [ettiğiniz] takdirde yarın başlayabiliriz.",
+   "hinweis": "etmek · siz",
+   "glosse": {
+    "de": "falls Sie annehmen"
+   },
+   "uebersetzung": {
+    "de": "Falls Sie zustimmen, können wir morgen anfangen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-044",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-takdirde",
+   "satz": "Kaz [gelmediği] takdirde toplantı ertelenecek.",
+   "hinweis": "gelmek · verneint",
+   "glosse": {
+    "de": "falls sie nicht kommt"
+   },
+   "uebersetzung": {
+    "de": "Falls die Gans nicht kommt, wird das Treffen verschoben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-045",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-takdirde",
+   "satz": "Gerek [olması] halinde bizi arayın.",
+   "hinweis": "olmak",
+   "glosse": {
+    "de": "(im Bedarfsfall)"
+   },
+   "uebersetzung": {
+    "de": "Rufen Sie uns bei Bedarf an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-046",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-esi",
+   "satz": "Birden [gülesim] geldi.",
+   "hinweis": "gülmek · ben",
+   "glosse": {
+    "de": "Lust zu lachen"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich musste ich lachen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-047",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-esi",
+   "satz": "Kazın [yüzesi] geldi.",
+   "hinweis": "yüzmek · o",
+   "glosse": {
+    "de": "Lust zu schwimmen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans bekam Lust zu schwimmen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-048",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-esi",
+   "satz": "Hiç [çalışasım] yok.",
+   "hinweis": "çalışmak · ben",
+   "glosse": {
+    "de": "Lust zu arbeiten"
+   },
+   "uebersetzung": {
+    "de": "Ich habe überhaupt keine Lust zu arbeiten."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-049",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-esi",
+   "satz": "Seni [göresim] geldi.",
+   "hinweis": "görmek · ben",
+   "glosse": {
+    "de": "Lust dich zu sehen"
+   },
+   "uebersetzung": {
+    "de": "Ich hatte Sehnsucht, dich zu sehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-050",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-esi",
+   "satz": "Bu havada [uyuyasım] var.",
+   "hinweis": "uyumak · ben",
+   "glosse": {
+    "de": "Lust zu schlafen"
+   },
+   "uebersetzung": {
+    "de": "Bei diesem Wetter möchte ich nur schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-051",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-pekistirme",
+   "satz": "Gökyüzü [masmavi].",
+   "hinweis": "mavi",
+   "glosse": {
+    "de": "tiefblau"
+   },
+   "uebersetzung": {
+    "de": "Der Himmel ist tiefblau."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-052",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-pekistirme",
+   "satz": "Kazın tüyleri [bembeyaz].",
+   "hinweis": "beyaz",
+   "glosse": {
+    "de": "schneeweiß"
+   },
+   "uebersetzung": {
+    "de": "Die Federn der Gans sind schneeweiß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-053",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-pekistirme",
+   "satz": "Bahçe [yemyeşil] olmuş.",
+   "hinweis": "yeşil",
+   "glosse": {
+    "de": "sattgrün"
+   },
+   "uebersetzung": {
+    "de": "Der Garten ist sattgrün geworden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-054",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-pekistirme",
+   "satz": "Odası [tertemiz].",
+   "hinweis": "temiz",
+   "glosse": {
+    "de": "blitzsauber"
+   },
+   "uebersetzung": {
+    "de": "Sein Zimmer ist blitzsauber."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-055",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-pekistirme",
+   "satz": "Ortalık [kapkaranlık] oldu.",
+   "hinweis": "karanlık",
+   "glosse": {
+    "de": "stockdunkel"
+   },
+   "uebersetzung": {
+    "de": "Es wurde stockdunkel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-056",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-imsi",
+   "satz": "Göl [yeşilimsi] görünüyor.",
+   "hinweis": "yeşil",
+   "glosse": {
+    "de": "grünlich"
+   },
+   "uebersetzung": {
+    "de": "Der See wirkt grünlich."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-057",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-imsi",
+   "satz": "Bu elma biraz [ekşimsi].",
+   "hinweis": "ekşi",
+   "glosse": {
+    "de": "säuerlich"
+   },
+   "uebersetzung": {
+    "de": "Dieser Apfel ist etwas säuerlich."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-058",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-imsi",
+   "satz": "Kazın [çocuksu] bir neşesi var.",
+   "hinweis": "çocuk",
+   "glosse": {
+    "de": "kindlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat eine kindliche Fröhlichkeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-059",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-imsi",
+   "satz": "Duvarlar [beyazımsı] bir renkte.",
+   "hinweis": "beyaz",
+   "glosse": {
+    "de": "weißlich"
+   },
+   "uebersetzung": {
+    "de": "Die Wände haben eine weißliche Farbe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-060",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-imsi",
+   "satz": "[Acımsı] bir tadı var.",
+   "hinweis": "acı",
+   "glosse": {
+    "de": "leicht bitter"
+   },
+   "uebersetzung": {
+    "de": "Es schmeckt leicht bitter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-061",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-retorik",
+   "satz": "Çok güzel, [değil mi]?",
+   "hinweis": "nicht wahr",
+   "glosse": {
+    "de": "nicht wahr"
+   },
+   "uebersetzung": {
+    "de": "Sehr schön, nicht wahr?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-062",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-retorik",
+   "satz": "Ben bunu [bilmez miyim]?",
+   "hinweis": "bilmek",
+   "glosse": {
+    "de": "(natürlich weiß ich das)"
+   },
+   "uebersetzung": {
+    "de": "Als ob ich das nicht wüsste!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-063",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-retorik",
+   "satz": "[Hani] bana yardım edecektin?",
+   "hinweis": "wo bleibt",
+   "glosse": {
+    "de": "(wolltest du nicht)"
+   },
+   "uebersetzung": {
+    "de": "Wolltest du mir nicht helfen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-064",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-retorik",
+   "satz": "Kaz da [gelmez mi]?",
+   "hinweis": "gelmek",
+   "glosse": {
+    "de": "(kommt sie etwa nicht)"
+   },
+   "uebersetzung": {
+    "de": "Kommt die Gans etwa nicht auch?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-065",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-retorik",
+   "satz": "Sana [söylememiş miydim]?",
+   "hinweis": "söylemek",
+   "glosse": {
+    "de": "(hatte ich nicht gesagt)"
+   },
+   "uebersetzung": {
+    "de": "Hatte ich es dir nicht gesagt?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-066",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-olsa-bile",
+   "satz": "Yağmur [yağsa] bile çıkacağız.",
+   "hinweis": "yağmak",
+   "glosse": {
+    "de": "(selbst wenn) es regnet"
+   },
+   "uebersetzung": {
+    "de": "Selbst wenn es regnet, gehen wir raus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-067",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-olsa-bile",
+   "satz": "Ne kadar [çalışsa] da yetişemedi.",
+   "hinweis": "çalışmak",
+   "glosse": {
+    "de": "so sehr er arbeitete"
+   },
+   "uebersetzung": {
+    "de": "So sehr er auch arbeitete, er wurde nicht fertig."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-068",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-olsa-bile",
+   "satz": "Ne [yapsan] da seni affederim.",
+   "hinweis": "yapmak · sen",
+   "glosse": {
+    "de": "was du auch tust"
+   },
+   "uebersetzung": {
+    "de": "Was du auch tust, ich verzeihe dir."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-069",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-olsa-bile",
+   "satz": "Kaz yorgun [olsa] da dans eder.",
+   "hinweis": "olmak",
+   "glosse": {
+    "de": "auch wenn … ist"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn die Gans müde ist, tanzt sie."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-070",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-olsa-bile",
+   "satz": "Nereye [gitsen] seni bulurum.",
+   "hinweis": "gitmek · sen",
+   "glosse": {
+    "de": "wohin du auch gehst"
+   },
+   "uebersetzung": {
+    "de": "Wohin du auch gehst, ich finde dich."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-071",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-haber-dili",
+   "satz": "Kazada kimsenin [yaralanmadığı] bildirildi.",
+   "hinweis": "yaralanmak · verneint",
+   "glosse": {
+    "de": "dass niemand verletzt wurde"
+   },
+   "uebersetzung": {
+    "de": "Es wurde gemeldet, dass niemand verletzt wurde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-072",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-haber-dili",
+   "satz": "Bakanın istifa [ettiği] iddia ediliyor.",
+   "hinweis": "etmek",
+   "glosse": {
+    "de": "dass er (zurückgetreten) ist"
+   },
+   "uebersetzung": {
+    "de": "Es wird behauptet, der Minister sei zurückgetreten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-073",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-haber-dili",
+   "satz": "Şirket fiyatları [artırmayacağını] açıkladı.",
+   "hinweis": "artırmak · verneint · Zukunft",
+   "glosse": {
+    "de": "dass es nicht erhöhen wird"
+   },
+   "uebersetzung": {
+    "de": "Die Firma erklärte, die Preise nicht zu erhöhen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-074",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-haber-dili",
+   "satz": "Kazın yarışı kazandığı [belirtildi].",
+   "hinweis": "belirtmek · Passiv",
+   "glosse": {
+    "de": "wurde angegeben"
+   },
+   "uebersetzung": {
+    "de": "Es wurde mitgeteilt, dass die Gans gewonnen hat."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-tr-c1-075",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-haber-dili",
+   "satz": "Görgü tanıklarına göre sürücü fren [yapmamış].",
+   "hinweis": "yapmak · -miş",
+   "glosse": {
+    "de": "soll nicht gemacht haben"
+   },
+   "uebersetzung": {
+    "de": "Laut Zeugen soll der Fahrer nicht gebremst haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-076",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-nezaket",
+   "satz": "Kapıyı [açabilir miydiniz]?",
+   "hinweis": "açmak · siz · höflich",
+   "glosse": {
+    "de": "könnten Sie öffnen"
+   },
+   "uebersetzung": {
+    "de": "Könnten Sie bitte die Tür öffnen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-077",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-nezaket",
+   "satz": "Teşekkürler! – [Rica ederim].",
+   "hinweis": "Antwort auf Dank",
+   "glosse": {
+    "de": "bitte sehr"
+   },
+   "uebersetzung": {
+    "de": "Danke! – Bitte sehr."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-078",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-nezaket",
+   "satz": "[Buyurun], oturun lütfen.",
+   "hinweis": "Angebot",
+   "glosse": {
+    "de": "bitte schön"
+   },
+   "uebersetzung": {
+    "de": "Bitte schön, setzen Sie sich."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-079",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-nezaket",
+   "satz": "[Zahmet olmazsa] biraz su verir misiniz?",
+   "hinweis": "wenn es keine Mühe macht",
+   "glosse": {
+    "de": "wenn es keine Mühe macht"
+   },
+   "uebersetzung": {
+    "de": "Würden Sie mir bitte etwas Wasser geben?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-tr-c1-080",
+   "ziel": "tr",
+   "niveau": "c1",
+   "thema": "tr-c1-nezaket",
+   "satz": "Sayın kaz, [hoş geldiniz]!",
+   "hinweis": "Begrüßung",
+   "glosse": {
+    "de": "willkommen"
+   },
+   "uebersetzung": {
+    "de": "Verehrte Gans, herzlich willkommen!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": [
+     "krone"
+    ]
+   }
+  }
+ ]
+}

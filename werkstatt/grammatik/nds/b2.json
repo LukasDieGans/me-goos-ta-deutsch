@@ -1,0 +1,1839 @@
+{
+ "ziel": "nds",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-nds-b2-001",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "Dat Huus [wöör] verleden Johr verköfft.",
+   "hinweis": "warrn (Vergangenheit)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Das Haus wurde letztes Jahr verkauft."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-002",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Saak is lang besnackt [worrn].",
+   "hinweis": "warrn (Partizip)",
+   "glosse": {
+    "de": "worden"
+   },
+   "uebersetzung": {
+    "de": "Die Sache ist lange besprochen worden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-003",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Andrag mutt bet Freedag schickt [warrn].",
+   "hinweis": "Passiv-Hölpverb (Infinitiv)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "Der Antrag muss bis Freitag geschickt werden."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-004",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Laden [is] sünndags dicht.",
+   "hinweis": "Tostand",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Der Laden ist sonntags geschlossen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-005",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Brüch schall tokamen Johr [buut] warrn.",
+   "hinweis": "buen (Partizip)",
+   "glosse": {
+    "de": "gebaut"
+   },
+   "uebersetzung": {
+    "de": "Die Brücke soll nächstes Jahr gebaut werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-006",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Goos weer op'n Bahnhoff vergeten [worrn].",
+   "hinweis": "warrn (Partizip)",
+   "glosse": {
+    "de": "worden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war am Bahnhof vergessen worden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-007",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "Över dat Weer [warrt] veel snackt.",
+   "hinweis": "warrn (Präsens)",
+   "glosse": {
+    "de": "wird"
+   },
+   "uebersetzung": {
+    "de": "Über das Wetter wird viel geredet."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-008",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "Dat Projekt warrt in'n Mai [afslaten].",
+   "hinweis": "afsluten (Partizip)",
+   "glosse": {
+    "de": "abgeschlossen"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt wird im Mai abgeschlossen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-009",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "De Breef [wöör] mit de Hand schreven.",
+   "hinweis": "warrn (Vergangenheit)",
+   "glosse": {
+    "de": "wurde"
+   },
+   "uebersetzung": {
+    "de": "Der Brief wurde von Hand geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-010",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-passiv-b2",
+   "satz": "Dat Finster mutt [repareert] warrn.",
+   "hinweis": "repareren (Partizip)",
+   "glosse": {
+    "de": "repariert"
+   },
+   "uebersetzung": {
+    "de": "Das Fenster muss repariert werden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-011",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "He sä, he [weer] krank.",
+   "hinweis": "wesen (Vergangenheit)",
+   "glosse": {
+    "de": "sei"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, er sei krank."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-012",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "De Goos sä, dat se nich kamen [kunn].",
+   "hinweis": "könen (Vergangenheit)",
+   "glosse": {
+    "de": "könne"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte, sie könne nicht kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-013",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "He fraag, [of] ik Tiet harr.",
+   "hinweis": "ja oder nee",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er fragte, ob ich Zeit hätte."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-014",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "Se sään, dat se umtrocken [weern].",
+   "hinweis": "wesen (Mehrtall, Verg.)",
+   "glosse": {
+    "de": "seien"
+   },
+   "uebersetzung": {
+    "de": "Sie sagten, sie seien umgezogen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-015",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "De Lehrer sä, wi [schullen] dat Kapitel lesen.",
+   "hinweis": "wi schüllt → Vergangenheit",
+   "glosse": {
+    "de": "sollten"
+   },
+   "uebersetzung": {
+    "de": "Der Lehrer sagte, wir sollten das Kapitel lesen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-016",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "Se wull weten, [woneem] ik wahn.",
+   "hinweis": "Oort",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Sie wollte wissen, wo ich wohne."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-017",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "He meen, he [harr] mi nienich sehn.",
+   "hinweis": "hebben (Vergangenheit)",
+   "glosse": {
+    "de": "habe"
+   },
+   "uebersetzung": {
+    "de": "Er meinte, er habe mich nie gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-018",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-indirekte-rede",
+   "satz": "De Goos sä, se [würr] morgen kamen.",
+   "hinweis": "warrn (Konjunktiv)",
+   "glosse": {
+    "de": "werde"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sagte, sie werde morgen kommen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-019",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Wenn ik dat [wusst] harr, weer ik kamen.",
+   "hinweis": "weten (Partizip)",
+   "glosse": {
+    "de": "gewusst"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich das gewusst hätte, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-020",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Wenn de Goos den Tog nahmen harr, [weer] se pünktlich west.",
+   "hinweis": "wesen (Konjunktiv)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans den Zug genommen hätte, wäre sie pünktlich gewesen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-021",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Mit di [harrn] wi wunnen.",
+   "hinweis": "hebben (wi, Konjunktiv)",
+   "glosse": {
+    "de": "hätten"
+   },
+   "uebersetzung": {
+    "de": "Mit dir hätten wir gewonnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-022",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "[Harr] ik di sehn, harr ik wunken.",
+   "hinweis": "hebben (Verb vörn)",
+   "glosse": {
+    "de": "Hätte"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich dich gesehen, hätte ich gewinkt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-023",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Wenn dat nich regent [harr], weern wi swommen.",
+   "hinweis": "hebben (Konjunktiv)",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn es nicht geregnet hätte, wären wir geschwommen."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-024",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Ik wünsch, ik harr mehr [lehrt].",
+   "hinweis": "lehren (Partizip)",
+   "glosse": {
+    "de": "gelernt"
+   },
+   "uebersetzung": {
+    "de": "Ich wünschte, ich hätte mehr gelernt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-025",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Ahn dien Hölp harrn wi dat nich [schafft].",
+   "hinweis": "schaffen (Partizip)",
+   "glosse": {
+    "de": "geschafft"
+   },
+   "uebersetzung": {
+    "de": "Ohne deine Hilfe hätten wir es nicht geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-026",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-irreal-vergangenheit",
+   "satz": "Dat [weer] beter west, wenn du fraagt harrst.",
+   "hinweis": "wesen (Konjunktiv)",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Es wäre besser gewesen, wenn du gefragt hättest."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-027",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "He [mutt] woll krank wesen.",
+   "hinweis": "seker Vermoden",
+   "glosse": {
+    "de": "muss"
+   },
+   "uebersetzung": {
+    "de": "Er muss wohl krank sein."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-028",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "De Goos [schall] bannig riek wesen.",
+   "hinweis": "wat de Lüüd vertellt",
+   "glosse": {
+    "de": "soll"
+   },
+   "uebersetzung": {
+    "de": "Die Gans soll sehr reich sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-029",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "Dat [kann] morgen regen.",
+   "hinweis": "Mööglichkeit",
+   "glosse": {
+    "de": "kann"
+   },
+   "uebersetzung": {
+    "de": "Morgen kann es regnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-030",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "Se kummt [woll] bald.",
+   "hinweis": "Vermoden",
+   "glosse": {
+    "de": "wohl"
+   },
+   "uebersetzung": {
+    "de": "Sie kommt wohl bald."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-031",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "He is [seker] al to Huus.",
+   "hinweis": "Vermoden",
+   "glosse": {
+    "de": "sicher"
+   },
+   "uebersetzung": {
+    "de": "Er ist sicher schon zu Hause."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-032",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "Dat [schient], as wenn se blied is.",
+   "hinweis": "Indruck",
+   "glosse": {
+    "de": "scheint"
+   },
+   "uebersetzung": {
+    "de": "Es scheint, als ob sie froh ist."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-033",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "Se mööt dat vergeten [hebben].",
+   "hinweis": "Hölpverb (Infinitiv)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Sie müssen es vergessen haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-034",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-vermoden",
+   "satz": "De Tog [schull] nu eegentlich hier wesen.",
+   "hinweis": "schullen (Vergangenheit)",
+   "glosse": {
+    "de": "sollte"
+   },
+   "uebersetzung": {
+    "de": "Der Zug sollte jetzt eigentlich hier sein."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-035",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Wat is dien [Meenung]?",
+   "hinweis": "meenen",
+   "glosse": {
+    "de": "Meinung"
+   },
+   "uebersetzung": {
+    "de": "Was ist deine Meinung?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-036",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Danke för de [Hölp]!",
+   "hinweis": "helpen",
+   "glosse": {
+    "de": "Hilfe"
+   },
+   "uebersetzung": {
+    "de": "Danke für die Hilfe!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-037",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Wi hebbt [Besöök] ut Hamborg.",
+   "hinweis": "besöken",
+   "glosse": {
+    "de": "Besuch"
+   },
+   "uebersetzung": {
+    "de": "Wir haben Besuch aus Hamburg."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-038",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Ik heff en [Fraag].",
+   "hinweis": "fragen",
+   "glosse": {
+    "de": "Frage"
+   },
+   "uebersetzung": {
+    "de": "Ich habe eine Frage."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-039",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Uns [Fründschop] is oolt.",
+   "hinweis": "Fründ",
+   "glosse": {
+    "de": "Freundschaft"
+   },
+   "uebersetzung": {
+    "de": "Unsere Freundschaft ist alt."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-040",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Dat weer en lange [Reis].",
+   "hinweis": "ünnerwegens wesen",
+   "glosse": {
+    "de": "Reise"
+   },
+   "uebersetzung": {
+    "de": "Das war eine lange Reise."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-041",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "Ik töv op dien [Antwoort].",
+   "hinweis": "antern",
+   "glosse": {
+    "de": "Antwort"
+   },
+   "uebersetzung": {
+    "de": "Ich warte auf deine Antwort."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-042",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-nominal",
+   "satz": "De [Arbeit] maakt Spaaß.",
+   "hinweis": "arbeiden",
+   "glosse": {
+    "de": "Arbeit"
+   },
+   "uebersetzung": {
+    "de": "Die Arbeit macht Spaß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-043",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "De Goos sitt [achter] dat Huus.",
+   "hinweis": "nich vörn",
+   "glosse": {
+    "de": "hinter"
+   },
+   "uebersetzung": {
+    "de": "Die Gans sitzt hinter dem Haus."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-044",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "De Katt liggt [ünner] den Disch.",
+   "hinweis": "nich baven",
+   "glosse": {
+    "de": "unter"
+   },
+   "uebersetzung": {
+    "de": "Die Katze liegt unter dem Tisch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-045",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "Ik wahn [neven] de Kark.",
+   "hinweis": "direkt an de Siet",
+   "glosse": {
+    "de": "neben"
+   },
+   "uebersetzung": {
+    "de": "Ich wohne neben der Kirche."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-046",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "De Lamp hangt [över] den Disch.",
+   "hinweis": "baven",
+   "glosse": {
+    "de": "über"
+   },
+   "uebersetzung": {
+    "de": "Die Lampe hängt über dem Tisch."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-047",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "Dat Dörp liggt [twischen] Kiel un Lübeck.",
+   "hinweis": "in de Midd vun twee",
+   "glosse": {
+    "de": "zwischen"
+   },
+   "uebersetzung": {
+    "de": "Das Dorf liegt zwischen Kiel und Lübeck."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-048",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "Wi gaht [langs] den Diek.",
+   "hinweis": "de ganze Längde",
+   "glosse": {
+    "de": "entlang"
+   },
+   "uebersetzung": {
+    "de": "Wir gehen den Deich entlang."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-049",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "Dat Auto steiht [vör] de Döör.",
+   "hinweis": "nich achter",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Das Auto steht vor der Tür."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-050",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-ortspraep",
+   "satz": "He töövt [bi] den Bahnhoff.",
+   "hinweis": "neeg an",
+   "glosse": {
+    "de": "am"
+   },
+   "uebersetzung": {
+    "de": "Er wartet am Bahnhof."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-051",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-relativ-b2",
+   "satz": "Se keem to laat, [wat] uns argert hett.",
+   "hinweis": "de ganze Satz",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Sie kam zu spät, was uns geärgert hat."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-052",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-relativ-b2",
+   "satz": "Dat is allens, [wat] ik weet.",
+   "hinweis": "na allens",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Das ist alles, was ich weiß."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-053",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-relativ-b2",
+   "satz": "Dat is dat Huus, wo ik [in] wahn.",
+   "hinweis": "Präposition (Oort)",
+   "glosse": {
+    "de": "in"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Haus, in dem ich wohne."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-054",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-relativ-b2",
+   "satz": "Dat is de Fro, [wo] ik di vun vertellt heff.",
+   "hinweis": "Relativ (mit vun)",
+   "glosse": {
+    "de": "der"
+   },
+   "uebersetzung": {
+    "de": "Das ist die Frau, von der ich dir erzählt habe."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-055",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-relativ-b2",
+   "satz": "De Goos hett wunnen, [wat] all wunnert hett.",
+   "hinweis": "de ganze Satz",
+   "glosse": {
+    "de": "was"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat gewonnen, was alle gewundert hat."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-056",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-futur-ii",
+   "satz": "Bet Juni warr ik de Prööv bestahn [hebben].",
+   "hinweis": "Hölpverb (Infinitiv)",
+   "glosse": {
+    "de": "haben"
+   },
+   "uebersetzung": {
+    "de": "Bis Juni werde ich die Prüfung bestanden haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-057",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-futur-ii",
+   "satz": "De Goos warrt allens [eten] hebben.",
+   "hinweis": "itt → Partizip",
+   "glosse": {
+    "de": "gegessen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wird alles gegessen haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-058",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-futur-ii",
+   "satz": "In een Johr [warrt] wi umtrocken wesen.",
+   "hinweis": "warrn (wi)",
+   "glosse": {
+    "de": "werden"
+   },
+   "uebersetzung": {
+    "de": "In einem Jahr werden wir umgezogen sein."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-059",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-futur-ii",
+   "satz": "Denn warrt se al afreist [wesen].",
+   "hinweis": "Hölpverb (Infinitiv)",
+   "glosse": {
+    "de": "sein"
+   },
+   "uebersetzung": {
+    "de": "Dann werden sie schon abgereist sein."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-060",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-futur-ii",
+   "satz": "Bet Klock fief [warr] ik den Bericht schreven hebben.",
+   "hinweis": "warrn (ik)",
+   "glosse": {
+    "de": "werde"
+   },
+   "uebersetzung": {
+    "de": "Bis fünf Uhr werde ich den Bericht geschrieben haben."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-061",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-adj-praep",
+   "satz": "De Goos is stolt [op] ehr Koken.",
+   "hinweis": "stolt …",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist stolz auf ihren Kuchen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-062",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-adj-praep",
+   "satz": "Ik bün tofreden [mit] dat Resultat.",
+   "hinweis": "tofreden …",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich bin mit dem Ergebnis zufrieden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-063",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-adj-praep",
+   "satz": "Dat Kind is bang [vör] dat Düüstern.",
+   "hinweis": "bang …",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Das Kind hat Angst vor der Dunkelheit."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-064",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-adj-praep",
+   "satz": "Se is jümmers fründlich [to] all Lüüd.",
+   "hinweis": "fründlich …",
+   "glosse": {
+    "de": "zu"
+   },
+   "uebersetzung": {
+    "de": "Sie ist immer freundlich zu allen Leuten."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-065",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-adj-praep",
+   "satz": "Ik bün neeschierig [op] dat Enn.",
+   "hinweis": "neeschierig …",
+   "glosse": {
+    "de": "auf"
+   },
+   "uebersetzung": {
+    "de": "Ich bin neugierig auf das Ende."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-066",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-verb-praep-b2",
+   "satz": "Wokeen kümmert sik [üm] de Goos?",
+   "hinweis": "sik kümmern …",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Wer kümmert sich um die Gans?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-067",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-verb-praep-b2",
+   "satz": "He fraag [na] den Weg.",
+   "hinweis": "fragen …",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Er fragte nach dem Weg."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-068",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-verb-praep-b2",
+   "satz": "Wat höllst du [vun] den Plaan?",
+   "hinweis": "holen …",
+   "glosse": {
+    "de": "von"
+   },
+   "uebersetzung": {
+    "de": "Was hältst du von dem Plan?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-069",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-verb-praep-b2",
+   "satz": "Ik bidd di [üm] Hölp.",
+   "hinweis": "bidden …",
+   "glosse": {
+    "de": "um"
+   },
+   "uebersetzung": {
+    "de": "Ich bitte dich um Hilfe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-070",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-verb-praep-b2",
+   "satz": "Glöövst du [an] Spöken?",
+   "hinweis": "glöven …",
+   "glosse": {
+    "de": "an"
+   },
+   "uebersetzung": {
+    "de": "Glaubst du an Gespenster?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-071",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-sik-verben",
+   "satz": "Ik heff [mi] bannig verfehrt.",
+   "hinweis": "ik (reflexiv)",
+   "glosse": {
+    "de": "mich"
+   },
+   "uebersetzung": {
+    "de": "Ich habe mich sehr erschreckt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-072",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-sik-verben",
+   "satz": "De Goos [vertöörnt] sik över den Lärm.",
+   "hinweis": "sik vertöörnen (se)",
+   "glosse": {
+    "de": "ärgert"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ärgert sich über den Lärm."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-073",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-sik-verben",
+   "satz": "Ik [wunner] mi över di.",
+   "hinweis": "sik wunnern (ik)",
+   "glosse": {
+    "de": "wundere"
+   },
+   "uebersetzung": {
+    "de": "Ich wundere mich über dich."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-074",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-sik-verben",
+   "satz": "Besinnst du [di] noch op Oma?",
+   "hinweis": "du (reflexiv)",
+   "glosse": {
+    "de": "dich"
+   },
+   "uebersetzung": {
+    "de": "Erinnerst du dich noch an Oma?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-075",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-sik-verben",
+   "satz": "[Dummel] di, de Tog geiht glieks!",
+   "hinweis": "sik dummeln (Befehl)",
+   "glosse": {
+    "de": "Beeil"
+   },
+   "uebersetzung": {
+    "de": "Beeil dich, der Zug fährt gleich!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-076",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-je-je",
+   "satz": "[Je] mehr ik öv, je beter warr ik.",
+   "hinweis": "Verhältnis",
+   "glosse": {
+    "de": "Je"
+   },
+   "uebersetzung": {
+    "de": "Je mehr ich übe, desto besser werde ich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-077",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-je-je",
+   "satz": "Je öller de Goos warrt, [je] klöker is se.",
+   "hinweis": "Verhältnis",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je älter die Gans wird, desto klüger ist sie."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-078",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-je-je",
+   "satz": "Je ehrder, [je] beter.",
+   "hinweis": "Verhältnis (kort)",
+   "glosse": {
+    "de": "desto"
+   },
+   "uebersetzung": {
+    "de": "Je früher, desto besser."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-079",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-je-je",
+   "satz": "Je mehr du slöppst, je [minner] mööd büst du.",
+   "hinweis": "nich veel (Komparativ)",
+   "glosse": {
+    "de": "weniger"
+   },
+   "uebersetzung": {
+    "de": "Je mehr du schläfst, desto weniger müde bist du."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-080",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-je-je",
+   "satz": "Je länger wi töövt, je [düürer] warrt dat.",
+   "hinweis": "düür (Komparativ)",
+   "glosse": {
+    "de": "teurer"
+   },
+   "uebersetzung": {
+    "de": "Je länger wir warten, desto teurer wird es."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-081",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-dor-satz",
+   "satz": "[Dor] sitt en Goos op'n Dack.",
+   "hinweis": "formell Subjekt",
+   "glosse": {
+    "de": "Es"
+   },
+   "uebersetzung": {
+    "de": "Auf dem Dach sitzt eine Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-082",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-dor-satz",
+   "satz": "Dat is de Goos, [de] singt.",
+   "hinweis": "Hervorhebung",
+   "glosse": {
+    "de": "die"
+   },
+   "uebersetzung": {
+    "de": "Es ist die Gans, die singt."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-083",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-dor-satz",
+   "satz": "Dor [is] keen Melk mehr.",
+   "hinweis": "wesen",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Es ist keine Milch mehr da."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-nds-b2-084",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-dor-satz",
+   "satz": "Dor [keemen] veel Lüüd to't Fest.",
+   "hinweis": "kamen (Mehrtall, Verg.)",
+   "glosse": {
+    "de": "kamen"
+   },
+   "uebersetzung": {
+    "de": "Zum Fest kamen viele Leute."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-085",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-dor-satz",
+   "satz": "Dat weer in Bremen, [woneem] wi uns kennenlehrt hebbt.",
+   "hinweis": "Oort",
+   "glosse": {
+    "de": "wo"
+   },
+   "uebersetzung": {
+    "de": "Es war in Bremen, wo wir uns kennengelernt haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-086",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-wat-ok",
+   "satz": "Wat du [ok] deist, giff nich op!",
+   "hinweis": "Toegeven",
+   "glosse": {
+    "de": "auch"
+   },
+   "uebersetzung": {
+    "de": "Was du auch tust, gib nicht auf!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-087",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-wat-ok",
+   "satz": "Woneem de Goos ok [is], se denkt an to Huus.",
+   "hinweis": "wesen",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Wo die Gans auch ist, sie denkt an zu Hause."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-088",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-wat-ok",
+   "satz": "[Egal] wat passeert, ik bün dor.",
+   "hinweis": "in all Fälle",
+   "glosse": {
+    "de": "Egal"
+   },
+   "uebersetzung": {
+    "de": "Egal was passiert, ich bin da."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-089",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-wat-ok",
+   "satz": "Wo veel ik ok [öv], dat klappt nich.",
+   "hinweis": "öven (ik)",
+   "glosse": {
+    "de": "übe"
+   },
+   "uebersetzung": {
+    "de": "Wie viel ich auch übe, es klappt nicht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-090",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-wat-ok",
+   "satz": "Wokeen du ok [fraagst], all seggt datsülvige.",
+   "hinweis": "fragen (du)",
+   "glosse": {
+    "de": "fragst"
+   },
+   "uebersetzung": {
+    "de": "Wen du auch fragst, alle sagen dasselbe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-091",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-tiet-angaven",
+   "satz": "[Vörgüstern] weer ik in Kiel.",
+   "hinweis": "twee Daag trüch",
+   "glosse": {
+    "de": "Vorgestern"
+   },
+   "uebersetzung": {
+    "de": "Vorgestern war ich in Kiel."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-092",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-tiet-angaven",
+   "satz": "[Övermorgen] kummt de Goos.",
+   "hinweis": "in twee Daag",
+   "glosse": {
+    "de": "Übermorgen"
+   },
+   "uebersetzung": {
+    "de": "Übermorgen kommt die Gans."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-093",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-tiet-angaven",
+   "satz": "[Verleden] Week weer dat warm.",
+   "hinweis": "de Week vörher",
+   "glosse": {
+    "de": "Letzte"
+   },
+   "uebersetzung": {
+    "de": "Letzte Woche war es warm."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-094",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-tiet-angaven",
+   "satz": "[Tokamen] Week hebbt wi Ferien.",
+   "hinweis": "de Week dorna",
+   "glosse": {
+    "de": "Nächste"
+   },
+   "uebersetzung": {
+    "de": "Nächste Woche haben wir Ferien."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-nds-b2-095",
+   "ziel": "nds",
+   "niveau": "b2",
+   "thema": "nds-b2-tiet-angaven",
+   "satz": "[Fröher] weer hier en Möhl.",
+   "hinweis": "lang her",
+   "glosse": {
+    "de": "Früher"
+   },
+   "uebersetzung": {
+    "de": "Früher war hier eine Mühle."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  }
+ ]
+}

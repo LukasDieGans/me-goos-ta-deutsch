@@ -1,0 +1,805 @@
+{
+ "ziel": "hi",
+ "themen": [
+  {
+   "id": "hi-a1-hona",
+   "niveau": "a1",
+   "etikett": "होना",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "sein: मैं हूँ, तू है, तुम हो, आप/हम/वे हैं, वह है. Das Verb steht am Satzende: मैं छात्र हूँ।"
+   }
+  },
+  {
+   "id": "hi-a1-praesens",
+   "niveau": "a1",
+   "etikett": "सामान्य वर्तमान",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Präsens (Gewohnheit): Stamm + ता/ती/ते + होना: वह पढ़ता है (m), वह पढ़ती है (f), हम पढ़ते हैं."
+   }
+  },
+  {
+   "id": "hi-a1-genus",
+   "niveau": "a1",
+   "etikett": "पुल्लिंग और स्त्रीलिंग",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Jedes Nomen ist m oder f. Adjektive auf -आ: अच्छा (m), अच्छी (f), अच्छे (m Plural); andere bleiben gleich: सुंदर."
+   }
+  },
+  {
+   "id": "hi-a1-plural",
+   "niveau": "a1",
+   "etikett": "बहुवचन",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural: m auf -आ → -ए (लड़का → लड़के), andere m bleiben; f auf -ई → -इयाँ (लड़की → लड़कियाँ), andere f → -एँ (किताबें)."
+   }
+  },
+  {
+   "id": "hi-a1-postpos",
+   "niveau": "a1",
+   "etikett": "में, पर, से, को",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Postpositionen stehen nach dem Nomen: घर में (im Haus), मेज़ पर (auf dem Tisch), दिल्ली से (aus Delhi), रवि को (Ravi)."
+   }
+  },
+  {
+   "id": "hi-a1-fragen",
+   "niveau": "a1",
+   "etikett": "प्रश्नवाचक शब्द",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter stehen meist vor dem Verb: क्या (was / ja-nein), कौन (wer), कहाँ (wo), कब (wann), क्यों (warum), कैसे (wie)."
+   }
+  },
+  {
+   "id": "hi-a1-pronomen",
+   "niveau": "a1",
+   "etikett": "सर्वनाम",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Personalpronomen: मैं, तू, तुम, आप (höflich), वह (er/sie), हम, वे. आप und वे immer mit हैं."
+   }
+  },
+  {
+   "id": "hi-a1-possessiv",
+   "niveau": "a1",
+   "etikett": "मेरा, तुम्हारा, आपका",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessiv richtet sich nach dem Besitz: मेरा भाई (m), मेरी बहन (f), मेरे दोस्त (m Pl.). Ebenso तुम्हारा, आपका, हमारा."
+   }
+  },
+  {
+   "id": "hi-a1-ka-ki-ke",
+   "niveau": "a1",
+   "etikett": "का, की, के",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Genitiv: X का/की/के Y – richtet sich nach Y: रवि का भाई, रवि की बहन, रवि के दोस्त."
+   }
+  },
+  {
+   "id": "hi-a1-verlauf",
+   "niveau": "a1",
+   "etikett": "रहा है",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Verlaufsform: Stamm + रहा/रही/रहे + होना: मैं खा रहा हूँ (gerade). रहा richtet sich nach dem Subjekt."
+   }
+  },
+  {
+   "id": "hi-a1-imperativ",
+   "niveau": "a1",
+   "etikett": "आज्ञा",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ: तू → Stamm (बैठ), तुम → -ओ (बैठो), आप → -इए (बैठिए). Höflich mit कृपया."
+   }
+  },
+  {
+   "id": "hi-a1-nahin",
+   "niveau": "a1",
+   "etikett": "नहीं, मत",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung: नहीं vor dem Verb (मैं नहीं जानता); beim Verneinen fällt है oft weg. Verbot: मत + Imperativ."
+   }
+  },
+  {
+   "id": "hi-a1-zahlen",
+   "niveau": "a1",
+   "etikett": "संख्याएँ",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Zahlen 1–10: एक, दो, तीन, चार, पाँच, छह, सात, आठ, नौ, दस. Das Nomen danach steht im Plural."
+   }
+  },
+  {
+   "id": "hi-a1-paas",
+   "niveau": "a1",
+   "etikett": "के पास … है",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Besitz: X के पास Y है. Pronomen: मेरे पास, तुम्हारे पास, आपके पास, हमारे पास."
+   }
+  },
+  {
+   "id": "hi-a1-chahiye",
+   "niveau": "a1",
+   "etikett": "चाहिए, पसंद है",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Wunsch und Vorliebe mit को: मुझे चाय चाहिए (ich brauche Tee), हंस को पानी पसंद है (die Gans mag Wasser)."
+   }
+  },
+  {
+   "id": "hi-a1-aur-lekin",
+   "niveau": "a1",
+   "etikett": "और, लेकिन, या",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Verbinden: और (und), लेकिन/पर (aber), या (oder), क्योंकि (weil). Die Wortstellung bleibt gleich."
+   }
+  },
+  {
+   "id": "hi-a2-bhoot",
+   "niveau": "a2",
+   "etikett": "सामान्य भूत",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Vergangenheit (intransitiv): Stamm + आ/ई/ए/ईं nach dem Subjekt: वह गया, वह गई, वे गए. Unregelmäßig: जाना → गया."
+   }
+  },
+  {
+   "id": "hi-a2-ne",
+   "niveau": "a2",
+   "etikett": "ने",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Transitive Verben in der Vergangenheit: Subjekt + ने, das Verb richtet sich nach dem Objekt: मैंने चाय पी (f), रवि ने खाना खाया."
+   }
+  },
+  {
+   "id": "hi-a2-bhavishya",
+   "niveau": "a2",
+   "etikett": "भविष्य काल",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Futur: Stamm + ऊँगा, एगा, ओगे, एँगे (m) bzw. -गी (f): मैं जाऊँगा, वह आएगी, हम खेलेंगे."
+   }
+  },
+  {
+   "id": "hi-a2-oblique",
+   "niveau": "a2",
+   "etikett": "तिर्यक रूप",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Vor Postpositionen: m auf -आ → -ए (कमरा → कमरे में), Plural → -ओं (लड़कों को, किताबों में). Pronomen: मुझ, उस, इन."
+   }
+  },
+  {
+   "id": "hi-a2-ko",
+   "niveau": "a2",
+   "etikett": "को",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "को markiert bestimmte Personen-Objekte (रवि को बुलाओ), Empfänger (हंस को दो) und das Dativ-Subjekt: मुझको = मुझे, हमको = हमें."
+   }
+  },
+  {
+   "id": "hi-a2-tha",
+   "niveau": "a2",
+   "etikett": "था, थी, थे",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Vergangenheit von होना: था (m Sg.), थी (f Sg.), थे (m Pl./आप), थीं (f Pl.). Mit Präsensform: वह पढ़ता था (er pflegte zu lesen)."
+   }
+  },
+  {
+   "id": "hi-a2-sakna",
+   "niveau": "a2",
+   "etikett": "सकना",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "können: Stamm + सकना: मैं तैर सकता हूँ, वह नहीं आ सकती. सकना nie mit ने."
+   }
+  },
+  {
+   "id": "hi-a2-tulna",
+   "niveau": "a2",
+   "etikett": "तुलना",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Vergleich: X Y से बड़ा है (größer als). Superlativ: सबसे + Adjektiv: सबसे अच्छा. ज़्यादा = mehr."
+   }
+  },
+  {
+   "id": "hi-a2-chahna",
+   "niveau": "a2",
+   "etikett": "चाहना",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "wollen: Infinitiv + चाहना: मैं सोना चाहता हूँ. Etwas wollen: मैं चाय चाहता हूँ."
+   }
+  },
+  {
+   "id": "hi-a2-lagna",
+   "niveau": "a2",
+   "etikett": "लगना",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Gefallen und Gefühle mit को + लगना: मुझे यह गाना अच्छा लगता है, हंस को डर लगता है."
+   }
+  },
+  {
+   "id": "hi-a2-apna",
+   "niveau": "a2",
+   "etikett": "अपना",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "अपना (eigenes) statt मेरा/उसका, wenn der Besitzer das Subjekt ist: मैं अपने घर जाता हूँ. Endungen wie मेरा."
+   }
+  },
+  {
+   "id": "hi-a2-bhi-hi",
+   "niveau": "a2",
+   "etikett": "भी, ही",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "भी = auch, ही = nur / genau (betont das Wort davor): मैं भी आऊँगा, आज ही, यही."
+   }
+  },
+  {
+   "id": "hi-a2-samay",
+   "niveau": "a2",
+   "etikett": "समय-सूचक",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Zeitangaben: X बजे (um X Uhr), से … तक (von … bis), के बाद (nach), से पहले (vor), में (in)."
+   }
+  },
+  {
+   "id": "hi-a2-ke-liye",
+   "niveau": "a2",
+   "etikett": "के लिए, के साथ",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Zusammengesetzte Postpositionen mit के: के लिए (für), के साथ (mit), के पास (bei), के सामने (vor), के पीछे (hinter)."
+   }
+  },
+  {
+   "id": "hi-a2-chuka",
+   "niveau": "a2",
+   "etikett": "चुका",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "schon erledigt: Stamm + चुका/चुकी/चुके + होना: मैं खा चुका हूँ (ich habe schon gegessen). Ohne ने."
+   }
+  },
+  {
+   "id": "hi-a2-isliye",
+   "niveau": "a2",
+   "etikett": "क्योंकि, इसलिए",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "क्योंकि (weil) nennt den Grund, इसलिए (deshalb) die Folge: बारिश हो रही थी, इसलिए हम घर पर रहे."
+   }
+  },
+  {
+   "id": "hi-a2-vinamr",
+   "niveau": "a2",
+   "etikett": "विनम्र अनुरोध",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höfliche Bitten: क्या आप … सकते हैं? oder Imperativ auf -इएगा: ज़रा रुकिएगा. ज़रा = mal, kurz."
+   }
+  },
+  {
+   "id": "hi-a2-kitna",
+   "niveau": "a2",
+   "etikett": "कितना, थोड़ा, बहुत",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Mengen: कितना/कितनी/कितने (wie viel/e) richtet sich nach dem Nomen; थोड़ा (etwas), बहुत (viel), सारा (ganz)."
+   }
+  },
+  {
+   "id": "hi-b1-ne-b1",
+   "niveau": "b1",
+   "etikett": "ने: सब काल",
+   "symbol": "fall",
+   "karten": 12,
+   "regel": {
+    "de": "ने in allen vollendeten Zeiten transitiver Verben: मैंने देखा है, उसने देखा था. Das Verb richtet sich nach dem Objekt; mit को → m Sg."
+   }
+  },
+  {
+   "id": "hi-b1-sanyukt",
+   "niveau": "b1",
+   "etikett": "संयुक्त क्रियाएँ",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Zusammengesetzte Verben färben die Bedeutung: Stamm + लेना (für sich), देना (für andere), जाना (Veränderung), बैठना (unbedacht)."
+   }
+  },
+  {
+   "id": "hi-b1-karmvachya",
+   "niveau": "b1",
+   "etikett": "कर्मवाच्य",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv: Perfektpartizip + जाना: हिंदी बोली जाती है. Täter mit के द्वारा (formell). Auch: नहीं + जाना = nicht können."
+   }
+  },
+  {
+   "id": "hi-b1-jo-vah",
+   "niveau": "b1",
+   "etikett": "जो … वह",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Relativsatz: जो (Nebensatz) … वह (Hauptsatz): जो लड़का आया, वह मेरा भाई है. Oblique: जिस, जिन (जिसे, जिनको)."
+   }
+  },
+  {
+   "id": "hi-b1-sambhavya",
+   "niveau": "b1",
+   "etikett": "संभावनार्थ",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Subjunktiv (Stamm + ऊँ, ए, एँ, ओ) für Möglichkeit, Wunsch, Vorschlag: शायद वह आए. क्या मैं बैठूँ? चाहता हूँ कि तुम आओ."
+   }
+  },
+  {
+   "id": "hi-b1-agar",
+   "niveau": "b1",
+   "etikett": "अगर … तो",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Bedingung: अगर (wenn) … तो (dann). Real: Futur oder Subjunktiv; irreal: -ता/-ती in beiden Teilen: अगर मैं अमीर होता, तो …"
+   }
+  },
+  {
+   "id": "hi-b1-kar",
+   "niveau": "b1",
+   "etikett": "-कर",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Konjunktiv-Partizip: Stamm + कर = nachdem / und dann: खाना खाकर हम गए. करना → करके."
+   }
+  },
+  {
+   "id": "hi-b1-padna",
+   "niveau": "b1",
+   "etikett": "पड़ना, होना (मजबूरी)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "müssen: को + Infinitiv + पड़ना (Zwang von außen) oder + होना (Pflicht/Plan): मुझे जाना पड़ा, मुझे काम करना है."
+   }
+  },
+  {
+   "id": "hi-b1-chahiye-b1",
+   "niveau": "b1",
+   "etikett": "चाहिए (सलाह)",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "sollen: को + Infinitiv + चाहिए: तुम्हें आराम करना चाहिए. Vergangen: चाहिए था (hätte sollen)."
+   }
+  },
+  {
+   "id": "hi-b1-jab-tab",
+   "niveau": "b1",
+   "etikett": "जब … तब",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zeitsatz: जब (als/wenn) … तब (dann); जब तक … तब तक (solange / bis): जब तक बारिश रुके नहीं, रुको."
+   }
+  },
+  {
+   "id": "hi-b1-wala",
+   "niveau": "b1",
+   "etikett": "वाला",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "वाला (-er, der/die …): Infinitiv (Obliquus) + वाला = Täter oder bald: गाने वाला (Sänger), ट्रेन जाने वाली है (fährt gleich)."
+   }
+  },
+  {
+   "id": "hi-b1-te-hi",
+   "niveau": "b1",
+   "etikett": "-ते ही",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "sobald: Stamm + ते ही: घर पहुँचते ही मैंने फ़ोन किया. Das Subjekt kann wechseln."
+   }
+  },
+  {
+   "id": "hi-b1-karwana",
+   "niveau": "b1",
+   "etikett": "प्रेरणार्थक क्रिया",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Kausativ: करना → कराना/करवाना (machen lassen), बनाना → बनवाना: मैंने घर बनवाया."
+   }
+  },
+  {
+   "id": "hi-b1-lagna-b1",
+   "niveau": "b1",
+   "etikett": "लगना (शुरू)",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "anfangen: Infinitiv (Obliquus -ने) + लगना: वह रोने लगी (sie fing an zu weinen). Ohne ने."
+   }
+  },
+  {
+   "id": "hi-b1-dena",
+   "niveau": "b1",
+   "etikett": "देना (अनुमति)",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "erlauben: Infinitiv (Obliquus -ने) + देना: मुझे जाने दो (lass mich gehen). Mit ने in der Vergangenheit."
+   }
+  },
+  {
+   "id": "hi-b1-koi-kuch",
+   "niveau": "b1",
+   "etikett": "कोई, कुछ, कई",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "कोई (jemand, irgendein), कुछ (etwas, einige), कई (mehrere), सब (alle); verneint: कोई नहीं, कुछ नहीं."
+   }
+  },
+  {
+   "id": "hi-b1-te-hue",
+   "niveau": "b1",
+   "etikett": "-ते हुए",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "gleichzeitig: Stamm + ते हुए (während, beim): वह गाते हुए आई (sie kam singend). Als Adjektiv: बहता हुआ पानी."
+   }
+  },
+  {
+   "id": "hi-b1-ki",
+   "niveau": "b1",
+   "etikett": "कि (कथन)",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Indirekte Rede mit कि, meist ohne Zeitverschiebung: उसने कहा कि वह आएगा (er sagte, er komme)."
+   }
+  },
+  {
+   "id": "hi-b2-krdant",
+   "niveau": "b2",
+   "etikett": "कृदंत विशेषण",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Partizipien als Adjektiv: Stamm + ता हुआ (andauernd: रोता हुआ बच्चा), Stamm + आ हुआ (abgeschlossen: पका हुआ आम). Endung nach dem Nomen."
+   }
+  },
+  {
+   "id": "hi-b2-karmvachya-b2",
+   "niveau": "b2",
+   "etikett": "कर्मवाच्य: सब काल",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv in allen Zeiten: बनाया जाता है, बनाया गया, बनाया जा रहा है, बनाया जाएगा. Mit Modal: बनाया जाना चाहिए."
+   }
+  },
+  {
+   "id": "hi-b2-sharti-b2",
+   "niveau": "b2",
+   "etikett": "असंभव शर्त",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Irreale Vergangenheit: अगर + Perfektpartizip + होता … तो … होता: अगर तुम आए होते, तो हंस से मिलते. Kurz auch: अगर मैं जानता, तो …"
+   }
+  },
+  {
+   "id": "hi-b2-sanyukt-b2",
+   "niveau": "b2",
+   "etikett": "संयुक्त क्रियाएँ II",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Weitere Vektorverben: उठना (plötzlich, aufwärts), पड़ना (plötzlich), चलना (allmählich), रखना (vorsorglich), निकलना (heraus)."
+   }
+  },
+  {
+   "id": "hi-b2-pratyaksh",
+   "niveau": "b2",
+   "etikett": "परोक्ष कथन",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekte Rede: कि + Satz ohne Zeitverschiebung; Bitte/Befehl: कि + Subjunktiv (कहा कि मैं बैठूँ); Frage: कि क्या."
+   }
+  },
+  {
+   "id": "hi-b2-jo-bhi",
+   "niveau": "b2",
+   "etikett": "जो भी, जैसा … वैसा",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Verallgemeinernd: जो भी (wer/was auch immer), जहाँ भी (wo auch immer), जब भी (wann immer); Art: जैसा … वैसा (so wie)."
+   }
+  },
+  {
+   "id": "hi-b2-hoga",
+   "niveau": "b2",
+   "etikett": "अनुमान: होगा",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Vermutung mit dem Futur von होना: वह घर पर होगा (er ist wohl zu Hause), वह सो गई होगी (sie ist wohl eingeschlafen)."
+   }
+  },
+  {
+   "id": "hi-b2-balki",
+   "niveau": "b2",
+   "etikett": "न सिर्फ़ … बल्कि",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Zweiteilige Verbindungen: न सिर्फ़ … बल्कि … भी (nicht nur … sondern auch), न … न (weder … noch), या तो … या (entweder … oder)."
+   }
+  },
+  {
+   "id": "hi-b2-bavjood",
+   "niveau": "b2",
+   "etikett": "के बावजूद, हालाँकि",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Gegensatz: के बावजूद (trotz) + Nomen; हालाँकि … फिर भी (obwohl … trotzdem) mit ganzem Satz."
+   }
+  },
+  {
+   "id": "hi-b2-vajah",
+   "niveau": "b2",
+   "etikett": "की वजह से, के कारण",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Grund: की वजह से (wegen, umgangssprachlich), के कारण (wegen, formell), के चलते; Folge: इसलिए, अतः (formell)."
+   }
+  },
+  {
+   "id": "hi-b2-rahna",
+   "niveau": "b2",
+   "etikett": "करता रहना",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Dauer oder Wiederholung: Stamm + ता रहना (immer weiter): वह बोलता रहा (er redete und redete). Ohne ने."
+   }
+  },
+  {
+   "id": "hi-b2-bhavvachya",
+   "niveau": "b2",
+   "etikett": "भाववाच्य",
+   "symbol": "passiv",
+   "karten": 5,
+   "regel": {
+    "de": "Unpersönliches Passiv, oft für Unfähigkeit: मुझसे चला नहीं जाता (ich kann nicht gehen). Täter mit से, Verb m Sg."
+   }
+  },
+  {
+   "id": "hi-b2-sanjna",
+   "niveau": "b2",
+   "etikett": "संज्ञा बनाना",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Nominalisierung: Infinitiv als Nomen (पढ़ना ज़रूरी है), Suffixe -ई (गर्मी), -पन (बचपन), -आई (लंबाई), -ता (सुंदरता), -आहट (घबराहट)."
+   }
+  },
+  {
+   "id": "hi-b2-aupcharik",
+   "niveau": "b2",
+   "etikett": "औपचारिक शैली",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Formelle Sprache nutzt Sanskrit-Wörter: मदद → सहायता, शुरू → आरंभ, ज़रूरी → आवश्यक, जवाब → उत्तर; Bitte: कृपया … करें."
+   }
+  },
+  {
+   "id": "hi-b2-jitna",
+   "niveau": "b2",
+   "etikett": "जितना … उतना",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "je … desto: जितना … उतना (ही): जितना अभ्यास, उतनी सफलता. Auch: जितनी जल्दी हो सके (so schnell wie möglich)."
+   }
+  },
+  {
+   "id": "hi-c1-namik",
+   "niveau": "c1",
+   "etikett": "संज्ञा-शैली",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Formeller Nominalstil: Handlung als Nomen + करना/होना/के: निर्णय लेना, की घोषणा करना, के पश्चात (nach), के दौरान (während)."
+   }
+  },
+  {
+   "id": "hi-c1-krdant-c1",
+   "niveau": "c1",
+   "etikett": "कृदंत वाक्यांश",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Lange Partizipialgruppen vor dem Nomen: बरसों से ख़ाली पड़ी दुकान; सबके द्वारा सराहा गया हंस; Täter mit के द्वारा."
+   }
+  },
+  {
+   "id": "hi-c1-chahe",
+   "niveau": "c1",
+   "etikett": "चाहे, भले ही",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Einräumung: चाहे … (Subjunktiv) …, भले ही … (auch wenn), कितना भी … क्यों न: चाहे जो हो, हम जाएँगे."
+   }
+  },
+  {
+   "id": "hi-c1-mana-jata",
+   "niveau": "c1",
+   "etikett": "ऐसा माना जाता है",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Unpersönliche Formeln (Bericht, Distanz): ऐसा माना जाता है कि …, कहा जाता है कि …, बताया जाता है कि …, सूत्रों के अनुसार."
+   }
+  },
+  {
+   "id": "hi-c1-muhavare",
+   "niveau": "c1",
+   "etikett": "मुहावरे",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Redewendungen mit fester Form: नाक में दम करना (nerven), हाथ बँटाना (helfen), आँखें खुलना (die Augen öffnen sich), मुँह में पानी आना."
+   }
+  },
+  {
+   "id": "hi-c1-taki",
+   "niveau": "c1",
+   "etikett": "ताकि, जो कि",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Formelle Konnektoren: ताकि (damit, + Subjunktiv), जो कि (welcher, erläuternd), अर्थात (das heißt), यानी (also)."
+   }
+  },
+  {
+   "id": "hi-c1-mano",
+   "niveau": "c1",
+   "etikett": "मानो, जैसे कि",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Irrealer Vergleich: मानो / जैसे (कि) + Subjunktiv oder Perfekt: वह ऐसे देखता है मानो वह राजा हो."
+   }
+  },
+  {
+   "id": "hi-c1-nipaat",
+   "niveau": "c1",
+   "etikett": "निपात",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Partikeln ändern den Ton: तो (Betonung/Bitte), ही (genau), भी (sogar), न (doch, oder?), भला (wohl)."
+   }
+  },
+  {
+   "id": "hi-c1-vaise",
+   "niveau": "c1",
+   "etikett": "वैसे, दरअसल",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Diskursmarker: वैसे (übrigens), दरअसल (eigentlich), ख़ैर (nun ja), इसके अलावा (außerdem), कुल मिलाकर (insgesamt)."
+   }
+  },
+  {
+   "id": "hi-c1-basharte",
+   "niveau": "c1",
+   "etikett": "बशर्ते, वरना",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Bedingung und Alternative: बशर्ते (vorausgesetzt), वरना / नहीं तो (sonst), अगर ऐसा हो तो, यदि (formell = अगर)."
+   }
+  },
+  {
+   "id": "hi-c1-aadar",
+   "niveau": "c1",
+   "etikett": "आदरसूचक",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Respekt: आप + Plural-Verb auch für eine Person, -जी am Namen, होना → पधारना/विराजना (formell): गुप्ता जी आ गए हैं."
+   }
+  },
+  {
+   "id": "hi-c1-samas",
+   "niveau": "c1",
+   "etikett": "समास और उपसर्ग",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Wortbildung: Präfixe अ-/अन- (un-), सु- (gut), दुर्- (schlecht); Komposita: राज + मार्ग = राजमार्ग, देश + भक्ति."
+   }
+  },
+  {
+   "id": "hi-c1-dvirukti",
+   "niveau": "c1",
+   "etikett": "पुनरुक्ति",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verdopplung: धीरे-धीरे (allmählich), घर-घर (jedes Haus), कुछ-कुछ (ein bisschen), बार-बार (immer wieder), साथ-साथ (zusammen)."
+   }
+  }
+ ]
+}

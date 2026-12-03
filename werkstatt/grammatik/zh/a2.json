@@ -1,0 +1,2262 @@
+{
+ "ziel": "zh",
+ "niveau": "a2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-zh-a2-001",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "我昨天买[了]一本书。",
+   "hinweis": "做完 · 昨天",
+   "glosse": {
+    "de": "(abgeschlossen)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe gestern ein Buch gekauft."
+   },
+   "umschrift": "Wŏ zuótiān măi le yì bĕn shū.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-002",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "下雨[了]！",
+   "hinweis": "新的情况",
+   "glosse": {
+    "de": "(neue Lage)"
+   },
+   "uebersetzung": {
+    "de": "Es regnet jetzt!"
+   },
+   "umschrift": "Xiàyŭ le!",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-003",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "鹅吃[了]三个苹果。",
+   "hinweis": "做完",
+   "glosse": {
+    "de": "(abgeschlossen)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat drei Äpfel gefressen."
+   },
+   "umschrift": "É chī le sān ge píngguŏ.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-004",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "我[没]看那个电影。",
+   "hinweis": "否定 · 昨天",
+   "glosse": {
+    "de": "nicht (Vergangenheit)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe den Film nicht gesehen."
+   },
+   "umschrift": "Wŏ méi kàn nàge diànyĭng.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-005",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "他今年二十岁[了]。",
+   "hinweis": "新的情况",
+   "glosse": {
+    "de": "(jetzt, neu)"
+   },
+   "uebersetzung": {
+    "de": "Er ist dieses Jahr zwanzig geworden."
+   },
+   "umschrift": "Tā jīnnián èrshí suì le.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-006",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "鹅昨天[没]来上课。",
+   "hinweis": "否定 · 昨天",
+   "glosse": {
+    "de": "nicht (Vergangenheit)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans kam gestern nicht zum Unterricht."
+   },
+   "umschrift": "É zuótiān méi lái shàngkè.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-007",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "我们喝[了]两杯茶。",
+   "hinweis": "做完",
+   "glosse": {
+    "de": "(abgeschlossen)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben zwei Tassen Tee getrunken."
+   },
+   "umschrift": "Wŏmen hē le liăng bēi chá.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-008",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "天气冷[了]，穿大衣吧。",
+   "hinweis": "新的情况",
+   "glosse": {
+    "de": "(neue Lage)"
+   },
+   "uebersetzung": {
+    "de": "Es ist kalt geworden, zieh einen Mantel an."
+   },
+   "umschrift": "Tiānqì lĕng le, chuān dàyī ba.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-009",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "你吃饭了[没有]？",
+   "hinweis": "问：……吗",
+   "glosse": {
+    "de": "(oder) nicht"
+   },
+   "uebersetzung": {
+    "de": "Hast du schon gegessen?"
+   },
+   "umschrift": "Nĭ chīfàn le méiyŏu?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-010",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-le",
+   "satz": "飞机九点到[了]北京。",
+   "hinweis": "做完",
+   "glosse": {
+    "de": "(abgeschlossen)"
+   },
+   "uebersetzung": {
+    "de": "Das Flugzeug kam um neun in Peking an."
+   },
+   "umschrift": "Fēijī jiŭ diăn dào le Bĕijīng.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-011",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "我去[过]中国。",
+   "hinweis": "经验",
+   "glosse": {
+    "de": "(schon einmal)"
+   },
+   "uebersetzung": {
+    "de": "Ich war schon einmal in China."
+   },
+   "umschrift": "Wŏ qù guo Zhōngguó.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-012",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "你吃[过]北京烤鸭吗？",
+   "hinweis": "经验",
+   "glosse": {
+    "de": "(schon einmal)"
+   },
+   "uebersetzung": {
+    "de": "Hast du schon einmal Pekingente gegessen?"
+   },
+   "umschrift": "Nĭ chī guo Bĕijīng kăoyā ma?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-013",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "鹅没坐[过]火车。",
+   "hinweis": "经验 · 否定",
+   "glosse": {
+    "de": "(noch nie)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist noch nie Zug gefahren."
+   },
+   "umschrift": "É méi zuò guo huŏchē.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-014",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "我[没]见过雪。",
+   "hinweis": "否定 · 经验",
+   "glosse": {
+    "de": "nicht (noch nie)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe noch nie Schnee gesehen."
+   },
+   "umschrift": "Wŏ méi jiàn guo xuĕ.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-015",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "法蒂玛学[过]三年汉语。",
+   "hinweis": "经验",
+   "glosse": {
+    "de": "(schon einmal)"
+   },
+   "uebersetzung": {
+    "de": "Fatima hat einmal drei Jahre Chinesisch gelernt."
+   },
+   "umschrift": "Fădìmă xué guo sān nián Hànyŭ.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-016",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "这本书我看过两[次]。",
+   "hinweis": "量词：几回",
+   "glosse": {
+    "de": "mal"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch habe ich zweimal gelesen."
+   },
+   "umschrift": "Zhè bĕn shū wŏ kàn guo liăng cì.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-017",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "你见[过]会跳舞的鹅吗？",
+   "hinweis": "经验",
+   "glosse": {
+    "de": "(schon einmal)"
+   },
+   "uebersetzung": {
+    "de": "Hast du schon einmal eine tanzende Gans gesehen?"
+   },
+   "umschrift": "Nĭ jiàn guo huì tiàowŭ de é ma?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-018",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-guo",
+   "satz": "我从来没喝[过]酒。",
+   "hinweis": "经验 · 否定",
+   "glosse": {
+    "de": "(noch nie)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe noch nie Alkohol getrunken."
+   },
+   "umschrift": "Wŏ cónglái méi hē guo jiŭ.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-019",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "哥哥[比]我高。",
+   "hinweis": "A＞B",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Mein großer Bruder ist größer als ich."
+   },
+   "umschrift": "Gēge bĭ wŏ gāo.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-020",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "今天比昨天[更]冷。",
+   "hinweis": "还要多",
+   "glosse": {
+    "de": "noch mehr"
+   },
+   "uebersetzung": {
+    "de": "Heute ist es noch kälter als gestern."
+   },
+   "umschrift": "Jīntiān bĭ zuótiān gèng lĕng.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-021",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "鹅[比]鸭子大。",
+   "hinweis": "A＞B",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist größer als die Ente."
+   },
+   "umschrift": "É bĭ yāzi dà.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-022",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "这件比那件贵一[点]。",
+   "hinweis": "不太多",
+   "glosse": {
+    "de": "(ein) bisschen"
+   },
+   "uebersetzung": {
+    "de": "Dieses ist ein bisschen teurer als jenes."
+   },
+   "umschrift": "Zhè jiàn bĭ nà jiàn guì yìdiăn.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-023",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "我的鹅跟你的鹅[一样]大。",
+   "hinweis": "A＝B",
+   "glosse": {
+    "de": "gleich"
+   },
+   "uebersetzung": {
+    "de": "Meine Gans ist so groß wie deine Gans."
+   },
+   "umschrift": "Wŏ de é gēn nĭ de é yíyàng dà.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-024",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "我[没有]你忙。",
+   "hinweis": "A＜B · 否定",
+   "glosse": {
+    "de": "nicht so … wie"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nicht so beschäftigt wie du."
+   },
+   "umschrift": "Wŏ méiyŏu nĭ máng.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-025",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "坐飞机比坐火车[快]。",
+   "hinweis": "不慢",
+   "glosse": {
+    "de": "schnell(er)"
+   },
+   "uebersetzung": {
+    "de": "Fliegen ist schneller als Zugfahren."
+   },
+   "umschrift": "Zuò fēijī bĭ zuò huŏchē kuài.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-026",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-bi",
+   "satz": "他是我们班[最]高的。",
+   "hinweis": "第一",
+   "glosse": {
+    "de": "am meisten"
+   },
+   "uebersetzung": {
+    "de": "Er ist der Größte in unserer Klasse."
+   },
+   "umschrift": "Tā shì wŏmen bān zuì gāo de.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-027",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "她唱[得]很好。",
+   "hinweis": "唱＋怎么样",
+   "glosse": {
+    "de": "(wie?)"
+   },
+   "uebersetzung": {
+    "de": "Sie singt sehr gut."
+   },
+   "umschrift": "Tā chàng de hĕn hăo.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-028",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "你说汉语说[得]真好！",
+   "hinweis": "说＋怎么样",
+   "glosse": {
+    "de": "(wie?)"
+   },
+   "uebersetzung": {
+    "de": "Du sprichst wirklich gut Chinesisch!"
+   },
+   "umschrift": "Nĭ shuō Hànyŭ shuō de zhēn hăo!",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-029",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "鹅跑[得]不快。",
+   "hinweis": "跑＋怎么样",
+   "glosse": {
+    "de": "(wie?)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans läuft nicht schnell."
+   },
+   "umschrift": "É păo de bú kuài.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-030",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "你昨天睡得[怎么样]？",
+   "hinweis": "问：好不好",
+   "glosse": {
+    "de": "wie"
+   },
+   "uebersetzung": {
+    "de": "Wie hast du gestern geschlafen?"
+   },
+   "umschrift": "Nĭ zuótiān shuì de zĕnmeyàng?",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-031",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "他开车[开]得太快。",
+   "hinweis": "动词再说一次",
+   "glosse": {
+    "de": "fährt"
+   },
+   "uebersetzung": {
+    "de": "Er fährt zu schnell Auto."
+   },
+   "umschrift": "Tā kāichē kāi de tài kuài.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-032",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "我起得很[早]。",
+   "hinweis": "不晚",
+   "glosse": {
+    "de": "früh"
+   },
+   "uebersetzung": {
+    "de": "Ich stehe sehr früh auf."
+   },
+   "umschrift": "Wŏ qĭ de hĕn zăo.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-033",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "鹅跳舞跳[得]最漂亮。",
+   "hinweis": "跳＋怎么样",
+   "glosse": {
+    "de": "(wie?)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans tanzt am schönsten."
+   },
+   "umschrift": "É tiàowŭ tiào de zuì piàoliang.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-034",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-de-buyu",
+   "satz": "他写字写得[不]好看。",
+   "hinweis": "否定",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Er schreibt keine schönen Zeichen."
+   },
+   "umschrift": "Tā xiĕzì xiĕ de bù hăokàn.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-035",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "我是昨天来[的]。",
+   "hinweis": "强调：昨天",
+   "glosse": {
+    "de": "(Betonung)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin gestern gekommen."
+   },
+   "umschrift": "Wŏ shì zuótiān lái de.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-036",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "你[是]怎么来的？",
+   "hinweis": "强调：怎么",
+   "glosse": {
+    "de": "(Betonung)"
+   },
+   "uebersetzung": {
+    "de": "Wie bist du gekommen?"
+   },
+   "umschrift": "Nĭ shì zĕnme lái de?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-037",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "这条围巾[是]在上海买的。",
+   "hinweis": "强调：在上海",
+   "glosse": {
+    "de": "(Betonung)"
+   },
+   "uebersetzung": {
+    "de": "Dieser Schal ist in Shanghai gekauft."
+   },
+   "umschrift": "Zhè tiáo wéijīn shì zài Shànghăi măi de.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-038",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "鹅是走路来[的]。",
+   "hinweis": "强调：走路",
+   "glosse": {
+    "de": "(Betonung)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist zu Fuß gekommen."
+   },
+   "umschrift": "É shì zŏulù lái de.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-039",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "你们是[什么时候]认识的？",
+   "hinweis": "问时间",
+   "glosse": {
+    "de": "wann"
+   },
+   "uebersetzung": {
+    "de": "Wann habt ihr euch kennengelernt?"
+   },
+   "umschrift": "Nĭmen shì shénme shíhou rènshi de?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-040",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "我[不]是一个人去的。",
+   "hinweis": "否定",
+   "glosse": {
+    "de": "nicht"
+   },
+   "uebersetzung": {
+    "de": "Ich bin nicht allein hingegangen."
+   },
+   "umschrift": "Wŏ bú shì yí ge rén qù de.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-041",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "这个蛋糕是[谁]做的？",
+   "hinweis": "问人",
+   "glosse": {
+    "de": "wer"
+   },
+   "uebersetzung": {
+    "de": "Wer hat diesen Kuchen gebacken?"
+   },
+   "umschrift": "Zhège dàngāo shì shéi zuò de?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-042",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shi-de",
+   "satz": "他们是[坐]火车去的。",
+   "hinweis": "火车、飞机、公共汽车：动词",
+   "glosse": {
+    "de": "mit (fahren)"
+   },
+   "uebersetzung": {
+    "de": "Sie sind mit dem Zug gefahren."
+   },
+   "umschrift": "Tāmen shì zuò huŏchē qù de.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-043",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "作业我做[完]了。",
+   "hinweis": "没有了，都做了",
+   "glosse": {
+    "de": "fertig"
+   },
+   "uebersetzung": {
+    "de": "Ich bin mit den Hausaufgaben fertig."
+   },
+   "umschrift": "Zuòyè wŏ zuò wán le.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-044",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "我听[懂]了。",
+   "hinweis": "听＋明白",
+   "glosse": {
+    "de": "(hören und) verstehen"
+   },
+   "uebersetzung": {
+    "de": "Ich habe es verstanden."
+   },
+   "umschrift": "Wŏ tīng dŏng le.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-045",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "你找[到]手机了吗？",
+   "hinweis": "找＋有结果",
+   "glosse": {
+    "de": "(suchen und) finden"
+   },
+   "uebersetzung": {
+    "de": "Hast du das Handy gefunden?"
+   },
+   "umschrift": "Nĭ zhăo dào shŏujī le ma?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-046",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "我看[见]一只鹅在过马路。",
+   "hinweis": "看＋知道了",
+   "glosse": {
+    "de": "(schauen und) sehen"
+   },
+   "uebersetzung": {
+    "de": "Ich sehe eine Gans über die Straße gehen."
+   },
+   "umschrift": "Wŏ kàn jiàn yì zhī é zài guò mălù.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-047",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "对不起，我说[错]了。",
+   "hinweis": "不对",
+   "glosse": {
+    "de": "falsch"
+   },
+   "uebersetzung": {
+    "de": "Entschuldigung, ich habe mich versprochen."
+   },
+   "umschrift": "Duìbuqĭ, wŏ shuō cuò le.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-048",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "鹅还没吃[饱]。",
+   "hinweis": "不饿",
+   "glosse": {
+    "de": "satt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist noch nicht satt."
+   },
+   "umschrift": "É hái méi chī băo.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-049",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "晚饭做[好]了，来吃吧！",
+   "hinweis": "可以吃了",
+   "glosse": {
+    "de": "fertig (bereit)"
+   },
+   "uebersetzung": {
+    "de": "Das Abendessen ist fertig, kommt essen!"
+   },
+   "umschrift": "Wănfàn zuò hăo le, lái chī ba!",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-050",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-jieguo",
+   "satz": "我[没]听清楚，请再说一遍。",
+   "hinweis": "否定 · 结果",
+   "glosse": {
+    "de": "nicht (Ergebnis)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe es nicht deutlich gehört, bitte noch einmal."
+   },
+   "umschrift": "Wŏ méi tīng qīngchu, qĭng zài shuō yí biàn.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-051",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-zhengzai",
+   "satz": "别说话，孩子[在]睡觉。",
+   "hinweis": "动作正进行",
+   "glosse": {
+    "de": "gerade"
+   },
+   "uebersetzung": {
+    "de": "Nicht reden, das Kind schläft gerade."
+   },
+   "umschrift": "Bié shuōhuà, háizi zài shuìjiào.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-052",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-zhengzai",
+   "satz": "门开[着]。",
+   "hinweis": "状态没变",
+   "glosse": {
+    "de": "(Zustand)"
+   },
+   "uebersetzung": {
+    "de": "Die Tür steht offen."
+   },
+   "umschrift": "Mén kāi zhe.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-053",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-zhengzai",
+   "satz": "鹅戴[着]一顶帽子。",
+   "hinweis": "状态没变",
+   "glosse": {
+    "de": "(Zustand)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans trägt einen Hut."
+   },
+   "umschrift": "É dài zhe yì dĭng màozi.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-054",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-zhengzai",
+   "satz": "我[正在]做饭，等一下！",
+   "hinweis": "就是现在做",
+   "glosse": {
+    "de": "gerade eben"
+   },
+   "uebersetzung": {
+    "de": "Ich koche gerade, warte kurz!"
+   },
+   "umschrift": "Wŏ zhèngzài zuòfàn, dĕng yíxià!",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-055",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-zhengzai",
+   "satz": "墙上挂[着]一张地图。",
+   "hinweis": "状态没变",
+   "glosse": {
+    "de": "(Zustand)"
+   },
+   "uebersetzung": {
+    "de": "An der Wand hängt eine Karte."
+   },
+   "umschrift": "Qiáng shang guà zhe yì zhāng dìtú.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-056",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yinwei",
+   "satz": "[因为]下雨，所以我没去。",
+   "hinweis": "……所以",
+   "glosse": {
+    "de": "weil"
+   },
+   "uebersetzung": {
+    "de": "Weil es regnete, bin ich nicht gegangen."
+   },
+   "umschrift": "Yīnwèi xiàyŭ, suŏyĭ wŏ méi qù.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-057",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yinwei",
+   "satz": "因为鹅饿了，[所以]它很生气。",
+   "hinweis": "因为……",
+   "glosse": {
+    "de": "deshalb"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat Hunger, deshalb ist sie ärgerlich."
+   },
+   "umschrift": "Yīnwèi é è le, suŏyĭ tā hĕn shēngqì.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-058",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yinwei",
+   "satz": "虽然很累，[但是]我很高兴。",
+   "hinweis": "虽然……",
+   "glosse": {
+    "de": "aber"
+   },
+   "uebersetzung": {
+    "de": "Obwohl ich müde bin, freue ich mich."
+   },
+   "umschrift": "Suīrán hĕn lèi, dànshì wŏ hĕn gāoxìng.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-059",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yinwei",
+   "satz": "[虽然]汉语很难，但是很有意思。",
+   "hinweis": "……但是",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl Chinesisch schwer ist, ist es interessant."
+   },
+   "umschrift": "Suīrán Hànyŭ hĕn nán, dànshì hĕn yŏu yìsi.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-060",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yinwei",
+   "satz": "你[为什么]不吃？",
+   "hinweis": "问原因",
+   "glosse": {
+    "de": "warum"
+   },
+   "uebersetzung": {
+    "de": "Warum isst du nicht?"
+   },
+   "umschrift": "Nĭ wèishénme bù chī?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-061",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-ruguo",
+   "satz": "[如果]明天下雨，我们就不去。",
+   "hinweis": "……就 · 条件",
+   "glosse": {
+    "de": "wenn"
+   },
+   "uebersetzung": {
+    "de": "Wenn es morgen regnet, gehen wir nicht."
+   },
+   "umschrift": "Rúguŏ míngtiān xiàyŭ, wŏmen jiù bú qù.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-062",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-ruguo",
+   "satz": "如果你累了，[就]休息吧。",
+   "hinweis": "如果……",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Wenn du müde bist, dann ruh dich aus."
+   },
+   "umschrift": "Rúguŏ nĭ lèi le, jiù xiūxi ba.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-063",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-ruguo",
+   "satz": "要是鹅来，我[就]买面包。",
+   "hinweis": "要是……",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Wenn die Gans kommt, dann kaufe ich Brot."
+   },
+   "umschrift": "Yàoshi é lái, wŏ jiù măi miànbāo.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-064",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-ruguo",
+   "satz": "如果有时间，我[想]学画画。",
+   "hinweis": "愿望",
+   "glosse": {
+    "de": "möchte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich Zeit habe, möchte ich malen lernen."
+   },
+   "umschrift": "Rúguŏ yŏu shíjiān, wŏ xiăng xué huàhuà.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-065",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-ruguo",
+   "satz": "如果你有问题，可以[问]我。",
+   "hinweis": "不是回答",
+   "glosse": {
+    "de": "fragen"
+   },
+   "uebersetzung": {
+    "de": "Wenn du Fragen hast, kannst du mich fragen."
+   },
+   "umschrift": "Rúguŏ nĭ yŏu wèntí, kĕyĭ wèn wŏ.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-066",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-cong-dao",
+   "satz": "我[从]德国来。",
+   "hinweis": "……来 · 起点",
+   "glosse": {
+    "de": "aus"
+   },
+   "uebersetzung": {
+    "de": "Ich komme aus Deutschland."
+   },
+   "umschrift": "Wŏ cóng Déguó lái.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-067",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-cong-dao",
+   "satz": "从我家[到]学校要十分钟。",
+   "hinweis": "从…… · 终点",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Von mir zu Hause bis zur Schule sind es zehn Minuten."
+   },
+   "umschrift": "Cóng wŏ jiā dào xuéxiào yào shí fēnzhōng.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-068",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-cong-dao",
+   "satz": "鹅的家[离]湖很近。",
+   "hinweis": "远、近",
+   "glosse": {
+    "de": "entfernt von"
+   },
+   "uebersetzung": {
+    "de": "Das Haus der Gans ist nah am See."
+   },
+   "umschrift": "É de jiā lí hú hĕn jìn.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-069",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-cong-dao",
+   "satz": "请一直[往]前走。",
+   "hinweis": "方向",
+   "glosse": {
+    "de": "in Richtung"
+   },
+   "uebersetzung": {
+    "de": "Bitte gehen Sie immer geradeaus."
+   },
+   "umschrift": "Qĭng yìzhí wăng qián zŏu.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-070",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-cong-dao",
+   "satz": "我从星期一[到]星期五上班。",
+   "hinweis": "从…… · 终点",
+   "glosse": {
+    "de": "bis"
+   },
+   "uebersetzung": {
+    "de": "Ich arbeite von Montag bis Freitag."
+   },
+   "umschrift": "Wŏ cóng xīngqīyī dào xīngqīwŭ shàngbān.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-071",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-gen-gei",
+   "satz": "我[跟]朋友一起去。",
+   "hinweis": "……一起",
+   "glosse": {
+    "de": "mit"
+   },
+   "uebersetzung": {
+    "de": "Ich gehe mit einem Freund hin."
+   },
+   "umschrift": "Wŏ gēn péngyou yìqĭ qù.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-072",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-gen-gei",
+   "satz": "晚上我[给]你打电话。",
+   "hinweis": "……打电话",
+   "glosse": {
+    "de": "(an) dich"
+   },
+   "uebersetzung": {
+    "de": "Ich rufe dich am Abend an."
+   },
+   "umschrift": "Wănshang wŏ gĕi nĭ dă diànhuà.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-073",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-gen-gei",
+   "satz": "鹅[对]我笑了笑。",
+   "hinweis": "方向：我",
+   "glosse": {
+    "de": "zu, gegenüber"
+   },
+   "uebersetzung": {
+    "de": "Die Gans lächelte mir zu."
+   },
+   "umschrift": "É duì wŏ xiào le xiào.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-074",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-gen-gei",
+   "satz": "奶奶[给]鹅做了一条围巾。",
+   "hinweis": "为了鹅",
+   "glosse": {
+    "de": "für"
+   },
+   "uebersetzung": {
+    "de": "Oma hat der Gans einen Schal gemacht."
+   },
+   "umschrift": "Năinai gĕi é zuò le yì tiáo wéijīn.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-075",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-gen-gei",
+   "satz": "我[对]历史很感兴趣。",
+   "hinweis": "……感兴趣",
+   "glosse": {
+    "de": "für, gegenüber"
+   },
+   "uebersetzung": {
+    "de": "Ich interessiere mich sehr für Geschichte."
+   },
+   "umschrift": "Wŏ duì lìshĭ hĕn găn xìngqu.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-076",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yidianr",
+   "satz": "这件衣服[有点儿]贵。",
+   "hinweis": "……贵 · 不太满意",
+   "glosse": {
+    "de": "ein bisschen (zu)"
+   },
+   "uebersetzung": {
+    "de": "Das Kleidungsstück ist ein bisschen teuer."
+   },
+   "umschrift": "Zhè jiàn yīfu yŏudiănr guì.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-077",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yidianr",
+   "satz": "便宜[一点儿]，好吗？",
+   "hinweis": "便宜＋不多",
+   "glosse": {
+    "de": "etwas (mehr)"
+   },
+   "uebersetzung": {
+    "de": "Etwas billiger, ja?"
+   },
+   "umschrift": "Piányi yìdiănr, hăo ma?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-078",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yidianr",
+   "satz": "鹅今天[有点儿]不高兴。",
+   "hinweis": "……不高兴 · 不太好",
+   "glosse": {
+    "de": "ein bisschen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist heute ein bisschen traurig."
+   },
+   "umschrift": "É jīntiān yŏudiănr bù gāoxìng.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-079",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yidianr",
+   "satz": "请说慢[一点儿]。",
+   "hinweis": "慢＋不多",
+   "glosse": {
+    "de": "etwas (mehr)"
+   },
+   "uebersetzung": {
+    "de": "Bitte sprechen Sie etwas langsamer."
+   },
+   "umschrift": "Qĭng shuō màn yìdiănr.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-080",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yidianr",
+   "satz": "我只会[一点儿]汉语。",
+   "hinweis": "不多＋汉语",
+   "glosse": {
+    "de": "ein bisschen"
+   },
+   "uebersetzung": {
+    "de": "Ich kann nur ein bisschen Chinesisch."
+   },
+   "umschrift": "Wŏ zhĭ huì yìdiănr Hànyŭ.",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-081",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yao-le",
+   "satz": "火车快要开[了]。",
+   "hinweis": "快要……",
+   "glosse": {
+    "de": "(bald)"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt gleich ab."
+   },
+   "umschrift": "Huŏchē kuài yào kāi le.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-082",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yao-le",
+   "satz": "他十点[才]起床。",
+   "hinweis": "太晚",
+   "glosse": {
+    "de": "erst"
+   },
+   "uebersetzung": {
+    "de": "Er steht erst um zehn auf."
+   },
+   "umschrift": "Tā shí diăn cái qĭchuáng.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-083",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yao-le",
+   "satz": "鹅五点[就]起床了。",
+   "hinweis": "很早",
+   "glosse": {
+    "de": "schon"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ist schon um fünf aufgestanden."
+   },
+   "umschrift": "É wŭ diăn jiù qĭchuáng le.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-084",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yao-le",
+   "satz": "[快]要下雪了。",
+   "hinweis": "……要……了 · 马上",
+   "glosse": {
+    "de": "bald"
+   },
+   "uebersetzung": {
+    "de": "Es schneit bald."
+   },
+   "umschrift": "Kuài yào xiàxuĕ le.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-085",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-yao-le",
+   "satz": "我等了一个小时，他[才]来。",
+   "hinweis": "太晚",
+   "glosse": {
+    "de": "erst dann"
+   },
+   "uebersetzung": {
+    "de": "Ich wartete eine Stunde, erst dann kam er."
+   },
+   "umschrift": "Wŏ dĕng le yí ge xiăoshí, tā cái lái.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-086",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-xian-zai",
+   "satz": "我们[先]吃饭，再看电影。",
+   "hinweis": "……再 · 第一",
+   "glosse": {
+    "de": "zuerst"
+   },
+   "uebersetzung": {
+    "de": "Wir essen zuerst, dann sehen wir einen Film."
+   },
+   "umschrift": "Wŏmen xiān chīfàn, zài kàn diànyĭng.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-087",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-xian-zai",
+   "satz": "你先洗手，[再]吃饭。",
+   "hinweis": "先…… · 第二",
+   "glosse": {
+    "de": "dann"
+   },
+   "uebersetzung": {
+    "de": "Wasch dir zuerst die Hände, dann iss."
+   },
+   "umschrift": "Nĭ xiān xĭshŏu, zài chīfàn.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-088",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-xian-zai",
+   "satz": "睡觉[以前]，鹅喜欢听故事。",
+   "hinweis": "先听故事，后睡觉",
+   "glosse": {
+    "de": "vor"
+   },
+   "uebersetzung": {
+    "de": "Vor dem Schlafen hört die Gans gern Geschichten."
+   },
+   "umschrift": "Shuìjiào yĭqián, é xĭhuan tīng gùshi.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-089",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-xian-zai",
+   "satz": "下课[以后]，我们去喝茶。",
+   "hinweis": "先下课，后喝茶",
+   "glosse": {
+    "de": "nach"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Unterricht gehen wir Tee trinken."
+   },
+   "umschrift": "Xiàkè yĭhòu, wŏmen qù hē chá.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-090",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-xian-zai",
+   "satz": "我小[的时候]住在农村。",
+   "hinweis": "那个时间：小",
+   "glosse": {
+    "de": "als"
+   },
+   "uebersetzung": {
+    "de": "Als ich klein war, wohnte ich auf dem Land."
+   },
+   "umschrift": "Wŏ xiăo de shíhou zhù zài nóngcūn.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-091",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shiliang",
+   "satz": "我学汉语学了两[年]。",
+   "hinweis": "十二个月",
+   "glosse": {
+    "de": "Jahre"
+   },
+   "uebersetzung": {
+    "de": "Ich habe zwei Jahre Chinesisch gelernt."
+   },
+   "umschrift": "Wŏ xué Hànyŭ xué le liăng nián.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-092",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shiliang",
+   "satz": "鹅睡了八个[小时]。",
+   "hinweis": "六十分钟",
+   "glosse": {
+    "de": "Stunden"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat acht Stunden geschlafen."
+   },
+   "umschrift": "É shuì le bā ge xiăoshí.",
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-093",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shiliang",
+   "satz": "你要在这儿住[多久]？",
+   "hinweis": "问：几天？几年？",
+   "glosse": {
+    "de": "wie lange"
+   },
+   "uebersetzung": {
+    "de": "Wie lange wohnst du hier?"
+   },
+   "umschrift": "Nĭ yào zài zhèr zhù duō jiŭ?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-094",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shiliang",
+   "satz": "我们等了三十[分钟]。",
+   "hinweis": "半个小时",
+   "glosse": {
+    "de": "Minuten"
+   },
+   "uebersetzung": {
+    "de": "Wir haben dreißig Minuten gewartet."
+   },
+   "umschrift": "Wŏmen dĕng le sānshí fēnzhōng.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-095",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-shiliang",
+   "satz": "他在柏林住了五年[了]。",
+   "hinweis": "现在还住",
+   "glosse": {
+    "de": "(bis jetzt)"
+   },
+   "uebersetzung": {
+    "de": "Er wohnt schon fünf Jahre in Berlin."
+   },
+   "umschrift": "Tā zài Bólín zhù le wŭ nián le.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-096",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-keyi",
+   "satz": "这儿[可以]拍照吗？",
+   "hinweis": "问：行不行",
+   "glosse": {
+    "de": "darf man"
+   },
+   "uebersetzung": {
+    "de": "Darf man hier fotografieren?"
+   },
+   "umschrift": "Zhèr kĕyĭ pāizhào ma?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-097",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-keyi",
+   "satz": "你病了，[应该]看医生。",
+   "hinweis": "建议 · 最好",
+   "glosse": {
+    "de": "solltest"
+   },
+   "uebersetzung": {
+    "de": "Du bist krank, du solltest zum Arzt."
+   },
+   "umschrift": "Nĭ bìng le, yīnggāi kàn yīshēng.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-098",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-keyi",
+   "satz": "鹅[不用]买票。",
+   "hinweis": "没有必要",
+   "glosse": {
+    "de": "braucht nicht"
+   },
+   "uebersetzung": {
+    "de": "Die Gans braucht keine Fahrkarte zu kaufen."
+   },
+   "umschrift": "É búyòng măi piào.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-099",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-keyi",
+   "satz": "太晚了，我[得]走了。",
+   "hinweis": "必须（一个字）",
+   "glosse": {
+    "de": "muss"
+   },
+   "uebersetzung": {
+    "de": "Es ist zu spät, ich muss gehen."
+   },
+   "umschrift": "Tài wăn le, wŏ dĕi zŏu le.",
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-100",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-keyi",
+   "satz": "这里不[可以]抽烟。",
+   "hinweis": "不行",
+   "glosse": {
+    "de": "darf man"
+   },
+   "uebersetzung": {
+    "de": "Hier darf man nicht rauchen."
+   },
+   "umschrift": "Zhèlĭ bù kĕyĭ chōuyān.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-101",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-chongdie",
+   "satz": "我可以试[试]吗？",
+   "hinweis": "试＋很短",
+   "glosse": {
+    "de": "(mal) probieren"
+   },
+   "uebersetzung": {
+    "de": "Darf ich es mal probieren?"
+   },
+   "umschrift": "Wŏ kĕyĭ shìshi ma?",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-102",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-chongdie",
+   "satz": "请等[一下]。",
+   "hinweis": "很短的时间",
+   "glosse": {
+    "de": "kurz"
+   },
+   "uebersetzung": {
+    "de": "Bitte warten Sie kurz."
+   },
+   "umschrift": "Qĭng dĕng yíxià.",
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-103",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-chongdie",
+   "satz": "你[看看]，鹅在跳舞！",
+   "hinweis": "用眼睛 · 很短",
+   "glosse": {
+    "de": "schau mal"
+   },
+   "uebersetzung": {
+    "de": "Schau mal, die Gans tanzt!"
+   },
+   "umschrift": "Nĭ kànkan, é zài tiàowŭ!",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-104",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-chongdie",
+   "satz": "周末我喜欢听[听]音乐。",
+   "hinweis": "听＋轻松",
+   "glosse": {
+    "de": "(ein bisschen) hören"
+   },
+   "uebersetzung": {
+    "de": "Am Wochenende höre ich gern ein bisschen Musik."
+   },
+   "umschrift": "Zhōumò wŏ xĭhuan tīngting yīnyuè.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-105",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-chongdie",
+   "satz": "我来介绍[一下]，这是我的鹅。",
+   "hinweis": "很短的时间",
+   "glosse": {
+    "de": "kurz"
+   },
+   "uebersetzung": {
+    "de": "Ich stelle kurz vor: Das ist meine Gans."
+   },
+   "umschrift": "Wŏ lái jièshào yíxià, zhè shì wŏ de é.",
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-106",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-dingyu",
+   "satz": "这是我昨天买[的]书。",
+   "hinweis": "我昨天买＋书",
+   "glosse": {
+    "de": "(das …)"
+   },
+   "uebersetzung": {
+    "de": "Das ist das Buch, das ich gestern gekauft habe."
+   },
+   "umschrift": "Zhè shì wŏ zuótiān măi de shū.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-zh-a2-107",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-dingyu",
+   "satz": "跳舞[的]鹅是我的朋友。",
+   "hinweis": "跳舞＋鹅",
+   "glosse": {
+    "de": "(die …)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans, die tanzt, ist meine Freundin."
+   },
+   "umschrift": "Tiàowŭ de é shì wŏ de péngyou.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-108",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-dingyu",
+   "satz": "妈妈[做]的菜最好吃。",
+   "hinweis": "在厨房：动词",
+   "glosse": {
+    "de": "gemacht hat"
+   },
+   "uebersetzung": {
+    "de": "Das Essen, das Mama kocht, schmeckt am besten."
+   },
+   "umschrift": "Māma zuò de cài zuì hăochī.",
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-109",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-dingyu",
+   "satz": "穿红衣服[的]人是谁？",
+   "hinweis": "穿红衣服＋人",
+   "glosse": {
+    "de": "(der …)"
+   },
+   "uebersetzung": {
+    "de": "Wer ist die Person in roter Kleidung?"
+   },
+   "umschrift": "Chuān hóng yīfu de rén shì shéi?",
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-zh-a2-110",
+   "ziel": "zh",
+   "niveau": "a2",
+   "thema": "zh-a2-dingyu",
+   "satz": "我喜欢会唱歌[的]鹅。",
+   "hinweis": "会唱歌＋鹅",
+   "glosse": {
+    "de": "(die …)"
+   },
+   "uebersetzung": {
+    "de": "Ich mag Gänse, die singen können."
+   },
+   "umschrift": "Wŏ xĭhuan huì chànggē de é.",
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "kopfhoerer"
+    ]
+   }
+  }
+ ]
+}

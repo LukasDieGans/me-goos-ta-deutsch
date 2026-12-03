@@ -1,0 +1,1570 @@
+{
+ "ziel": "pl",
+ "niveau": "c1",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-pl-c1-001",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "[Wzrost] cen niepokoi ekonomistów.",
+   "hinweis": "rosnąć",
+   "glosse": {
+    "de": "Anstieg"
+   },
+   "uebersetzung": {
+    "de": "Der Preisanstieg beunruhigt die Ökonomen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-002",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "Po [zakończeniu] studiów wyjechała do Londynu.",
+   "hinweis": "zakończyć",
+   "glosse": {
+    "de": "Abschluss"
+   },
+   "uebersetzung": {
+    "de": "Nach dem Studienabschluss ging sie nach London."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-003",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "[Zamknięcie] fabryki zostało potwierdzone.",
+   "hinweis": "zamknąć",
+   "glosse": {
+    "de": "Schließung"
+   },
+   "uebersetzung": {
+    "de": "Die Schließung der Fabrik wurde bestätigt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-004",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "W celu [poprawy] jakości powietrza posadzono drzewa.",
+   "hinweis": "poprawić",
+   "glosse": {
+    "de": "Verbesserung"
+   },
+   "uebersetzung": {
+    "de": "Zur Verbesserung der Luftqualität wurden Bäume gepflanzt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-005",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "[Przyjazd] gęsi wywołał sensację.",
+   "hinweis": "przyjechać",
+   "glosse": {
+    "de": "Ankunft"
+   },
+   "uebersetzung": {
+    "de": "Die Ankunft der Gans sorgte für Aufsehen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-006",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "Po [podpisaniu] umowy wszyscy świętowali.",
+   "hinweis": "podpisać",
+   "glosse": {
+    "de": "Unterzeichnung"
+   },
+   "uebersetzung": {
+    "de": "Nach der Vertragsunterzeichnung feierten alle."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-007",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "[Budowa] mostu trwała trzy lata.",
+   "hinweis": "budować",
+   "glosse": {
+    "de": "Bau"
+   },
+   "uebersetzung": {
+    "de": "Der Bau der Brücke dauerte drei Jahre."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-008",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-styl-nominalny",
+   "satz": "W razie [nieprzestrzegania] zasad grozi kara.",
+   "hinweis": "nie przestrzegać",
+   "glosse": {
+    "de": "Nichteinhaltung"
+   },
+   "uebersetzung": {
+    "de": "Bei Nichteinhaltung der Regeln droht eine Strafe."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-009",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Osoby [mieszkające] w centrum płacą więcej.",
+   "hinweis": "mieszkać · aktiv",
+   "glosse": {
+    "de": "wohnend"
+   },
+   "uebersetzung": {
+    "de": "Wer im Zentrum wohnt, zahlt mehr."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-010",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "List [napisany] przez gęś był wzruszający.",
+   "hinweis": "napisać · passiv",
+   "glosse": {
+    "de": "geschrieben"
+   },
+   "uebersetzung": {
+    "de": "Der von der Gans geschriebene Brief war rührend."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-011",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Dom [zbudowany] w XIX wieku jest zabytkiem.",
+   "hinweis": "zbudować · passiv",
+   "glosse": {
+    "de": "erbaut"
+   },
+   "uebersetzung": {
+    "de": "Das im 19. Jahrhundert erbaute Haus steht unter Denkmalschutz."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-012",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Stale [rosnące] czynsze to problem.",
+   "hinweis": "rosnąć · aktiv",
+   "glosse": {
+    "de": "steigend"
+   },
+   "uebersetzung": {
+    "de": "Ständig steigende Mieten sind ein Problem."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-013",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "[Wspomniany] wyżej problem jest poważny.",
+   "hinweis": "wspomnieć · passiv",
+   "glosse": {
+    "de": "erwähnt"
+   },
+   "uebersetzung": {
+    "de": "Das oben erwähnte Problem ist ernst."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-014",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Gęś, [podziwiana] przez wszystkich, nie udzielała wywiadów.",
+   "hinweis": "podziwiać · passiv",
+   "glosse": {
+    "de": "bewundert"
+   },
+   "uebersetzung": {
+    "de": "Die von allen bewunderte Gans gab keine Interviews."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-015",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Pasażerowie [czekający] na peronie zmarzli.",
+   "hinweis": "czekać · aktiv",
+   "glosse": {
+    "de": "wartend"
+   },
+   "uebersetzung": {
+    "de": "Die am Bahnsteig wartenden Fahrgäste froren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-016",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-imieslowy-c1",
+   "satz": "Plan [przedstawiony] wczoraj nie przekonuje.",
+   "hinweis": "przedstawić · passiv",
+   "glosse": {
+    "de": "vorgestellt"
+   },
+   "uebersetzung": {
+    "de": "Der gestern vorgestellte Plan überzeugt nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-017",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Czy [czytałeś] kiedyś „Lalkę”?",
+   "hinweis": "Tatsache",
+   "glosse": {
+    "de": "hast (je) gelesen"
+   },
+   "uebersetzung": {
+    "de": "Hast du je „Die Puppe“ gelesen?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-018",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "[Przeczytałeś] już ten raport?",
+   "hinweis": "Ergebnis",
+   "glosse": {
+    "de": "hast (fertig) gelesen"
+   },
+   "uebersetzung": {
+    "de": "Hast du den Bericht schon durchgelesen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-019",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Kto [otwierał] okno? Jest zimno.",
+   "hinweis": "Tatsache (Spuren)",
+   "glosse": {
+    "de": "hat geöffnet"
+   },
+   "uebersetzung": {
+    "de": "Wer hat das Fenster aufgemacht? Es ist kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-020",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Gęś [pisała] do mnie wiele razy.",
+   "hinweis": "Wiederholung",
+   "glosse": {
+    "de": "schrieb"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat mir oft geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-021",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Nie [przyjdę], bo nie mam czasu.",
+   "hinweis": "einmalig (Zukunft)",
+   "glosse": {
+    "de": "werde kommen"
+   },
+   "uebersetzung": {
+    "de": "Ich komme nicht, ich habe keine Zeit."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-022",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Nie [przychodź] bez zapowiedzi!",
+   "hinweis": "Verbot",
+   "glosse": {
+    "de": "komm (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Komm nicht unangemeldet!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-023",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Gdy tylko [skończę], zadzwonię.",
+   "hinweis": "abgeschlossen",
+   "glosse": {
+    "de": "fertig bin"
+   },
+   "uebersetzung": {
+    "de": "Sobald ich fertig bin, rufe ich an."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-024",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-aspekt-c1",
+   "satz": "Ostatnio często [spotykamy] się w parku.",
+   "hinweis": "Wiederholung",
+   "glosse": {
+    "de": "treffen"
+   },
+   "uebersetzung": {
+    "de": "In letzter Zeit treffen wir uns oft im Park."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-025",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "[Trzeba] kupić chleb.",
+   "hinweis": "man muss",
+   "glosse": {
+    "de": "man muss"
+   },
+   "uebersetzung": {
+    "de": "Man muss Brot kaufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-026",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "Tu nie [wolno] parkować.",
+   "hinweis": "man darf",
+   "glosse": {
+    "de": "darf (man nicht)"
+   },
+   "uebersetzung": {
+    "de": "Hier darf man nicht parken."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-027",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "[Można] tu usiąść?",
+   "hinweis": "man kann",
+   "glosse": {
+    "de": "kann man"
+   },
+   "uebersetzung": {
+    "de": "Kann man sich hier hinsetzen?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-028",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "[Należy] wypełnić formularz.",
+   "hinweis": "man sollte (formell)",
+   "glosse": {
+    "de": "man muss (formell)"
+   },
+   "uebersetzung": {
+    "de": "Das Formular ist auszufüllen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-029",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "Gęsi nie [wolno] karmić chlebem.",
+   "hinweis": "man darf",
+   "glosse": {
+    "de": "darf (man nicht)"
+   },
+   "uebersetzung": {
+    "de": "Gänse darf man nicht mit Brot füttern."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-030",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "Nie [warto] się denerwować.",
+   "hinweis": "lohnt sich",
+   "glosse": {
+    "de": "lohnt sich (nicht)"
+   },
+   "uebersetzung": {
+    "de": "Es lohnt sich nicht, sich aufzuregen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-031",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "[Wypada] podziękować.",
+   "hinweis": "gehört sich",
+   "glosse": {
+    "de": "es gehört sich"
+   },
+   "uebersetzung": {
+    "de": "Es gehört sich, sich zu bedanken."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-032",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-bezosobowe",
+   "satz": "Było [widać] morze z okna.",
+   "hinweis": "sichtbar",
+   "glosse": {
+    "de": "sah man"
+   },
+   "uebersetzung": {
+    "de": "Vom Fenster aus sah man das Meer."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-033",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Ja lubię zimę, Ewa [natomiast] woli lato.",
+   "hinweis": "Kontrast",
+   "glosse": {
+    "de": "dagegen"
+   },
+   "uebersetzung": {
+    "de": "Ich mag den Winter, Ewa dagegen lieber den Sommer."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-034",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Plan jest dobry, [jednak] kosztowny.",
+   "hinweis": "Einschränkung",
+   "glosse": {
+    "de": "jedoch"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist gut, jedoch teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-035",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Nikt nie protestował, [zatem] przyjęto wniosek.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "also"
+   },
+   "uebersetzung": {
+    "de": "Niemand widersprach, also wurde der Antrag angenommen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-036",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "[Otóż] sprawa wygląda tak.",
+   "hinweis": "Einleitung",
+   "glosse": {
+    "de": "nun"
+   },
+   "uebersetzung": {
+    "de": "Nun, die Sache sieht so aus."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-037",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Projekt jest ryzykowny, [ponadto] drogi.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Das Projekt ist riskant, außerdem teuer."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-038",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Była zmęczona, [mimo to] skończyła wyścig.",
+   "hinweis": "Einräumung",
+   "glosse": {
+    "de": "trotzdem"
+   },
+   "uebersetzung": {
+    "de": "Sie war müde, trotzdem beendete sie das Rennen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-039",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "Gęś nie lubi zimna, [toteż] leci na południe.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "daher"
+   },
+   "uebersetzung": {
+    "de": "Die Gans mag keine Kälte, daher fliegt sie nach Süden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-040",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-spojniki-c1",
+   "satz": "[Innymi] słowy: musimy zacząć od nowa.",
+   "hinweis": "Umformulierung",
+   "glosse": {
+    "de": "mit anderen (Worten)"
+   },
+   "uebersetzung": {
+    "de": "Mit anderen Worten: Wir müssen neu anfangen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-041",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-by-c1",
+   "satz": "Chcę, [by] wszyscy byli zadowoleni.",
+   "hinweis": "Wunsch",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ich möchte, dass alle zufrieden sind."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-042",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-by-c1",
+   "satz": "Poprosił, abyśmy [zaczekali].",
+   "hinweis": "zaczekać (l-Form)",
+   "glosse": {
+    "de": "warten"
+   },
+   "uebersetzung": {
+    "de": "Er bat uns zu warten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-043",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-by-c1",
+   "satz": "Gęś życzy sobie, by jej [słuchano].",
+   "hinweis": "słuchać (-no)",
+   "glosse": {
+    "de": "zuhört (man)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans wünscht, dass man ihr zuhört."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-044",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-by-c1",
+   "satz": "Nie sądzę, [by] to była prawda.",
+   "hinweis": "Zweifel",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass das wahr ist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-045",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-by-c1",
+   "satz": "Ważne, [by] nikt się nie spóźnił.",
+   "hinweis": "Wichtigkeit",
+   "glosse": {
+    "de": "dass"
+   },
+   "uebersetzung": {
+    "de": "Wichtig ist, dass niemand zu spät kommt."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-046",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-jakby",
+   "satz": "Gęś patrzy, [jakby] była królową.",
+   "hinweis": "als ob",
+   "glosse": {
+    "de": "als wäre"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schaut, als wäre sie die Königin."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-047",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-jakby",
+   "satz": "Zachowuje się, jak [gdyby] nic się nie stało.",
+   "hinweis": "als ob",
+   "glosse": {
+    "de": "(als ob)"
+   },
+   "uebersetzung": {
+    "de": "Er benimmt sich, als wäre nichts passiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-048",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-jakby",
+   "satz": "Wygląda, jakby [miało] padać.",
+   "hinweis": "mieć (l-Form)",
+   "glosse": {
+    "de": "(würde)"
+   },
+   "uebersetzung": {
+    "de": "Es sieht aus, als würde es gleich regnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-049",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-jakby",
+   "satz": "Mówisz, jakbyś wszystko [wiedział].",
+   "hinweis": "wiedzieć",
+   "glosse": {
+    "de": "wüsstest"
+   },
+   "uebersetzung": {
+    "de": "Du redest, als wüsstest du alles."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-050",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-jakby",
+   "satz": "Czuję się, [jakbym] miał wakacje.",
+   "hinweis": "als ob (ja)",
+   "glosse": {
+    "de": "als hätte ich"
+   },
+   "uebersetzung": {
+    "de": "Ich fühle mich, als hätte ich Urlaub."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-051",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-szyk",
+   "satz": "Tę książkę napisała [gęś].",
+   "hinweis": "Betonung am Ende",
+   "glosse": {
+    "de": "die Gans"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch hat die Gans geschrieben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "frech",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-052",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-szyk",
+   "satz": "Bardzo [się] cieszę.",
+   "hinweis": "się · nach betontem Wort",
+   "glosse": {
+    "de": "(mich)"
+   },
+   "uebersetzung": {
+    "de": "Ich freue mich sehr."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-053",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-szyk",
+   "satz": "Wczoraj przyjechał [Tomek], nie Ewa.",
+   "hinweis": "Betonung am Ende",
+   "glosse": {
+    "de": "Tomek"
+   },
+   "uebersetzung": {
+    "de": "Gestern kam Tomek, nicht Ewa."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-054",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-szyk",
+   "satz": "Kawę wypiła [gęś], a nie ja.",
+   "hinweis": "Betonung am Ende · gęś",
+   "glosse": {
+    "de": "die Gans"
+   },
+   "uebersetzung": {
+    "de": "Den Kaffee hat die Gans getrunken, nicht ich."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-055",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-szyk",
+   "satz": "Dużo [się] mówi o tej gęsi.",
+   "hinweis": "się · nach dużo",
+   "glosse": {
+    "de": "(man)"
+   },
+   "uebersetzung": {
+    "de": "Über diese Gans wird viel geredet."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-056",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-zaimki-c1",
+   "satz": "[Owa] gęś była sławna w całym kraju.",
+   "hinweis": "jene (erwähnte)",
+   "glosse": {
+    "de": "jene"
+   },
+   "uebersetzung": {
+    "de": "Jene Gans war im ganzen Land berühmt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-057",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-zaimki-c1",
+   "satz": "Mamy [ten] sam kapelusz!",
+   "hinweis": "derselbe",
+   "glosse": {
+    "de": "den (selben)"
+   },
+   "uebersetzung": {
+    "de": "Wir haben denselben Hut!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": [
+     "sombrero"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-058",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-zaimki-c1",
+   "satz": "[Któryś] z was zna odpowiedź?",
+   "hinweis": "irgendeiner",
+   "glosse": {
+    "de": "irgendeiner"
+   },
+   "uebersetzung": {
+    "de": "Kennt einer von euch die Antwort?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-059",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-zaimki-c1",
+   "satz": "[Niejeden] turysta tu zabłądził.",
+   "hinweis": "so mancher",
+   "glosse": {
+    "de": "so mancher"
+   },
+   "uebersetzung": {
+    "de": "So mancher Tourist hat sich hier verirrt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-060",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-zaimki-c1",
+   "satz": "Autor [tegoż] artykułu jest nieznany.",
+   "hinweis": "eben dieser · Gen.",
+   "glosse": {
+    "de": "eben dieses"
+   },
+   "uebersetzung": {
+    "de": "Der Autor eben dieses Artikels ist unbekannt."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-061",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-meskoosobowy",
+   "satz": "Ci [studenci] są z Wrocławia.",
+   "hinweis": "student",
+   "glosse": {
+    "de": "Studenten"
+   },
+   "uebersetzung": {
+    "de": "Diese Studenten sind aus Breslau."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-062",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-meskoosobowy",
+   "satz": "[Polacy] lubią pierogi.",
+   "hinweis": "Polak",
+   "glosse": {
+    "de": "Polen (Leute)"
+   },
+   "uebersetzung": {
+    "de": "Polen mögen Piroggen."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-063",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-meskoosobowy",
+   "satz": "[Profesorowie] spotkali się na konferencji.",
+   "hinweis": "profesor",
+   "glosse": {
+    "de": "Professoren"
+   },
+   "uebersetzung": {
+    "de": "Die Professoren trafen sich auf einer Konferenz."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-064",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-meskoosobowy",
+   "satz": "Goście [przyszli] o ósmej.",
+   "hinweis": "przyjść · Männer/gemischt",
+   "glosse": {
+    "de": "kamen"
+   },
+   "uebersetzung": {
+    "de": "Die Gäste kamen um acht."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-065",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-meskoosobowy",
+   "satz": "Kobiety [przyszły] wcześniej.",
+   "hinweis": "przyjść · nur Frauen",
+   "glosse": {
+    "de": "kamen"
+   },
+   "uebersetzung": {
+    "de": "Die Frauen kamen früher."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-066",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-grzecznosc",
+   "satz": "Czy [Pan] wie, gdzie jest dworzec?",
+   "hinweis": "ein Herr",
+   "glosse": {
+    "de": "Sie (Herr)"
+   },
+   "uebersetzung": {
+    "de": "Wissen Sie, wo der Bahnhof ist?"
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-067",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-grzecznosc",
+   "satz": "Pani [jest] z Warszawy?",
+   "hinweis": "być · Pani",
+   "glosse": {
+    "de": "sind (Sie)"
+   },
+   "uebersetzung": {
+    "de": "Sind Sie aus Warschau?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-068",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-grzecznosc",
+   "satz": "Czy [Państwo] chcą coś do picia?",
+   "hinweis": "Gruppe",
+   "glosse": {
+    "de": "Sie (Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Möchten Sie etwas zu trinken?"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-069",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-grzecznosc",
+   "satz": "Proszę [Pana], to dla Pana.",
+   "hinweis": "Pan · Gen.",
+   "glosse": {
+    "de": "(mein Herr)"
+   },
+   "uebersetzung": {
+    "de": "Bitte schön, das ist für Sie."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-070",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-grzecznosc",
+   "satz": "Szanowna [Pani] Profesor!",
+   "hinweis": "Briefanrede",
+   "glosse": {
+    "de": "Frau"
+   },
+   "uebersetzung": {
+    "de": "Sehr geehrte Frau Professorin!"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-071",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-wielokrotne",
+   "satz": "[Bywam] w Krakowie co miesiąc.",
+   "hinweis": "bywać (ja)",
+   "glosse": {
+    "de": "bin (öfter)"
+   },
+   "uebersetzung": {
+    "de": "Ich bin jeden Monat in Krakau."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-072",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-wielokrotne",
+   "satz": "Gęś [miewa] dziwne pomysły.",
+   "hinweis": "miewać (ona)",
+   "glosse": {
+    "de": "hat (öfter)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat manchmal seltsame Ideen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-073",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-wielokrotne",
+   "satz": "Zimą [bywa] tu bardzo zimno.",
+   "hinweis": "bywać (es)",
+   "glosse": {
+    "de": "ist (manchmal)"
+   },
+   "uebersetzung": {
+    "de": "Im Winter ist es hier manchmal sehr kalt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-074",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-wielokrotne",
+   "satz": "Ojciec [czytywał] nam bajki.",
+   "hinweis": "czytywać",
+   "glosse": {
+    "de": "las (öfter)"
+   },
+   "uebersetzung": {
+    "de": "Vater las uns öfter Märchen vor."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-075",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-wielokrotne",
+   "satz": "[Miewam] problemy ze snem.",
+   "hinweis": "miewać (ja)",
+   "glosse": {
+    "de": "habe (öfter)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe öfter Schlafprobleme."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-076",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-slowotworstwo",
+   "satz": "Mieszkamy w małym [domku].",
+   "hinweis": "dom · klein",
+   "glosse": {
+    "de": "Häuschen"
+   },
+   "uebersetzung": {
+    "de": "Wir wohnen in einem kleinen Häuschen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-077",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-slowotworstwo",
+   "satz": "Napijesz się [kawki]?",
+   "hinweis": "kawa · klein",
+   "glosse": {
+    "de": "Käffchen"
+   },
+   "uebersetzung": {
+    "de": "Trinkst du ein Käffchen?"
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "tasse"
+    ]
+   }
+  },
+  {
+   "id": "g-pl-c1-078",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-slowotworstwo",
+   "satz": "To było bardzo [niemiłe].",
+   "hinweis": "miły · Gegenteil",
+   "glosse": {
+    "de": "unfreundlich"
+   },
+   "uebersetzung": {
+    "de": "Das war sehr unfreundlich."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-079",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-slowotworstwo",
+   "satz": "Mała [gąska] szuka mamy.",
+   "hinweis": "gęś · klein",
+   "glosse": {
+    "de": "Gänschen"
+   },
+   "uebersetzung": {
+    "de": "Das kleine Gänschen sucht seine Mama."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-pl-c1-080",
+   "ziel": "pl",
+   "niveau": "c1",
+   "thema": "pl-c1-slowotworstwo",
+   "satz": "To jest lek [przeciwbólowy].",
+   "hinweis": "ból · gegen",
+   "glosse": {
+    "de": "Schmerz- (gegen Schmerzen)"
+   },
+   "uebersetzung": {
+    "de": "Das ist ein Schmerzmittel."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  }
+ ]
+}

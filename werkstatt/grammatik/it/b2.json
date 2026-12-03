@@ -1,0 +1,1863 @@
+{
+ "ziel": "it",
+ "niveau": "b2",
+ "version": 1,
+ "pruefung": {
+  "de": "maschinell"
+ },
+ "karten": [
+  {
+   "id": "g-it-b2-001",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Volevo che tu [venissi] con me.",
+   "hinweis": "venire",
+   "glosse": {
+    "de": "kämest"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte, dass du mit mir kommst."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-002",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Pensavo che l'oca [fosse] in vacanza.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Ich dachte, die Gans sei im Urlaub."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-003",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Se [avessi] tempo, verrei.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Wenn ich Zeit hätte, würde ich kommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-004",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Vorrei che voi [restaste] ancora.",
+   "hinweis": "restare",
+   "glosse": {
+    "de": "bliebet"
+   },
+   "uebersetzung": {
+    "de": "Ich wünschte, ihr bliebet noch."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-005",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Era necessario che noi [partissimo].",
+   "hinweis": "partire",
+   "glosse": {
+    "de": "aufbrachen"
+   },
+   "uebersetzung": {
+    "de": "Es war nötig, dass wir aufbrachen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-006",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Magari [facesse] più caldo!",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "wäre (wärmer)"
+   },
+   "uebersetzung": {
+    "de": "Wenn es doch nur wärmer wäre!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-007",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Speravo che loro [capissero].",
+   "hinweis": "capire",
+   "glosse": {
+    "de": "verstünden"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffte, sie würden es verstehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-008",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Sembrava che l'oca [sapesse] tutto.",
+   "hinweis": "sapere",
+   "glosse": {
+    "de": "wüsste"
+   },
+   "uebersetzung": {
+    "de": "Es schien, als wüsste die Gans alles."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "brille"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-009",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Benché [piovesse], siamo usciti.",
+   "hinweis": "piovere",
+   "glosse": {
+    "de": "regnete"
+   },
+   "uebersetzung": {
+    "de": "Obwohl es regnete, gingen wir hinaus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-010",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-imperfetto",
+   "satz": "Parla come se [fosse] il capo.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Er redet, als wäre er der Chef."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-011",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se l'avessi saputo, [sarei] venuto.",
+   "hinweis": "essere / avere ?",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Hätte ich es gewusst, wäre ich gekommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-012",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se [fossimo] partiti prima, saremmo arrivati in tempo.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wären"
+   },
+   "uebersetzung": {
+    "de": "Wären wir früher losgefahren, wären wir pünktlich gewesen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-013",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se l'oca avesse [vinto], avrebbe festeggiato.",
+   "hinweis": "vincere",
+   "glosse": {
+    "de": "gewonnen"
+   },
+   "uebersetzung": {
+    "de": "Hätte die Gans gewonnen, hätte sie gefeiert."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-014",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se mi avessi chiamato, ti [avrei] aiutato.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "Hättest du mich angerufen, hätte ich dir geholfen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-015",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se [avessi] studiato, avresti superato l'esame.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Hättest du gelernt, hättest du die Prüfung bestanden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-016",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se non fosse [piovuto], saremmo andati al mare.",
+   "hinweis": "piovere",
+   "glosse": {
+    "de": "geregnet"
+   },
+   "uebersetzung": {
+    "de": "Hätte es nicht geregnet, wären wir ans Meer gefahren."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-017",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se fossi stato più attento, non [sarei] caduto.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Wäre ich vorsichtiger gewesen, wäre ich nicht gefallen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-018",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-periodo-irreale",
+   "satz": "Se avessimo [prenotato], avremmo trovato posto.",
+   "hinweis": "prenotare",
+   "glosse": {
+    "de": "reserviert"
+   },
+   "uebersetzung": {
+    "de": "Hätten wir reserviert, hätten wir einen Platz bekommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-019",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "L'oca avrebbe [voluto] vedere il mare.",
+   "hinweis": "volere",
+   "glosse": {
+    "de": "gewollt"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hätte gern das Meer gesehen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-020",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "[Avresti] dovuto dirmelo!",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Du hättest es mir sagen sollen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-021",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Ha detto che [sarebbe] venuto.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "würde (kommen)"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, er würde kommen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-022",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Senza di te non ce l'avrei mai [fatta].",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "geschafft"
+   },
+   "uebersetzung": {
+    "de": "Ohne dich hätte ich es nie geschafft."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-023",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Sarebbe [rimasta], ma era malata.",
+   "hinweis": "rimanere",
+   "glosse": {
+    "de": "geblieben"
+   },
+   "uebersetzung": {
+    "de": "Sie wäre geblieben, aber sie war krank."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-024",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Avreste [potuto] telefonare.",
+   "hinweis": "potere",
+   "glosse": {
+    "de": "können"
+   },
+   "uebersetzung": {
+    "de": "Ihr hättet anrufen können."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-025",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Secondo i giornali, il ministro [avrebbe] dato le dimissioni.",
+   "hinweis": "avere · Gerücht",
+   "glosse": {
+    "de": "soll (… haben)"
+   },
+   "uebersetzung": {
+    "de": "Laut Zeitungen soll der Minister zurückgetreten sein."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-026",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-condizionale-passato",
+   "satz": "Al posto tuo, [avrei] accettato.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hätte"
+   },
+   "uebersetzung": {
+    "de": "An deiner Stelle hätte ich angenommen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-027",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Sono contento che tu [sia] venuto.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "gekommen bist"
+   },
+   "uebersetzung": {
+    "de": "Ich freue mich, dass du gekommen bist."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-028",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Penso che l'oca [abbia] già mangiato.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "gegessen hat"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube, die Gans hat schon gegessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-029",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Mi dispiace che abbiate [perso].",
+   "hinweis": "perdere",
+   "glosse": {
+    "de": "verloren habt"
+   },
+   "uebersetzung": {
+    "de": "Schade, dass ihr verloren habt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-030",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Non credo che abbiano [capito].",
+   "hinweis": "capire",
+   "glosse": {
+    "de": "verstanden haben"
+   },
+   "uebersetzung": {
+    "de": "Ich glaube nicht, dass sie es verstanden haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-031",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Benché [abbia] piovuto, la festa è stata bella.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "geregnet hat"
+   },
+   "uebersetzung": {
+    "de": "Obwohl es geregnet hat, war das Fest schön."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-032",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "È il film più bello che io [abbia] mai visto.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "gesehen habe"
+   },
+   "uebersetzung": {
+    "de": "Das ist der schönste Film, den ich je gesehen habe."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-033",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Spero che siate [arrivati] bene.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "angekommen seid"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffe, ihr seid gut angekommen."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-034",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-cong-passato",
+   "satz": "Pare che l'oca si [sia] addormentata.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "eingeschlafen ist"
+   },
+   "uebersetzung": {
+    "de": "Anscheinend ist die Gans eingeschlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-035",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Pensavo che tu [fossi] a casa.",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "wärst"
+   },
+   "uebersetzung": {
+    "de": "Ich dachte, du wärst zu Hause."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-036",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Credevo che l'oca [fosse] già partita.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Ich glaubte, die Gans sei schon abgereist."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-037",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Speravo che [facesse] bel tempo.",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "wäre (Wetter)"
+   },
+   "uebersetzung": {
+    "de": "Ich hoffte, es wäre schönes Wetter."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-038",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Non sapevo che avessero [venduto] la casa.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "verkauft hätten"
+   },
+   "uebersetzung": {
+    "de": "Ich wusste nicht, dass sie das Haus verkauft hatten."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-039",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Era strano che nessuno [rispondesse].",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "antwortete"
+   },
+   "uebersetzung": {
+    "de": "Es war seltsam, dass niemand antwortete."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-040",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Temevo che tu [avessi] dimenticato.",
+   "hinweis": "Vorzeitigkeit",
+   "glosse": {
+    "de": "hättest"
+   },
+   "uebersetzung": {
+    "de": "Ich fürchtete, du hättest es vergessen."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-041",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Volevano che l'oca [cantasse].",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "sänge"
+   },
+   "uebersetzung": {
+    "de": "Sie wollten, dass die Gans singt."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-042",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concordanza",
+   "satz": "Mi sembrava che [fosse] stanca.",
+   "hinweis": "Gleichzeitigkeit",
+   "glosse": {
+    "de": "wäre"
+   },
+   "uebersetzung": {
+    "de": "Es kam mir vor, als wäre sie müde."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-043",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "Dante [nacque] a Firenze.",
+   "hinweis": "nascere",
+   "glosse": {
+    "de": "wurde geboren"
+   },
+   "uebersetzung": {
+    "de": "Dante wurde in Florenz geboren."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": [
+     "doktorhut"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-044",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "L'oca [fu] molto sorpresa.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war sehr überrascht."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-045",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "I Romani [costruirono] molte strade.",
+   "hinweis": "costruire",
+   "glosse": {
+    "de": "bauten"
+   },
+   "uebersetzung": {
+    "de": "Die Römer bauten viele Straßen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-046",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "Il re [disse]: «Basta!»",
+   "hinweis": "dire",
+   "glosse": {
+    "de": "sagte"
+   },
+   "uebersetzung": {
+    "de": "Der König sagte: „Genug!“"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-047",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "All'improvviso l'oca [ebbe] un'idea.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Plötzlich hatte die Gans eine Idee."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-048",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "Colombo [arrivò] in America nel 1492.",
+   "hinweis": "arrivare",
+   "glosse": {
+    "de": "kam an"
+   },
+   "uebersetzung": {
+    "de": "Kolumbus erreichte 1492 Amerika."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-049",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "Mia nonna [venne] in Germania nel 1965.",
+   "hinweis": "venire",
+   "glosse": {
+    "de": "kam"
+   },
+   "uebersetzung": {
+    "de": "Meine Oma kam 1965 nach Deutschland."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-050",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-passato-remoto",
+   "satz": "Loro [fecero] la pace.",
+   "hinweis": "fare",
+   "glosse": {
+    "de": "schlossen"
+   },
+   "uebersetzung": {
+    "de": "Sie schlossen Frieden."
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-051",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-futuro-anteriore",
+   "satz": "Quando arriverai, [avrò] finito.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "werde (fertig) haben"
+   },
+   "uebersetzung": {
+    "de": "Wenn du ankommst, werde ich fertig sein."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-052",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-futuro-anteriore",
+   "satz": "Dopo che l'oca avrà [mangiato], dormirà.",
+   "hinweis": "mangiare",
+   "glosse": {
+    "de": "gegessen hat"
+   },
+   "uebersetzung": {
+    "de": "Nachdem die Gans gegessen hat, wird sie schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-053",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-futuro-anteriore",
+   "satz": "Non risponde? [Sarà] già uscito.",
+   "hinweis": "essere · Vermutung",
+   "glosse": {
+    "de": "wird (wohl)"
+   },
+   "uebersetzung": {
+    "de": "Er antwortet nicht? Er ist wohl schon weg."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-054",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-futuro-anteriore",
+   "satz": "Appena [saremo] arrivati, ti chiamo.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "angekommen sind"
+   },
+   "uebersetzung": {
+    "de": "Sobald wir angekommen sind, rufe ich dich an."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-055",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-futuro-anteriore",
+   "satz": "Entro giugno avrà [imparato] l'italiano.",
+   "hinweis": "imparare",
+   "glosse": {
+    "de": "gelernt"
+   },
+   "uebersetzung": {
+    "de": "Bis Juni wird sie Italienisch gelernt haben."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-056",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-indiretto-passato",
+   "satz": "Ha detto che [era] stanco.",
+   "hinweis": "«Sono stanco»",
+   "glosse": {
+    "de": "war"
+   },
+   "uebersetzung": {
+    "de": "Er sagte, er sei müde."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-057",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-indiretto-passato",
+   "satz": "L'oca ha raccontato che [aveva] visto un lupo.",
+   "hinweis": "«Ho visto …»",
+   "glosse": {
+    "de": "hatte"
+   },
+   "uebersetzung": {
+    "de": "Die Gans erzählte, sie habe einen Wolf gesehen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-058",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-indiretto-passato",
+   "satz": "Mi ha chiesto [se] avevo fame.",
+   "hinweis": "Ja/Nein-Frage",
+   "glosse": {
+    "de": "ob"
+   },
+   "uebersetzung": {
+    "de": "Er fragte mich, ob ich Hunger hätte."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-059",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-indiretto-passato",
+   "satz": "Avevi detto che [avresti] chiamato!",
+   "hinweis": "«Chiamerò»",
+   "glosse": {
+    "de": "würdest"
+   },
+   "uebersetzung": {
+    "de": "Du hattest gesagt, du würdest anrufen!"
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "wuetend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-060",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-indiretto-passato",
+   "satz": "Disse che il giorno [dopo] sarebbe partita.",
+   "hinweis": "«domani»",
+   "glosse": {
+    "de": "danach (am nächsten Tag)"
+   },
+   "uebersetzung": {
+    "de": "Sie sagte, am nächsten Tag würde sie abreisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-061",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-si-passivante",
+   "satz": "[Si] affitta camera al mare.",
+   "hinweis": "Passiv",
+   "glosse": {
+    "de": "(wird vermietet)"
+   },
+   "uebersetzung": {
+    "de": "Zimmer am Meer zu vermieten."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-062",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-si-passivante",
+   "satz": "Si [vendono] oche di legno.",
+   "hinweis": "vendere · Plural",
+   "glosse": {
+    "de": "werden verkauft"
+   },
+   "uebersetzung": {
+    "de": "Holzgänse zu verkaufen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "frech",
+    "extras": [
+     "schild"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-063",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-si-passivante",
+   "satz": "Questo libro si [legge] in un giorno.",
+   "hinweis": "leggere",
+   "glosse": {
+    "de": "liest sich"
+   },
+   "uebersetzung": {
+    "de": "Dieses Buch liest man an einem Tag."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": [
+     "buch"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-064",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-si-passivante",
+   "satz": "Si sono [spese] troppe parole.",
+   "hinweis": "spendere",
+   "glosse": {
+    "de": "verloren (verschwendet)"
+   },
+   "uebersetzung": {
+    "de": "Es wurden zu viele Worte verloren."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-065",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-si-passivante",
+   "satz": "Qui si [parlano] tre lingue.",
+   "hinweis": "parlare · Plural",
+   "glosse": {
+    "de": "werden gesprochen"
+   },
+   "uebersetzung": {
+    "de": "Hier werden drei Sprachen gesprochen."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-066",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concessive",
+   "satz": "[Benché] sia stanca, lavora.",
+   "hinweis": "mit Congiuntivo",
+   "glosse": {
+    "de": "obwohl"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie müde ist, arbeitet sie."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-067",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concessive",
+   "satz": "[Anche] se piove, usciamo.",
+   "hinweis": "… se + Indikativ",
+   "glosse": {
+    "de": "auch (wenn)"
+   },
+   "uebersetzung": {
+    "de": "Auch wenn es regnet, gehen wir raus."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "froh",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-068",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concessive",
+   "satz": "[Malgrado] il freddo, l'oca fa il bagno.",
+   "hinweis": "mit Nomen",
+   "glosse": {
+    "de": "trotz"
+   },
+   "uebersetzung": {
+    "de": "Trotz der Kälte badet die Gans."
+   },
+   "motiv": {
+    "pose": "schwimmen",
+    "ausdruck": "frech",
+    "extras": [
+     "schal"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-069",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concessive",
+   "satz": "Sebbene [sia] ricco, vive semplicemente.",
+   "hinweis": "essere",
+   "glosse": {
+    "de": "ist"
+   },
+   "uebersetzung": {
+    "de": "Obwohl er reich ist, lebt er bescheiden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-070",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-concessive",
+   "satz": "Nonostante [abbia] ragione, l'oca chiede scusa.",
+   "hinweis": "avere",
+   "glosse": {
+    "de": "hat"
+   },
+   "uebersetzung": {
+    "de": "Obwohl sie recht hat, entschuldigt sich die Gans."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-071",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-infinito-passato",
+   "satz": "Mi dispiace di [aver] detto questo.",
+   "hinweis": "avere / essere ?",
+   "glosse": {
+    "de": "(gesagt zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Es tut mir leid, das gesagt zu haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "traurig",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-072",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-infinito-passato",
+   "satz": "Grazie di essere [venuti]!",
+   "hinweis": "venire",
+   "glosse": {
+    "de": "gekommen (zu sein)"
+   },
+   "uebersetzung": {
+    "de": "Danke, dass ihr gekommen seid!"
+   },
+   "motiv": {
+    "pose": "winken",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-073",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-infinito-passato",
+   "satz": "L'oca è partita senza [aver] salutato.",
+   "hinweis": "avere / essere ?",
+   "glosse": {
+    "de": "(ohne … zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans ging, ohne sich zu verabschieden."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "frech",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-074",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-infinito-passato",
+   "satz": "Dopo [essere] tornato, ha dormito.",
+   "hinweis": "avere / essere ?",
+   "glosse": {
+    "de": "(nachdem … war)"
+   },
+   "uebersetzung": {
+    "de": "Nachdem er zurück war, schlief er."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-075",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-infinito-passato",
+   "satz": "Crede di aver [trovato] la soluzione.",
+   "hinweis": "trovare",
+   "glosse": {
+    "de": "gefunden (zu haben)"
+   },
+   "uebersetzung": {
+    "de": "Sie glaubt, die Lösung gefunden zu haben."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "staunend",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-076",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-andare-passivo",
+   "satz": "Il modulo [va] compilato entro venerdì.",
+   "hinweis": "andare",
+   "glosse": {
+    "de": "muss (… werden)"
+   },
+   "uebersetzung": {
+    "de": "Das Formular muss bis Freitag ausgefüllt werden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-077",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-andare-passivo",
+   "satz": "Le piante vanno [annaffiate] ogni giorno.",
+   "hinweis": "annaffiare",
+   "glosse": {
+    "de": "gegossen (f. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Die Pflanzen müssen jeden Tag gegossen werden."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-078",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-andare-passivo",
+   "satz": "Questo vino [va] bevuto fresco.",
+   "hinweis": "andare",
+   "glosse": {
+    "de": "muss (… werden)"
+   },
+   "uebersetzung": {
+    "de": "Dieser Wein muss kühl getrunken werden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-079",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-andare-passivo",
+   "satz": "Le oche vanno [rispettate].",
+   "hinweis": "rispettare",
+   "glosse": {
+    "de": "respektiert (f. Pl.)"
+   },
+   "uebersetzung": {
+    "de": "Gänse müssen respektiert werden."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "frech",
+    "extras": [
+     "krone"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-080",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-andare-passivo",
+   "satz": "La pasta va [mangiata] subito.",
+   "hinweis": "mangiare",
+   "glosse": {
+    "de": "gegessen (fem.)"
+   },
+   "uebersetzung": {
+    "de": "Die Pasta muss sofort gegessen werden."
+   },
+   "motiv": {
+    "pose": "sitzen",
+    "ausdruck": "verliebt",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-081",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-connettivi-b2",
+   "satz": "Il piano è buono; [tuttavia] costa troppo.",
+   "hinweis": "Einschränkung",
+   "glosse": {
+    "de": "jedoch"
+   },
+   "uebersetzung": {
+    "de": "Der Plan ist gut; er kostet jedoch zu viel."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-082",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-connettivi-b2",
+   "satz": "Ha piovuto; [pertanto] la gita è annullata.",
+   "hinweis": "Folge",
+   "glosse": {
+    "de": "daher"
+   },
+   "uebersetzung": {
+    "de": "Es hat geregnet; daher fällt der Ausflug aus."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "traurig",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-083",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-connettivi-b2",
+   "satz": "Sembra facile, [eppure] non lo è.",
+   "hinweis": "unerwartet",
+   "glosse": {
+    "de": "und doch"
+   },
+   "uebersetzung": {
+    "de": "Es scheint leicht, und doch ist es das nicht."
+   },
+   "motiv": {
+    "pose": "denken",
+    "ausdruck": "nachdenklich",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-084",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-connettivi-b2",
+   "satz": "L'oca era stanca; [infatti] dormiva già.",
+   "hinweis": "Bestätigung",
+   "glosse": {
+    "de": "tatsächlich"
+   },
+   "uebersetzung": {
+    "de": "Die Gans war müde; tatsächlich schlief sie schon."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-085",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-connettivi-b2",
+   "satz": "È bello e, [inoltre], costa poco.",
+   "hinweis": "Zusatz",
+   "glosse": {
+    "de": "außerdem"
+   },
+   "uebersetzung": {
+    "de": "Es ist schön und kostet außerdem wenig."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-086",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-verbi-preposizioni",
+   "satz": "L'oca ha cominciato [a] cantare.",
+   "hinweis": "cominciare",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Die Gans hat angefangen zu singen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-087",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-verbi-preposizioni",
+   "satz": "Ho deciso [di] partire.",
+   "hinweis": "decidere",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe beschlossen abzureisen."
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "neutral",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-088",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-verbi-preposizioni",
+   "satz": "È riuscito [ad] aprire la porta.",
+   "hinweis": "riuscire · Vokal",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Er hat es geschafft, die Tür zu öffnen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-089",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-verbi-preposizioni",
+   "satz": "Cerca [di] dormire un po'.",
+   "hinweis": "cercare",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Versuch ein bisschen zu schlafen."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-090",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-verbi-preposizioni",
+   "satz": "Ho smesso [di] fumare.",
+   "hinweis": "smettere",
+   "glosse": {
+    "de": "(zu)"
+   },
+   "uebersetzung": {
+    "de": "Ich habe aufgehört zu rauchen."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-091",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-stare-per",
+   "satz": "[Sta] per piovere.",
+   "hinweis": "stare",
+   "glosse": {
+    "de": "gleich (wird)"
+   },
+   "uebersetzung": {
+    "de": "Gleich regnet es."
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "neutral",
+    "extras": [
+     "regenschirm"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-092",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-stare-per",
+   "satz": "Il treno sta per [partire]!",
+   "hinweis": "partire",
+   "glosse": {
+    "de": "abfahren"
+   },
+   "uebersetzung": {
+    "de": "Der Zug fährt gleich ab!"
+   },
+   "motiv": {
+    "pose": "laufen",
+    "ausdruck": "staunend",
+    "extras": [
+     "koffer"
+    ]
+   }
+  },
+  {
+   "id": "g-it-b2-093",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-stare-per",
+   "satz": "[Stavo] per uscire quando hai chiamato.",
+   "hinweis": "stare (Imperfetto)",
+   "glosse": {
+    "de": "wollte gerade"
+   },
+   "uebersetzung": {
+    "de": "Ich wollte gerade gehen, als du angerufen hast."
+   },
+   "motiv": {
+    "pose": "zeigen",
+    "ausdruck": "neutral",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-094",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-stare-per",
+   "satz": "L'oca sta per [addormentarsi].",
+   "hinweis": "addormentarsi",
+   "glosse": {
+    "de": "einschlafen"
+   },
+   "uebersetzung": {
+    "de": "Die Gans schläft gleich ein."
+   },
+   "motiv": {
+    "pose": "schlafen",
+    "ausdruck": "muede",
+    "extras": []
+   }
+  },
+  {
+   "id": "g-it-b2-095",
+   "ziel": "it",
+   "niveau": "b2",
+   "thema": "it-b2-stare-per",
+   "satz": "Stiamo [per] finire, un attimo!",
+   "hinweis": "kurz davor",
+   "glosse": {
+    "de": "(gleich)"
+   },
+   "uebersetzung": {
+    "de": "Wir sind gleich fertig, einen Moment!"
+   },
+   "motiv": {
+    "pose": "stehen",
+    "ausdruck": "froh",
+    "extras": []
+   }
+  }
+ ]
+}

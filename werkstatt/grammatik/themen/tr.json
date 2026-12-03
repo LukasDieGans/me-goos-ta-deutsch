@@ -1,0 +1,805 @@
+{
+ "ziel": "tr",
+ "themen": [
+  {
+   "id": "tr-a1-ek-fiil",
+   "niveau": "a1",
+   "etikett": "Ek-fiil (olmak)",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "„sein“ als Endung mit Vokalharmonie: -(y)im, -sin, -(dir), -(y)iz, -siniz, -ler: öğretmenim, yorgunsun, evdeyiz."
+   }
+  },
+  {
+   "id": "tr-a1-simdiki",
+   "niveau": "a1",
+   "etikett": "Şimdiki zaman (-iyor)",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Präsens: Stamm + -(i)yor + Person: geliyorum, geliyorsun, geliyor, geliyoruz, geliyorsunuz, geliyorlar. Vokal -ı/-i/-u/-ü."
+   }
+  },
+  {
+   "id": "tr-a1-cogul",
+   "niveau": "a1",
+   "etikett": "Çoğul ve ünlü uyumu",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Plural -ler nach e, i, ö, ü; -lar nach a, ı, o, u (letzter Vokal): evler, kitaplar, gözler, kuşlar. Nach Zahlen kein Plural!"
+   }
+  },
+  {
+   "id": "tr-a1-bulunma",
+   "niveau": "a1",
+   "etikett": "Bulunma hâli (-de)",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Wo? → -de/-da (nach stimmhaft), -te/-ta (nach f, s, t, k, ç, ş, h, p): evde, okulda, parkta, sokakta."
+   }
+  },
+  {
+   "id": "tr-a1-var-yok",
+   "niveau": "a1",
+   "etikett": "var, yok",
+   "symbol": "ort",
+   "karten": 8,
+   "regel": {
+    "de": "Es gibt / es gibt nicht: Burada bir kafe var. Besitz mit Possessiv + var/yok: Arabam var (ich habe ein Auto). Frage: var mı?"
+   }
+  },
+  {
+   "id": "tr-a1-sorular",
+   "niveau": "a1",
+   "etikett": "Sorular",
+   "symbol": "frage",
+   "karten": 8,
+   "regel": {
+    "de": "Fragewörter: ne, kim, nerede, ne zaman, nasıl, neden, kaç. Ja/Nein-Frage mit mi/mı/mu/mü (getrennt geschrieben): Geliyor musun?"
+   }
+  },
+  {
+   "id": "tr-a1-iyelik",
+   "niveau": "a1",
+   "etikett": "İyelik ekleri",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Possessivendung am Nomen: -(i)m (mein), -(i)n (dein), -(s)i (sein/ihr), -(i)miz, -(i)niz, -leri: evim, evin, evi."
+   }
+  },
+  {
+   "id": "tr-a1-olumsuz",
+   "niveau": "a1",
+   "etikett": "değil, -me",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verneinung: Nomen/Adjektiv + değil (Yorgun değilim), Verb + -me/-ma (gelmiyorum, içmiyor)."
+   }
+  },
+  {
+   "id": "tr-a1-yonelme",
+   "niveau": "a1",
+   "etikett": "Yönelme hâli (-e)",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Wohin? / wem? → -(y)e/-(y)a: eve, okula, İzmir'e, Ankara'ya; mit Possessiv -ne/-na (evine)."
+   }
+  },
+  {
+   "id": "tr-a1-ayrilma",
+   "niveau": "a1",
+   "etikett": "Ayrılma hâli (-den)",
+   "symbol": "ort",
+   "karten": 5,
+   "regel": {
+    "de": "Woher? → -den/-dan, nach f, s, t, k, ç, ş, h, p -ten/-tan: evden, okuldan, Almanya'dan, parktan."
+   }
+  },
+  {
+   "id": "tr-a1-belirtme",
+   "niveau": "a1",
+   "etikett": "Belirtme hâli (-i)",
+   "symbol": "fall",
+   "karten": 5,
+   "regel": {
+    "de": "Bestimmtes direktes Objekt → -(y)i/-ı/-u/-ü: Kitabı okuyorum (das Buch). Unbestimmt ohne Endung: Kitap okuyorum."
+   }
+  },
+  {
+   "id": "tr-a1-saat",
+   "niveau": "a1",
+   "etikett": "Saat",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Saat kaç? – Saat üç. Halb: buçuk (üç buçuk). Um: Saat üçte. Viertel nach: üçü çeyrek geçiyor; vor: dörde çeyrek var."
+   }
+  },
+  {
+   "id": "tr-a1-bu-su-o",
+   "niveau": "a1",
+   "etikett": "bu, şu, o",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Demonstrativ: bu (dies, nah), şu (das da, zeigend), o (jenes, fern). Mit Endungen: bunu, şunu, onu; burada, şurada, orada."
+   }
+  },
+  {
+   "id": "tr-a1-emir",
+   "niveau": "a1",
+   "etikett": "Emir kipi",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Imperativ: Stamm (gel!, otur!), höflich/Plural -(y)in/-(y)ınız (gelin!, oturunuz!), verneint -me (gelme!)."
+   }
+  },
+  {
+   "id": "tr-a1-ile",
+   "niveau": "a1",
+   "etikett": "ile (-le)",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "ile = mit/und, oft als Endung -(y)le/-(y)la: otobüsle, arkadaşımla, kalemle; Kaz ile ördek (die Gans und die Ente)."
+   }
+  },
+  {
+   "id": "tr-a1-ve-ama",
+   "niveau": "a1",
+   "etikett": "ve, ama, çünkü",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "ve (und), ama / fakat (aber), veya / ya da (oder), çünkü (weil, denn): Evde kalıyorum, çünkü yağmur yağıyor."
+   }
+  },
+  {
+   "id": "tr-a2-gecmis",
+   "niveau": "a2",
+   "etikett": "Geçmiş zaman (-di)",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Vergangenheit (erlebt): -di/-dı/-du/-dü (-ti nach f, s, t, k, ç, ş, h, p) + Person: geldim, geldin, geldi, geldik, geldiniz, geldiler."
+   }
+  },
+  {
+   "id": "tr-a2-genis",
+   "niveau": "a2",
+   "etikett": "Geniş zaman (Aorist)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Gewohnheit, allgemeine Wahrheit: -r nach Vokal (okur), -ar/-er bei einsilbigen (yazar), -ir/-ır sonst (gelir). Verneint: -mez/-maz."
+   }
+  },
+  {
+   "id": "tr-a2-gelecek",
+   "niveau": "a2",
+   "etikett": "Gelecek zaman (-ecek)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Zukunft: -ecek/-acak + Person: geleceğim, gelecek, geleceğiz, gelecekler (k → ğ vor Vokal). Verneint: gelmeyeceğim."
+   }
+  },
+  {
+   "id": "tr-a2-tamlama",
+   "niveau": "a2",
+   "etikett": "İsim tamlaması",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Genitiv-Verbindung: Besitzer + -(n)in, Besitz + -(s)i: evin kapısı (die Tür des Hauses), kazın yuvası. Ohne Genitiv: Türk kahvesi."
+   }
+  },
+  {
+   "id": "tr-a2-iyelik-hal",
+   "niveau": "a2",
+   "etikett": "İyelik + hâl ekleri",
+   "symbol": "fall",
+   "karten": 8,
+   "regel": {
+    "de": "Possessiv + Fallendung: evimde (in meinem Haus), annemi (meine Mutter, Akk.), evine (zu seinem Haus – n vor dem Fall!)."
+   }
+  },
+  {
+   "id": "tr-a2-yeterlilik",
+   "niveau": "a2",
+   "etikett": "Yeterlilik (-ebilmek)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Können: Stamm + -(y)ebil-/-(y)abil- + Zeit: yüzebiliyorum, gelebilir misin? Verneint: -(y)eme/-(y)ama (yüzemiyorum)."
+   }
+  },
+  {
+   "id": "tr-a2-gereklilik",
+   "niveau": "a2",
+   "etikett": "-meli, lazım",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Müssen: -meli/-malı + Person (gitmeliyim), oder Infinitiv + lazım / gerek: gitmem lazım (ich muss gehen)."
+   }
+  },
+  {
+   "id": "tr-a2-karsilastirma",
+   "niveau": "a2",
+   "etikett": "daha, en",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Komparativ: -den daha + Adjektiv (kazdan daha büyük). Superlativ: en + Adjektiv (en güzel)."
+   }
+  },
+  {
+   "id": "tr-a2-istemek",
+   "niveau": "a2",
+   "etikett": "-mek istemek",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Wollen: Infinitiv + istemek: gitmek istiyorum. Mit anderer Person: -mesini istemek (gelmeni istiyorum = ich will, dass du kommst)."
+   }
+  },
+  {
+   "id": "tr-a2-ken",
+   "niveau": "a2",
+   "etikett": "-ken",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Während/als: Verbform + -ken: yemek yerken (beim Essen), çocukken (als Kind), evdeyken (als ich zu Hause war)."
+   }
+  },
+  {
+   "id": "tr-a2-once-sonra",
+   "niveau": "a2",
+   "etikett": "-den önce, -den sonra",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "vorher/nachher: Nomen + -den önce / -den sonra (yemekten sonra); Verb: -meden önce, -dikten sonra (yedikten sonra)."
+   }
+  },
+  {
+   "id": "tr-a2-sira",
+   "niveau": "a2",
+   "etikett": "Sıra sayıları",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Ordinalzahl: -(i)nci/-ıncı/-uncu/-üncü: birinci, ikinci, üçüncü, dördüncü. Datum ohne Ordinal: 3 Mayıs (üç mayıs)."
+   }
+  },
+  {
+   "id": "tr-a2-zarflar",
+   "niveau": "a2",
+   "etikett": "Zarflar",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Adverb = meist das Adjektiv selbst (hızlı koşuyor) oder verdoppelt (yavaş yavaş); mit -ce: sessizce, güzelce."
+   }
+  },
+  {
+   "id": "tr-a2-de-da",
+   "niveau": "a2",
+   "etikett": "de / da (auch)",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "de/da (getrennt geschrieben!) = auch, sogar: Ben de geliyorum. Nicht verwechseln mit der Endung -de (Ort)."
+   }
+  },
+  {
+   "id": "tr-a2-ki",
+   "niveau": "a2",
+   "etikett": "-ki (benimki)",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "-ki macht aus Genitiv/Ort ein Pronomen bzw. Adjektiv: benimki (meiner), seninki, evdeki kedi (die Katze im Haus), yarınki toplantı."
+   }
+  },
+  {
+   "id": "tr-a2-icin",
+   "niveau": "a2",
+   "etikett": "için",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "için = für (senin için) und um … zu nach Infinitiv: Türkçe öğrenmek için kursa gidiyorum."
+   }
+  },
+  {
+   "id": "tr-a2-kadar",
+   "niveau": "a2",
+   "etikett": "-e kadar",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "bis: -(y)e kadar (akşama kadar, eve kadar); so … wie: senin kadar (so groß wie du)."
+   }
+  },
+  {
+   "id": "tr-a2-mis",
+   "niveau": "a2",
+   "etikett": "-miş (duyulan geçmiş)",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "-miş/-mış/-muş/-müş: Vergangenheit vom Hörensagen oder überraschend festgestellt: Ali gelmiş (Ali ist wohl gekommen). Märchen: Bir varmış …"
+   }
+  },
+  {
+   "id": "tr-b1-sifat-fiil",
+   "niveau": "b1",
+   "etikett": "Sıfat-fiiller (-en, -dik, -ecek)",
+   "symbol": "form",
+   "karten": 12,
+   "regel": {
+    "de": "Partizipien statt Relativsatz: -(y)en (Subjekt: gelen kadın), -dik + Possessiv (Objekt: okuduğum kitap), -(y)ecek (Zukunft: gidecek tren)."
+   }
+  },
+  {
+   "id": "tr-b1-zarf-fiil",
+   "niveau": "b1",
+   "etikett": "Zarf-fiiller (-ip, -ince, -erek)",
+   "symbol": "zeit",
+   "karten": 10,
+   "regel": {
+    "de": "Konverbien: -(y)ip (und dann), -(y)ince (als, sobald), -(y)erek (indem), -meden (ohne zu), -dikten sonra (nachdem)."
+   }
+  },
+  {
+   "id": "tr-b1-kosul",
+   "niveau": "b1",
+   "etikett": "Koşul (-se)",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Bedingung: -se/-sa + Person (gelirsen = wenn du kommst, Aorist + -se); irreal: -seydi (gelseydin = wärst du gekommen). Oft mit eğer."
+   }
+  },
+  {
+   "id": "tr-b1-edilgen",
+   "niveau": "b1",
+   "etikett": "Edilgen (-il, -in)",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Passiv: -il nach Konsonant (yapılmak), -in nach Vokal oder l (okunmak, bilinmek): Bu ev 1900'de yapıldı."
+   }
+  },
+  {
+   "id": "tr-b1-ettirgen",
+   "niveau": "b1",
+   "etikett": "Ettirgen (-dir, -t)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Kausativ (lassen, veranlassen): -dir/-tir (yaptırmak = machen lassen), -t nach Vokal (okutmak), -ir/-ar (bitirmek = beenden)."
+   }
+  },
+  {
+   "id": "tr-b1-dolayli",
+   "niveau": "b1",
+   "etikett": "Dolaylı anlatım",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Indirekte Rede: -dığını / -eceğini + söylemek: Geleceğini söyledi. Frage: -ip -mediğini sordu. Direkt + diye: „Geliyorum“ dedi."
+   }
+  },
+  {
+   "id": "tr-b1-isim-fiil",
+   "niveau": "b1",
+   "etikett": "İsim-fiiller (-me, -mek)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Verbalnomen: -mek (Infinitiv: yüzmek), -me + Endungen (yüzmeyi seviyorum, gelmene sevindim), -iş (gidiş = das Gehen)."
+   }
+  },
+  {
+   "id": "tr-b1-bilesik",
+   "niveau": "b1",
+   "etikett": "Birleşik zamanlar",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Zusammengesetzte Zeiten mit -di: -iyordu (tat gerade, Verlaufsform Vergangenheit), -mişti (hatte getan), -irdi (pflegte zu tun)."
+   }
+  },
+  {
+   "id": "tr-b1-diginda",
+   "niveau": "b1",
+   "etikett": "-dığında",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Als/wenn (zeitlich): -diği zaman / -diğinde + Possessiv: Eve geldiğimde (als ich heimkam), Kaz yüzdüğünde."
+   }
+  },
+  {
+   "id": "tr-b1-meden",
+   "niveau": "b1",
+   "etikett": "-meden",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "ohne zu / bevor: -meden/-madan: Kahvaltı yapmadan çıktı (ohne zu frühstücken); -meden önce (bevor)."
+   }
+  },
+  {
+   "id": "tr-b1-keske",
+   "niveau": "b1",
+   "etikett": "Keşke (dilek)",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Wunsch: keşke + -se (Gegenwart: Keşke param olsa) / -seydi (Vergangenheit: Keşke gelseydin). Auch -sene: Gelsene! (komm doch!)"
+   }
+  },
+  {
+   "id": "tr-b1-olasilik",
+   "niveau": "b1",
+   "etikett": "Olasılık",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Vermutung: -ebilir (gelebilir = kann kommen), galiba / herhalde (wahrscheinlich), -miş olmalı (muss … haben), -dir (dürfte)."
+   }
+  },
+  {
+   "id": "tr-b1-gibi",
+   "niveau": "b1",
+   "etikett": "gibi, kadar",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "gibi = wie (senin gibi, kaz gibi), -miş gibi = als ob (bilmiyormuş gibi), kadar = so … wie (senin kadar uzun)."
+   }
+  },
+  {
+   "id": "tr-b1-hem-hem",
+   "niveau": "b1",
+   "etikett": "hem … hem de, ne … ne de",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "hem … hem (de) = sowohl … als auch · ne … ne (de) = weder … noch (Verb positiv!) · ya … ya da = entweder … oder."
+   }
+  },
+  {
+   "id": "tr-b1-istes",
+   "niveau": "b1",
+   "etikett": "İşteş ve dönüşlü",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Reziprok -(i)ş (görüşmek = sich sehen, tanışmak = sich kennenlernen), reflexiv -(i)n (yıkanmak = sich waschen, giyinmek = sich anziehen)."
+   }
+  },
+  {
+   "id": "tr-b1-ragmen",
+   "niveau": "b1",
+   "etikett": "-e rağmen",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "trotz: Nomen + -e rağmen (yağmura rağmen), Verb + -mesine rağmen (yorgun olmasına rağmen = obwohl sie müde ist)."
+   }
+  },
+  {
+   "id": "tr-b1-ki-baglac",
+   "niveau": "b1",
+   "etikett": "ki (Konjunktion)",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "ki leitet einen Inhaltssatz ein: Biliyorum ki … (ich weiß, dass …); auch Folge/Zweck: Öyle yorgunum ki … (so müde, dass)."
+   }
+  },
+  {
+   "id": "tr-b1-dikce",
+   "niveau": "b1",
+   "etikett": "-dıkça",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "-dikçe/-dıkça = je mehr / immer wenn: Okudukça öğreniyorum (je mehr ich lese, desto mehr lerne ich). Gördükçe gülüyorum."
+   }
+  },
+  {
+   "id": "tr-b2-sifat-fiil-b2",
+   "niveau": "b2",
+   "etikett": "Sıfat-fiiller (ileri)",
+   "symbol": "form",
+   "karten": 10,
+   "regel": {
+    "de": "Partizipien mit Ort/Zeit/Grund: -dığı yer (wo), -eceği gün (an dem), -mış (fertig: pişmiş yemek), -mış olan (der … hat)."
+   }
+  },
+  {
+   "id": "tr-b2-kosul-b2",
+   "niveau": "b2",
+   "etikett": "Koşul (ileri)",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "-se mit Zeiten: geliyorsa (wenn er gerade kommt), gelecekse (falls er kommt), gelmişse (wenn er gekommen ist); formell: -mesi halinde."
+   }
+  },
+  {
+   "id": "tr-b2-ettirgen-edilgen",
+   "niveau": "b2",
+   "etikett": "Ettirgen + edilgen",
+   "symbol": "passiv",
+   "karten": 8,
+   "regel": {
+    "de": "Kombination: yap-tır-ıl-mak (machen gelassen werden), Kausativ von Kausativ: yap-tır-t-mak; auch Passiv + Zeit: yapılmış, yapılacak."
+   }
+  },
+  {
+   "id": "tr-b2-isim-fiil-b2",
+   "niveau": "b2",
+   "etikett": "-dığı / -eceği (isim)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Inhaltssätze als Nomen: -dığını/-eceğini + bilmek, sanmak, duymak: Geldiğini biliyorum. Geleceğini sanmıyorum."
+   }
+  },
+  {
+   "id": "tr-b2-zarf-fiil-b2",
+   "niveau": "b2",
+   "etikett": "Zarf-fiiller (ileri)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "-diği halde (obwohl), -r … -mez (sobald), -inceye kadar (bis), -esiye (bis zum …), -dikten sonra (nachdem)."
+   }
+  },
+  {
+   "id": "tr-b2-kip-birlesik",
+   "niveau": "b2",
+   "etikett": "-ebilirdi, -meliydi",
+   "symbol": "wunsch",
+   "karten": 8,
+   "regel": {
+    "de": "Modale mit -di: -ebilirdi (hätte können), -meliydi (hätte sollen), -ecekti (wollte gerade, hätte … sollen), -mezdi (würde nicht)."
+   }
+  },
+  {
+   "id": "tr-b2-mektense",
+   "niveau": "b2",
+   "etikett": "-mektense",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "-mektense / -maktansa = lieber als: Evde oturmaktansa yürüyüşe çıkalım (statt zu Hause zu sitzen, lass uns spazieren)."
+   }
+  },
+  {
+   "id": "tr-b2-cesine",
+   "niveau": "b2",
+   "etikett": "-cesine",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Als ob: -(y)cesine/-casına, deli gibi = delicesine; Verb: ağlarcasına (als würde er weinen), uçarcasına (wie fliegend)."
+   }
+  },
+  {
+   "id": "tr-b2-dir",
+   "niveau": "b2",
+   "etikett": "-dır (resmî)",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "-dir/-dır/-dur/-dür: Feststellung in Texten und Schildern (Giriş ücretsizdir) oder Vermutung (yorgundur = wohl müde). Zeitdauer: üç yıldır."
+   }
+  },
+  {
+   "id": "tr-b2-baglaclar-b2",
+   "niveau": "b2",
+   "etikett": "oysa, üstelik, bu yüzden",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Konnektoren: oysa / halbuki (dabei), üstelik (außerdem), bu yüzden (deshalb), yine de (trotzdem), aksine (im Gegenteil)."
+   }
+  },
+  {
+   "id": "tr-b2-zorunda",
+   "niveau": "b2",
+   "etikett": "-mek zorunda, -mesi gerek",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Müssen: -mek zorunda olmak (gezwungen sein), -mesi gerekiyor / -mesi lazım (es ist nötig), -mek mecburiyetinde (formell)."
+   }
+  },
+  {
+   "id": "tr-b2-diye",
+   "niveau": "b2",
+   "etikett": "diye",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "diye nach direkter Rede, für Zweck (gelsin diye = damit er kommt) und Grund: Geç kalırım diye koştum (aus Angst, zu spät zu kommen)."
+   }
+  },
+  {
+   "id": "tr-b2-misken",
+   "niveau": "b2",
+   "etikett": "-mişken",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "-mişken = wo … schon (Gelegenheit): Buraya gelmişken müzeyi görelim (wo wir schon mal hier sind …)."
+   }
+  },
+  {
+   "id": "tr-b2-bence",
+   "niveau": "b2",
+   "etikett": "bence, -e göre",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Meinung/Quelle: bence (meiner Meinung nach), sence, -e göre (laut, nach): habere göre, kaza göre. -ce auch: resmen, Türkçe."
+   }
+  },
+  {
+   "id": "tr-b2-lerce",
+   "niveau": "b2",
+   "etikett": "-lerce, -er",
+   "symbol": "zahl",
+   "karten": 5,
+   "regel": {
+    "de": "Mengen: -lerce (zu Hunderten: yüzlerce, saatlerce), Verteilung -(ş)er (birer = je eins, ikişer = je zwei), -dan fazla (mehr als)."
+   }
+  },
+  {
+   "id": "tr-c1-resmi-dil",
+   "niveau": "c1",
+   "etikett": "Resmî dil (isimleştirme)",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Formeller Stil mit Verbalnomen: -me/-ma + Possessiv + Fall (fiyatların artması), -iş (gidiş), Nomen statt Satz: toplantının ertelenmesi."
+   }
+  },
+  {
+   "id": "tr-c1-sifat-fiil-c1",
+   "niveau": "c1",
+   "etikett": "Sıfat-fiil zincirleri",
+   "symbol": "form",
+   "karten": 8,
+   "regel": {
+    "de": "Partizipialketten in Texten: -mekte olan (derzeit …), -miş bulunan (gewesener), -ecek olan, und lange Attribute vor dem Nomen."
+   }
+  },
+  {
+   "id": "tr-c1-zarf-fiil-c1",
+   "niveau": "c1",
+   "etikett": "-mekle birlikte, -mesine karşın",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehoben: -mekle birlikte (obwohl), -mesine karşın (trotz), -mek suretiyle (indem), -diği takdirde (falls), -ir -mez (sobald)."
+   }
+  },
+  {
+   "id": "tr-c1-mektedir",
+   "niveau": "c1",
+   "etikett": "-mektedir (resmî süreklilik)",
+   "symbol": "zeit",
+   "karten": 8,
+   "regel": {
+    "de": "Formelle Verlaufsform in Nachrichten und Texten: -mekte/-makta + -dır: Fiyatlar artmaktadır. Vergangenheit: -mekteydi."
+   }
+  },
+  {
+   "id": "tr-c1-baglaclar-c1",
+   "niveau": "c1",
+   "etikett": "dolayısıyla, nitekim, ne var ki",
+   "symbol": "verbindung",
+   "karten": 8,
+   "regel": {
+    "de": "Gehoben: dolayısıyla (folglich), nitekim (tatsächlich ja), ne var ki (jedoch), kaldı ki (zumal), buna karşın (dagegen)."
+   }
+  },
+  {
+   "id": "tr-c1-takdirde",
+   "niveau": "c1",
+   "etikett": "-diği takdirde, -mesi durumunda",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Formelle Bedingung: -diği takdirde, -mesi durumunda / halinde (falls, im Falle): Ödeme yapılmadığı takdirde …"
+   }
+  },
+  {
+   "id": "tr-c1-esi",
+   "niveau": "c1",
+   "etikett": "-esi (istek)",
+   "symbol": "wunsch",
+   "karten": 5,
+   "regel": {
+    "de": "Plötzliche Lust: Verb + -(y)esi + Possessiv + gelmek: gülesim geldi (ich bekam Lust zu lachen), uyuyasım var."
+   }
+  },
+  {
+   "id": "tr-c1-pekistirme",
+   "niveau": "c1",
+   "etikett": "Pekiştirme",
+   "symbol": "form",
+   "karten": 5,
+   "regel": {
+    "de": "Verstärkung durch Silbe + m/p/r/s: mavi → masmavi, yeşil → yemyeşil, kara → kapkara, temiz → tertemiz, beyaz → bembeyaz."
+   }
+  },
+  {
+   "id": "tr-c1-imsi",
+   "niveau": "c1",
+   "etikett": "-imsi, -ımsı",
+   "symbol": "vergleich",
+   "karten": 5,
+   "regel": {
+    "de": "Ähnlichkeit/Abschwächung: -(i)msi/-(ı)msı, -(i)mtırak: yeşilimsi (grünlich), ekşimsi (säuerlich), çocuksu (kindlich)."
+   }
+  },
+  {
+   "id": "tr-c1-retorik",
+   "niveau": "c1",
+   "etikett": "Retorik sorular",
+   "symbol": "frage",
+   "karten": 5,
+   "regel": {
+    "de": "Rhetorische Fragen mit -mez mi / değil mi / ya: Güzel değil mi? Bilmez miyim! Hani nerede?"
+   }
+  },
+  {
+   "id": "tr-c1-olsa-bile",
+   "niveau": "c1",
+   "etikett": "olsa bile, ne kadar … -se de",
+   "symbol": "verbindung",
+   "karten": 5,
+   "regel": {
+    "de": "Einräumung: -se bile / -se de (selbst wenn), ne kadar … -se de (so sehr auch), ne … -se (was auch immer): Ne yapsan da …"
+   }
+  },
+  {
+   "id": "tr-c1-haber-dili",
+   "niveau": "c1",
+   "etikett": "Haber dili",
+   "symbol": "zeit",
+   "karten": 5,
+   "regel": {
+    "de": "Nachrichtenstil: -dığı bildirildi (es wurde gemeldet), -mış (soll), -dığı açıklandı, -diği belirtildi; Quelle offenlegen."
+   }
+  },
+  {
+   "id": "tr-c1-nezaket",
+   "niveau": "c1",
+   "etikett": "Nezaket",
+   "symbol": "hoeflichkeit",
+   "karten": 5,
+   "regel": {
+    "de": "Höflich: rica ederim (bitte sehr), buyurun (bitte schön), -ebilir miydiniz? (könnten Sie?), zahmet olmazsa (wenn es geht)."
+   }
+  }
+ ]
+}
